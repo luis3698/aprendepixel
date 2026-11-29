@@ -1,0 +1,38 @@
+# Base de datos local para desarrollo. Iniciar con: npm run db:up
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: aprendepixel-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: aprendepixel
+      MYSQL_USER: aprendepixel
+      MYSQL_PASSWORD: aprendepixel_dev
+      MYSQL_ROOT_PASSWORD: root_dev_only
+      TZ: UTC
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --default-time-zone=+00:00
+    ports:
+      - '3306:3306'
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ['CMD', 'mysqladmin', 'ping', '-h', 'localhost']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # Visor web de la base de datos: http://localhost:8080
+  adminer:
+    image: adminer:5
+    container_name: aprendepixel-adminer
+    restart: unless-stopped
+    ports:
+      - '8080:8080'
+    depends_on:
+      - mysql
+
+volumes:
+  mysql_data:
