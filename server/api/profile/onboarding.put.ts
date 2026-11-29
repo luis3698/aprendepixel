@@ -1,5 +1,5 @@
 import { eq } from 'drizzle-orm'
-import { avatars, grades, municipalities, profiles, schools } from '../../database/schema'
+import { grades, municipalities, profiles, schools } from '../../database/schema'
 
 /** PUT /api/profile/onboarding — guarda grado, ubicación, colegio y avatar (requiere correo verificado). */
 export default defineEventHandler(async (event) => {
@@ -8,8 +8,8 @@ export default defineEventHandler(async (event) => {
   const db = useDb()
 
   const [grade] = await db.select({ id: grades.id }).from(grades).where(eq(grades.number, data.gradeNumber))
-  const [avatar] = await db.select({ id: avatars.id }).from(avatars).where(eq(avatars.code, data.avatarCode))
-  if (!grade || !avatar) throw createError({ statusCode: 400, statusMessage: 'Grado o avatar inválido.' })
+  if (!grade) throw createError({ statusCode: 400, statusMessage: 'Grado inválido.' })
+  const avatarId = await usableAvatarId(user.id, data.avatarCode)
 
   let municipalityId: number | null = null
   if (data.municipalityCode) {
@@ -30,7 +30,7 @@ export default defineEventHandler(async (event) => {
 
   await db
     .update(profiles)
-    .set({ gradeId: grade.id, avatarId: avatar.id, municipalityId, schoolId, onboardingCompletedAt: new Date() })
+    .set({ gradeId: grade.id, avatarId, municipalityId, schoolId, onboardingCompletedAt: new Date() })
     .where(eq(profiles.userId, user.id))
   return { ok: true }
 })

@@ -161,7 +161,34 @@ export const BADGES = [
   { code: 'racha-7', name: 'Semana de fuego', description: 'Lograste una racha de 7 días.', icon: 'flame' },
   { code: 'primer-curso', name: 'Curso conquistado', description: 'Completaste tu primer curso.', icon: 'trophy' },
   { code: 'explorador', name: 'Trotamundos', description: 'Empezaste cursos de 3 áreas diferentes.', icon: 'home' },
+  { code: 'brujula', name: 'Brújula lista', description: 'Presentaste el diagnóstico inicial.', icon: 'star' },
+  { code: 'primer-simulacro', name: 'Valiente del simulacro', description: 'Terminaste tu primer simulacro.', icon: 'book' },
+  { code: 'simulacro-70', name: 'Puntaje alto', description: 'Obtuviste 70% o más en un simulacro.', icon: 'trophy' },
+  { code: 'tres-cursos', name: 'Coleccionista', description: 'Completaste 3 cursos.', icon: 'trophy' },
+  { code: 'memoria-acero', name: 'Memoria de acero', description: 'Dominaste 10 preguntas en tu repaso.', icon: 'star' },
+  { code: 'racha-30', name: 'Mes imparable', description: 'Lograste una racha de 30 días.', icon: 'flame' },
 ] as const
+
+/**
+ * Avatares: los primeros son libres; los demás se desbloquean al ganar una insignia.
+ * El código coincide con los dibujos de PixelAvatar.vue.
+ */
+export const AVATARS: { code: string; name: string; isDefault?: boolean; badge?: (typeof BADGES)[number]['code']; how?: string }[] = [
+  { code: 'pixi', name: 'Pixi', isDefault: true },
+  { code: 'gato-astronauta', name: 'Gato astronauta' },
+  { code: 'robot-lector', name: 'Robot lector' },
+  { code: 'colibri', name: 'Colibrí' },
+  { code: 'dragon-cafetero', name: 'Dragón cafetero' },
+  { code: 'tortuga-sabia', name: 'Tortuga sabia' },
+  { code: 'zorro-veloz', name: 'Zorro veloz', badge: 'racha-7', how: 'Logra una racha de 7 días.' },
+  { code: 'perezoso-lector', name: 'Perezoso lector', badge: 'primer-curso', how: 'Completa tu primer curso.' },
+  { code: 'buho-guia', name: 'Búho guía', badge: 'brujula', how: 'Presenta el diagnóstico inicial.' },
+  { code: 'jaguar-saber', name: 'Jaguar del saber', badge: 'primer-simulacro', how: 'Termina tu primer simulacro.' },
+  { code: 'condor-andino', name: 'Cóndor andino', badge: 'simulacro-70', how: 'Saca 70% o más en un simulacro.' },
+  { code: 'mago-numeros', name: 'Mago de los números', badge: 'tres-cursos', how: 'Completa 3 cursos.' },
+  { code: 'ballena-memoria', name: 'Ballena memoriosa', badge: 'memoria-acero', how: 'Domina 10 preguntas en el repaso.' },
+  { code: 'fenix-pixel', name: 'Fénix pixel', badge: 'racha-30', how: 'Logra una racha de 30 días.' },
+]
 
 // ---------- Retos ----------
 

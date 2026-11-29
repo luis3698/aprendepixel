@@ -146,7 +146,19 @@ export async function syncGamification(db: Db, userId: number, now: Date = new D
     if (!b || !at) return
     await db.execute(sql`INSERT IGNORE INTO user_badges (user_id, badge_id, awarded_at) VALUES (${userId}, ${b.id}, ${new Date(at)})`)
   }
-  const [facts] = await rows<{ firstLesson: Date | null; answer25: Date | null; perfect: Date | null; firstCourse: Date | null; thirdArea: Date | null }>(db, sql`
+  type Facts = {
+    firstLesson: Date | null
+    answer25: Date | null
+    perfect: Date | null
+    firstCourse: Date | null
+    thirdArea: Date | null
+    diagnostic: Date | null
+    mockExam: Date | null
+    mock70: Date | null
+    thirdCourse: Date | null
+    mastered10: Date | null
+  }
+  const [facts] = await rows<Facts>(db, sql`
     SELECT
       (SELECT MIN(completed_at) FROM lesson_progress WHERE user_id = ${userId} AND status = 'completed') AS firstLesson,
       (SELECT answered_at FROM attempt_answers aa JOIN assessment_attempts at ON at.id = aa.attempt_id JOIN assessments a ON a.id = at.assessment_id
@@ -155,14 +167,29 @@ export async function syncGamification(db: Db, userId: number, now: Date = new D
          WHERE at.user_id = ${userId} AND a.type <> 'practice' AND at.status = 'submitted' AND at.score = at.max_score AND at.max_score > 0) AS perfect,
       (SELECT MIN(completed_at) FROM enrollments WHERE user_id = ${userId} AND completed_at IS NOT NULL) AS firstCourse,
       (SELECT started FROM (SELECT c.area_id, MIN(e.started_at) AS started FROM enrollments e JOIN courses c ON c.id = e.course_id
-         WHERE e.user_id = ${userId} GROUP BY c.area_id ORDER BY started LIMIT 1 OFFSET 2) t) AS thirdArea`)
+         WHERE e.user_id = ${userId} GROUP BY c.area_id ORDER BY started LIMIT 1 OFFSET 2) t) AS thirdArea,
+      (SELECT MIN(at.submitted_at) FROM assessment_attempts at JOIN assessments a ON a.id = at.assessment_id
+         WHERE at.user_id = ${userId} AND a.type = 'diagnostic' AND at.status = 'submitted') AS diagnostic,
+      (SELECT MIN(at.submitted_at) FROM assessment_attempts at JOIN assessments a ON a.id = at.assessment_id
+         WHERE at.user_id = ${userId} AND a.type = 'mock_exam' AND at.status = 'submitted') AS mockExam,
+      (SELECT MIN(at.submitted_at) FROM assessment_attempts at JOIN assessments a ON a.id = at.assessment_id
+         WHERE at.user_id = ${userId} AND a.type = 'mock_exam' AND at.status = 'submitted' AND at.max_score > 0 AND at.score >= 0.7 * at.max_score) AS mock70,
+      (SELECT completed_at FROM enrollments WHERE user_id = ${userId} AND completed_at IS NOT NULL ORDER BY completed_at LIMIT 1 OFFSET 2) AS thirdCourse,
+      (SELECT mastered_at FROM review_items WHERE user_id = ${userId} AND mastered_at IS NOT NULL ORDER BY mastered_at LIMIT 1 OFFSET 9) AS mastered10`)
   await giveBadge('primera-leccion', facts?.firstLesson)
   await giveBadge('curioso', facts?.answer25)
   await giveBadge('reto-perfecto', facts?.perfect)
   await giveBadge('primer-curso', facts?.firstCourse)
   await giveBadge('explorador', facts?.thirdArea)
+  await giveBadge('brujula', facts?.diagnostic)
+  await giveBadge('primer-simulacro', facts?.mockExam)
+  await giveBadge('simulacro-70', facts?.mock70)
+  await giveBadge('tres-cursos', facts?.thirdCourse)
+  await giveBadge('memoria-acero', facts?.mastered10)
   const seven = milestones.find((m) => m.length === 7)
   if (seven) await giveBadge('racha-7', `${seven.day}T17:00:00Z`)
+  const thirty = milestones.find((m) => m.length === 30)
+  if (thirty) await giveBadge('racha-30', `${thirty.day}T17:00:00Z`)
 
   // 6. Proyección de la racha.
   const proj = { currentLength: streak.current, bestLength: streak.best, freezesAvailable: streak.freezes, lastActivityDate: streak.lastDate }

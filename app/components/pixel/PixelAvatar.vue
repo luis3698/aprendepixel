@@ -1,9 +1,10 @@
 <script setup lang="ts">
 /** Avatares pixel art originales (12×12). El código coincide con la tabla `avatars`. */
-const props = withDefaults(defineProps<{ code?: string | null; size?: number; name?: string }>(), {
+const props = withDefaults(defineProps<{ code?: string | null; size?: number; name?: string; locked?: boolean }>(), {
   code: 'pixi',
   size: 48,
   name: undefined,
+  locked: false,
 })
 
 const SPRITES: Record<string, { map: string[]; palette: Record<string, string> }> = {
@@ -31,13 +32,46 @@ const SPRITES: Record<string, { map: string[]; palette: Record<string, string> }
     palette: { o: '#1c1917', s: '#a16207', d: '#713f12', g: '#84cc16', k: '#0b120e', w: '#e8f3ec' },
     map: ['............', '...oooo.....', '..osdsdo....', '.osdsdsdo...', 'osdsdsdsdooo', 'osssssssogwo', '.oooooooogko', '.ogo..ogoggo', '.ogo..ogooo.', '..o....o....', '............', '............'],
   },
+  'zorro-veloz': {
+    palette: { o: '#431407', f: '#f97316', w: '#fff7ed', k: '#0b120e' },
+    map: ['.o........o.', 'ofo......ofo', 'offo....offo', 'offfoooofffo', 'offffffffffo', 'ofwkffffkwfo', 'offffffffffo', '.owwwffwwwo.', '..owwkkwwo..', '...owwwwo...', '....oooo....', '............'],
+  },
+  'perezoso-lector': {
+    palette: { o: '#292524', b: '#a8a29e', d: '#57534e', c: '#f5f5f4', k: '#0b120e', g: '#4ade80' },
+    map: ['...oooooo...', '..obbbbbbo..', '.obccccccbo.', '.obdkccdkbo.', '.obccccccbo.', '.obbcddcbbo.', '..obbccbbo..', '.oggggggggo.', '.ogkgggkggo.', '.oggggggggo.', '..oooooooo..', '............'],
+  },
+  'buho-guia': {
+    palette: { o: '#1c1917', b: '#a16207', w: '#fef3c7', k: '#0b120e', a: '#f97316' },
+    map: ['.o........o.', '.oo......oo.', '.obboooobbo.', 'obbbbbbbbbbo', 'obwwbbbbwwbo', 'obwkbaabkwbo', 'obbbbaabbbbo', 'obwbwbbwbwbo', 'obbwbwwbwbbo', '.obbbbbbbbo.', '..oa.oo.ao..', '............'],
+  },
+  'jaguar-saber': {
+    palette: { o: '#1c1917', y: '#f59e0b', s: '#78350f', w: '#fef3c7', k: '#0b120e', g: '#22c55e' },
+    map: ['.oo......oo.', 'oyyo....oyyo', 'oyyyooooyyyo', 'oyysyyyysyyo', 'oyygkyygkyyo', 'oysyyyyyysyo', 'oyyywkkwyyyo', '.oyyywwyyyo.', '..oysyysyo..', '...oyyyyo...', '....oooo....', '............'],
+  },
+  'condor-andino': {
+    palette: { o: '#0b0b0b', b: '#27272a', w: '#f4f4f5', p: '#fca5a5', y: '#fbbf24', k: '#0b120e' },
+    map: ['............', '....oooo....', '...oppppo...', '...opkppo...', '...oppyyyo..', '..owwwwwwo..', 'obbbbbbbbbbo', 'obbwbbbbwbbo', '.obbbbbbbbo.', '..obbbbbbo..', '...oy..yo...', '............'],
+  },
+  'mago-numeros': {
+    palette: { o: '#1e1b4b', h: '#6366f1', s: '#fde047', c: '#fcd5b5', k: '#0b120e', b: '#e5e7eb', r: '#4f46e5' },
+    map: ['.....oo.....', '....ohho....', '...ohshho...', '..ohhhhhho..', '.oooooooooo.', '..occcccco..', '..ockcckco..', '..obbbbbbo..', '.orbbbbbbro.', '.orrbbbbrro.', 'orrsrrrrsrro', 'oooooooooooo'],
+  },
+  'ballena-memoria': {
+    palette: { o: '#0c4a6e', b: '#0ea5e9', l: '#bae6fd', w: '#ffffff', k: '#0b120e', t: '#67e8f9' },
+    map: ['....t..t....', '.....tt.....', '............', '..oooooo....', '.obbbbbbo..o', 'obwkbbbbbooo', 'obbbbbbbbbbo', 'ollllllbbbo.', '.olllllbbo..', '..ooooooo...', '............', '............'],
+  },
+  'fenix-pixel': {
+    palette: { o: '#450a0a', r: '#ef4444', y: '#fbbf24', a: '#f97316', k: '#0b120e' },
+    map: ['.....yy.....', '....orro....', '...orkrro...', '...orrryo...', 'y..orrrro..y', 'ry.oaaaao.yr', 'rraoaaaaoarr', '.rraaaaaarr.', '..raayyaar..', '...oayyao...', '...y.yy.y...', '............'],
+  },
 }
 
 const sprite = computed(() => SPRITES[props.code ?? 'pixi'] ?? SPRITES.pixi!)
 </script>
 
 <template>
-  <span class="inline-flex shrink-0 items-center justify-center rounded border-2 border-border bg-surface-2 p-1">
-    <PixelSprite :map="sprite.map" :palette="sprite.palette" :size="size" :label="name" />
+  <span class="relative inline-flex shrink-0 items-center justify-center rounded border-2 border-border bg-surface-2 p-1">
+    <PixelSprite :map="sprite.map" :palette="sprite.palette" :size="size" :label="name" :class="locked && 'opacity-40 grayscale'" />
+    <span v-if="locked" class="absolute bottom-0 right-0 rounded-sm bg-bg px-1 text-xs leading-tight" aria-hidden="true">🔒</span>
   </span>
 </template>

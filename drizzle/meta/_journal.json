@@ -78,6 +78,13 @@
       "when": 1795979786957,
       "tag": "0010_question_reports",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1795980111157,
+      "tag": "0011_avatar_unlocks",
+      "breakpoints": true
     }
   ]
 }

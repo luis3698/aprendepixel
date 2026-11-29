@@ -15,7 +15,7 @@ import * as s from '../schema'
 type DivipolaRow = { cod_dpto: string; dpto: string; cod_mpio: string; nom_mpio: string; tipo_municipio: string }
 
 import { toTitle } from '../../../shared/utils/text'
-import { BADGES, POINT_RULES } from '../../../shared/utils/gamification'
+import { AVATARS, BADGES, POINT_RULES } from '../../../shared/utils/gamification'
 
 const KIND: Record<string, 'municipio' | 'isla' | 'area_no_municipalizada'> = {
   Municipio: 'municipio',
@@ -93,17 +93,7 @@ async function main() {
         { code: 'admin', name: 'Administrador' },
       ])
       .onDuplicateKeyUpdate({ set: upd(['name']) })
-    await tx
-      .insert(s.avatars)
-      .values([
-        { code: 'pixi', name: 'Pixi', isDefault: true },
-        { code: 'gato-astronauta', name: 'Gato astronauta', isDefault: false },
-        { code: 'robot-lector', name: 'Robot lector', isDefault: false },
-        { code: 'colibri', name: 'Colibrí', isDefault: false },
-        { code: 'dragon-cafetero', name: 'Dragón cafetero', isDefault: false },
-        { code: 'tortuga-sabia', name: 'Tortuga sabia', isDefault: false },
-      ])
-      .onDuplicateKeyUpdate({ set: upd(['name', 'is_default']) })
+    // Los avatares se cargan después de las insignias (algunos se desbloquean con ellas).
 
     // 3c. Reglas de motivación publicadas (desde shared/utils/gamification.ts) y parámetros
     await tx
@@ -114,6 +104,11 @@ async function main() {
       .insert(s.badges)
       .values(BADGES.map((b) => ({ code: b.code, name: b.name, description: b.description, icon: b.icon })))
       .onDuplicateKeyUpdate({ set: upd(['name', 'description', 'icon']) })
+    const badgeIds = new Map((await tx.select({ id: s.badges.id, code: s.badges.code }).from(s.badges)).map((b) => [b.code, b.id]))
+    await tx
+      .insert(s.avatars)
+      .values(AVATARS.map((a) => ({ code: a.code, name: a.name, isDefault: a.isDefault ?? false, unlockBadgeId: a.badge ? badgeIds.get(a.badge)! : null })))
+      .onDuplicateKeyUpdate({ set: upd(['name', 'is_default', 'unlock_badge_id']) })
     await tx
       .insert(s.appSettings)
       .values({ key: 'leaderboard_min_participants', value: '5', description: 'Mínimo de participantes para publicar un ranking (privacidad).' })

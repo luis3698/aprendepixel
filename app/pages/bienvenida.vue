@@ -6,6 +6,12 @@ const route = useRoute()
 const { user, refresh } = useAuth()
 type Catalog = { grades: { number: number; name: string; level: string }[]; avatars: { code: string; name: string; isDefault: boolean }[] }
 const { data: catalog } = await useFetch<Catalog>('/api/catalog/onboarding')
+type AvatarOption = { code: string; name: string; unlocked: boolean; badge: { name: string; description: string } | null }
+const { data: myAvatars } = await useFetch<{ avatars: AvatarOption[] }>('/api/me/avatars')
+// Se muestran los disponibles; los bloqueados se ven en el perfil. Si falla la carga, se usa el catálogo base.
+const avatarOptions = computed(() =>
+  myAvatars.value?.avatars.filter((a) => a.unlocked || a.code === form.avatarCode) ?? catalog.value?.avatars.slice(0, 6) ?? [],
+)
 
 const p = user.value?.profile
 const form = reactive({
@@ -81,9 +87,9 @@ async function save() {
       <section class="pixel-frame p-6">
         <fieldset class="flex flex-col gap-4">
           <legend class="mb-2 text-lg font-bold">3. Elige tu avatar</legend>
-          <p class="-mt-2 text-sm text-muted">Usamos avatares pixel en lugar de fotos para proteger tu privacidad.</p>
+          <p class="-mt-2 text-sm text-muted">Usamos avatares pixel en lugar de fotos para proteger tu privacidad. Desbloquea más ganando insignias.</p>
           <div class="grid grid-cols-3 gap-3 sm:grid-cols-6">
-            <label v-for="a in catalog?.avatars" :key="a.code" class="cursor-pointer">
+            <label v-for="a in avatarOptions" :key="a.code" class="cursor-pointer">
               <input v-model="form.avatarCode" type="radio" name="avatar" :value="a.code" :aria-label="a.name" class="peer sr-only">
               <span class="flex flex-col items-center gap-2 rounded border-2 border-transparent p-2 text-center text-xs peer-checked:border-accent peer-checked:bg-accent/10 peer-focus-visible:outline-3 peer-focus-visible:outline-focus">
                 <PixelAvatar :code="a.code" :size="48" />

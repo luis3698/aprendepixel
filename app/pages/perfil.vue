@@ -99,6 +99,8 @@ async function savePrivacy() {
 
     <MotivacionStatsPanel />
 
+    <CuentaAvatarGallery />
+
     <section class="pixel-frame p-6">
       <form class="flex flex-col gap-4" @submit.prevent="savePrivacy">
         <fieldset class="flex flex-col gap-3">

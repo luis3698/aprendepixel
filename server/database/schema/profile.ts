@@ -13,6 +13,7 @@ import {
 import { fk, id, timestamps } from './_columns'
 import { users } from './identity'
 import { grades, municipalities } from './reference'
+import { badges } from './gamification'
 
 /** Dominio: colegios (institución → sedes) y perfil del estudiante. */
 
@@ -57,9 +58,11 @@ export const avatars = mysqlTable(
     code: varchar('code', { length: 40 }).notNull(),
     name: varchar('name', { length: 60 }).notNull(),
     isDefault: boolean('is_default').notNull().default(false),
+    /** Insignia que lo desbloquea; NULL = disponible para todos. */
+    unlockBadgeId: fk('unlock_badge_id').references(() => badges.id, { onDelete: 'restrict' }),
     ...timestamps,
   },
-  (t) => [uniqueIndex('uq_avatars_code').on(t.code)],
+  (t) => [uniqueIndex('uq_avatars_code').on(t.code), index('idx_avatars_unlock_badge').on(t.unlockBadgeId)],
 )
 
 /** Perfil 1:1 con users. Sin datos de contacto: solo lo necesario. */
