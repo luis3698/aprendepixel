@@ -1,0 +1,56 @@
+LICENCIA DE SOFTWARE PROPIETARIO
+TODOS LOS DERECHOS RESERVADOS
+
+Copyright (c) 2026 Luis Gerardo Mancilla Gamboa
+
+1. TITULARIDAD
+   Este software, incluidos su código fuente, código objeto, diseño, estructura
+   de base de datos, interfaz gráfica, ilustraciones pixel art, textos,
+   contenidos educativos, documentación y cualquier otro material contenido en
+   este repositorio (en adelante, "el Software"), es propiedad exclusiva de
+   Luis Gerardo Mancilla Gamboa (en adelante, "el Autor") y está protegido por
+   las leyes de derecho de autor de la República de Colombia (Ley 23 de 1982,
+   Decisión Andina 351 de 1993 y normas concordantes) y por los tratados
+   internacionales aplicables.
+
+2. RESTRICCIONES
+   Salvo autorización previa, expresa y por escrito del Autor, queda
+   estrictamente PROHIBIDO:
+     a) Copiar o reproducir el Software, total o parcialmente, por cualquier
+        medio o en cualquier formato.
+     b) Modificar, adaptar, traducir o crear obras derivadas del Software.
+     c) Distribuir, publicar, divulgar, vender, alquilar, prestar o transferir
+        de cualquier forma el Software o copias del mismo.
+     d) Otorgar sublicencias o ceder a terceros cualquier derecho sobre el
+        Software.
+     e) Usar el Software con fines comerciales o lucrativos, directos o
+        indirectos.
+     f) Realizar ingeniería inversa, descompilar o desensamblar el Software,
+        salvo en la medida en que la ley aplicable lo permita expresamente.
+     g) Eliminar o alterar los avisos de derecho de autor, marcas o leyendas de
+        propiedad incluidos en el Software.
+
+3. AUSENCIA DE LICENCIA IMPLÍCITA
+   El acceso a este repositorio o la posibilidad de visualizar su contenido no
+   concede ninguna licencia ni derecho de uso sobre el Software. Ningún derecho
+   se entiende otorgado por implicación, impedimento legal o de otra forma.
+
+4. COMPONENTES DE TERCEROS
+   El Software utiliza bibliotecas de código abierto y conjuntos de datos
+   públicos de terceros, que se rigen por sus propias licencias. Dichas
+   licencias aplican únicamente a esos componentes y se indican en el archivo
+   README.md. Esta licencia no restringe los derechos que dichos terceros
+   otorgan sobre sus propios componentes.
+
+5. EXENCIÓN DE GARANTÍAS
+   EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+   IMPLÍCITA. EN NINGÚN CASO EL AUTOR SERÁ RESPONSABLE POR DAÑOS O PERJUICIOS
+   DERIVADOS DEL USO O LA IMPOSIBILIDAD DE USO DEL SOFTWARE.
+
+6. SOLICITUD DE AUTORIZACIONES
+   Cualquier solicitud de permiso para usar, copiar, modificar o distribuir el
+   Software debe dirigirse por escrito al Autor a través de su perfil de
+   GitHub. La falta de respuesta no constituye autorización.
+
+El incumplimiento de esta licencia podrá dar lugar a las acciones civiles y
+penales previstas en la legislación vigente.

@@ -1,0 +1,85 @@
+# Bitácora de implementación — AprendePixel
+
+## Objetivo y estado
+Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
+Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
+**Estado:** Fases 1–4 funcionales (MVP del documento completo en lo técnico). Catálogo: 5 cursos (uno por área), 25 lecciones, 121 preguntas. Siguiente: más cursos por lotes y/o Fase 5 (diagnóstico, rutas, repaso, simulacros, mapa).
+
+## Fase 4 — Motivación y ranking
+- Reglas PUBLICADAS en `shared/utils/gamification.ts` (POINT_RULES, STREAK_RULES, SCORING_NOTES, LEVELS, BADGES, CHALLENGES); se muestran en /puntajes#reglas y /ayuda. Fechas en hora de Colombia (UTC−5).
+- Tablas (migración 0005): activity_days, streaks (proyección), point_rules, point_ledger (UNIQUE user+regla+fuente = sin puntos repetidos), badges, user_badges, app_settings (`leaderboard_min_participants`=5).
+- Motor `server/services/gamification.ts` → `syncGamification(db, userId)`: reconstruye desde hechos (lecciones, prácticas al primer intento, retos/finales aprobados, cursos, hitos de racha, retos diarios/semanales, insignias) con INSERT IGNORE. Idempotente. Se llama tras completar lección, responder práctica correcta y entregar reto (`server/utils/rewards.ts`, no bloquea si falla).
+- Racha: día válido = lección completada o reto/evaluación entregados. Protector: 3 días en una semana ISO → +1 (máx. 2); cubre 1 día perdido; 2 días perdidos reinician.
+- API: `GET /api/me/stats`, `GET /api/leaderboard?period=month|all&metric=points|days&scope=national|department|municipality|school&code=`. Ranking: solo visibilidad ≠ private + consentimiento vigente; "solo colegio" solo en su colegio; umbral 5; desempate por quien llegó primero; solo alias y avatar.
+- UI: `motivacion/StatsPanel` en /perfil (nivel, racha, calendario 5 semanas, retos, insignias, últimos puntos), /puntajes (periodo, medida puntos/constancia, ámbito, selectores de ubicación, estados ocultos/privados), `RewardToasts` (avisos aria-live).
+- Scripts: `npm run gamification:sync` (recalcula a todos), `npm run db:seed:demo` (14 estudiantes DEMO_ sin acceso, @example.com, con estudio simulado; solo desarrollo).
+
+## Catálogo actual (meta: 5 áreas × 4 bandas × 2 = 40)
+| Área | 1.º–3.º | 4.º–5.º | 6.º–8.º | 9.º–11.º |
+|---|---|---|---|---|
+| Lectura | lectura-cuentos-1-3 | — | — | — |
+| Matemáticas | — | fracciones-4-5 (9 lecciones) | — | — |
+| Sociales | — | — | — | sociales-constitucion-9-11 |
+| Ciencias | — | — | ciencias-celula-6-8 | — |
+| Inglés | — | ingles-rutina-4-5 | — | — |
+Los cursos nuevos tienen 2 módulos × 2 lecciones, práctica en cada lección, reto por módulo y final. Sociales cita artículos de la Constitución (4, 7, 23, 86–88, 103) y Leyes 115/1994, 134/1994, 1755/2015, 1757/2015: revisar con docente antes de publicar en producción.
+
+## Stack
+- Nuxt 4.7 + Vue 3 + TypeScript; Tailwind CSS 4; Zod (validación compartida en `shared/utils`); markdown-it (html deshabilitado).
+- MySQL 8.4 (Docker) + Drizzle ORM 0.45 / drizzle-kit 0.31; tsx para scripts; Vitest.
+- Auth propia: argon2id, sesiones en BD (cookie HttpOnly `ap_session`), Nodemailer (Gmail SMTP).
+
+## Comandos
+```
+npm install
+copy .env.example .env      # NUXT_SMTP_USER/PASS para correos reales (si no, salen en consola como [DEMO MAIL])
+npm run db:up               # MySQL 3306 + Adminer http://localhost:8080 (servidor: mysql, usuario: aprendepixel)
+npm run db:migrate
+npm run db:seed             # catálogos (idempotente)
+npm run db:seed:schools     # 17.871 colegios MEN 2025
+npm run db:seed:content     # cursos de content/ (solo los modificados; "-- --force" reimporta todo)
+npm run content:check       # verifica que cada clave de respuesta acepte la correcta y rechace una incorrecta
+npm run dev                 # http://localhost:3000
+npm test                    # Vitest (calificación)
+npx nuxt typecheck
+```
+Cuenta de prueba local: `tests/fixtures/demo-accounts.json`.
+
+## Contenido (cómo crear cursos)
+- `content/competencies.json`: competencias por área (códigos LC-, MAT-, SC-, CN-, ING-). Referencia ICFES a validar contra la guía vigente.
+- `content/courses/<slug>/course.json` + `lessons/<clave>.md`. Esquema Zod en `server/content/schema.ts` (valida claves únicas, 1 correcta en single_choice, etc.).
+- 7 tipos de pregunta: single_choice, multi_choice, true_false (`answer`), matching (`pairs`), ordering (`items` en orden correcto), numeric (`value`, `tolerance`, `unit`), short_text (`accepted`).
+- El importador usa claves estables: reimportar NO duplica ni borra progreso (verificado). Lecciones/módulos eliminados del JSON se borran (cascada a su progreso); preguntas eliminadas pasan a `retired`.
+
+## Estructura clave
+- Esquema `server/database/schema/`: `reference`, `identity`, `profile`, `catalog` (competencies, courses, course_objectives/grades/competencies/prerequisites, modules, lessons), `assessment` (assessments con CHECK de padre por tipo, questions, question_options, question_numeric_answers, question_text_answers, assessment_questions), `progress` (enrollments, lesson_progress, assessment_attempts, attempt_answers). 40 tablas; migraciones 0000–0004.
+- `server/utils/`: `grading.ts` (funciones puras + `solutionFor`), `learning.ts` (preguntas públicas sin respuestas y con opciones barajadas, claves de respuesta, inscripción, finalización de curso), `markdown.ts`, más auth (`security`, `session`, `rate-limit`, `mail`, `accounts`), `db`.
+- API: `courses` (catálogo con filtros area/grade/difficulty/maxMinutes/q), `courses/:slug`, `courses/:slug/lessons/:key` (+ `/complete`), `courses/:slug/assessments/:key` (+ `/answer` para prácticas, `/submit` para retos/final), `me/learning`; además auth, geo, profile.
+- Páginas: `/cursos` (filtros en la URL, botón "Para mi grado"), `/cursos/:slug`, `/cursos/:slug/leccion/:key`, `/cursos/:slug/evaluacion/:key`, `/perfil` (continuar estudiando + estadísticas).
+- Componentes: `quiz/QuestionInput` (7 tipos, teclado: ordenar con ↑/↓), `quiz/PracticeQuestion`, `quiz/SolutionText`, `pixel/PixelCelebration` (no bloquea, se oculta en 1,6 s, estática con movimiento reducido), `cursos/CourseCard`. Estilos de lectura `.prose-pixel`.
+
+## Reglas pedagógicas implementadas
+- Práctica: retroalimentación inmediata, pista opcional, reintento ilimitado, sin pérdida de progreso.
+- Completar lección exige responder todas sus preguntas de práctica (actividad significativa, validado en servidor).
+- Retos/final: se entregan completos; soluciones y explicaciones solo después; se puede reintentar; aprobación por % (60 retos, 70 final).
+- Curso completado = todas las lecciones + final aprobado.
+- Calificación siempre en servidor; las respuestas correctas nunca viajan al navegador antes de responder (verificado).
+
+## Simulado / pendiente
+- 5 de ~40 cursos (todos marcados "Contenido de demostración"). Faltan 15 celdas de la tabla del catálogo.
+- Cambio de correo y eliminación de cuenta (Fase 2) sin UI. Ranking se calcula al consultar (suficiente para el MVP; precalcular con tarea programada si crece el volumen).
+- Hay una cuenta `darchenco` (privada, sin puntos) creada fuera de esta sesión; no se tocó.
+- Correo real requiere SMTP en `.env`.
+
+## Siguiente tarea
+1. Generar cursos por lotes de área (mismo formato) y validar con el importador.
+2. Fase 4: activity_days/streaks, point_rules + point_ledger, insignias, retos, ranking mensual/histórico con umbral de privacidad.
+
+## Verificaciones (2026-11-29)
+- `nuxt typecheck` sin errores; Vitest 8/8 (todos los tipos, tolerancia numérica, normalización de texto, respuestas malformadas).
+- Importador: 1 curso, 9 lecciones, 41 preguntas; segunda ejecución omite (hash); `--force` conserva progreso y no duplica.
+- API: lección sin sesión 401; payload sin claves de respuesta; completar sin práctica → 409; reto 2/4 → 50% no aprobado.
+- Navegador: catálogo y filtro por grado (estado vacío), detalle con "Continuar", respuesta corta incorrecta→explicación→reintento correcto con celebración, ordenar con botones (anuncio aria-live), selección múltiple, completar lección, reto con advertencia de preguntas sin responder → 75% aprobado y foco en el resultado, perfil con progreso; móvil sin desbordamiento horizontal.
+- Lote 2 (2026-11-29): 4 cursos importados sin errores de esquema; `content:check` 121/121 coherentes; catálogo muestra 5 cursos y filtros por grado/área correctos; lección de lectura sin desbordamiento en móvil.
+- Fase 4 (2026-11-29): Vitest 21/21 (racha con protectores, semanas ISO, zona horaria, niveles); sync idempotente (2.ª ejecución 0 puntos; 15 usuarios); ranking por API: privados excluidos, "solo colegio" solo en colegio, Antioquia (4) y Cali (3) ocultos por umbral, empates correctos, sin correo/ids/colegio en la respuesta; navegador: panel de perfil, cambio de privacidad → aparece en colegio y no en nacional, avisos "+7 (acierto + reto diario)" y "+10 lección"; total 97 = 78+7+2+10.
+- No verificado: `prefers-reduced-motion` en navegador real (regla CSS presente, sin emulación disponible).
