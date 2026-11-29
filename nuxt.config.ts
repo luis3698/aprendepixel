@@ -4,7 +4,45 @@ export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
   devtools: { enabled: true },
 
+  modules: ['@vite-pwa/nuxt'],
+
   css: ['~/assets/css/main.css'],
+
+  /**
+   * App instalable y estudio sin conexión. Service worker propio en app/service-worker/sw.ts
+   * (estrategia buildSW: se compila desde TypeScript y recibe la lista de archivos a precargar).
+   * Desactivado en desarrollo para no interferir con la recarga en caliente.
+   */
+  pwa: {
+    strategies: 'buildSW',
+    filename: 'sw.js',
+    registerType: 'autoUpdate',
+    manifest: {
+      name: 'AprendePixel',
+      short_name: 'AprendePixel',
+      description: 'Cursos gratuitos con estilo retro para primaria y secundaria en Colombia. Estudia incluso sin conexión.',
+      lang: 'es-CO',
+      start_url: '/perfil',
+      scope: '/',
+      display: 'standalone',
+      orientation: 'portrait',
+      background_color: '#0b120e',
+      theme_color: '#0b120e',
+      categories: ['education'],
+      icons: [
+        { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+        { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+        { src: '/icons/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      ],
+    },
+    buildSW: {
+      swSrc: 'app/service-worker/sw.ts',
+      globPatterns: ['**/*.{js,css,png,svg,ico,woff2}', 'offline.html'],
+    },
+    // registerPlugin: el módulo v2 solo registra el service worker si se activa explícitamente.
+    client: { registerPlugin: true, installPrompt: true, periodicSyncForUpdates: 3600 },
+    devOptions: { enabled: false },
+  },
 
   vite: {
     plugins: [tailwindcss()],
@@ -28,6 +66,7 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'apple-touch-icon', href: '/icons/apple-touch-icon.png' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

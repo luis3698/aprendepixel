@@ -76,6 +76,9 @@ const gradeLabel = computed(() => {
           </div>
         </div>
         <NuxtLink v-if="cta" :to="cta.to" class="btn btn-primary w-full">{{ cta.label }}</NuxtLink>
+        <ClientOnly>
+          <CursosDownloadCourse v-if="user" :slug="course.slug" :lesson-keys="course.modules.flatMap((m) => m.lessons.map((l) => l.key))" />
+        </ClientOnly>
       </div>
     </header>
 

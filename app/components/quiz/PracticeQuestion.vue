@@ -18,6 +18,8 @@ const attempt = ref(0) // fuerza a reiniciar el control al reintentar
 const uid = useId()
 const { show: showRewards } = useRewards()
 const { prefs } = usePreferences()
+const { enqueue } = useOffline()
+const savedOffline = ref(false)
 const stem = ref<HTMLElement>()
 
 async function check() {
@@ -37,7 +39,14 @@ async function check() {
     emit('answered', { id: props.question.id, correct: res.correct, next: res.next })
     if (feedback.value.correct) emit('celebrate')
   } catch (e) {
-    error.value = apiError(e).message
+    if (isNetworkError(e)) {
+      // Sin conexión: la respuesta se guarda en el dispositivo y se califica al reconectar.
+      await enqueue({ url: props.endpoint, method: 'POST', body: { questionId: props.question.id, response: response.value }, label: 'Respuesta de práctica' })
+      savedOffline.value = true
+      emit('answered', { id: props.question.id, correct: false })
+    } else {
+      error.value = apiError(e).message
+    }
   } finally {
     sending.value = false
   }
@@ -56,7 +65,7 @@ function retry() {
     <div :id="`${uid}-stem`" ref="stem" class="prose-pixel !max-w-none" v-html="question.stemHtml" />
     <ReadAloud v-if="prefs.ttsEnabled" :target="() => stem" compact label="Escuchar la pregunta" />
 
-    <QuizQuestionInput :key="attempt" :question="question" :labelledby="`${uid}-stem`" :disabled="!!feedback" :solution="feedback?.correct === false ? null : feedback?.solution" @change="response = $event" />
+    <QuizQuestionInput :key="attempt" :question="question" :labelledby="`${uid}-stem`" :disabled="!!feedback || savedOffline" :solution="feedback?.correct === false ? null : feedback?.solution" @change="response = $event" />
 
     <div v-if="question.hintHtml && !feedback" class="text-sm">
       <button type="button" class="underline text-muted hover:text-text" :aria-expanded="showHint" @click="showHint = !showHint">
@@ -69,7 +78,10 @@ function retry() {
 
     <!-- Retroalimentación: anunciada por lectores de pantalla -->
     <div aria-live="polite">
-      <div v-if="feedback" class="flex flex-col gap-2 rounded border-2 p-4" :class="feedback.correct ? 'border-accent/70 bg-accent/10' : 'border-warning/70 bg-warning/10'">
+      <div v-if="savedOffline" class="rounded border-2 border-info/70 bg-info/10 p-4 text-sm text-info">
+        <strong>Respuesta guardada sin conexión.</strong> Cuando vuelvas a tener internet la enviaremos y verás si es correcta en tu repaso y tu progreso.
+      </div>
+      <div v-else-if="feedback" class="flex flex-col gap-2 rounded border-2 p-4" :class="feedback.correct ? 'border-accent/70 bg-accent/10' : 'border-warning/70 bg-warning/10'">
         <p class="font-bold" :class="feedback.correct ? 'text-accent' : 'text-warning'">
           {{ feedback.correct ? '¡Correcto! Muy bien.' : 'Casi. Revisemos juntos.' }}
         </p>
@@ -79,8 +91,8 @@ function retry() {
     </div>
 
     <div class="flex flex-wrap gap-3">
-      <button v-if="!feedback" type="button" class="btn btn-primary" :disabled="sending" @click="check">{{ sending ? 'Revisando…' : 'Comprobar' }}</button>
-      <button v-else-if="!feedback.correct && allowRetry" type="button" class="btn btn-secondary" @click="retry">Intentar de nuevo</button>
+      <button v-if="!feedback && !savedOffline" type="button" class="btn btn-primary" :disabled="sending" @click="check">{{ sending ? 'Revisando…' : 'Comprobar' }}</button>
+      <button v-else-if="feedback && !feedback.correct && allowRetry" type="button" class="btn btn-secondary" @click="retry">Intentar de nuevo</button>
       <slot name="after" :feedback="feedback" />
     </div>
   </article>

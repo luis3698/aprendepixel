@@ -28,6 +28,8 @@ if (error.value?.statusCode === 404) throw createError({ statusCode: 404, status
 useSeoMeta({ title: () => lesson.value?.title ?? 'Lección' })
 
 const { show: showRewards } = useRewards()
+const { enqueue } = useOffline()
+const completedOffline = ref(false)
 const lessonBody = ref<HTMLElement>()
 /** Las lecciones de inglés se leen con voz en inglés. */
 const lessonLang = computed(() => (lesson.value?.course.slug.startsWith('ingles') ? 'en-US' : 'es-CO'))
@@ -59,7 +61,13 @@ async function complete() {
     justCompleted.value = true
     celebrate.value++
   } catch (e) {
-    completeError.value = apiError(e).message
+    if (isNetworkError(e)) {
+      await enqueue({ url: `/api/courses/${slug.value}/lessons/${key.value}/complete`, method: 'POST', body: {}, label: 'Lección completada' })
+      justCompleted.value = true
+      completedOffline.value = true
+    } else {
+      completeError.value = apiError(e).message
+    }
   } finally {
     completing.value = false
   }
@@ -126,6 +134,7 @@ const nextTo = computed(() => {
     <section class="pixel-frame flex flex-col gap-4 p-5" aria-live="polite">
       <template v-if="done">
         <p class="font-bold text-accent">✓ Lección completada</p>
+        <p v-if="completedOffline" class="text-sm text-info">Se registrará en tu progreso cuando vuelvas a tener conexión.</p>
         <div class="flex flex-wrap gap-3">
           <NuxtLink v-if="lesson.prev" :to="`/cursos/${lesson.course.slug}/leccion/${lesson.prev}`" class="btn btn-secondary">← Anterior</NuxtLink>
           <NuxtLink v-if="nextTo" :to="nextTo.to" class="btn btn-primary">{{ nextTo.label }} →</NuxtLink>

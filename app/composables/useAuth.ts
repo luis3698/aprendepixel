@@ -37,7 +37,12 @@ export function useAuth() {
   }
 
   async function logout() {
-    await $fetch('/api/auth/logout', { method: 'POST' })
+    const offline = useOffline()
+    // Intentar enviar lo pendiente antes de salir; lo que no se pueda enviar se pierde (no puede quedar a nombre de otra persona).
+    await offline.flush()
+    if (offline.pending.value && !confirm(`Tienes ${offline.pending.value} respuestas sin enviar porque no hay conexión. Si cierras sesión se perderán. ¿Cerrar sesión de todos modos?`)) return
+    await $fetch('/api/auth/logout', { method: 'POST' }).catch(() => {})
+    await offline.clearUserData()
     user.value = null
     await navigateTo('/')
   }
