@@ -10,12 +10,12 @@ import 'dotenv/config'
 import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { and, eq, inArray, like, notInArray, sql } from 'drizzle-orm'
+import { and, eq, inArray, isNull, like, notInArray, sql } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/mysql2'
 import mysql from 'mysql2/promise'
 import { ulid } from 'ulid'
 import * as s from '../schema'
-import { competencyFileSchema, courseSchema, pathsFileSchema, type CourseContent, type QuestionContent } from '../../content/schema'
+import { competencyFileSchema, courseSchema, pathsFileSchema, standaloneTestSchema, type CourseContent, type QuestionContent, type StandaloneTest } from '../../content/schema'
 import { normalizeAnswer } from '../../utils/grading'
 
 const ROOT = 'content'
@@ -124,6 +124,40 @@ async function upsertAssessment(
   }
   if (links.length) await tx.insert(s.assessmentQuestions).values(links)
   return key
+}
+
+/** Importa una prueba independiente (diagnóstico o simulacro). Las preguntas usan el prefijo "test-<clave>.". */
+async function importStandaloneTest(db: Db, t: StandaloneTest, competencyIds: Map<string, number>) {
+  const prefix = `test-${t.key}`
+  await db.transaction(async (tx) => {
+    const values = {
+      type: t.type,
+      title: t.title,
+      descriptionMd: t.description,
+      minGrade: t.minGrade,
+      maxGrade: t.maxGrade,
+      timeLimitSeconds: t.timeLimitSeconds ?? null,
+      passingScorePct: t.passingScorePct,
+    }
+    // Sin curso: se busca por la clave (única gracias a la columna generada standalone_key).
+    const [existing] = await tx.select({ id: s.assessments.id }).from(s.assessments).where(and(isNull(s.assessments.courseId), eq(s.assessments.key, t.key)))
+    let assessmentId: number
+    if (existing) {
+      await tx.update(s.assessments).set(values).where(eq(s.assessments.id, existing.id))
+      assessmentId = existing.id
+    } else {
+      const [res] = await tx.insert(s.assessments).values({ publicId: ulid(), key: t.key, courseId: null, ...values }).$returningId()
+      assessmentId = res!.id
+    }
+    await tx.delete(s.assessmentQuestions).where(eq(s.assessmentQuestions.assessmentId, assessmentId))
+    const links = []
+    for (const [i, q] of t.questions.entries()) {
+      links.push({ assessmentId, questionId: await upsertQuestion(tx, prefix, q, competencyIds), position: i + 1, points: q.points })
+    }
+    await tx.insert(s.assessmentQuestions).values(links)
+    const keep = t.questions.map((q) => `${prefix}.${q.key}`)
+    await tx.update(s.questions).set({ status: 'retired' }).where(and(like(s.questions.key, `${prefix}.%`), notInArray(s.questions.key, keep)))
+  })
 }
 
 async function importCourse(db: Db, c: CourseContent, lessonMd: Map<string, string>, hash: string, competencyIds: Map<string, number>) {
@@ -244,7 +278,23 @@ async function main() {
     if (pre.length) await db.insert(s.coursePrerequisites).values(pre as { courseId: number; prerequisiteCourseId: number }[])
   }
 
-  // 3. Rutas de aprendizaje (siempre se sincronizan: son pocas filas).
+  // 3. Pruebas independientes (diagnósticos y simulacros): se validan todas antes de importar.
+  const testsDir = join(ROOT, 'tests')
+  if (existsSync(testsDir)) {
+    const tests = readdirSync(testsDir)
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => {
+        const r = standaloneTestSchema.safeParse(JSON.parse(readFileSync(join(testsDir, f), 'utf8')))
+        if (!r.success) throw new Error(`Formato inválido en ${f}:\n${r.error.issues.map((i) => `  - ${i.path.join('.')}: ${i.message}`).join('\n')}`)
+        return r.data
+      })
+    for (const t of tests) {
+      await importStandaloneTest(db, t, competencyIds)
+      console.log(`  ✓ prueba ${t.key} (${t.questions.length} preguntas)`)
+    }
+  }
+
+  // 4. Rutas de aprendizaje (siempre se sincronizan: son pocas filas).
   const paths = pathsFileSchema.parse(JSON.parse(readFileSync(join(ROOT, 'paths.json'), 'utf8')))
   for (const [i, p] of paths.entries()) {
     const missing = p.courses.filter((slug) => !ids.has(slug))

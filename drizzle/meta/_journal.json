@@ -50,6 +50,13 @@
       "when": 1795958585229,
       "tag": "0006_review_and_paths",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1795959361801,
+      "tag": "0007_standalone_tests",
+      "breakpoints": true
     }
   ]
 }

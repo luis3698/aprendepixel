@@ -104,6 +104,25 @@ export const courseSchema = z
 export type CourseContent = z.infer<typeof courseSchema>
 export type QuestionContent = z.infer<typeof questionSchema>
 
+/** Pruebas independientes (sin curso): diagnósticos y simulacros. content/tests/<clave>.json */
+export const standaloneTestSchema = z
+  .object({
+    key: z.string().regex(/^[a-z0-9][a-z0-9-]{2,58}$/),
+    type: z.enum(['diagnostic', 'mock_exam']),
+    title: z.string().min(3).max(160),
+    description: z.string().trim().min(1),
+    minGrade: z.number().int().min(1).max(11),
+    maxGrade: z.number().int().min(1).max(11),
+    timeLimitSeconds: z.number().int().positive().max(14_400).optional(),
+    passingScorePct: z.number().int().min(0).max(100).default(0),
+    questions: z.array(questionSchema).min(5),
+  })
+  .refine((t) => t.maxGrade >= t.minGrade, 'maxGrade debe ser mayor o igual a minGrade')
+  .refine((t) => t.questions.every((q) => q.competency), 'todas las preguntas deben indicar su competencia (se usa para resultados por área)')
+  .refine((t) => new Set(t.questions.map((q) => q.key)).size === t.questions.length, 'claves de pregunta duplicadas')
+
+export type StandaloneTest = z.infer<typeof standaloneTestSchema>
+
 export const pathsFileSchema = z.array(
   z.object({
     slug: z.string().regex(/^[a-z0-9-]{3,120}$/),

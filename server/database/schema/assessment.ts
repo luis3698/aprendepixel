@@ -37,13 +37,21 @@ export const assessments = mysqlTable(
     moduleId: fk('module_id').references(() => modules.id, { onDelete: 'cascade' }),
     lessonId: fk('lesson_id').references(() => lessons.id, { onDelete: 'cascade' }),
     title: varchar('title', { length: 160 }).notNull(),
+    descriptionMd: text('description_md'),
     timeLimitSeconds: smallint('time_limit_seconds', { unsigned: true }),
     passingScorePct: tinyint('passing_score_pct', { unsigned: true }).notNull().default(60),
+    /** Rango de grados recomendado (pruebas independientes: diagnóstico y simulacros). */
+    minGrade: tinyint('min_grade', { unsigned: true }),
+    maxGrade: tinyint('max_grade', { unsigned: true }),
+    /** Clave solo para pruebas sin curso; permite exigir unicidad (MySQL admite varios NULL en un UNIQUE). */
+    standaloneKey: varchar('standalone_key', { length: 60 }).generatedAlwaysAs(sql`(CASE WHEN course_id IS NULL THEN \`key\` END)`, { mode: 'virtual' }),
     ...timestamps,
   },
   (t) => [
     uniqueIndex('uq_assessments_public_id').on(t.publicId),
     uniqueIndex('uq_assessments_course_key').on(t.courseId, t.key),
+    uniqueIndex('uq_assessments_standalone_key').on(t.standaloneKey),
+    check('chk_assessments_grades', sql`${t.minGrade} IS NULL OR (${t.minGrade} BETWEEN 1 AND 11 AND ${t.maxGrade} BETWEEN ${t.minGrade} AND 11)`),
     index('idx_assessments_lesson').on(t.lessonId),
     index('idx_assessments_module').on(t.moduleId),
     check('chk_assessments_passing', sql`${t.passingScorePct} BETWEEN 0 AND 100`),

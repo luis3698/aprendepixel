@@ -1,0 +1,129 @@
+{
+  "key": "diagnostico-1-3",
+  "type": "diagnostic",
+  "title": "Diagnóstico inicial · 1.º a 3.º",
+  "description": "Diez preguntas cortas, dos por cada área, para saber por dónde empezar. **No es un examen**: no da puntos ni afecta tu progreso. Responde lo que sepas y deja en blanco lo que no.",
+  "minGrade": 1,
+  "maxGrade": 3,
+  "questions": [
+    {
+      "key": "l1-nombre",
+      "type": "single_choice",
+      "stem": "Lee: *\"Ana tiene un perro llamado Coco. Coco es café y le gusta correr en el parque.\"*\n\n¿Cómo se llama el perro?",
+      "options": [
+        { "key": "a", "label": "Coco", "correct": true },
+        { "key": "b", "label": "Ana" },
+        { "key": "c", "label": "Parque" }
+      ],
+      "explanation": "El texto dice que el perro se llama **Coco**. Ana es su dueña.",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l2-gusta",
+      "type": "single_choice",
+      "stem": "Según el mismo texto, ¿qué le gusta hacer a Coco?",
+      "options": [
+        { "key": "a", "label": "Dormir" },
+        { "key": "b", "label": "Correr en el parque", "correct": true },
+        { "key": "c", "label": "Nadar" }
+      ],
+      "explanation": "El texto dice: \"le gusta **correr en el parque**\".",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "m1-suma",
+      "type": "numeric",
+      "stem": "Tienes 7 colores y te regalan 5 más. ¿Cuántos colores tienes ahora?",
+      "value": 12,
+      "unit": "colores",
+      "explanation": "7 + 5 = **12** colores.",
+      "difficulty": 1,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-secuencia",
+      "type": "single_choice",
+      "stem": "¿Qué número sigue? **10, 20, 30, ___**",
+      "options": [
+        { "key": "a", "label": "31" },
+        { "key": "b", "label": "40", "correct": true },
+        { "key": "c", "label": "50" }
+      ],
+      "explanation": "Cada número aumenta de 10 en 10: después de 30 sigue **40**.",
+      "difficulty": 1,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "s1-bomberos",
+      "type": "single_choice",
+      "stem": "¿Quiénes ayudan a apagar incendios en tu comunidad?",
+      "options": [
+        { "key": "a", "label": "Los bomberos", "correct": true },
+        { "key": "b", "label": "Los panaderos" },
+        { "key": "c", "label": "Los carteros" }
+      ],
+      "explanation": "Los **bomberos** atienden incendios y emergencias.",
+      "difficulty": 1,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-turnos",
+      "type": "true_false",
+      "stem": "Para que todos puedan jugar, es bueno respetar los turnos.",
+      "answer": true,
+      "explanation": "Respetar los turnos es un acuerdo que permite que **todos** participen.",
+      "difficulty": 1,
+      "competency": "SC-3"
+    },
+    {
+      "key": "c1-planta",
+      "type": "single_choice",
+      "stem": "¿Qué necesita una planta para vivir?",
+      "options": [
+        { "key": "a", "label": "Agua y luz", "correct": true },
+        { "key": "b", "label": "Juguetes" },
+        { "key": "c", "label": "Zapatos" }
+      ],
+      "explanation": "Las plantas necesitan **agua, luz** y aire para vivir y crecer.",
+      "difficulty": 1,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-peces",
+      "type": "true_false",
+      "stem": "Los peces pueden vivir mucho tiempo fuera del agua.",
+      "answer": false,
+      "explanation": "Los peces toman el oxígeno del **agua** con sus branquias; fuera de ella no pueden respirar bien.",
+      "difficulty": 1,
+      "competency": "CN-2"
+    },
+    {
+      "key": "i1-red",
+      "type": "single_choice",
+      "stem": "¿Cómo se dice **rojo** en inglés?",
+      "options": [
+        { "key": "a", "label": "red", "correct": true },
+        { "key": "b", "label": "blue" },
+        { "key": "c", "label": "green" }
+      ],
+      "explanation": "Rojo = **red**. Blue es azul y green es verde.",
+      "difficulty": 1,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i2-numeros",
+      "type": "matching",
+      "stem": "Une cada número en inglés con su significado.",
+      "pairs": [
+        { "key": "a", "left": "one", "right": "uno" },
+        { "key": "b", "left": "two", "right": "dos" },
+        { "key": "c", "left": "three", "right": "tres" }
+      ],
+      "explanation": "one = uno · two = dos · three = tres.",
+      "difficulty": 1,
+      "competency": "ING-2"
+    }
+  ]
+}

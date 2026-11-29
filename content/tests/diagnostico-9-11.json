@@ -1,0 +1,146 @@
+{
+  "key": "diagnostico-9-11",
+  "type": "diagnostic",
+  "title": "Diagnóstico inicial · 9.º a 11.º",
+  "description": "Diez preguntas, dos por cada una de las áreas evaluadas en Saber 11, para orientar tu preparación. **No es un examen oficial** ni predice tu resultado; no da puntos ni afecta tu progreso.",
+  "minGrade": 9,
+  "maxGrade": 11,
+  "questions": [
+    {
+      "key": "l1-alternativa",
+      "type": "single_choice",
+      "stem": "Lee el texto:\n\n> Algunos proponen prohibir los celulares en los colegios porque distraen a los estudiantes. Otros afirman que, bien usados, son herramientas para investigar y aprender. Un punto intermedio sería permitir su uso solo en actividades guiadas por el docente.\n\n¿Qué hace el autor en la última oración?",
+      "options": [
+        { "key": "a", "label": "Propone una alternativa que concilia las dos posturas.", "correct": true },
+        { "key": "b", "label": "Rechaza las dos posturas sin proponer nada." },
+        { "key": "c", "label": "Apoya la prohibición total de los celulares." },
+        { "key": "d", "label": "Presenta un dato estadístico." }
+      ],
+      "explanation": "\"Un punto intermedio\" indica una **propuesta conciliadora** entre prohibir y permitir libremente.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l2-opinion",
+      "type": "single_choice",
+      "stem": "¿Cuál de estos enunciados es una **opinión** y no un hecho?",
+      "options": [
+        { "key": "a", "label": "Los celulares son la peor invención de la historia.", "correct": true },
+        { "key": "b", "label": "Algunos colegios regulan el uso de celulares." },
+        { "key": "c", "label": "Un celular puede conectarse a internet." },
+        { "key": "d", "label": "Los celulares tienen batería." }
+      ],
+      "explanation": "Una opinión expresa una **valoración personal** que no se puede verificar; los demás enunciados son comprobables.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "m1-descuento",
+      "type": "numeric",
+      "stem": "Un artículo cuesta **$80.000** y tiene un descuento del **15 %**. ¿Cuánto se paga? (escribe solo el número, sin puntos)",
+      "value": 68000,
+      "unit": "pesos",
+      "explanation": "15 % de 80.000 = 12.000. Entonces 80.000 − 12.000 = **68.000**.",
+      "difficulty": 3,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-promedio-hora",
+      "type": "single_choice",
+      "stem": "Una gráfica muestra que la temperatura sube de **18 °C** a las 8:00 a. m. a **24 °C** a las 11:00 a. m. ¿Cuál fue el aumento promedio **por hora**?",
+      "options": [
+        { "key": "a", "label": "2 °C", "correct": true },
+        { "key": "b", "label": "6 °C" },
+        { "key": "c", "label": "3 °C" },
+        { "key": "d", "label": "8 °C" }
+      ],
+      "explanation": "Aumento total: 24 − 18 = 6 °C en 3 horas. 6 ÷ 3 = **2 °C por hora**.",
+      "difficulty": 3,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "s1-tutela",
+      "type": "single_choice",
+      "stem": "¿Qué mecanismo permite proteger de forma rápida un **derecho fundamental** ante un juez?",
+      "options": [
+        { "key": "a", "label": "La acción de tutela", "correct": true },
+        { "key": "b", "label": "El referendo" },
+        { "key": "c", "label": "El cabildo abierto" },
+        { "key": "d", "label": "La revocatoria del mandato" }
+      ],
+      "explanation": "La **tutela** (artículo 86 de la Constitución) protege derechos fundamentales; el juez decide en máximo 10 días.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-sistemico",
+      "type": "single_choice",
+      "stem": "Un municipio construye una carretera hacia una zona rural. ¿Cuál opción describe mejor sus posibles efectos **en varias dimensiones**?",
+      "options": [
+        { "key": "a", "label": "Facilita el comercio de los campesinos, pero puede aumentar la deforestación si no se regula.", "correct": true },
+        { "key": "b", "label": "Solo cambia el color del mapa del municipio." },
+        { "key": "c", "label": "No tiene ningún efecto en la comunidad." },
+        { "key": "d", "label": "Solo beneficia a los turistas extranjeros." }
+      ],
+      "explanation": "El pensamiento sistémico considera efectos **económicos, sociales y ambientales** a la vez.",
+      "difficulty": 3,
+      "competency": "SC-3"
+    },
+    {
+      "key": "c1-oxigeno",
+      "type": "single_choice",
+      "stem": "Durante la fotosíntesis, ¿qué gas liberan las plantas?",
+      "options": [
+        { "key": "a", "label": "Oxígeno", "correct": true },
+        { "key": "b", "label": "Dióxido de carbono" },
+        { "key": "c", "label": "Nitrógeno" },
+        { "key": "d", "label": "Helio" }
+      ],
+      "explanation": "Las plantas toman dióxido de carbono y agua y liberan **oxígeno**.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-variables",
+      "type": "single_choice",
+      "stem": "Un estudiante quiere saber si la **cantidad de luz** afecta el crecimiento de plantas de fríjol. ¿Qué debe mantener **igual** en todas las plantas?",
+      "options": [
+        { "key": "a", "label": "El tipo de suelo y la cantidad de agua.", "correct": true },
+        { "key": "b", "label": "La cantidad de luz." },
+        { "key": "c", "label": "No necesita mantener nada igual." },
+        { "key": "d", "label": "Solo el color de la matera." }
+      ],
+      "explanation": "En un experimento solo se cambia la variable que se estudia (la luz); las demás, como suelo y agua, se **controlan**.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "i1-will",
+      "type": "single_choice",
+      "stem": "Complete: *If it rains tomorrow, we ___ stay at home.*",
+      "options": [
+        { "key": "a", "label": "will", "correct": true },
+        { "key": "b", "label": "would have" },
+        { "key": "c", "label": "are" },
+        { "key": "d", "label": "did" }
+      ],
+      "explanation": "Primer condicional: *If* + presente, **will** + verbo: we **will** stay at home.",
+      "difficulty": 3,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i2-museum",
+      "type": "single_choice",
+      "stem": "Read: *\"The museum opens at 9 a.m. and closes at 5 p.m., except on Mondays, when it is closed.\"* When can you **NOT** visit the museum?",
+      "options": [
+        { "key": "a", "label": "On Monday", "correct": true },
+        { "key": "b", "label": "At 10 a.m. on Tuesday" },
+        { "key": "c", "label": "At 4 p.m. on Friday" },
+        { "key": "d", "label": "At 11 a.m. on Wednesday" }
+      ],
+      "explanation": "The museum is **closed on Mondays**; the other options are within opening hours.",
+      "difficulty": 2,
+      "competency": "ING-1"
+    }
+  ]
+}

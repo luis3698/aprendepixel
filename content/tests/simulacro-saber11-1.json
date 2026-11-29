@@ -1,0 +1,349 @@
+{
+  "key": "simulacro-saber11-1",
+  "type": "mock_exam",
+  "title": "Simulacro tipo Saber 11 · N.º 1",
+  "description": "25 preguntas de práctica (5 por cada prueba: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés) con **45 minutos**. Algunas preguntas comparten un mismo texto o tabla, como en el examen.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por área y competencia, y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 2700,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "lc1-mercator",
+      "type": "single_choice",
+      "stem": "**Responda las preguntas 1 a 5 de acuerdo con el siguiente texto.**\n\n> Durante siglos, los mapas se consideraron representaciones objetivas del mundo. Sin embargo, todo mapa es el resultado de decisiones: qué incluir, qué omitir, qué colocar en el centro y a qué escala dibujar cada territorio. La proyección de Mercator, por ejemplo, creada en el siglo XVI para la navegación, conserva los ángulos pero agranda las regiones cercanas a los polos; por eso Groenlandia parece casi tan grande como África, aunque África es unas catorce veces más extensa. Reconocer estas decisiones no implica que los mapas sean inútiles, sino que deben leerse críticamente, preguntándose para qué y para quién fueron hechos.\n\n**1.** Según el texto, la proyección de Mercator:",
+      "options": [
+        { "key": "a", "label": "conserva los ángulos, pero agranda las regiones cercanas a los polos.", "correct": true },
+        { "key": "b", "label": "representa con exactitud el tamaño de todos los continentes." },
+        { "key": "c", "label": "fue creada en el siglo XX para el turismo." },
+        { "key": "d", "label": "reduce el tamaño aparente de Groenlandia." }
+      ],
+      "explanation": "El texto dice que Mercator \"conserva los ángulos pero **agranda las regiones cercanas a los polos**\". Las demás opciones contradicen el texto.",
+      "difficulty": 2,
+      "competency": "LC-1"
+    },
+    {
+      "key": "lc2-ejemplo",
+      "type": "single_choice",
+      "stem": "**2.** ¿Qué función cumple en el texto la comparación entre Groenlandia y África?",
+      "options": [
+        { "key": "a", "label": "Ilustrar cómo una decisión cartográfica modifica la percepción del tamaño.", "correct": true },
+        { "key": "b", "label": "Demostrar que África es el continente más grande del mundo." },
+        { "key": "c", "label": "Criticar a los navegantes del siglo XVI." },
+        { "key": "d", "label": "Probar que los mapas son inútiles." }
+      ],
+      "explanation": "Es un **ejemplo** que concreta la idea general: los mapas resultan de decisiones que afectan lo que percibimos.",
+      "difficulty": 3,
+      "competency": "LC-2"
+    },
+    {
+      "key": "lc3-tesis",
+      "type": "single_choice",
+      "stem": "**3.** ¿Cuál es la tesis que defiende el autor?",
+      "options": [
+        { "key": "a", "label": "Los mapas implican decisiones y por eso deben leerse críticamente.", "correct": true },
+        { "key": "b", "label": "Los mapas deberían prohibirse en la educación." },
+        { "key": "c", "label": "La proyección de Mercator es la mejor que existe." },
+        { "key": "d", "label": "La navegación moderna ya no necesita mapas." }
+      ],
+      "explanation": "La última oración resume la postura: los mapas no son inútiles, pero **deben leerse críticamente**.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    },
+    {
+      "key": "lc4-conector",
+      "type": "single_choice",
+      "stem": "**4.** En la segunda oración, la expresión \"sin embargo\" introduce:",
+      "options": [
+        { "key": "a", "label": "una idea que contradice la creencia mencionada antes.", "correct": true },
+        { "key": "b", "label": "una consecuencia de lo anterior." },
+        { "key": "c", "label": "un ejemplo de lo anterior." },
+        { "key": "d", "label": "la conclusión final del texto." }
+      ],
+      "explanation": "\"Sin embargo\" marca **contraste**: opone la creencia en mapas objetivos a la idea de que todo mapa implica decisiones.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "lc5-debilita",
+      "type": "single_choice",
+      "stem": "**5.** ¿Cuál de las siguientes afirmaciones, de ser cierta, **debilitaría** el argumento del autor?",
+      "options": [
+        { "key": "a", "label": "Existe un tipo de mapa que representa el mundo sin ninguna decisión de quien lo elabora.", "correct": true },
+        { "key": "b", "label": "Los mapas escolares también usan proyecciones." },
+        { "key": "c", "label": "Groenlandia es más pequeña que África." },
+        { "key": "d", "label": "Algunos mapas se elaboran para navegar." }
+      ],
+      "explanation": "El argumento sostiene que **todo** mapa implica decisiones; un mapa sin decisiones sería un contraejemplo. Las demás opciones apoyan o no afectan la tesis.",
+      "difficulty": 4,
+      "competency": "LC-3"
+    },
+    {
+      "key": "m1-promedio",
+      "type": "numeric",
+      "stem": "**Responda las preguntas 6 a 8 de acuerdo con la siguiente información.**\n\nUna tienda escolar registró los jugos vendidos en una semana:\n\n| Día | Lunes | Martes | Miércoles | Jueves | Viernes |\n|---|---|---|---|---|---|\n| Jugos | 40 | 35 | 50 | 45 | 80 |\n\n**6.** ¿Cuál fue el promedio de jugos vendidos por día?",
+      "value": 50,
+      "unit": "jugos",
+      "explanation": "Total: 40 + 35 + 50 + 45 + 80 = 250. Promedio: 250 ÷ 5 = **50** jugos por día.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m2-fraccion",
+      "type": "single_choice",
+      "stem": "**7.** ¿Qué fracción del total de la semana se vendió el **viernes**?",
+      "options": [
+        { "key": "a", "label": "8/25", "correct": true },
+        { "key": "b", "label": "1/5" },
+        { "key": "c", "label": "4/5" },
+        { "key": "d", "label": "2/5" }
+      ],
+      "explanation": "Viernes: 80 de 250 → 80/250, que simplificado (÷10) es **8/25**.",
+      "difficulty": 3,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m3-argumento",
+      "type": "single_choice",
+      "stem": "**8.** Un estudiante afirma: *\"Como el viernes se vendió el doble que el lunes, las ventas aumentaron todos los días de la semana\"*. Esta afirmación es **incorrecta** porque:",
+      "options": [
+        { "key": "a", "label": "el martes se vendió menos que el lunes.", "correct": true },
+        { "key": "b", "label": "el viernes se vendió menos que el lunes." },
+        { "key": "c", "label": "el promedio de la semana fue 50." },
+        { "key": "d", "label": "no se pueden comparar ventas de días distintos." }
+      ],
+      "explanation": "Para que aumenten **todos** los días, cada día debe superar al anterior; el martes (35) fue menor que el lunes (40), y el jueves (45) menor que el miércoles (50).",
+      "difficulty": 3,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m4-tanque",
+      "type": "numeric",
+      "stem": "**9.** Un tanque de 1.200 litros ya contiene 400 litros y se llena a razón de 40 litros por minuto. ¿Cuántos **minutos** tarda en llenarse por completo?",
+      "value": 20,
+      "unit": "minutos",
+      "explanation": "Faltan 1.200 − 400 = 800 litros. 800 ÷ 40 = **20** minutos.",
+      "difficulty": 3,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m5-probabilidad",
+      "type": "single_choice",
+      "stem": "**10.** En una bolsa hay 3 balotas rojas, 5 azules y 2 verdes. Si se saca una balota al azar, ¿cuál es la probabilidad de que sea **azul**?",
+      "options": [
+        { "key": "a", "label": "1/2", "correct": true },
+        { "key": "b", "label": "1/5" },
+        { "key": "c", "label": "5/7" },
+        { "key": "d", "label": "3/10" }
+      ],
+      "explanation": "Hay 10 balotas y 5 son azules: 5/10 = **1/2**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "s1-estado-social",
+      "type": "single_choice",
+      "stem": "**11.** La Constitución de 1991 establece que Colombia es un **Estado social de derecho**. Esto implica que el Estado:",
+      "options": [
+        { "key": "a", "label": "debe cumplir la ley y además buscar condiciones de vida dignas para las personas.", "correct": true },
+        { "key": "b", "label": "solo debe encargarse de castigar los delitos." },
+        { "key": "c", "label": "puede desconocer la ley cuando lo considere necesario." },
+        { "key": "d", "label": "no tiene obligaciones sociales con la población." }
+      ],
+      "explanation": "El Estado social de derecho combina el sometimiento a la ley con el deber de **garantizar condiciones dignas** (salud, educación, vivienda, entre otras).",
+      "difficulty": 3,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-consulta-previa",
+      "type": "single_choice",
+      "stem": "**12.** Una empresa propone un proyecto minero que generaría empleo en un municipio, pero una comunidad indígena de la zona teme la contaminación de su río. Antes de tomar una decisión que pueda afectar directamente a esta comunidad, debe realizarse:",
+      "options": [
+        { "key": "a", "label": "una consulta previa con la comunidad.", "correct": true },
+        { "key": "b", "label": "una revocatoria del mandato del alcalde." },
+        { "key": "c", "label": "un plebiscito nacional." },
+        { "key": "d", "label": "una acción de cumplimiento contra la empresa." }
+      ],
+      "explanation": "La **consulta previa** es un derecho fundamental de los pueblos étnicos (Convenio 169 de la OIT, aprobado en Colombia por la Ley 21 de 1991) frente a medidas que los afecten directamente.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s3-sistemico",
+      "type": "single_choice",
+      "stem": "**13.** Una ciudad decide prohibir el uso de carros particulares sin mejorar el transporte público. ¿Cuál es la consecuencia **más probable**?",
+      "options": [
+        { "key": "a", "label": "Aumento de la congestión en el transporte público y dificultades para movilizarse.", "correct": true },
+        { "key": "b", "label": "Desaparición inmediata de toda la contaminación." },
+        { "key": "c", "label": "Ningún efecto en la vida de los habitantes." },
+        { "key": "d", "label": "Que todas las personas trabajen desde casa." }
+      ],
+      "explanation": "Analizar el sistema completo muestra que, sin alternativas suficientes, la demanda se traslada al transporte público y la **movilidad empeora**.",
+      "difficulty": 3,
+      "competency": "SC-3"
+    },
+    {
+      "key": "s4-contraloria",
+      "type": "single_choice",
+      "stem": "**14.** ¿Qué entidad vigila el uso de los **recursos públicos** en Colombia?",
+      "options": [
+        { "key": "a", "label": "La Contraloría General de la República", "correct": true },
+        { "key": "b", "label": "La Registraduría Nacional del Estado Civil" },
+        { "key": "c", "label": "La Corte Constitucional" },
+        { "key": "d", "label": "El Congreso de la República" }
+      ],
+      "explanation": "La **Contraloría** ejerce el control fiscal sobre los recursos públicos; la Registraduría organiza elecciones y la Corte guarda la Constitución.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s5-fuentes",
+      "type": "single_choice",
+      "stem": "**15.** Un historiador quiere conocer cómo vivían los campesinos colombianos en el siglo XIX. ¿Qué fuente le daría una perspectiva **más directa** de sus experiencias?",
+      "options": [
+        { "key": "a", "label": "Cartas y diarios escritos por campesinos de esa época.", "correct": true },
+        { "key": "b", "label": "Una película de ficción filmada este año." },
+        { "key": "c", "label": "Un videojuego ambientado en el siglo XIX." },
+        { "key": "d", "label": "Una columna de opinión publicada en 2025." }
+      ],
+      "explanation": "Las **fuentes primarias** producidas por los protagonistas en su época ofrecen la perspectiva más directa.",
+      "difficulty": 2,
+      "competency": "SC-2"
+    },
+    {
+      "key": "c1-condensacion",
+      "type": "single_choice",
+      "stem": "**16.** En un día caluroso, al servir agua con hielo en un vaso, aparecen gotas en la parte **exterior** del vaso. Esto ocurre porque:",
+      "options": [
+        { "key": "a", "label": "el vapor de agua del aire se condensa al tocar la superficie fría.", "correct": true },
+        { "key": "b", "label": "el agua del interior atraviesa el vidrio." },
+        { "key": "c", "label": "el vidrio produce agua cuando se enfría." },
+        { "key": "d", "label": "el calor derrite la superficie del vaso." }
+      ],
+      "explanation": "El aire contiene vapor de agua; al enfriarse contra el vaso, pasa a estado líquido: **condensación**.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c2-resorte",
+      "type": "numeric",
+      "stem": "**17.** Un grupo midió cuánto se estira un resorte al colgarle distintas masas:\n\n| Masa (g) | 100 | 200 | 300 |\n|---|---|---|---|\n| Estiramiento (cm) | 2 | 4 | 6 |\n\nSi la relación se mantiene, ¿cuántos **centímetros** se estirará con una masa de 250 g?",
+      "value": 5,
+      "unit": "cm",
+      "explanation": "Por cada 100 g el resorte se estira 2 cm (relación proporcional). 250 g × (2 cm / 100 g) = **5 cm**.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "c3-globulos",
+      "type": "single_choice",
+      "stem": "**18.** ¿Cuál es la función principal de los **glóbulos rojos**?",
+      "options": [
+        { "key": "a", "label": "Transportar oxígeno a las células del cuerpo.", "correct": true },
+        { "key": "b", "label": "Defender el cuerpo de infecciones." },
+        { "key": "c", "label": "Detener el sangrado formando coágulos." },
+        { "key": "d", "label": "Producir hormonas." }
+      ],
+      "explanation": "Los glóbulos rojos contienen hemoglobina, que **transporta oxígeno**. La defensa es función de los glóbulos blancos y la coagulación, de las plaquetas.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c4-cadena",
+      "type": "single_choice",
+      "stem": "**19.** En una cadena alimentaria: **pasto → conejo → zorro**. Si desaparecen los zorros, ¿qué es lo que ocurriría **primero**?",
+      "options": [
+        { "key": "a", "label": "Aumentaría la población de conejos.", "correct": true },
+        { "key": "b", "label": "Aumentaría la cantidad de pasto." },
+        { "key": "c", "label": "Disminuiría la población de conejos." },
+        { "key": "d", "label": "No ocurriría ningún cambio." }
+      ],
+      "explanation": "Sin su depredador, los conejos **aumentan**; después, al comer más, el pasto podría disminuir.",
+      "difficulty": 3,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c5-compuesto",
+      "type": "single_choice",
+      "stem": "**20.** El agua (H₂O) es:",
+      "options": [
+        { "key": "a", "label": "un compuesto formado por hidrógeno y oxígeno.", "correct": true },
+        { "key": "b", "label": "un elemento químico." },
+        { "key": "c", "label": "una mezcla heterogénea." },
+        { "key": "d", "label": "un solo átomo." }
+      ],
+      "explanation": "El agua es un **compuesto**: dos átomos de hidrógeno unidos químicamente a uno de oxígeno.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "i1-notice",
+      "type": "single_choice",
+      "stem": "**21.** Where can you see this notice?\n\n> **Please keep your seatbelt fastened.**",
+      "options": [
+        { "key": "a", "label": "On a plane", "correct": true },
+        { "key": "b", "label": "In a library" },
+        { "key": "c", "label": "In a supermarket" }
+      ],
+      "explanation": "A *seatbelt* (cinturón de seguridad) is used in vehicles such as **planes** and cars.",
+      "difficulty": 2,
+      "competency": "ING-3"
+    },
+    {
+      "key": "i2-present-perfect",
+      "type": "single_choice",
+      "stem": "**22.** Complete: *My brother ___ in Cali since 2020.*",
+      "options": [
+        { "key": "a", "label": "has lived", "correct": true },
+        { "key": "b", "label": "lives" },
+        { "key": "c", "label": "is living" },
+        { "key": "d", "label": "live" }
+      ],
+      "explanation": "*Since* + a point in time requires the present perfect: **has lived**.",
+      "difficulty": 3,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i3-superlative",
+      "type": "single_choice",
+      "stem": "**23.** Complete: *This is the ___ book I have ever read.*",
+      "options": [
+        { "key": "a", "label": "most interesting", "correct": true },
+        { "key": "b", "label": "more interesting" },
+        { "key": "c", "label": "interestingest" },
+        { "key": "d", "label": "much interesting" }
+      ],
+      "explanation": "Long adjectives form the superlative with **the most**: the most interesting.",
+      "difficulty": 3,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i4-birdwatching",
+      "type": "single_choice",
+      "stem": "**Read the text and answer questions 24 and 25.**\n\n> Colombia is one of the most biodiverse countries in the world. It has more bird species than any other country. For this reason, many tourists visit Colombia to watch birds in their natural habitats, an activity called *birdwatching*.\n\n**24.** What is *birdwatching*?",
+      "options": [
+        { "key": "a", "label": "The activity of observing birds in nature.", "correct": true },
+        { "key": "b", "label": "Hunting birds." },
+        { "key": "c", "label": "Selling birds to tourists." },
+        { "key": "d", "label": "A species of bird." }
+      ],
+      "explanation": "The text defines it: to **watch birds** in their natural habitats.",
+      "difficulty": 2,
+      "competency": "ING-1"
+    },
+    {
+      "key": "i5-why",
+      "type": "single_choice",
+      "stem": "**25.** According to the text, why do many tourists visit Colombia?",
+      "options": [
+        { "key": "a", "label": "Because it has more bird species than any other country.", "correct": true },
+        { "key": "b", "label": "Because birds are cheap in Colombia." },
+        { "key": "c", "label": "Because it is the largest country in the world." },
+        { "key": "d", "label": "Because they want to study English." }
+      ],
+      "explanation": "\"**For this reason**\" connects the tourists' visits with Colombia's great number of bird species.",
+      "difficulty": 2,
+      "competency": "ING-1"
+    }
+  ]
+}

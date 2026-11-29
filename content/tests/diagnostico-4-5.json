@@ -1,0 +1,138 @@
+{
+  "key": "diagnostico-4-5",
+  "type": "diagnostic",
+  "title": "Diagnóstico inicial · 4.º y 5.º",
+  "description": "Diez preguntas, dos por cada área, para descubrir tus fortalezas y por dónde empezar. **No es un examen**: no da puntos ni afecta tu progreso.",
+  "minGrade": 4,
+  "maxGrade": 5,
+  "questions": [
+    {
+      "key": "l1-luces",
+      "type": "single_choice",
+      "stem": "Lee el texto:\n\n> Las tortugas marinas ponen sus huevos en la arena de las playas. Cuando nacen, las crías caminan hacia el mar. Por eso es importante mantener las playas limpias y sin luces fuertes en la noche, porque pueden confundirlas.\n\n¿Por qué es importante evitar las luces fuertes en las playas?",
+      "options": [
+        { "key": "a", "label": "Porque pueden confundir a las crías.", "correct": true },
+        { "key": "b", "label": "Porque los turistas quieren dormir." },
+        { "key": "c", "label": "Porque las tortugas solo salen de día." }
+      ],
+      "explanation": "El texto dice que las luces fuertes **pueden confundir** a las crías cuando caminan hacia el mar.",
+      "difficulty": 2,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l2-idea",
+      "type": "single_choice",
+      "stem": "¿Cuál es la **idea principal** del texto sobre las tortugas?",
+      "options": [
+        { "key": "a", "label": "Cuidar las playas ayuda a las tortugas marinas.", "correct": true },
+        { "key": "b", "label": "Las tortugas caminan despacio." },
+        { "key": "c", "label": "El mar es muy grande." }
+      ],
+      "explanation": "Todo el texto explica por qué **cuidar las playas** protege a las tortugas.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "m1-galletas",
+      "type": "numeric",
+      "stem": "Una caja tiene 6 filas con 8 galletas cada una. ¿Cuántas galletas hay en total?",
+      "value": 48,
+      "unit": "galletas",
+      "explanation": "6 filas × 8 galletas = **48** galletas.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-pizza",
+      "type": "single_choice",
+      "stem": "Una pizza está cortada en 8 pedazos iguales y se comen 3. ¿Qué fracción de la pizza **queda**?",
+      "options": [
+        { "key": "a", "label": "5/8", "correct": true },
+        { "key": "b", "label": "3/8" },
+        { "key": "c", "label": "8/5" }
+      ],
+      "explanation": "Quedan 8 − 3 = 5 pedazos de 8: **5/8**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "s1-capital",
+      "type": "single_choice",
+      "stem": "¿Cuál es la capital de Colombia?",
+      "options": [
+        { "key": "a", "label": "Bogotá", "correct": true },
+        { "key": "b", "label": "Medellín" },
+        { "key": "c", "label": "Cali" }
+      ],
+      "explanation": "La capital de Colombia es **Bogotá, D.C.**",
+      "difficulty": 1,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-acuerdo",
+      "type": "single_choice",
+      "stem": "En tu salón hay un desacuerdo sobre a qué jugar en el descanso. ¿Cuál es la mejor forma de decidir?",
+      "options": [
+        { "key": "a", "label": "Dialogar y votar entre todos.", "correct": true },
+        { "key": "b", "label": "Que decida el más fuerte." },
+        { "key": "c", "label": "No volver a jugar nunca." }
+      ],
+      "explanation": "**Dialogar y votar** permite que todos participen y se respeten las ideas de cada uno.",
+      "difficulty": 1,
+      "competency": "SC-3"
+    },
+    {
+      "key": "c1-vapor",
+      "type": "single_choice",
+      "stem": "¿En qué estado de la materia está el **vapor de agua**?",
+      "options": [
+        { "key": "a", "label": "Gaseoso", "correct": true },
+        { "key": "b", "label": "Sólido" },
+        { "key": "c", "label": "Líquido" }
+      ],
+      "explanation": "El vapor de agua es agua en estado **gaseoso**.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-mariposa",
+      "type": "ordering",
+      "stem": "Ordena el ciclo de vida de una mariposa.",
+      "items": [
+        { "key": "a", "label": "Huevo" },
+        { "key": "b", "label": "Oruga" },
+        { "key": "c", "label": "Crisálida (pupa)" },
+        { "key": "d", "label": "Mariposa adulta" }
+      ],
+      "explanation": "Huevo → oruga → crisálida → mariposa adulta. Este cambio se llama **metamorfosis**.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "i1-is",
+      "type": "single_choice",
+      "stem": "Complete: *She ___ a teacher.*",
+      "options": [
+        { "key": "a", "label": "is", "correct": true },
+        { "key": "b", "label": "are" },
+        { "key": "c", "label": "am" }
+      ],
+      "explanation": "Con **she** se usa **is**: She is a teacher.",
+      "difficulty": 1,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i2-cat",
+      "type": "single_choice",
+      "stem": "Read: *\"Tom has a cat. The cat is black.\"* What color is the cat?",
+      "options": [
+        { "key": "a", "label": "Black", "correct": true },
+        { "key": "b", "label": "White" },
+        { "key": "c", "label": "Tom" }
+      ],
+      "explanation": "The text says: \"The cat is **black**\" (negro).",
+      "difficulty": 1,
+      "competency": "ING-1"
+    }
+  ]
+}

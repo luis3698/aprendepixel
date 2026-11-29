@@ -1,0 +1,136 @@
+{
+  "key": "diagnostico-6-8",
+  "type": "diagnostic",
+  "title": "Diagnóstico inicial · 6.º a 8.º",
+  "description": "Diez preguntas, dos por cada área, para identificar tus fortalezas y recomendarte por dónde empezar. **No es un examen**: no da puntos ni afecta tu progreso.",
+  "minGrade": 6,
+  "maxGrade": 8,
+  "questions": [
+    {
+      "key": "l1-sin-embargo",
+      "type": "single_choice",
+      "stem": "Lee el texto:\n\n> Muchas personas creen que los murciélagos son peligrosos. **Sin embargo**, cumplen funciones importantes: algunos polinizan flores y dispersan semillas, y otros comen grandes cantidades de insectos. En Colombia viven más de 200 especies de murciélagos.\n\n¿Qué función cumple la expresión \"sin embargo\" en el texto?",
+      "options": [
+        { "key": "a", "label": "Introduce una idea que contrasta con la anterior.", "correct": true },
+        { "key": "b", "label": "Presenta un ejemplo de lo dicho antes." },
+        { "key": "c", "label": "Indica la conclusión del texto." }
+      ],
+      "explanation": "\"Sin embargo\" es un conector de **contraste**: opone la creencia de que son peligrosos a la idea de que son útiles.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l2-intencion",
+      "type": "single_choice",
+      "stem": "¿Cuál es la **intención principal** del texto sobre los murciélagos?",
+      "options": [
+        { "key": "a", "label": "Mostrar que los murciélagos son importantes para la naturaleza.", "correct": true },
+        { "key": "b", "label": "Convencer al lector de que los murciélagos son peligrosos." },
+        { "key": "c", "label": "Explicar cómo atrapar murciélagos." }
+      ],
+      "explanation": "El texto parte de una creencia común para **corregirla** y mostrar el valor ecológico de los murciélagos.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "m1-porcentaje",
+      "type": "numeric",
+      "stem": "¿Cuánto es el **25 %** de 80?",
+      "value": 20,
+      "explanation": "25 % = 1/4. Entonces 80 ÷ 4 = **20**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-ecuacion",
+      "type": "single_choice",
+      "stem": "Si **x + 7 = 15**, ¿cuánto vale x?",
+      "options": [
+        { "key": "a", "label": "8", "correct": true },
+        { "key": "b", "label": "22" },
+        { "key": "c", "label": "7" }
+      ],
+      "explanation": "Restamos 7 en ambos lados: x = 15 − 7 = **8**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "s1-legislativa",
+      "type": "single_choice",
+      "stem": "¿Qué rama del poder público **hace las leyes** en Colombia?",
+      "options": [
+        { "key": "a", "label": "Legislativa", "correct": true },
+        { "key": "b", "label": "Ejecutiva" },
+        { "key": "c", "label": "Judicial" }
+      ],
+      "explanation": "La rama **legislativa** (el Congreso) hace las leyes.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-perspectivas",
+      "type": "single_choice",
+      "stem": "En un barrio proponen convertir el único parque en un parqueadero. ¿Qué grupo probablemente estaría **en desacuerdo**?",
+      "options": [
+        { "key": "a", "label": "Las familias que usan el parque para recrearse.", "correct": true },
+        { "key": "b", "label": "Los conductores que buscan dónde parquear." },
+        { "key": "c", "label": "La empresa que administraría el parqueadero." }
+      ],
+      "explanation": "Analizar perspectivas implica ver **a quién afecta** una decisión: las familias perderían su espacio de recreación.",
+      "difficulty": 2,
+      "competency": "SC-2"
+    },
+    {
+      "key": "c1-cloroplasto",
+      "type": "single_choice",
+      "stem": "¿Qué organelo realiza la **fotosíntesis**?",
+      "options": [
+        { "key": "a", "label": "Cloroplasto", "correct": true },
+        { "key": "b", "label": "Mitocondria" },
+        { "key": "c", "label": "Ribosoma" }
+      ],
+      "explanation": "El **cloroplasto** contiene clorofila y realiza la fotosíntesis.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-friccion",
+      "type": "single_choice",
+      "stem": "Una pelota rueda más despacio sobre el pasto que sobre un piso liso. ¿Cuál es la mejor explicación?",
+      "options": [
+        { "key": "a", "label": "Sobre el pasto hay más fricción.", "correct": true },
+        { "key": "b", "label": "La pelota pesa más sobre el pasto." },
+        { "key": "c", "label": "El pasto empuja la pelota hacia atrás a propósito." }
+      ],
+      "explanation": "La **fricción** entre la pelota y el pasto es mayor, por eso pierde velocidad más rápido.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "i1-went",
+      "type": "single_choice",
+      "stem": "Complete: *Yesterday I ___ to the park.*",
+      "options": [
+        { "key": "a", "label": "went", "correct": true },
+        { "key": "b", "label": "go" },
+        { "key": "c", "label": "goes" }
+      ],
+      "explanation": "*Yesterday* indica pasado: el pasado de *go* es **went**.",
+      "difficulty": 2,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i2-bus",
+      "type": "single_choice",
+      "stem": "Read: *\"Sara usually walks to school, but today it is raining, so she is taking the bus.\"* How is Sara going to school **today**?",
+      "options": [
+        { "key": "a", "label": "By bus", "correct": true },
+        { "key": "b", "label": "Walking" },
+        { "key": "c", "label": "By bike" }
+      ],
+      "explanation": "She *usually* walks, but **today** she is taking the **bus** because it is raining.",
+      "difficulty": 2,
+      "competency": "ING-1"
+    }
+  ]
+}
