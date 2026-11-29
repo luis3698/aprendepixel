@@ -18,12 +18,31 @@ const LIMITS: Record<Action, { max: number; windowMin: number; blockMin: number 
 }
 
 /**
+ * IP del cliente. X-Forwarded-For solo se usa si se configuró un proxy de confianza;
+ * si no, cualquiera podría falsificarlo para evadir los límites.
+ */
+export function clientIp(event: H3Event) {
+  return getRequestIP(event, { xForwardedFor: Boolean(useRuntimeConfig(event).trustProxy) })
+}
+
+/**
  * Cuenta un intento para la acción y la clave dada (IP y/o correo, guardados como hash).
  * Lanza 429 si se supera el límite. Usa SELECT … FOR UPDATE para ser seguro con peticiones concurrentes.
  */
 export async function assertRateLimit(event: H3Event, action: Action, ...keyParts: string[]) {
-  const ip = getRequestIP(event, { xForwardedFor: true }) ?? 'unknown'
-  const keyHash = sha256([action, ip, ...keyParts].join('|'))
+  const ip = clientIp(event) ?? 'unknown'
+  await countAttempt(action, sha256([action, ip, ...keyParts].join('|')))
+}
+
+/**
+ * Límite para acciones con sesión iniciada: la clave es solo la cuenta (y un ámbito opcional), sin la IP,
+ * para que cambiar de IP o falsificar X-Forwarded-For no reinicie el contador.
+ */
+export async function assertUserRateLimit(action: Action, userId: number, scope = '') {
+  await countAttempt(action, sha256([action, 'user', String(userId), scope].join('|')))
+}
+
+async function countAttempt(action: Action, keyHash: string) {
   const { max, windowMin, blockMin } = LIMITS[action]
   const now = new Date()
 

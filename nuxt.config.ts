@@ -87,6 +87,8 @@ export default defineNuxtConfig({
   // Variables de servidor: se leen de .env (NUXT_DATABASE_URL, NUXT_SMTP_*)
   runtimeConfig: {
     databaseUrl: '',
+    /** Confiar en X-Forwarded-For solo si la app está detrás de un proxy propio (NUXT_TRUST_PROXY=true). */
+    trustProxy: false,
     smtpHost: 'smtp.gmail.com',
     smtpPort: 465,
     smtpUser: '',

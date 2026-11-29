@@ -18,7 +18,7 @@ export type SessionUser = {
 export async function createSession(event: H3Event, userId: number) {
   const token = randomToken()
   const expiresAt = new Date(Date.now() + SESSION_DAYS * 86_400_000)
-  const ip = getRequestIP(event, { xForwardedFor: true })
+  const ip = clientIp(event)
   await useDb()
     .insert(sessions)
     .values({

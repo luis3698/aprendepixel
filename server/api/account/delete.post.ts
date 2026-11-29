@@ -15,7 +15,7 @@ export default defineEventHandler(async (event) => {
       confirmText: z.string().trim().refine((v) => v.toUpperCase() === 'ELIMINAR', 'Escribe ELIMINAR para confirmar.'),
     }),
   )
-  await assertRateLimit(event, 'login', `delete:${user.id}`)
+  await assertUserRateLimit('login', user.id, 'delete')
   const db = useDb()
   const [me] = await db.select({ passwordHash: users.passwordHash }).from(users).where(eq(users.id, user.id))
   if (!(await verifyPassword(me?.passwordHash ?? null, password))) {

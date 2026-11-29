@@ -10,7 +10,7 @@ import { emailChangeRequests, users } from '../../database/schema'
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
   const { newEmail, password } = await readValidated(event, z.object({ newEmail: emailSchema, password: z.string().min(1).max(128) }))
-  await assertRateLimit(event, 'verify_resend', `email-change:${user.id}`)
+  await assertUserRateLimit('verify_resend', user.id, 'email-change')
   const db = useDb()
 
   const [me] = await db.select({ passwordHash: users.passwordHash, email: users.email }).from(users).where(eq(users.id, user.id))

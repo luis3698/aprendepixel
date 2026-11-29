@@ -9,7 +9,7 @@ import { consents, guardianLinkCodes, guardianLinks } from '../../database/schem
 export default defineEventHandler(async (event) => {
   const guardian = await requireRole(event, 'guardian')
   const { code } = await readValidated(event, z.object({ code: codeSchema }))
-  await assertRateLimit(event, 'guardian_code', String(guardian.id))
+  await assertUserRateLimit('guardian_code', guardian.id)
   const db = useDb()
   const now = new Date()
 

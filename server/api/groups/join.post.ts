@@ -6,7 +6,7 @@ import { classGroupMembers, classGroups } from '../../database/schema'
 export default defineEventHandler(async (event) => {
   const student = await requireRole(event, 'student')
   const { code } = await readValidated(event, z.object({ code: codeSchema }))
-  await assertRateLimit(event, 'join_code', String(student.id))
+  await assertUserRateLimit('join_code', student.id)
 
   const db = useDb()
   const [group] = await db.select().from(classGroups).where(and(eq(classGroups.joinCode, code), isNull(classGroups.archivedAt)))
