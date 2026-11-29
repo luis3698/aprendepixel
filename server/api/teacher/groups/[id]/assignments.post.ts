@@ -1,0 +1,21 @@
+import { and, eq } from 'drizzle-orm'
+import { z } from 'zod'
+import { classGroupAssignments, courses } from '../../../../database/schema'
+
+/** POST /api/teacher/groups/:id/assignments — asigna un curso al grupo (fecha límite opcional). */
+export default defineEventHandler(async (event) => {
+  const { group } = await getOwnedGroup(event)
+  const data = await readValidated(
+    event,
+    z.object({ courseSlug: z.string().min(1).max(120), dueDate: z.string().date('Fecha inválida.').nullable().optional() }),
+  )
+  if (data.dueDate && data.dueDate < colombiaDate()) throw createError({ statusCode: 400, statusMessage: 'La fecha límite no puede estar en el pasado.' })
+  const db = useDb()
+  const [course] = await db.select({ id: courses.id }).from(courses).where(and(eq(courses.slug, data.courseSlug), eq(courses.status, 'published')))
+  if (!course) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado.' })
+  await db
+    .insert(classGroupAssignments)
+    .values({ groupId: group.id, courseId: course.id, dueDate: data.dueDate ?? null })
+    .onDuplicateKeyUpdate({ set: { dueDate: data.dueDate ?? null } })
+  return { ok: true }
+})
