@@ -10,6 +10,9 @@ const LIMITS: Record<Action, { max: number; windowMin: number; blockMin: number 
   register: { max: 5, windowMin: 60, blockMin: 60 },
   password_reset: { max: 5, windowMin: 60, blockMin: 60 },
   verify_resend: { max: 4, windowMin: 60, blockMin: 60 },
+  // Códigos de grupo y de acudiente: evita adivinarlos por fuerza bruta.
+  join_code: { max: 10, windowMin: 15, blockMin: 30 },
+  guardian_code: { max: 8, windowMin: 15, blockMin: 30 },
 }
 
 /**

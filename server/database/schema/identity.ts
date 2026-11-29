@@ -116,7 +116,7 @@ export const authRateLimits = mysqlTable(
   {
     id: id(),
     keyHash: char('key_hash', { length: 64 }).notNull(),
-    action: mysqlEnum('action', ['login', 'register', 'check_email', 'password_reset', 'verify_resend']).notNull(),
+    action: mysqlEnum('action', ['login', 'register', 'check_email', 'password_reset', 'verify_resend', 'join_code', 'guardian_code']).notNull(),
     attempts: smallint('attempts', { unsigned: true }).notNull().default(0),
     windowStart: dt('window_start').notNull(),
     blockedUntil: dt('blocked_until'),
