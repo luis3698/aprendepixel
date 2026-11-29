@@ -3,7 +3,7 @@ definePageMeta({ middleware: 'auth' })
 useSeoMeta({ title: 'Perfil' })
 
 const route = useRoute()
-const { user, refresh, logout } = useAuth()
+const { user, refresh } = useAuth()
 const profile = computed(() => user.value?.profile)
 
 type Learning = {
@@ -123,12 +123,6 @@ async function savePrivacy() {
       <NuxtLink v-if="user?.roles.includes('guardian')" to="/acudiente" class="btn btn-secondary">Ir al panel de acudiente</NuxtLink>
     </section>
 
-    <section class="pixel-frame flex flex-col gap-3 p-6">
-      <h2 class="text-lg font-bold">Cuenta</h2>
-      <p class="text-sm text-muted">Correo: <span class="break-all text-text">{{ user?.email }}</span></p>
-      <div class="flex flex-wrap gap-3">
-        <button class="btn btn-secondary" @click="logout">Cerrar sesión</button>
-      </div>
-    </section>
+    <CuentaAccountSettings />
   </div>
 </template>

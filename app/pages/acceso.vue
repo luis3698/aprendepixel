@@ -80,7 +80,7 @@ async function submitLogin() {
   try {
     await $fetch('/api/auth/login', { method: 'POST', body: { email: form.email, password: form.password } })
     const me = await refresh()
-    const back = typeof route.query.volver === 'string' && route.query.volver.startsWith('/') ? route.query.volver : null
+    const back = typeof route.query.volver === 'string' && /^\/(?![/\\])/.test(route.query.volver) ? route.query.volver : null
     await navigateTo(me?.status === 'active' && me.profile?.onboardingDone && back ? back : homeFor(me))
   } catch (e) {
     formError.value = apiError(e).message
@@ -138,6 +138,8 @@ function changeEmail() {
     </div>
 
     <div class="pixel-frame flex flex-col gap-5 p-6">
+      <UiAlert v-if="route.query.correo === 'actualizado'" tone="success">Tu correo se actualizó. Entra de nuevo con la dirección nueva.</UiAlert>
+      <UiAlert v-else-if="route.query.cuenta === 'eliminada'" tone="success">Tu cuenta y todos sus datos se eliminaron. ¡Gracias por aprender con nosotros!</UiAlert>
       <UiAlert v-if="formError" tone="error">{{ formError }}</UiAlert>
 
       <!-- Paso 1: correo -->

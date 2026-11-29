@@ -3,7 +3,21 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–7 funcionales (siguiente: Fase 8, producción). Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`; hay commits locales sin subir). Siguiente: Fase 7 (PWA sin conexión y accesibilidad ampliada), más cursos o más simulacros.
+**Estado:** Fases 1–7 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
+
+## Mejoras seleccionadas por el usuario (en orden de implementación)
+- [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
+- [ ] 2. Reportar error en una pregunta (cola de revisión)
+- [ ] 3. Avatares que se desbloquean con el avance en pruebas y cursos
+- [ ] 4. Certificados de curso completado (PDF imprimible, interno y no oficial)
+- [ ] 5. Exportar avance del grupo (Excel/CSV y PDF) para docentes
+- [ ] 6. Simulacros y diagnósticos asignados a grupos con fecha límite
+- [ ] 7. Práctica adaptativa (dificultad según aciertos)
+- [ ] 8. Ejercicios interactivos (recta numérica, fracciones con figuras, gráficas)
+- [ ] 9. Panel de editores (borrador → revisión → publicado)
+- [ ] 10. Pruebas de práctica tipo Saber para 3.º, 4.º, 5.º y 9.º (no oficiales)
+- [ ] 11. Más simulacros Saber 11 y simulacros por área
+- [ ] 12. Completar el catálogo (~40 cursos, 15 bandas vacías)
 
 ## Fase 7 — Accesibilidad ampliada y app sin conexión
 - Preferencias (`usePreferences`, `PATCH /api/profile/preferences`, columnas ya existentes en `profiles`): tamaño de texto (escala `--text-scale` en `<html>`), `data-contrast="high"` (tokens redefinidos en `main.css`), `data-motion="reduce"`. Script en `<head>` aplica lo guardado en localStorage antes de pintar. Menú `AccessibilityMenu` ("Aa").
