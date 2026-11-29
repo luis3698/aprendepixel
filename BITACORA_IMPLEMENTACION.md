@@ -9,7 +9,7 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
 - [x] 2. Reportar error en una pregunta: botón "Reportar un error" tras responder (lecciones, repaso y revisión de pruebas), tabla `question_reports` (migración 0010) y cola en `/editor/reportes` para editores y administradores (pendientes, resueltos, descartados; muestra la respuesta registrada). Roles con `npm run user:role`.
 - [x] 3. Avatares desbloqueables: 14 avatares (6 libres + 8 nuevos). Cada uno nuevo se gana con una insignia: diagnóstico (Búho guía), primer simulacro (Jaguar), 70 % en simulacro (Cóndor), primer curso, 3 cursos, 10 preguntas dominadas en el repaso y rachas de 7 y 30 días. Galería "Mis avatares" en el perfil; la API impide usar avatares bloqueados (migración 0011, `avatars.unlock_badge_id`).
-- [ ] 4. Certificados de curso completado (PDF imprimible, interno y no oficial)
+- [x] 4. Certificados de curso completado: tabla `course_certificates` (migración 0012), se emiten solos al completar un curso. Página `/certificado/AP-XXXX-XXX-XXX` imprimible en A4 horizontal (botón «Descargar PDF / Imprimir»), verificable por código y que solo muestra el alias. Aparecen en Perfil → Mis certificados y en la página del curso. Aviso: reconocimiento interno, no oficial.
 - [ ] 5. Exportar avance del grupo (Excel/CSV y PDF) para docentes
 - [ ] 6. Simulacros y diagnósticos asignados a grupos con fecha límite
 - [ ] 7. Práctica adaptativa (dificultad según aciertos)

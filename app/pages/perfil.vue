@@ -101,6 +101,8 @@ async function savePrivacy() {
 
     <CuentaAvatarGallery />
 
+    <CuentaMyCertificates v-if="user?.roles.includes('student')" />
+
     <section class="pixel-frame p-6">
       <form class="flex flex-col gap-4" @submit.prevent="savePrivacy">
         <fieldset class="flex flex-col gap-3">

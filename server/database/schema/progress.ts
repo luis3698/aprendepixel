@@ -115,3 +115,24 @@ export const attemptAnswers = mysqlTable(
   },
   (t) => [index('idx_attempt_answers_attempt_question').on(t.attemptId, t.questionId)],
 )
+
+/**
+ * Certificados internos de curso completado (no son documentos oficiales).
+ * Uno por persona y curso; el código permite verificarlo sin exponer datos personales (solo el alias).
+ */
+export const courseCertificates = mysqlTable(
+  'course_certificates',
+  {
+    id: id(),
+    code: char('code', { length: 10 }).notNull(),
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    courseId: fk('course_id').notNull().references(() => courses.id, { onDelete: 'cascade' }),
+    completedAt: dt('completed_at').notNull(),
+    issuedAt: dt('issued_at').notNull(),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex('uq_course_certificates_code').on(t.code),
+    uniqueIndex('uq_course_certificates_user_course').on(t.userId, t.courseId),
+  ],
+)

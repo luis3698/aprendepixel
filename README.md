@@ -60,6 +60,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - Configuración inicial: grado, selector en cascada **departamento → municipio → colegio** (17.871 establecimientos oficiales) y avatar pixel art.
 - Opción **"No encuentro mi colegio"** con solicitud de revisión.
 - Sin fotos: solo avatares pixel art, para proteger la privacidad de menores. Hay 14 avatares; 8 se desbloquean ganando insignias (diagnóstico, simulacros, cursos, repaso y rachas).
+- Certificados de curso completado en PDF (imprimibles y verificables por código, sin datos personales).
 
 ### Aprendizaje
 - Catálogo con búsqueda y filtros por **área, grado, dificultad y duración**, con atajo "Para mi grado".

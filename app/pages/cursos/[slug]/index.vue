@@ -28,6 +28,17 @@ const route = useRoute()
 const slug = route.params.slug as string
 const { user } = useAuth()
 const { data: course, error } = await useFetch<CourseDetail>(`/api/courses/${slug}`)
+// Certificado del curso (solo si está completado). Se carga en el navegador para no frenar la página.
+const certificateCode = ref<string | null>(null)
+watch(
+  () => course.value?.progress?.completed,
+  async (done) => {
+    if (!done || !user.value || import.meta.server) return
+    const res = await $fetch<{ certificates: { code: string; slug: string }[] }>('/api/me/certificates').catch(() => null)
+    certificateCode.value = res?.certificates.find((c) => c.slug === course.value?.slug)?.code ?? null
+  },
+  { immediate: true },
+)
 if (error.value?.statusCode === 404) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado', fatal: true })
 
 useSeoMeta({ title: () => course.value?.title ?? 'Curso', description: () => course.value?.summary })
@@ -76,6 +87,7 @@ const gradeLabel = computed(() => {
           </div>
         </div>
         <NuxtLink v-if="cta" :to="cta.to" class="btn btn-primary w-full">{{ cta.label }}</NuxtLink>
+        <NuxtLink v-if="course.progress?.completed && certificateCode" :to="`/certificado/${certificateCode}`" class="btn btn-secondary w-full">🏅 Ver mi certificado</NuxtLink>
         <ClientOnly>
           <CursosDownloadCourse v-if="user" :slug="course.slug" :lesson-keys="course.modules.flatMap((m) => m.lessons.map((l) => l.key))" />
         </ClientOnly>
