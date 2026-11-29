@@ -1,0 +1,329 @@
+{
+  "slug": "ingles-rutina-4-5",
+  "title": "My Daily Routine",
+  "summary": "Learn to talk about your day in English: routine verbs, present simple, telling the time and frequency adverbs.",
+  "description": "Un curso de inglés nivel inicial (A1) para **4.º y 5.º**. Con la rutina de Mateo, un niño de Bucaramanga, aprenderás a contar qué haces cada día, a decir la hora y a expresar con qué frecuencia haces las cosas.",
+  "area": "ingles",
+  "grades": [4, 5],
+  "difficulty": 1,
+  "estimatedMinutes": 60,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-29",
+  "competencies": ["ING-1", "ING-2", "ING-3"],
+  "objectives": [
+    "Usar verbos de rutina diaria en inglés.",
+    "Formar el presente simple, incluida la tercera persona (he/she/it).",
+    "Decir la hora en inglés y usar \"at\" con horas.",
+    "Usar adverbios de frecuencia en la posición correcta."
+  ],
+  "modules": [
+    {
+      "key": "daily-actions",
+      "title": "Daily actions",
+      "summary": "Verbos de rutina y presente simple.",
+      "lessons": [
+        {
+          "key": "routine-verbs",
+          "title": "Routine verbs",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-vocab",
+              "type": "matching",
+              "stem": "Match each English phrase with its meaning.",
+              "pairs": [
+                { "key": "a", "left": "wake up", "right": "despertarse" },
+                { "key": "b", "left": "have breakfast", "right": "desayunar" },
+                { "key": "c", "left": "go to bed", "right": "irse a dormir" },
+                { "key": "d", "left": "do my homework", "right": "hacer mis tareas" }
+              ],
+              "explanation": "wake up = despertarse · have breakfast = desayunar · go to bed = irse a dormir · do my homework = hacer mis tareas.",
+              "difficulty": 1,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p1-mateo",
+              "type": "single_choice",
+              "stem": "Read about Mateo: *\"I go to school by bus.\"* How does Mateo go to school?",
+              "options": [
+                { "key": "a", "label": "By bus", "correct": true },
+                { "key": "b", "label": "On foot" },
+                { "key": "c", "label": "By bike" }
+              ],
+              "explanation": "Mateo says: \"I go to school **by bus**\" (en bus).",
+              "difficulty": 1,
+              "competency": "ING-1"
+            }
+          ]
+        },
+        {
+          "key": "simple-present",
+          "title": "Present simple",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p2-he",
+              "type": "single_choice",
+              "stem": "Complete: *Mateo ___ up at six o'clock.*",
+              "options": [
+                { "key": "a", "label": "wake" },
+                { "key": "b", "label": "wakes", "correct": true },
+                { "key": "c", "label": "waking" }
+              ],
+              "explanation": "With **he / she / it** (Mateo = he) the verb takes **-s**: Mateo **wakes** up.",
+              "hint": "Mateo = he.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p2-watches",
+              "type": "short_text",
+              "stem": "Write the correct form of **watch**: *She ___ TV in the evening.*",
+              "accepted": ["watches"],
+              "explanation": "Verbs ending in **-ch** add **-es** with he/she/it: she **watches**.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Challenge: Daily actions",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-has",
+            "type": "single_choice",
+            "stem": "Complete: *My sister ___ lunch at school.*",
+            "options": [
+              { "key": "a", "label": "have" },
+              { "key": "b", "label": "has", "correct": true },
+              { "key": "c", "label": "haves" }
+            ],
+            "explanation": "**have** is irregular: with he/she/it it becomes **has**.",
+            "difficulty": 2,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q1-routine-order",
+            "type": "ordering",
+            "stem": "Put Mateo's routine in order.",
+            "items": [
+              { "key": "a", "label": "He wakes up." },
+              { "key": "b", "label": "He has breakfast." },
+              { "key": "c", "label": "He goes to school." },
+              { "key": "d", "label": "He goes to bed." }
+            ],
+            "explanation": "Morning: wake up → breakfast → school. Night: go to bed.",
+            "difficulty": 1,
+            "competency": "ING-1"
+          },
+          {
+            "key": "q1-they",
+            "type": "true_false",
+            "stem": "*They plays soccer after school.* This sentence is correct.",
+            "answer": false,
+            "explanation": "With **they** the verb has no -s: They **play** soccer.",
+            "difficulty": 2,
+            "competency": "ING-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "time-and-frequency",
+      "title": "Time and frequency",
+      "summary": "Decir la hora y con qué frecuencia hacemos las cosas.",
+      "lessons": [
+        {
+          "key": "telling-time",
+          "title": "Telling the time",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p3-time",
+              "type": "matching",
+              "stem": "Match each time with how we say it.",
+              "pairs": [
+                { "key": "a", "left": "7:00", "right": "seven o'clock" },
+                { "key": "b", "left": "6:30", "right": "half past six" },
+                { "key": "c", "left": "3:15", "right": "quarter past three" },
+                { "key": "d", "left": "3:45", "right": "quarter to four" }
+              ],
+              "explanation": "o'clock = en punto · half past = y media · quarter past = y cuarto · quarter to = cuarto para.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p3-at",
+              "type": "single_choice",
+              "stem": "Complete: *I wake up ___ six o'clock.*",
+              "options": [
+                { "key": "a", "label": "at", "correct": true },
+                { "key": "b", "label": "in" },
+                { "key": "c", "label": "on" }
+              ],
+              "explanation": "We use **at** with times: at six o'clock.",
+              "difficulty": 1,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "frequency-adverbs",
+          "title": "Frequency adverbs",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p4-order",
+              "type": "ordering",
+              "stem": "Order from **most** frequent to **least** frequent.",
+              "items": [
+                { "key": "a", "label": "always" },
+                { "key": "b", "label": "usually" },
+                { "key": "c", "label": "sometimes" },
+                { "key": "d", "label": "never" }
+              ],
+              "explanation": "always (100%) → usually → sometimes → never (0%).",
+              "difficulty": 1,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p4-position",
+              "type": "single_choice",
+              "stem": "Which sentence is correct?",
+              "options": [
+                { "key": "a", "label": "I always brush my teeth.", "correct": true },
+                { "key": "b", "label": "I brush always my teeth." },
+                { "key": "c", "label": "I always brushes my teeth." }
+              ],
+              "explanation": "Frequency adverbs go **before the main verb**: I **always** brush my teeth. With **I** the verb has no -s.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Challenge: Time and frequency",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-never",
+            "type": "single_choice",
+            "stem": "*We ___ go to school on Sunday.* (0%)",
+            "options": [
+              { "key": "a", "label": "always" },
+              { "key": "b", "label": "never", "correct": true },
+              { "key": "c", "label": "usually" }
+            ],
+            "explanation": "0% = **never**: We never go to school on Sunday.",
+            "difficulty": 1,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q2-be",
+            "type": "true_false",
+            "stem": "*He is always happy.* The adverb is in the correct position.",
+            "answer": true,
+            "explanation": "With the verb **to be**, the adverb goes **after** it: he **is always** happy.",
+            "difficulty": 3,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q2-half",
+            "type": "single_choice",
+            "stem": "How do you say **8:30** in English?",
+            "options": [
+              { "key": "a", "label": "half past eight", "correct": true },
+              { "key": "b", "label": "half past nine" },
+              { "key": "c", "label": "quarter to eight" }
+            ],
+            "explanation": "8:30 = **half past eight** (ocho y media).",
+            "difficulty": 2,
+            "competency": "ING-2"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Final test: My Daily Routine",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-reading",
+        "type": "multi_choice",
+        "stem": "Read: *\"Laura gets up at seven o'clock. She usually has eggs for breakfast. She never drinks coffee.\"* Which sentences are **true**?",
+        "options": [
+          { "key": "a", "label": "Laura gets up at seven.", "correct": true },
+          { "key": "b", "label": "Laura usually has eggs for breakfast.", "correct": true },
+          { "key": "c", "label": "Laura drinks coffee every day." },
+          { "key": "d", "label": "Laura gets up at nine." }
+        ],
+        "explanation": "The text says she gets up at **seven**, usually has **eggs** and **never** drinks coffee.",
+        "difficulty": 2,
+        "competency": "ING-1"
+      },
+      {
+        "key": "f-goes",
+        "type": "short_text",
+        "stem": "Write the correct form of **go**: *Pedro ___ to bed at ten.*",
+        "accepted": ["goes"],
+        "explanation": "**go** ends in -o, so with he/she/it it becomes **goes**.",
+        "difficulty": 2,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-time",
+        "type": "single_choice",
+        "stem": "*It's quarter to five.* What time is it?",
+        "options": [
+          { "key": "a", "label": "4:45", "correct": true },
+          { "key": "b", "label": "5:15" },
+          { "key": "c", "label": "5:45" }
+        ],
+        "explanation": "**Quarter to five** = quedan 15 minutos para las cinco = **4:45**.",
+        "difficulty": 3,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-studies",
+        "type": "single_choice",
+        "stem": "Complete: *My brother ___ English every day.*",
+        "options": [
+          { "key": "a", "label": "studys" },
+          { "key": "b", "label": "studies", "correct": true },
+          { "key": "c", "label": "study" }
+        ],
+        "explanation": "Consonant + **y** → **-ies**: study → **studies**.",
+        "difficulty": 3,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-dialogue",
+        "type": "single_choice",
+        "stem": "A friend asks: *\"What time do you have lunch?\"* What is the best answer?",
+        "options": [
+          { "key": "a", "label": "I have lunch at twelve o'clock.", "correct": true },
+          { "key": "b", "label": "Yes, I do." },
+          { "key": "c", "label": "I am ten years old." }
+        ],
+        "explanation": "The question asks **what time**, so the answer gives a time: *at twelve o'clock*.",
+        "difficulty": 2,
+        "competency": "ING-3"
+      },
+      {
+        "key": "f-sometimes",
+        "type": "true_false",
+        "stem": "*Sometimes* means *a veces*.",
+        "answer": true,
+        "explanation": "**sometimes** = a veces.",
+        "difficulty": 1,
+        "competency": "ING-2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+[
+  { "code": "LC-1", "area": "lectura", "name": "Identificar y entender los contenidos locales de un texto", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "LC-2", "area": "lectura", "name": "Comprender cómo se articulan las partes de un texto para darle sentido global", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "LC-3", "area": "lectura", "name": "Reflexionar a partir de un texto y evaluar su contenido", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+
+  { "code": "MAT-1", "area": "matematicas", "name": "Interpretación y representación", "description": "Comprender y transformar información presentada en distintos formatos (tablas, gráficas, símbolos).", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "MAT-2", "area": "matematicas", "name": "Formulación y ejecución", "description": "Plantear y ejecutar estrategias para resolver problemas.", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "MAT-3", "area": "matematicas", "name": "Argumentación", "description": "Validar o refutar conclusiones y justificar procedimientos.", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+
+  { "code": "SC-1", "area": "sociales", "name": "Pensamiento social", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "SC-2", "area": "sociales", "name": "Interpretación y análisis de perspectivas", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "SC-3", "area": "sociales", "name": "Pensamiento reflexivo y sistémico", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+
+  { "code": "CN-1", "area": "ciencias", "name": "Uso comprensivo del conocimiento científico", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "CN-2", "area": "ciencias", "name": "Explicación de fenómenos", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+  { "code": "CN-3", "area": "ciencias", "name": "Indagación", "frameworkVersion": "Referencia: Guía de orientación Saber 11 (validar versión vigente)" },
+
+  { "code": "ING-1", "area": "ingles", "name": "Comprensión de lectura en inglés", "frameworkVersion": "Referencia: Guía de orientación Saber 11 y MCER (validar versión vigente)" },
+  { "code": "ING-2", "area": "ingles", "name": "Conocimiento léxico y gramatical en contexto", "frameworkVersion": "Referencia: Guía de orientación Saber 11 y MCER (validar versión vigente)" },
+  { "code": "ING-3", "area": "ingles", "name": "Uso comunicativo y pragmático del idioma", "frameworkVersion": "Referencia: Guía de orientación Saber 11 y MCER (validar versión vigente)" }
+]

@@ -1,0 +1,337 @@
+{
+  "slug": "sociales-constitucion-9-11",
+  "title": "Constitución de 1991 y participación ciudadana",
+  "summary": "Comprende cómo se organiza el Estado colombiano, cómo defender tus derechos y cómo participar en las decisiones públicas.",
+  "description": "Un curso para **9.º a 11.º** sobre la Constitución Política de Colombia de 1991: su origen, la división del poder público, los mecanismos para proteger los derechos y las formas de participación ciudadana, incluida la participación en el gobierno escolar.",
+  "area": "sociales",
+  "grades": [9, 10, 11],
+  "difficulty": 3,
+  "estimatedMinutes": 80,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-29",
+  "competencies": ["SC-1", "SC-2", "SC-3"],
+  "objectives": [
+    "Explicar el origen y los principios fundamentales de la Constitución de 1991.",
+    "Identificar las ramas del poder público y los órganos de control, y sus funciones.",
+    "Seleccionar el mecanismo adecuado para proteger un derecho en una situación concreta.",
+    "Diferenciar los mecanismos de participación ciudadana y valorar la participación escolar."
+  ],
+  "modules": [
+    {
+      "key": "la-constitucion",
+      "title": "La Constitución de 1991",
+      "summary": "Origen, principios y organización del Estado.",
+      "lessons": [
+        {
+          "key": "que-es-la-constitucion",
+          "title": "Norma de normas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-norma",
+              "type": "single_choice",
+              "stem": "Si una ley contradice la Constitución, ¿qué norma se aplica?",
+              "options": [
+                { "key": "a", "label": "La Constitución, porque es norma de normas.", "correct": true },
+                { "key": "b", "label": "La ley, porque es más reciente." },
+                { "key": "c", "label": "La que elija cada ciudadano." }
+              ],
+              "explanation": "El **artículo 4** establece que la Constitución es norma de normas: prevalece sobre cualquier otra norma.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p1-proceso",
+              "type": "ordering",
+              "stem": "Ordena los hechos que llevaron a la Constitución de 1991.",
+              "items": [
+                { "key": "a", "label": "Crisis de violencia y desconfianza a finales de los años 80." },
+                { "key": "b", "label": "Movimiento estudiantil de la \"séptima papeleta\"." },
+                { "key": "c", "label": "Elección de la Asamblea Nacional Constituyente." },
+                { "key": "d", "label": "Promulgación de la Constitución el 4 de julio de 1991." }
+              ],
+              "explanation": "La crisis motivó la séptima papeleta (1990), que llevó a elegir la Asamblea Constituyente, la cual promulgó la Constitución en 1991.",
+              "difficulty": 3,
+              "competency": "SC-3"
+            }
+          ]
+        },
+        {
+          "key": "ramas-del-poder",
+          "title": "Ramas del poder y órganos de control",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p2-ramas",
+              "type": "matching",
+              "stem": "Une cada institución con la rama u órgano al que pertenece.",
+              "pairs": [
+                { "key": "a", "left": "Senado", "right": "Rama legislativa" },
+                { "key": "b", "left": "Alcaldía", "right": "Rama ejecutiva" },
+                { "key": "c", "left": "Corte Constitucional", "right": "Rama judicial" },
+                { "key": "d", "left": "Contraloría General", "right": "Órgano de control" }
+              ],
+              "explanation": "El Senado es parte del Congreso (legislativa); los alcaldes, de la ejecutiva; la Corte Constitucional, de la judicial; la Contraloría vigila los recursos públicos.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p2-contrapesos",
+              "type": "single_choice",
+              "stem": "El Congreso aprueba una ley que viola un derecho fundamental. ¿Qué institución puede declararla **inconstitucional**?",
+              "options": [
+                { "key": "a", "label": "La Corte Constitucional", "correct": true },
+                { "key": "b", "label": "La Registraduría Nacional" },
+                { "key": "c", "label": "Los gobernadores" }
+              ],
+              "explanation": "La **Corte Constitucional** guarda la integridad de la Constitución: es un ejemplo de pesos y contrapesos.",
+              "difficulty": 3,
+              "competency": "SC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto: La Constitución de 1991",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-estado-social",
+            "type": "single_choice",
+            "stem": "Según el artículo 1, Colombia es un:",
+            "options": [
+              { "key": "a", "label": "Estado social de derecho", "correct": true },
+              { "key": "b", "label": "Estado monárquico" },
+              { "key": "c", "label": "Estado sin división de poderes" }
+            ],
+            "explanation": "El artículo 1 define a Colombia como un **Estado social de derecho**, organizado en forma de república unitaria.",
+            "difficulty": 2,
+            "competency": "SC-1"
+          },
+          {
+            "key": "q1-congreso",
+            "type": "multi_choice",
+            "stem": "¿Qué cámaras forman el **Congreso de la República**? Elige todas.",
+            "options": [
+              { "key": "a", "label": "Senado", "correct": true },
+              { "key": "b", "label": "Cámara de Representantes", "correct": true },
+              { "key": "c", "label": "Consejo de Estado" },
+              { "key": "d", "label": "Concejo municipal" }
+            ],
+            "explanation": "El Congreso es bicameral: **Senado** y **Cámara de Representantes**. El Consejo de Estado es judicial y los concejos son corporaciones municipales.",
+            "difficulty": 2,
+            "competency": "SC-1"
+          },
+          {
+            "key": "q1-anio",
+            "type": "numeric",
+            "stem": "¿En qué año se promulgó la Constitución Política que está **vigente** hoy en Colombia?",
+            "value": 1991,
+            "explanation": "La Constitución vigente es la de **1991** (con reformas posteriores), que reemplazó a la de 1886.",
+            "difficulty": 3,
+            "competency": "SC-3"
+          },
+          {
+            "key": "q1-diversidad",
+            "type": "true_false",
+            "stem": "La Constitución de 1991 reconoce a Colombia como un país pluriétnico y multicultural.",
+            "answer": true,
+            "explanation": "El **artículo 7** reconoce y protege la diversidad étnica y cultural de la Nación.",
+            "difficulty": 1,
+            "competency": "SC-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "derechos-y-participacion",
+      "title": "Derechos y participación",
+      "summary": "Cómo defender los derechos y participar en lo público.",
+      "lessons": [
+        {
+          "key": "mecanismos-de-proteccion",
+          "title": "Mecanismos de protección de derechos",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p3-caso-tutela",
+              "type": "single_choice",
+              "stem": "A Andrés le niegan el ingreso al colegio sin justificación y se vulnera su derecho a la educación. ¿Qué mecanismo es el más adecuado?",
+              "options": [
+                { "key": "a", "label": "Acción de tutela", "correct": true },
+                { "key": "b", "label": "Revocatoria del mandato" },
+                { "key": "c", "label": "Cabildo abierto" }
+              ],
+              "explanation": "La **tutela** protege derechos fundamentales vulnerados o amenazados, como el derecho a la educación.",
+              "difficulty": 2,
+              "competency": "SC-2"
+            },
+            {
+              "key": "p3-plazo",
+              "type": "numeric",
+              "stem": "¿Cuál es el plazo máximo, en **días**, que tiene el juez para decidir una tutela?",
+              "value": 10,
+              "unit": "días",
+              "explanation": "Según el artículo 86, el juez debe resolver en un máximo de **10 días**.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            }
+          ]
+        },
+        {
+          "key": "mecanismos-de-participacion",
+          "title": "Mecanismos de participación",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p4-definiciones",
+              "type": "matching",
+              "stem": "Une cada mecanismo con su descripción.",
+              "pairs": [
+                { "key": "a", "left": "Revocatoria del mandato", "right": "Terminar el periodo de un alcalde o gobernador" },
+                { "key": "b", "left": "Cabildo abierto", "right": "Reunión pública del concejo con participación de habitantes" },
+                { "key": "c", "left": "Iniciativa legislativa", "right": "Ciudadanos presentan un proyecto de ley" }
+              ],
+              "explanation": "Cada mecanismo está en el artículo 103 y se regula principalmente por las Leyes 134 de 1994 y 1757 de 2015.",
+              "difficulty": 3,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p4-personero",
+              "type": "single_choice",
+              "stem": "¿Quién puede ser **personero estudiantil**?",
+              "options": [
+                { "key": "a", "label": "Un estudiante del último grado que ofrece el colegio.", "correct": true },
+                { "key": "b", "label": "El rector del colegio." },
+                { "key": "c", "label": "Cualquier padre de familia." }
+              ],
+              "explanation": "La Ley 115 de 1994 establece que el personero es un **estudiante del último grado**, elegido por sus compañeros.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto: Derechos y participación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-colectivo",
+            "type": "single_choice",
+            "stem": "Una empresa contamina el río del que se abastece todo un barrio. ¿Qué mecanismo protege mejor este **derecho colectivo**?",
+            "options": [
+              { "key": "a", "label": "Acción popular", "correct": true },
+              { "key": "b", "label": "Plebiscito" },
+              { "key": "c", "label": "Derecho de petición individual sobre una nota escolar" }
+            ],
+            "explanation": "La **acción popular** (artículo 88) protege derechos colectivos como el ambiente sano.",
+            "difficulty": 3,
+            "competency": "SC-2"
+          },
+          {
+            "key": "q2-peticion",
+            "type": "true_false",
+            "stem": "El derecho de petición permite hacer solicitudes respetuosas a las autoridades y obtener una respuesta.",
+            "answer": true,
+            "explanation": "Así lo establece el **artículo 23**; la Ley 1755 de 2015 fija como regla general un plazo de 15 días hábiles.",
+            "difficulty": 1,
+            "competency": "SC-1"
+          },
+          {
+            "key": "q2-participar",
+            "type": "multi_choice",
+            "stem": "¿Cuáles son **mecanismos de participación** del artículo 103? Elige todos.",
+            "options": [
+              { "key": "a", "label": "Referendo", "correct": true },
+              { "key": "b", "label": "Consulta popular", "correct": true },
+              { "key": "c", "label": "Acción de tutela" },
+              { "key": "d", "label": "Voto", "correct": true }
+            ],
+            "explanation": "Voto, referendo y consulta popular son mecanismos de **participación**. La tutela es un mecanismo de **protección** de derechos.",
+            "difficulty": 3,
+            "competency": "SC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Constitución y participación",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-separacion",
+        "type": "single_choice",
+        "stem": "¿Cuál es el principal propósito de dividir el poder público en ramas?",
+        "options": [
+          { "key": "a", "label": "Evitar que una sola autoridad concentre todo el poder.", "correct": true },
+          { "key": "b", "label": "Que haya más elecciones cada año." },
+          { "key": "c", "label": "Que el Presidente haga las leyes." }
+        ],
+        "explanation": "La separación de poderes y los pesos y contrapesos evitan abusos y protegen las libertades.",
+        "difficulty": 2,
+        "competency": "SC-3"
+      },
+      {
+        "key": "f-funciones",
+        "type": "matching",
+        "stem": "Une cada rama con su función principal.",
+        "pairs": [
+          { "key": "a", "left": "Legislativa", "right": "Hacer las leyes" },
+          { "key": "b", "left": "Ejecutiva", "right": "Gobernar y ejecutar las leyes" },
+          { "key": "c", "left": "Judicial", "right": "Administrar justicia" }
+        ],
+        "explanation": "Legislativa: leyes. Ejecutiva: gobierno. Judicial: justicia.",
+        "difficulty": 1,
+        "competency": "SC-1"
+      },
+      {
+        "key": "f-caso-cumplimiento",
+        "type": "single_choice",
+        "stem": "Una ley obliga al municipio a instalar rampas en edificios públicos, pero la alcaldía lleva años sin hacerlo. ¿Qué mecanismo sirve para **exigir que cumpla la ley**?",
+        "options": [
+          { "key": "a", "label": "Acción de cumplimiento", "correct": true },
+          { "key": "b", "label": "Cabildo abierto" },
+          { "key": "c", "label": "Plebiscito" }
+        ],
+        "explanation": "La **acción de cumplimiento** (artículo 87) sirve para exigir a una autoridad que cumpla una ley o acto administrativo.",
+        "difficulty": 3,
+        "competency": "SC-2"
+      },
+      {
+        "key": "f-septima",
+        "type": "short_text",
+        "stem": "¿Cómo se llamó el voto adicional promovido por estudiantes en 1990 para pedir una reforma constitucional? (dos palabras)",
+        "accepted": ["septima papeleta", "la septima papeleta"],
+        "explanation": "Fue la **séptima papeleta**, que abrió el camino a la Asamblea Nacional Constituyente.",
+        "difficulty": 2,
+        "competency": "SC-3"
+      },
+      {
+        "key": "f-perspectivas",
+        "type": "single_choice",
+        "stem": "En un cabildo abierto sobre un nuevo parque, comerciantes piden parqueaderos y vecinos piden zonas verdes. ¿Qué actitud es más democrática?",
+        "options": [
+          { "key": "a", "label": "Escuchar ambas posiciones y buscar acuerdos con información.", "correct": true },
+          { "key": "b", "label": "Que decida solo el grupo que grite más." },
+          { "key": "c", "label": "Cancelar el cabildo para evitar discusiones." }
+        ],
+        "explanation": "La participación democrática implica **escuchar perspectivas distintas** y construir acuerdos.",
+        "difficulty": 2,
+        "competency": "SC-2"
+      },
+      {
+        "key": "f-revocatoria",
+        "type": "true_false",
+        "stem": "La revocatoria del mandato puede aplicarse a alcaldes y gobernadores.",
+        "answer": true,
+        "explanation": "Quienes eligieron a un alcalde o gobernador pueden revocar su mandato, según los requisitos de ley.",
+        "difficulty": 2,
+        "competency": "SC-1"
+      }
+    ]
+  }
+}

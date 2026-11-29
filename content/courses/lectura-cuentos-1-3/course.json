@@ -1,0 +1,318 @@
+{
+  "slug": "lectura-cuentos-1-3",
+  "title": "Detectives de cuentos",
+  "summary": "Lee un cuento corto y descubre sus personajes, el lugar, el orden de lo que pasa y su idea principal.",
+  "description": "Un curso para **1.º a 3.º** que enseña a leer con atención, como un detective. A partir del cuento original *Pipo y la flor perdida*, los estudiantes identifican personajes, lugar y tiempo, ordenan los hechos y encuentran la idea principal.",
+  "area": "lectura",
+  "grades": [1, 2, 3],
+  "difficulty": 1,
+  "estimatedMinutes": 50,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-29",
+  "competencies": ["LC-1", "LC-2", "LC-3"],
+  "objectives": [
+    "Identificar los personajes de un cuento y reconocer al personaje principal.",
+    "Reconocer el lugar y el tiempo en que ocurre una historia.",
+    "Ordenar los hechos en inicio, nudo y desenlace.",
+    "Encontrar la idea principal y diferenciarla de los detalles."
+  ],
+  "modules": [
+    {
+      "key": "quien-donde-cuando",
+      "title": "¿Quién, dónde y cuándo?",
+      "summary": "Personajes, lugar y tiempo del cuento.",
+      "lessons": [
+        {
+          "key": "personajes",
+          "title": "Los personajes",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "p1-principal",
+              "type": "single_choice",
+              "stem": "¿Quién es el **personaje principal** de *Pipo y la flor perdida*?",
+              "options": [
+                { "key": "a", "label": "Pipo, el colibrí", "correct": true },
+                { "key": "b", "label": "Toña, la tortuga" },
+                { "key": "c", "label": "La banca del parque" }
+              ],
+              "explanation": "El cuento trata sobre **Pipo**: a él le pasa el problema de perder su flor.",
+              "hint": "¿A quién se le perdió algo?",
+              "difficulty": 1,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p1-quien-es",
+              "type": "matching",
+              "stem": "Une cada personaje con lo que es.",
+              "pairs": [
+                { "key": "a", "left": "Pipo", "right": "Un colibrí" },
+                { "key": "b", "left": "Toña", "right": "Una tortuga" },
+                { "key": "c", "left": "Sara", "right": "Una niña" }
+              ],
+              "explanation": "Pipo es un colibrí, Toña una tortuga sabia y Sara una niña con trenzas.",
+              "difficulty": 1,
+              "competency": "LC-1"
+            }
+          ]
+        },
+        {
+          "key": "lugar-y-tiempo",
+          "title": "El lugar y el tiempo",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "p2-lugar",
+              "type": "single_choice",
+              "stem": "¿En qué **ciudad** está el parque donde vive Pipo?",
+              "options": [
+                { "key": "a", "label": "Bogotá" },
+                { "key": "b", "label": "Cali", "correct": true },
+                { "key": "c", "label": "Medellín" }
+              ],
+              "explanation": "El cuento dice: \"En un parque de **Cali** vivía Pipo\".",
+              "difficulty": 1,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p2-tiempo",
+              "type": "true_false",
+              "stem": "La expresión \"una mañana\" nos dice **cuándo** pasa la historia.",
+              "answer": true,
+              "explanation": "\"Una mañana\" es una pista de **tiempo**: dice cuándo ocurre algo.",
+              "difficulty": 1,
+              "competency": "LC-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto: ¿Quién, dónde y cuándo?",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-pista",
+            "type": "single_choice",
+            "stem": "¿Qué personaje le da a Pipo una **pista** sobre la flor?",
+            "options": [
+              { "key": "a", "label": "Sara" },
+              { "key": "b", "label": "Toña", "correct": true },
+              { "key": "c", "label": "Un perro" }
+            ],
+            "explanation": "Toña le cuenta que vio a una niña con una matera.",
+            "difficulty": 1,
+            "competency": "LC-1"
+          },
+          {
+            "key": "q1-balcon",
+            "type": "single_choice",
+            "stem": "¿Dónde encuentra Pipo su flor al final?",
+            "options": [
+              { "key": "a", "label": "Junto a la banca" },
+              { "key": "b", "label": "En el balcón de Sara", "correct": true },
+              { "key": "c", "label": "En la casa de Toña" }
+            ],
+            "explanation": "La flor estaba en una matera, en el **balcón** de la casa de Sara.",
+            "difficulty": 1,
+            "competency": "LC-1"
+          },
+          {
+            "key": "q1-clasificar",
+            "type": "matching",
+            "stem": "¿Esta pista nos dice el **lugar** o el **tiempo**?",
+            "pairs": [
+              { "key": "a", "left": "\"en un parque\"", "right": "Lugar" },
+              { "key": "b", "left": "\"desde ese día\"", "right": "Tiempo" }
+            ],
+            "explanation": "\"En un parque\" dice **dónde**; \"desde ese día\" dice **cuándo**.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "que-paso",
+      "title": "¿Qué pasó?",
+      "summary": "El orden de los hechos y la idea principal.",
+      "lessons": [
+        {
+          "key": "inicio-nudo-desenlace",
+          "title": "Inicio, nudo y desenlace",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p3-ordenar",
+              "type": "ordering",
+              "stem": "Ordena lo que pasó en el cuento.",
+              "items": [
+                { "key": "a", "label": "Pipo toma néctar de su flor cada mañana." },
+                { "key": "b", "label": "Un día, la flor no está." },
+                { "key": "c", "label": "Toña le da una pista." },
+                { "key": "d", "label": "Pipo encuentra la flor en el balcón de Sara." }
+              ],
+              "explanation": "Primero se presenta a Pipo (inicio), luego aparece el problema y la búsqueda (nudo) y al final encuentra la flor (desenlace).",
+              "hint": "Piensa: ¿qué tuvo que pasar primero para que Pipo buscara la flor?",
+              "difficulty": 2,
+              "competency": "LC-2"
+            },
+            {
+              "key": "p3-nudo",
+              "type": "single_choice",
+              "stem": "¿Cuál es el **problema** (nudo) del cuento?",
+              "options": [
+                { "key": "a", "label": "Pipo es muy rápido." },
+                { "key": "b", "label": "La flor favorita de Pipo desaparece.", "correct": true },
+                { "key": "c", "label": "Sara riega la flor." }
+              ],
+              "explanation": "El nudo es lo que hay que resolver: **la flor desapareció**.",
+              "difficulty": 2,
+              "competency": "LC-2"
+            }
+          ]
+        },
+        {
+          "key": "idea-principal",
+          "title": "La idea principal",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p4-idea",
+              "type": "single_choice",
+              "stem": "¿Cuál es la **idea principal** del cuento?",
+              "options": [
+                { "key": "a", "label": "Sara tiene trenzas." },
+                { "key": "b", "label": "Pipo busca su flor perdida y descubre que Sara la cuidaba.", "correct": true },
+                { "key": "c", "label": "Las tortugas caminan despacio." }
+              ],
+              "explanation": "La idea principal resume el cuento: quién, qué problema y cómo se resolvió. Las otras opciones son **detalles**.",
+              "difficulty": 2,
+              "competency": "LC-2"
+            },
+            {
+              "key": "p4-detalle",
+              "type": "true_false",
+              "stem": "\"Sara tiene trenzas\" es la idea más importante del cuento.",
+              "answer": false,
+              "explanation": "Es un **detalle** verdadero, pero el cuento no trata sobre eso.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto: ¿Qué pasó?",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-desenlace",
+            "type": "single_choice",
+            "stem": "¿Qué pasa en el **desenlace** (final)?",
+            "options": [
+              { "key": "a", "label": "Pipo pierde la flor." },
+              { "key": "b", "label": "Pipo visita a Sara y su flor todas las mañanas.", "correct": true },
+              { "key": "c", "label": "Pipo conoce a Toña." }
+            ],
+            "explanation": "Al final el problema se resuelve y Pipo visita el balcón de Sara.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q2-palabras",
+            "type": "ordering",
+            "stem": "Ordena las palabras que nos ayudan a contar un cuento.",
+            "items": [
+              { "key": "a", "label": "Primero" },
+              { "key": "b", "label": "Después" },
+              { "key": "c", "label": "Luego" },
+              { "key": "d", "label": "Al final" }
+            ],
+            "explanation": "Primero → después → luego → al final.",
+            "difficulty": 1,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q2-mensaje",
+            "type": "single_choice",
+            "stem": "¿Qué **enseñanza** nos deja el cuento?",
+            "options": [
+              { "key": "a", "label": "Cuidar la naturaleza y compartir trae nuevos amigos.", "correct": true },
+              { "key": "b", "label": "Hay que esconder las flores." },
+              { "key": "c", "label": "Los colibríes no deben volar." }
+            ],
+            "explanation": "Sara cuidó la flor y la compartió con Pipo: así se hicieron amigos.",
+            "difficulty": 2,
+            "competency": "LC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Detectives de cuentos",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-personajes",
+        "type": "multi_choice",
+        "stem": "¿Cuáles son **personajes** del cuento? Elige todos los correctos.",
+        "options": [
+          { "key": "a", "label": "Pipo", "correct": true },
+          { "key": "b", "label": "Sara", "correct": true },
+          { "key": "c", "label": "Toña", "correct": true },
+          { "key": "d", "label": "Un león" }
+        ],
+        "explanation": "Pipo, Sara y Toña participan en el cuento. No aparece ningún león.",
+        "difficulty": 1,
+        "competency": "LC-1"
+      },
+      {
+        "key": "f-por-que",
+        "type": "single_choice",
+        "stem": "¿**Por qué** Sara llevó la flor a su balcón?",
+        "options": [
+          { "key": "a", "label": "Porque el sol fuerte la estaba secando.", "correct": true },
+          { "key": "b", "label": "Porque quería venderla." },
+          { "key": "c", "label": "Porque Toña se lo pidió." }
+        ],
+        "explanation": "Sara dice: \"La traje porque el sol fuerte la estaba secando\".",
+        "difficulty": 2,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-partes",
+        "type": "matching",
+        "stem": "Une cada parte del cuento con lo que pasa.",
+        "pairs": [
+          { "key": "a", "left": "Inicio", "right": "Conocemos a Pipo y su flor" },
+          { "key": "b", "left": "Nudo", "right": "La flor desaparece" },
+          { "key": "c", "left": "Desenlace", "right": "Pipo encuentra la flor" }
+        ],
+        "explanation": "Inicio: presentación. Nudo: problema. Desenlace: solución.",
+        "difficulty": 2,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-flor",
+        "type": "short_text",
+        "stem": "¿De qué **color** era la flor favorita de Pipo?",
+        "accepted": ["roja", "rojo"],
+        "explanation": "El cuento dice que era \"una flor **roja** junto a la banca\".",
+        "difficulty": 1,
+        "competency": "LC-1"
+      },
+      {
+        "key": "f-opinion",
+        "type": "true_false",
+        "stem": "Sara actuó de forma amable con Pipo.",
+        "answer": true,
+        "explanation": "Sara cuidó la flor y le dijo a Pipo que podía visitarla cuando quisiera: fue amable.",
+        "difficulty": 2,
+        "competency": "LC-3"
+      }
+    ]
+  }
+}
