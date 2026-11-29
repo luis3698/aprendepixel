@@ -5,7 +5,8 @@ const links = computed(() => [
   { to: '/cursos', label: 'Catálogo', exact: true },
   { to: '/cursos/rutas', label: 'Rutas' },
   { to: '/cursos/mapa', label: 'Mapa de mundos' },
-  ...(user.value ? [{ to: '/repaso', label: 'Repaso' }] : []),
+  ...(user.value ? [{ to: '/repaso', label: 'Repaso' }, { to: '/diagnostico', label: 'Diagnóstico' }] : []),
+  { to: '/simulacros', label: 'Simulacros' },
 ])
 </script>
 

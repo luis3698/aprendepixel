@@ -34,8 +34,8 @@ const response = computed<Response | null>(() => {
     case 'matching':
       return q.options!.every((o) => pairs[o.key]) ? { pairs: { ...pairs } } : null
     case 'numeric': {
-      const n = Number(numeric.value.replace(',', '.').trim())
-      return numeric.value.trim() !== '' && Number.isFinite(n) ? { value: n } : null
+      const n = parseColombianNumber(numeric.value)
+      return n !== null ? { value: n } : null
     }
     case 'short_text':
       return text.value.trim() ? { text: text.value.trim() } : null

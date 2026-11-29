@@ -16,6 +16,10 @@ type Learning = {
 const { data: learning } = await useFetch<Learning>('/api/me/learning')
 const current = computed(() => learning.value?.courses.find((c) => !c.completed && c.nextLessonKey))
 
+// Invitación al diagnóstico si aún no lo ha presentado.
+const { data: diagnostics } = await useFetch<{ tests: { last: unknown }[] }>('/api/tests', { query: { type: 'diagnostic' } })
+const diagnosticDone = computed(() => diagnostics.value?.tests.some((t) => t.last) ?? true)
+
 const visibility = ref(profile.value?.rankingVisibility ?? 'private')
 const privacyMsg = ref<{ tone: 'success' | 'error'; text: string } | null>(null)
 const options = [
@@ -70,6 +74,14 @@ async function savePrivacy() {
     <section v-else class="pixel-frame flex flex-col gap-3 p-6 sm:flex-row sm:items-center">
       <p class="flex-1 text-muted">{{ learning?.coursesStarted ? '¡Terminaste tus cursos en curso! Elige un nuevo reto.' : 'Aún no has empezado ningún curso.' }}</p>
       <NuxtLink to="/cursos" class="btn btn-primary">Explorar cursos</NuxtLink>
+    </section>
+
+    <section v-if="!diagnosticDone" class="pixel-frame flex flex-col gap-3 border-accent/60 p-5 sm:flex-row sm:items-center">
+      <p class="flex-1">
+        <strong class="text-accent">¿Por dónde empiezo?</strong> Haz el diagnóstico inicial: 10 preguntas cortas para recomendarte cursos.
+        <span class="block text-sm text-muted">No es un examen y no afecta tu progreso.</span>
+      </p>
+      <NuxtLink to="/diagnostico" class="btn btn-primary">Hacer diagnóstico</NuxtLink>
     </section>
 
     <section v-if="learning?.reviewDue" class="pixel-frame flex flex-col gap-3 border-info/60 p-5 sm:flex-row sm:items-center">
