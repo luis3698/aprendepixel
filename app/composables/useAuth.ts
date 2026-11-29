@@ -1,0 +1,57 @@
+import type { FetchError } from 'ofetch'
+
+export type Me = {
+  id: string
+  email: string
+  status: 'pending' | 'active' | 'suspended' | 'deleted'
+  emailVerified: boolean
+  profile: {
+    alias: string
+    avatarCode: string | null
+    gradeNumber: number | null
+    municipalityCode: string | null
+    municipalityName: string | null
+    departmentName: string | null
+    schoolId: number | null
+    schoolName: string | null
+    rankingVisibility: 'private' | 'school' | 'public'
+    onboardingDone: boolean
+  } | null
+}
+
+/** Estado de sesión compartido en toda la app. */
+export function useAuth() {
+  const user = useState<Me | null>('auth-user', () => null)
+  const loaded = useState('auth-loaded', () => false)
+
+  async function refresh() {
+    const fetcher = import.meta.server ? useRequestFetch() : $fetch
+    user.value = await fetcher<Me | null>('/api/auth/me').catch(() => null)
+    loaded.value = true
+    return user.value
+  }
+
+  async function logout() {
+    await $fetch('/api/auth/logout', { method: 'POST' })
+    user.value = null
+    await navigateTo('/')
+  }
+
+  /** Destino correcto según el estado de la cuenta. */
+  function homeFor(me: Me | null) {
+    if (!me) return '/acceso'
+    if (me.status === 'pending') return '/verificar-correo'
+    if (!me.profile?.onboardingDone) return '/bienvenida'
+    return '/perfil'
+  }
+
+  return { user, loaded, refresh, logout, homeFor, isLoggedIn: computed(() => !!user.value) }
+}
+
+/** Extrae un mensaje legible y el campo con error de una respuesta de la API. */
+export function apiError(e: unknown): { message: string; field?: string } {
+  const err = e as FetchError<{ statusMessage?: string; message?: string; data?: { field?: string } }>
+  const message =
+    err?.data?.statusMessage ?? err?.statusMessage ?? (err?.statusCode ? undefined : 'Sin conexión. Revisa tu internet e intenta de nuevo.')
+  return { message: message ?? 'Ocurrió un error inesperado. Intenta de nuevo.', field: err?.data?.data?.field }
+}

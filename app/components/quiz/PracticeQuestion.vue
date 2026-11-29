@@ -1,0 +1,77 @@
+<script setup lang="ts">
+import type { Feedback, PublicQuestion, Response } from '~/types/learning'
+import type { Rewards } from '~/composables/useRewards'
+
+/** Pregunta de práctica con retroalimentación inmediata, pista y reintento. */
+const props = defineProps<{ question: PublicQuestion; index: number; total: number; endpoint: string }>()
+const emit = defineEmits<{ answered: [{ id: string; correct: boolean }]; celebrate: [] }>()
+
+const response = ref<Response | null>(null)
+const feedback = ref<Feedback | null>(null)
+const showHint = ref(false)
+const sending = ref(false)
+const error = ref('')
+const attempt = ref(0) // fuerza a reiniciar el control al reintentar
+const uid = useId()
+const { show: showRewards } = useRewards()
+
+async function check() {
+  if (!response.value) {
+    error.value = 'Completa tu respuesta antes de comprobar.'
+    return
+  }
+  error.value = ''
+  sending.value = true
+  try {
+    const res = await $fetch<Feedback & { rewards?: Rewards }>(props.endpoint, { method: 'POST', body: { questionId: props.question.id, response: response.value } })
+    feedback.value = res
+    showRewards(res.rewards)
+    emit('answered', { id: props.question.id, correct: res.correct })
+    if (feedback.value.correct) emit('celebrate')
+  } catch (e) {
+    error.value = apiError(e).message
+  } finally {
+    sending.value = false
+  }
+}
+
+function retry() {
+  feedback.value = null
+  response.value = null
+  attempt.value++
+}
+</script>
+
+<template>
+  <article class="pixel-frame flex flex-col gap-4 p-5" :aria-labelledby="`${uid}-stem`">
+    <p class="text-xs font-bold uppercase tracking-wide text-muted">Pregunta {{ index }} de {{ total }}</p>
+    <div :id="`${uid}-stem`" class="prose-pixel !max-w-none" v-html="question.stemHtml" />
+
+    <QuizQuestionInput :key="attempt" :question="question" :labelledby="`${uid}-stem`" :disabled="!!feedback" :solution="feedback?.correct === false ? null : feedback?.solution" @change="response = $event" />
+
+    <div v-if="question.hintHtml && !feedback" class="text-sm">
+      <button type="button" class="underline text-muted hover:text-text" :aria-expanded="showHint" @click="showHint = !showHint">
+        {{ showHint ? 'Ocultar pista' : 'Ver una pista' }}
+      </button>
+      <div v-if="showHint" class="mt-2 rounded border-2 border-dashed border-info/50 p-3 text-info" v-html="question.hintHtml" />
+    </div>
+
+    <UiAlert v-if="error" tone="error">{{ error }}</UiAlert>
+
+    <!-- Retroalimentación: anunciada por lectores de pantalla -->
+    <div aria-live="polite">
+      <div v-if="feedback" class="flex flex-col gap-2 rounded border-2 p-4" :class="feedback.correct ? 'border-accent/70 bg-accent/10' : 'border-warning/70 bg-warning/10'">
+        <p class="font-bold" :class="feedback.correct ? 'text-accent' : 'text-warning'">
+          {{ feedback.correct ? '¡Correcto! Muy bien.' : 'Casi. Revisemos juntos.' }}
+        </p>
+        <div class="prose-pixel !max-w-none text-sm" v-html="feedback.explanationHtml" />
+        <QuizSolutionText v-if="!feedback.correct" :question="question" :solution="feedback.solution" />
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-3">
+      <button v-if="!feedback" type="button" class="btn btn-primary" :disabled="sending" @click="check">{{ sending ? 'Revisando…' : 'Comprobar' }}</button>
+      <button v-else-if="!feedback.correct" type="button" class="btn btn-secondary" @click="retry">Intentar de nuevo</button>
+    </div>
+  </article>
+</template>

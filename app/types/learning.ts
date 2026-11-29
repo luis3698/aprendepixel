@@ -1,0 +1,47 @@
+/** Tipos compartidos de la interfaz de aprendizaje (reflejan las respuestas de la API). */
+export type CourseSummary = {
+  slug: string
+  title: string
+  summary: string
+  difficulty: number
+  estimatedMinutes: number
+  isDemo: boolean
+  areaCode: string
+  areaKids: string
+  areaTeen: string
+  areaColor: string
+  lessonCount: number
+  grades: number[]
+  progress: { enrolled: boolean; pct: number; completed: boolean } | null
+}
+
+export type QuestionType = 'single_choice' | 'multi_choice' | 'true_false' | 'matching' | 'ordering' | 'numeric' | 'short_text'
+
+export type PublicQuestion = {
+  id: string
+  type: QuestionType
+  stemHtml: string
+  hintHtml: string | null
+  points: number
+  options?: { key: string; labelHtml: string }[]
+  choices?: string[]
+  unit?: string | null
+}
+
+export type Solution = {
+  options?: string[]
+  order?: string[]
+  pairs?: Record<string, string>
+  value?: number
+  text?: string
+}
+
+export type Feedback = { correct: boolean; explanationHtml: string; solution: Solution }
+
+export type Response =
+  | { option: string }
+  | { options: string[] }
+  | { order: string[] }
+  | { pairs: Record<string, string> }
+  | { value: number }
+  | { text: string }
