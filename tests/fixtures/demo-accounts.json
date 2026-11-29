@@ -1,0 +1,6 @@
+{
+  "_nota": "Cuentas de PRUEBA solo para la base de datos local de desarrollo. Nunca usar en producción.",
+  "accounts": [
+    { "email": "demo.estudiante1@example.com", "alias": "PixelExplorador", "password": "Demo2026pixel" }
+  ]
+}
