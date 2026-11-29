@@ -42,9 +42,9 @@ export default defineEventHandler(async (event) => {
       ...mailTemplate({
         title: 'Aviso de seguridad',
         intro: 'Alguien pidió cambiar el correo de tu cuenta de AprendePixel. El cambio solo se aplica si se confirma desde la nueva dirección.',
-        cta: 'Revisar mi cuenta',
-        url: siteUrl('/perfil'),
-        outro: 'Si no fuiste tú, cambia tu contraseña cuanto antes.',
+        cta: 'No fui yo: cambiar mi contraseña',
+        url: siteUrl('/recuperar'),
+        outro: 'Si no fuiste tú, restablece tu contraseña cuanto antes: al hacerlo se cancela este cambio de correo y se cierran todas las sesiones.',
       }),
     })
   }
