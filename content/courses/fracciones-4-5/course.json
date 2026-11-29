@@ -19,6 +19,15 @@
     "Comparar fracciones usando estrategias justificadas.",
     "Sumar y restar fracciones con el mismo denominador y resolver problemas cotidianos."
   ],
+  "glossary": [
+    { "term": "fracción", "definition": "Número que representa **partes iguales de un todo**. Se escribe con dos números separados por una raya, como 3/4." },
+    { "term": "numerador", "definition": "El número de **arriba** en una fracción: indica cuántas partes iguales se toman." },
+    { "term": "denominador", "definition": "El número de **abajo** en una fracción: indica en cuántas partes iguales se dividió el todo." },
+    { "term": "fracciones equivalentes", "definition": "Fracciones que **representan la misma cantidad** aunque tengan números distintos, como 1/2 y 2/4." },
+    { "term": "simplificar", "definition": "Dividir el numerador y el denominador entre el **mismo número** para obtener una fracción equivalente con números más pequeños." },
+    { "term": "irreducible", "definition": "Fracción que **ya no se puede simplificar**: su numerador y su denominador no tienen divisores comunes mayores que 1." },
+    { "term": "recta numérica", "definition": "Línea en la que cada punto representa un número, ordenados de menor a mayor. Las fracciones también tienen su lugar en ella." }
+  ],
   "modules": [
     {
       "key": "que-es-una-fraccion",

@@ -17,6 +17,7 @@ import { ulid } from 'ulid'
 import * as s from '../schema'
 import { competencyFileSchema, courseSchema, pathsFileSchema, standaloneTestSchema, type CourseContent, type QuestionContent, type StandaloneTest } from '../../content/schema'
 import { normalizeAnswer } from '../../utils/grading'
+import { normalizeName } from '../../../shared/utils/text'
 
 const ROOT = 'content'
 const force = process.argv.includes('--force')
@@ -187,6 +188,10 @@ async function importCourse(db: Db, c: CourseContent, lessonMd: Map<string, stri
     // Relaciones simples: se reemplazan.
     await tx.delete(s.courseObjectives).where(eq(s.courseObjectives.courseId, courseId))
     await tx.insert(s.courseObjectives).values(c.objectives.map((text, i) => ({ courseId, position: i + 1, text })))
+    await tx.delete(s.glossaryTerms).where(eq(s.glossaryTerms.courseId, courseId))
+    if (c.glossary.length) {
+      await tx.insert(s.glossaryTerms).values(c.glossary.map((g) => ({ courseId, term: g.term, normalizedTerm: normalizeName(g.term), definitionMd: g.definition })))
+    }
     await tx.delete(s.courseGrades).where(eq(s.courseGrades.courseId, courseId))
     await tx.insert(s.courseGrades).values(gradeRows.map((g) => ({ courseId, gradeId: g.id })))
     await tx.delete(s.courseCompetencies).where(eq(s.courseCompetencies.courseId, courseId))

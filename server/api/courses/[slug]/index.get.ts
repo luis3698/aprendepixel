@@ -9,6 +9,7 @@ import {
   coursePrerequisites,
   courses,
   enrollments,
+  glossaryTerms,
   grades,
   lessonProgress,
   lessons,
@@ -96,6 +97,9 @@ export default defineEventHandler(async (event) => {
     objectives: objectives.map((o) => o.text),
     competencies: comps,
     prerequisites: prereqs,
+    glossary: (await db.select({ term: glossaryTerms.term, definitionMd: glossaryTerms.definitionMd }).from(glossaryTerms).where(eq(glossaryTerms.courseId, course.id)).orderBy(asc(glossaryTerms.normalizedTerm))).map(
+      (g) => ({ term: g.term, definitionHtml: renderMdInline(g.definitionMd) }),
+    ),
     modules: outModules,
     finalExam: summary(assess.find((a) => a.type === 'final_exam')),
     progress: user

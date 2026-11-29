@@ -18,6 +18,16 @@
     "Ordenar los hechos en inicio, nudo y desenlace.",
     "Encontrar la idea principal y diferenciarla de los detalles."
   ],
+  "glossary": [
+    { "term": "personajes", "definition": "Quienes **participan** en un cuento: personas, animales o hasta objetos que hablan." },
+    { "term": "personaje principal", "definition": "El personaje a quien **le pasa el problema** del cuento." },
+    { "term": "lugar", "definition": "El sitio **dónde** ocurre la historia." },
+    { "term": "tiempo", "definition": "**Cuándo** ocurre la historia: una mañana, por la noche, hace mucho tiempo…" },
+    { "term": "inicio", "definition": "Primera parte del cuento: **presenta** a los personajes y el lugar." },
+    { "term": "nudo", "definition": "Parte del cuento donde aparece el **problema** que hay que resolver." },
+    { "term": "desenlace", "definition": "El **final** del cuento: cuando el problema se resuelve." },
+    { "term": "idea principal", "definition": "Lo **más importante** del cuento, dicho en pocas palabras." }
+  ],
   "modules": [
     {
       "key": "quien-donde-cuando",

@@ -114,6 +114,21 @@ export const coursePrerequisites = mysqlTable(
   ],
 )
 
+/** Glosario del curso. Las lecciones muestran los términos que aparecen en su texto (sin enlazarlos a mano). */
+export const glossaryTerms = mysqlTable(
+  'glossary_terms',
+  {
+    id: id(),
+    courseId: fk('course_id').notNull().references(() => courses.id, { onDelete: 'cascade' }),
+    term: varchar('term', { length: 80 }).notNull(),
+    /** Término sin tildes ni mayúsculas, para buscarlo dentro de las lecciones. */
+    normalizedTerm: varchar('normalized_term', { length: 80 }).notNull(),
+    definitionMd: text('definition_md').notNull(),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_glossary_terms_course_term').on(t.courseId, t.normalizedTerm)],
+)
+
 /** Rutas de aprendizaje: secuencias de cursos hacia una meta. */
 export const learningPaths = mysqlTable(
   'learning_paths',

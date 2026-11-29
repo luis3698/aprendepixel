@@ -28,6 +28,18 @@ export function parseColombianNumber(input: string): number | null {
   return Number.isFinite(n) ? n : null
 }
 
+/**
+ * Términos del glosario que aparecen en un texto (sin importar tildes ni mayúsculas).
+ * Acepta el plural simple (+s / +es): "fracciones" encuentra "fracción". Solo palabras completas.
+ */
+export function findTermsInText<T extends { term: string }>(text: string, terms: T[]): T[] {
+  const haystack = ` ${normalizeName(text.replace(/[*_`#>|[\]()]/g, ' '))} `
+  return terms.filter((t) => {
+    const needle = normalizeName(t.term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    return new RegExp(`[^a-z0-9]${needle}(?:s|es)?[^a-z0-9]`).test(haystack)
+  })
+}
+
 /** "Colegio San José" → "colegio san jose" (sin tildes, minúsculas) para búsqueda y deduplicación. */
 export const normalizeName = (s: string) =>
   s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim()

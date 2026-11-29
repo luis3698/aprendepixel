@@ -71,6 +71,7 @@ export const courseSchema = z
     competencies: z.array(z.string()).default([]),
     prerequisites: z.array(z.string()).default([]),
     objectives: z.array(z.string().min(5).max(300)).min(1).max(10),
+    glossary: z.array(z.object({ term: z.string().trim().min(1).max(80), definition: md })).max(40).default([]),
     modules: z
       .array(
         z.object({

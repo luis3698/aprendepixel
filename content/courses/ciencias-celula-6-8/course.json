@@ -18,6 +18,19 @@
     "Diferenciar células procariotas y eucariotas.",
     "Comparar células animales y vegetales y justificar sus diferencias."
   ],
+  "glossary": [
+    { "term": "célula", "definition": "La **unidad más pequeña de los seres vivos**: se nutre, responde a su entorno y se reproduce." },
+    { "term": "organelo", "definition": "Estructura dentro de la célula que cumple una **función específica**, como la mitocondria o el ribosoma." },
+    { "term": "membrana celular", "definition": "Capa que rodea la célula y **controla qué sustancias entran y salen**." },
+    { "term": "núcleo", "definition": "Estructura de las células eucariotas que **guarda el ADN** y dirige las actividades de la célula." },
+    { "term": "ADN", "definition": "Molécula que contiene las **instrucciones** para construir y hacer funcionar un ser vivo." },
+    { "term": "mitocondria", "definition": "Organelo que realiza la **respiración celular**: obtiene energía de los nutrientes." },
+    { "term": "ribosoma", "definition": "Estructura que **fabrica proteínas**; está en todas las células." },
+    { "term": "cloroplasto", "definition": "Organelo de las células vegetales que contiene clorofila y realiza la **fotosíntesis**." },
+    { "term": "fotosíntesis", "definition": "Proceso con el que las plantas usan **luz, agua y dióxido de carbono** para producir glucosa y liberar oxígeno." },
+    { "term": "procariota", "definition": "Célula **sin núcleo definido**, como la de las bacterias." },
+    { "term": "eucariota", "definition": "Célula **con núcleo verdadero**, como las de animales, plantas y hongos." }
+  ],
   "modules": [
     {
       "key": "que-es-la-celula",

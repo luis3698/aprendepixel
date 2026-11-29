@@ -18,6 +18,21 @@
     "Seleccionar el mecanismo adecuado para proteger un derecho en una situación concreta.",
     "Diferenciar los mecanismos de participación ciudadana y valorar la participación escolar."
   ],
+  "glossary": [
+    { "term": "Constitución Política", "definition": "La **ley más importante** del país: organiza el Estado y reconoce derechos y deberes. En Colombia está vigente la de 1991." },
+    { "term": "Estado social de derecho", "definition": "Estado que **cumple la ley** y además busca **condiciones de vida dignas** para todas las personas (artículo 1)." },
+    { "term": "Asamblea Nacional Constituyente", "definition": "Grupo elegido en 1990 para **redactar la nueva Constitución**, promulgada el 4 de julio de 1991." },
+    { "term": "Congreso", "definition": "Rama legislativa: **hace las leyes**. Está formado por el Senado y la Cámara de Representantes." },
+    { "term": "Corte Constitucional", "definition": "Alta corte que **guarda la integridad de la Constitución** y puede declarar inconstitucionales las leyes." },
+    { "term": "tutela", "definition": "Mecanismo para **proteger derechos fundamentales** ante un juez, que decide en máximo 10 días (artículo 86)." },
+    { "term": "derecho de petición", "definition": "Derecho a hacer **solicitudes respetuosas** a las autoridades y recibir una respuesta de fondo (artículo 23)." },
+    { "term": "acción popular", "definition": "Mecanismo para proteger **derechos colectivos**, como el ambiente sano o el espacio público (artículo 88)." },
+    { "term": "referendo", "definition": "Mecanismo con el que la ciudadanía **aprueba o rechaza** un proyecto de norma." },
+    { "term": "plebiscito", "definition": "Convocatoria del Presidente para que el pueblo **apoye o rechace** una decisión del Ejecutivo." },
+    { "term": "cabildo abierto", "definition": "Reunión pública de un concejo o asamblea en la que **los habitantes participan directamente**." },
+    { "term": "revocatoria del mandato", "definition": "Mecanismo con el que los electores pueden **terminar el periodo** de un alcalde o gobernador." },
+    { "term": "personero estudiantil", "definition": "Estudiante del **último grado** elegido por sus compañeros para promover sus derechos y deberes (Ley 115 de 1994)." }
+  ],
   "modules": [
     {
       "key": "la-constitucion",

@@ -6,6 +6,7 @@ definePageMeta({ middleware: 'auth' })
 
 type Lesson = {
   course: { slug: string; title: string }
+  glossary: { term: string; definitionHtml: string }[]
   module: { key: string; title: string; position: number }
   key: string
   title: string
@@ -27,6 +28,9 @@ if (error.value?.statusCode === 404) throw createError({ statusCode: 404, status
 useSeoMeta({ title: () => lesson.value?.title ?? 'Lección' })
 
 const { show: showRewards } = useRewards()
+const lessonBody = ref<HTMLElement>()
+/** Las lecciones de inglés se leen con voz en inglés. */
+const lessonLang = computed(() => (lesson.value?.course.slug.startsWith('ingles') ? 'en-US' : 'es-CO'))
 const answered = ref(new Set<string>())
 const celebrate = ref(0)
 const completing = ref(false)
@@ -71,7 +75,13 @@ const nextTo = computed(() => {
 </script>
 
 <template>
-  <div v-if="lesson" class="mx-auto flex max-w-3xl flex-col gap-6">
+  <section v-if="error && !lesson" class="pixel-frame mx-auto flex max-w-xl flex-col items-center gap-4 p-8 text-center">
+    <PixelPixiMascot :size="80" />
+    <h1 class="text-xl font-bold">No pudimos cargar la lección</h1>
+    <p class="text-muted">Revisa tu conexión e intenta de nuevo. Si descargaste este curso, podrás leerlo sin conexión.</p>
+    <button type="button" class="btn btn-primary" @click="() => refresh()">Reintentar</button>
+  </section>
+  <div v-else-if="lesson" class="mx-auto flex max-w-3xl flex-col gap-6">
     <PixelCelebration :trigger="celebrate" />
 
     <nav aria-label="Ruta de navegación" class="text-sm text-muted">
@@ -88,9 +98,15 @@ const nextTo = computed(() => {
       </div>
     </header>
 
-    <article class="pixel-frame p-6 sm:p-8">
-      <div class="prose-pixel" v-html="lesson.contentHtml" />
+    <article class="pixel-frame flex flex-col gap-4 p-6 sm:p-8">
+      <ReadAloud :target="() => lessonBody" :lang="lessonLang" label="Escuchar la lección" />
+      <div ref="lessonBody" class="prose-pixel" :lang="lessonLang" v-html="lesson.contentHtml" />
     </article>
+
+    <details v-if="lesson.glossary.length" class="pixel-frame p-5">
+      <summary class="cursor-pointer font-bold">📖 Palabras clave de esta lección ({{ lesson.glossary.length }})</summary>
+      <div class="mt-4"><CursosGlossaryList :terms="lesson.glossary" /></div>
+    </details>
 
     <section v-if="lesson.practice?.questions.length" aria-labelledby="practica-title" class="flex flex-col gap-4">
       <h2 id="practica-title" class="pixel-title text-base">Practica</h2>

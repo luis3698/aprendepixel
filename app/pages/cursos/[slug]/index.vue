@@ -17,6 +17,7 @@ type CourseDetail = {
   objectives: string[]
   competencies: { code: string; name: string }[]
   prerequisites: { slug: string; title: string }[]
+  glossary: { term: string; definitionHtml: string }[]
   modules: { key: string; title: string; summary: string | null; lessons: { key: string; title: string; minutes: number; completed: boolean }[]; quiz: AssessmentSummary }[]
   finalExam: AssessmentSummary
   progress: { enrolled: boolean; completed: boolean; completedLessons: number; totalLessons: number; pct: number; continueLessonKey: string | null } | null
@@ -134,6 +135,10 @@ const gradeLabel = computed(() => {
           </ul>
           <p class="mt-3 text-xs text-muted">Referencia a competencias evaluadas por Saber 11. Este curso no es material oficial del ICFES.</p>
         </section>
+        <details v-if="course.glossary.length" class="pixel-frame p-5">
+          <summary class="cursor-pointer font-bold">📖 Glosario ({{ course.glossary.length }} términos)</summary>
+          <div class="mt-4"><CursosGlossaryList :terms="course.glossary" /></div>
+        </details>
         <section v-if="course.prerequisites.length" class="pixel-frame p-5">
           <h2 class="font-bold">Antes de empezar</h2>
           <ul class="mt-2 text-sm">

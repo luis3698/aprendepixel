@@ -1,5 +1,5 @@
 import { and, asc, eq, inArray } from 'drizzle-orm'
-import { assessments, lessonProgress, lessons, modules } from '../../../../database/schema'
+import { assessments, glossaryTerms, lessonProgress, lessons, modules } from '../../../../database/schema'
 
 /** GET /api/courses/:slug/lessons/:key — contenido de la lección + práctica (sin respuestas). Requiere cuenta activa. */
 export default defineEventHandler(async (event) => {
@@ -30,8 +30,11 @@ export default defineEventHandler(async (event) => {
   const isLastOfModule = all.filter((l) => l.moduleId === mod.id).at(-1)?.id === lesson.id
   const [quiz] = isLastOfModule ? await db.select({ key: assessments.key }).from(assessments).where(and(eq(assessments.moduleId, mod.id), eq(assessments.type, 'module_quiz'))) : []
 
+  const terms = await db.select({ term: glossaryTerms.term, definitionMd: glossaryTerms.definitionMd }).from(glossaryTerms).where(eq(glossaryTerms.courseId, course.id))
+
   return {
     course: { slug: course.slug, title: course.title },
+    glossary: findTermsInText(lesson.contentMd, terms).map((g) => ({ term: g.term, definitionHtml: renderMdInline(g.definitionMd) })),
     module: { key: mod.key, title: mod.title, position: mod.position },
     key: lesson.key,
     title: lesson.title,

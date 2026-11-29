@@ -18,6 +18,18 @@
     "Decir la hora en inglés y usar \"at\" con horas.",
     "Usar adverbios de frecuencia en la posición correcta."
   ],
+  "glossary": [
+    { "term": "routine", "definition": "**Rutina**: las actividades que haces todos los días." },
+    { "term": "present simple", "definition": "**Presente simple**: tiempo verbal para hablar de rutinas y hábitos. Con *he/she/it* el verbo lleva **-s**." },
+    { "term": "o'clock", "definition": "**En punto**: *seven o'clock* = las siete en punto." },
+    { "term": "half past", "definition": "**Y media**: *half past six* = las seis y media." },
+    { "term": "quarter past", "definition": "**Y cuarto**: *quarter past three* = las tres y cuarto." },
+    { "term": "quarter to", "definition": "**Cuarto para**: *quarter to four* = cuarto para las cuatro (3:45)." },
+    { "term": "always", "definition": "**Siempre** (100 % de las veces)." },
+    { "term": "usually", "definition": "**Generalmente**." },
+    { "term": "sometimes", "definition": "**A veces**." },
+    { "term": "never", "definition": "**Nunca** (0 % de las veces)." }
+  ],
   "modules": [
     {
       "key": "daily-actions",
