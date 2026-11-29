@@ -76,7 +76,7 @@ async function savePrivacy() {
       <NuxtLink to="/cursos" class="btn btn-primary">Explorar cursos</NuxtLink>
     </section>
 
-    <section v-if="!diagnosticDone" class="pixel-frame flex flex-col gap-3 border-accent/60 p-5 sm:flex-row sm:items-center">
+    <section v-if="!diagnosticDone && user?.roles.includes('student')" class="pixel-frame flex flex-col gap-3 border-accent/60 p-5 sm:flex-row sm:items-center">
       <p class="flex-1">
         <strong class="text-accent">¿Por dónde empiezo?</strong> Haz el diagnóstico inicial: 10 preguntas cortas para recomendarte cursos.
         <span class="block text-sm text-muted">No es un examen y no afecta tu progreso.</span>
@@ -112,6 +112,15 @@ async function savePrivacy() {
         <UiAlert v-if="privacyMsg" :tone="privacyMsg.tone">{{ privacyMsg.text }}</UiAlert>
         <button class="btn btn-primary self-start">Guardar privacidad</button>
       </form>
+    </section>
+
+    <template v-if="user?.roles.includes('student')">
+      <CuentaMyGroups />
+      <CuentaMyGuardians />
+    </template>
+    <section v-if="user?.roles.includes('teacher') || user?.roles.includes('guardian')" class="pixel-frame flex flex-wrap gap-3 p-5">
+      <NuxtLink v-if="user?.roles.includes('teacher')" to="/docente" class="btn btn-secondary">Ir al panel docente</NuxtLink>
+      <NuxtLink v-if="user?.roles.includes('guardian')" to="/acudiente" class="btn btn-secondary">Ir al panel de acudiente</NuxtLink>
     </section>
 
     <section class="pixel-frame flex flex-col gap-3 p-6">
