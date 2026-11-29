@@ -4,6 +4,7 @@ import {
   char,
   check,
   date,
+  decimal,
   datetime,
   index,
   json,
@@ -19,6 +20,7 @@ import { fk, id, timestamps } from './_columns'
 import { assessments, questions } from './assessment'
 import { courses, lessons } from './catalog'
 import { users } from './identity'
+import { subjectAreas } from './reference'
 
 /** Dominio: progreso del estudiante. Intentos y respuestas son hechos append-only. */
 
@@ -134,5 +136,42 @@ export const courseCertificates = mysqlTable(
   (t) => [
     uniqueIndex('uq_course_certificates_code').on(t.code),
     uniqueIndex('uq_course_certificates_user_course').on(t.userId, t.courseId),
+  ],
+)
+
+/** Nivel estimado (1–5) de cada estudiante por área en la práctica adaptativa (proyección recalculable). */
+export const adaptiveSkills = mysqlTable(
+  'adaptive_skills',
+  {
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    areaId: fk('area_id').notNull().references(() => subjectAreas.id, { onDelete: 'restrict' }),
+    rating: decimal('rating', { precision: 3, scale: 2 }).notNull(),
+    answered: smallint('answered', { unsigned: true }).notNull().default(0),
+    correct: smallint('correct', { unsigned: true }).notNull().default(0),
+    ...timestamps,
+  },
+  (t) => [
+    primaryKey({ name: 'pk_adaptive_skills', columns: [t.userId, t.areaId] }),
+    check('chk_adaptive_skills_rating', sql`${t.rating} BETWEEN 1 AND 5`),
+  ],
+)
+
+/** Respuestas de la práctica adaptativa (append-only): base del nivel y de qué preguntas ya vio. */
+export const adaptiveAnswers = mysqlTable(
+  'adaptive_answers',
+  {
+    id: id(),
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    questionId: fk('question_id').notNull().references(() => questions.id, { onDelete: 'cascade' }),
+    areaId: fk('area_id').notNull().references(() => subjectAreas.id, { onDelete: 'restrict' }),
+    difficulty: tinyint('difficulty', { unsigned: true }).notNull(),
+    isCorrect: boolean('is_correct').notNull(),
+    ratingBefore: decimal('rating_before', { precision: 3, scale: 2 }).notNull(),
+    ratingAfter: decimal('rating_after', { precision: 3, scale: 2 }).notNull(),
+    answeredAt: dt('answered_at').notNull(),
+  },
+  (t) => [
+    index('idx_adaptive_answers_user_area').on(t.userId, t.areaId, t.answeredAt),
+    index('idx_adaptive_answers_user_question').on(t.userId, t.questionId),
   ],
 )

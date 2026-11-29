@@ -7,7 +7,8 @@ const props = withDefaults(
   defineProps<{ question: PublicQuestion; index: number; total: number; endpoint: string; allowRetry?: boolean; label?: string }>(),
   { allowRetry: true, label: undefined },
 )
-const emit = defineEmits<{ answered: [{ id: string; correct: boolean; next?: { box: number; dueDate: string; mastered: boolean } }]; celebrate: [] }>()
+type AdaptiveInfo = { rating: number; delta: number; level: string; pct: number }
+const emit = defineEmits<{ answered: [{ id: string; correct: boolean; next?: { box: number; dueDate: string; mastered: boolean }; adaptive?: AdaptiveInfo; offline?: boolean }]; celebrate: [] }>()
 
 const response = ref<Response | null>(null)
 const feedback = ref<Feedback | null>(null)
@@ -30,13 +31,13 @@ async function check() {
   error.value = ''
   sending.value = true
   try {
-    const res = await $fetch<Feedback & { rewards?: Rewards; next?: { box: number; dueDate: string; mastered: boolean } }>(props.endpoint, {
+    const res = await $fetch<Feedback & { rewards?: Rewards; next?: { box: number; dueDate: string; mastered: boolean }; adaptive?: AdaptiveInfo }>(props.endpoint, {
       method: 'POST',
       body: { questionId: props.question.id, response: response.value },
     })
     feedback.value = res
     showRewards(res.rewards)
-    emit('answered', { id: props.question.id, correct: res.correct, next: res.next })
+    emit('answered', { id: props.question.id, correct: res.correct, next: res.next, adaptive: res.adaptive })
     if (feedback.value.correct) emit('celebrate')
   } catch (e) {
     if (isNetworkError(e)) {
@@ -44,7 +45,7 @@ async function check() {
       try {
         await enqueue({ url: props.endpoint, method: 'POST', body: { questionId: props.question.id, response: response.value }, label: 'Respuesta de práctica' })
         savedOffline.value = true
-        emit('answered', { id: props.question.id, correct: false })
+        emit('answered', { id: props.question.id, correct: false, offline: true })
       } catch {
         error.value = 'No hay conexión y no pudimos guardar tu respuesta en este dispositivo. Intenta de nuevo con internet.'
       }

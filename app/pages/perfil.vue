@@ -92,6 +92,14 @@ async function savePrivacy() {
       <NuxtLink to="/repaso" class="btn btn-secondary">Repasar ahora</NuxtLink>
     </section>
 
+    <section v-if="user?.roles.includes('student')" class="pixel-frame flex flex-col gap-3 p-5 sm:flex-row sm:items-center">
+      <p class="flex-1">
+        <strong class="text-accent">Práctica adaptativa:</strong> preguntas que se ajustan a tu nivel en cada área.
+        <span class="block text-sm text-muted">10 preguntas por sesión. Ideal para reforzar lo que más te cuesta.</span>
+      </p>
+      <NuxtLink to="/practica" class="btn btn-secondary">Practicar</NuxtLink>
+    </section>
+
     <section class="grid grid-cols-2 gap-4" aria-label="Tu progreso">
       <div class="pixel-frame p-5"><p class="text-sm text-muted">Lecciones completadas</p><p class="pixel-title mt-2 text-lg">{{ learning?.lessonsCompleted ?? 0 }}</p></div>
       <div class="pixel-frame p-5"><p class="text-sm text-muted">Cursos completados</p><p class="pixel-title mt-2 text-lg">{{ learning?.coursesCompleted ?? 0 }}/{{ learning?.coursesStarted ?? 0 }}</p></div>
