@@ -41,6 +41,7 @@ export default defineEventHandler(async (event) => {
     }
   })
   await touchEnrollment(user.id, course.id)
+  await addMistakesToReview(user.id, results.filter((r) => r.response !== null && !r.correct).map((r) => r.q.id))
   const completion = await recomputeCourseCompletion(user.id, course.id)
 
   return {

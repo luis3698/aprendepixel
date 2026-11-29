@@ -7,6 +7,7 @@ const { user, refresh, logout } = useAuth()
 const profile = computed(() => user.value?.profile)
 
 type Learning = {
+  reviewDue: number
   coursesStarted: number
   coursesCompleted: number
   lessonsCompleted: number
@@ -69,6 +70,14 @@ async function savePrivacy() {
     <section v-else class="pixel-frame flex flex-col gap-3 p-6 sm:flex-row sm:items-center">
       <p class="flex-1 text-muted">{{ learning?.coursesStarted ? '¡Terminaste tus cursos en curso! Elige un nuevo reto.' : 'Aún no has empezado ningún curso.' }}</p>
       <NuxtLink to="/cursos" class="btn btn-primary">Explorar cursos</NuxtLink>
+    </section>
+
+    <section v-if="learning?.reviewDue" class="pixel-frame flex flex-col gap-3 border-info/60 p-5 sm:flex-row sm:items-center">
+      <p class="flex-1">
+        <strong class="text-info">Repaso:</strong> tienes {{ learning.reviewDue }} {{ learning.reviewDue === 1 ? 'pregunta' : 'preguntas' }} para repasar hoy.
+        <span class="block text-sm text-muted">Repasar en el momento justo ayuda a no olvidar.</span>
+      </p>
+      <NuxtLink to="/repaso" class="btn btn-secondary">Repasar ahora</NuxtLink>
     </section>
 
     <section class="grid grid-cols-2 gap-4" aria-label="Tu progreso">

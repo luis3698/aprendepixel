@@ -1,5 +1,5 @@
-import { and, desc, eq, sql } from 'drizzle-orm'
-import { courses, enrollments, lessonProgress, lessons, modules } from '../../database/schema'
+import { and, desc, eq, isNull, lte, sql } from 'drizzle-orm'
+import { courses, enrollments, lessonProgress, lessons, modules, reviewItems } from '../../database/schema'
 
 /** GET /api/me/learning — resumen de progreso y "continuar estudiando" del estudiante en sesión. */
 export default defineEventHandler(async (event) => {
@@ -36,7 +36,13 @@ export default defineEventHandler(async (event) => {
       nextLessonKey: r.nextLessonKey,
     }
   })
+  const [review] = await db
+    .select({ due: sql<number>`COUNT(*)` })
+    .from(reviewItems)
+    .where(and(eq(reviewItems.userId, user.id), isNull(reviewItems.masteredAt), lte(reviewItems.dueDate, colombiaDate())))
+
   return {
+    reviewDue: Number(review?.due ?? 0),
     coursesStarted: list.length,
     coursesCompleted: list.filter((c) => c.completed).length,
     lessonsCompleted: rows.reduce((n, r) => n + Number(r.done), 0),

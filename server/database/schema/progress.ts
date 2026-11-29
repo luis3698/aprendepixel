@@ -3,6 +3,7 @@ import {
   boolean,
   char,
   check,
+  date,
   datetime,
   index,
   json,
@@ -10,6 +11,7 @@ import {
   mysqlTable,
   primaryKey,
   smallint,
+  tinyint,
   uniqueIndex,
   varchar,
 } from 'drizzle-orm/mysql-core'
@@ -73,6 +75,27 @@ export const assessmentAttempts = mysqlTable(
     uniqueIndex('uq_assessment_attempts_public_id').on(t.publicId),
     index('idx_assessment_attempts_user_assessment').on(t.userId, t.assessmentId, t.status),
     check('chk_assessment_attempts_submitted', sql`${t.status} <> 'submitted' OR (${t.submittedAt} IS NOT NULL AND ${t.score} IS NOT NULL)`),
+  ],
+)
+
+/** Cola de repaso espaciado (Leitner): una fila por estudiante y pregunta pendiente de dominar. */
+export const reviewItems = mysqlTable(
+  'review_items',
+  {
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    questionId: fk('question_id').notNull().references(() => questions.id, { onDelete: 'cascade' }),
+    box: tinyint('box', { unsigned: true }).notNull().default(1),
+    dueDate: date('due_date', { mode: 'string' }).notNull(),
+    timesCorrect: smallint('times_correct', { unsigned: true }).notNull().default(0),
+    timesWrong: smallint('times_wrong', { unsigned: true }).notNull().default(1),
+    lastReviewedAt: dt('last_reviewed_at'),
+    masteredAt: dt('mastered_at'),
+    ...timestamps,
+  },
+  (t) => [
+    primaryKey({ name: 'pk_review_items', columns: [t.userId, t.questionId] }),
+    index('idx_review_items_user_due').on(t.userId, t.masteredAt, t.dueDate),
+    check('chk_review_items_box', sql`${t.box} BETWEEN 1 AND 5`),
   ],
 )
 

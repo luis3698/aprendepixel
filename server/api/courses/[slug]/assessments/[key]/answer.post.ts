@@ -22,7 +22,7 @@ export default defineEventHandler(async (event) => {
 
   const db = useDb()
   const now = new Date()
-  await db.transaction(async (tx) => {
+  const tryNumber = await db.transaction(async (tx) => {
     let [attempt] = await tx
       .select({ id: assessmentAttempts.id })
       .from(assessmentAttempts)
@@ -48,8 +48,11 @@ export default defineEventHandler(async (event) => {
       tryNumber: Number(tries) + 1,
       answeredAt: now,
     })
+    return Number(tries) + 1
   })
   await touchEnrollment(user.id, course.id)
+  // Solo el primer error entra al repaso (los reintentos tras ver la explicación no cuentan).
+  if (!correct && tryNumber === 1) await addMistakesToReview(user.id, [q.id])
 
   return { correct, explanationHtml: renderMd(key.explanationMd), solution: solutionFor(key), rewards: correct ? await syncRewards(user.id) : null }
 })

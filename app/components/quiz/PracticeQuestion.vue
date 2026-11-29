@@ -3,8 +3,11 @@ import type { Feedback, PublicQuestion, Response } from '~/types/learning'
 import type { Rewards } from '~/composables/useRewards'
 
 /** Pregunta de práctica con retroalimentación inmediata, pista y reintento. */
-const props = defineProps<{ question: PublicQuestion; index: number; total: number; endpoint: string }>()
-const emit = defineEmits<{ answered: [{ id: string; correct: boolean }]; celebrate: [] }>()
+const props = withDefaults(
+  defineProps<{ question: PublicQuestion; index: number; total: number; endpoint: string; allowRetry?: boolean; label?: string }>(),
+  { allowRetry: true, label: undefined },
+)
+const emit = defineEmits<{ answered: [{ id: string; correct: boolean; next?: { box: number; dueDate: string; mastered: boolean } }]; celebrate: [] }>()
 
 const response = ref<Response | null>(null)
 const feedback = ref<Feedback | null>(null)
@@ -23,10 +26,13 @@ async function check() {
   error.value = ''
   sending.value = true
   try {
-    const res = await $fetch<Feedback & { rewards?: Rewards }>(props.endpoint, { method: 'POST', body: { questionId: props.question.id, response: response.value } })
+    const res = await $fetch<Feedback & { rewards?: Rewards; next?: { box: number; dueDate: string; mastered: boolean } }>(props.endpoint, {
+      method: 'POST',
+      body: { questionId: props.question.id, response: response.value },
+    })
     feedback.value = res
     showRewards(res.rewards)
-    emit('answered', { id: props.question.id, correct: res.correct })
+    emit('answered', { id: props.question.id, correct: res.correct, next: res.next })
     if (feedback.value.correct) emit('celebrate')
   } catch (e) {
     error.value = apiError(e).message
@@ -44,7 +50,7 @@ function retry() {
 
 <template>
   <article class="pixel-frame flex flex-col gap-4 p-5" :aria-labelledby="`${uid}-stem`">
-    <p class="text-xs font-bold uppercase tracking-wide text-muted">Pregunta {{ index }} de {{ total }}</p>
+    <p class="text-xs font-bold uppercase tracking-wide text-muted">Pregunta {{ index }} de {{ total }}<template v-if="label"> · {{ label }}</template></p>
     <div :id="`${uid}-stem`" class="prose-pixel !max-w-none" v-html="question.stemHtml" />
 
     <QuizQuestionInput :key="attempt" :question="question" :labelledby="`${uid}-stem`" :disabled="!!feedback" :solution="feedback?.correct === false ? null : feedback?.solution" @change="response = $event" />
@@ -71,7 +77,8 @@ function retry() {
 
     <div class="flex flex-wrap gap-3">
       <button v-if="!feedback" type="button" class="btn btn-primary" :disabled="sending" @click="check">{{ sending ? 'Revisando…' : 'Comprobar' }}</button>
-      <button v-else-if="!feedback.correct" type="button" class="btn btn-secondary" @click="retry">Intentar de nuevo</button>
+      <button v-else-if="!feedback.correct && allowRetry" type="button" class="btn btn-secondary" @click="retry">Intentar de nuevo</button>
+      <slot name="after" :feedback="feedback" />
     </div>
   </article>
 </template>

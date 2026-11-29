@@ -19,7 +19,8 @@
     "db:seed:content": "tsx server/database/seeds/content.ts",
     "content:check": "tsx server/database/seeds/check-content.ts",
     "gamification:sync": "tsx server/database/seeds/sync-gamification.ts",
-    "db:seed:demo": "tsx server/database/seeds/demo-students.ts"
+    "db:seed:demo": "tsx server/database/seeds/demo-students.ts",
+    "review:backfill": "tsx server/database/seeds/backfill-review.ts"
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
