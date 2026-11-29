@@ -7,7 +7,16 @@ type Detail = {
   name: string
   gradeNumber: number | null
   assignments: { slug: string; title: string; dueDate: string | null; lessonCount: number; avgPct: number; completedCount: number; startedCount: number }[]
-  members: { id: string; alias: string; joinedAt: string; lastActivityAt: string | null; overallPct: number | null; progress: { slug: string; pct: number; completed: boolean }[] }[]
+  tests: { key: string; title: string; type: string; dueDate: string | null; submittedCount: number; avgPct: number | null }[]
+  members: {
+    id: string
+    alias: string
+    joinedAt: string
+    lastActivityAt: string | null
+    overallPct: number | null
+    progress: { slug: string; pct: number; completed: boolean }[]
+    tests: { key: string; pct: number | null; late: boolean }[]
+  }[]
 }
 const route = useRoute()
 const id = route.params.id as string
@@ -68,6 +77,19 @@ const overallAvg = computed(() => {
             </tr>
           </tbody>
         </table>
+        <table v-if="group.tests.length" class="report-table mt-3">
+          <thead>
+            <tr><th>Prueba</th><th>Fecha límite</th><th>Promedio</th><th>La presentaron</th></tr>
+          </thead>
+          <tbody>
+            <tr v-for="t in group.tests" :key="t.key">
+              <td>{{ t.title }}</td>
+              <td>{{ fmt(t.dueDate) }}</td>
+              <td>{{ t.avgPct === null ? '—' : `${t.avgPct} %` }}</td>
+              <td>{{ t.submittedCount }}/{{ group.members.length }}</td>
+            </tr>
+          </tbody>
+        </table>
         <p v-if="overallAvg !== null" class="mt-2 text-sm"><strong>Avance general promedio del grupo:</strong> {{ overallAvg }} %</p>
       </section>
 
@@ -78,6 +100,7 @@ const overallAvg = computed(() => {
             <tr>
               <th>Estudiante</th>
               <th v-for="a in group.assignments" :key="a.slug">{{ a.title }}</th>
+              <th v-for="t in group.tests" :key="t.key">Prueba: {{ t.title }}</th>
               <th>General</th>
               <th>Última actividad</th>
             </tr>
@@ -86,6 +109,7 @@ const overallAvg = computed(() => {
             <tr v-for="m in group.members" :key="m.id">
               <td>{{ m.alias }}</td>
               <td v-for="p in m.progress" :key="p.slug">{{ p.completed ? '✔ 100 %' : `${p.pct} %` }}</td>
+              <td v-for="t in m.tests" :key="t.key">{{ t.pct === null ? 'Pendiente' : `${t.pct} %${t.late ? ' (tarde)' : ''}` }}</td>
               <td><strong>{{ m.overallPct ?? '—' }}<template v-if="m.overallPct !== null"> %</template></strong></td>
               <td>{{ fmt(m.lastActivityAt) }}</td>
             </tr>

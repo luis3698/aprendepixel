@@ -9,7 +9,17 @@ type Detail = {
   joinCode: string
   gradeNumber: number | null
   assignments: { slug: string; title: string; dueDate: string | null; lessonCount: number; avgPct: number; completedCount: number; startedCount: number }[]
-  members: { id: string; alias: string; avatar: string | null; joinedAt: string; lastActivityAt: string | null; overallPct: number | null; progress: { slug: string; pct: number; completed: boolean }[] }[]
+  tests: { key: string; title: string; type: 'diagnostic' | 'mock_exam'; dueDate: string | null; submittedCount: number; avgPct: number | null }[]
+  members: {
+    id: string
+    alias: string
+    avatar: string | null
+    joinedAt: string
+    lastActivityAt: string | null
+    overallPct: number | null
+    progress: { slug: string; pct: number; completed: boolean }[]
+    tests: { key: string; pct: number | null; submittedAt: string | null; late: boolean }[]
+  }[]
 }
 const route = useRoute()
 const id = route.params.id as string
@@ -21,6 +31,21 @@ const { data: catalog } = await useFetch<CourseSummary[]>('/api/courses', { defa
 const available = computed(() => catalog.value.filter((c) => !group.value?.assignments.some((a) => a.slug === c.slug)))
 
 const assign = reactive({ slug: '', dueDate: '' })
+
+// Pruebas (simulacros y diagnósticos) que se pueden asignar.
+type TestOption = { key: string; title: string; minGrade: number | null; maxGrade: number | null; questionCount: number }
+const { data: mocks } = await useFetch<{ tests: TestOption[] }>('/api/tests', { query: { type: 'mock_exam' } })
+const { data: diags } = await useFetch<{ tests: TestOption[] }>('/api/tests', { query: { type: 'diagnostic' } })
+const availableTests = computed(() => {
+  const used = new Set(group.value?.tests.map((t) => t.key))
+  return {
+    mock: (mocks.value?.tests ?? []).filter((t) => !used.has(t.key)),
+    diag: (diags.value?.tests ?? []).filter((t) => !used.has(t.key)),
+  }
+})
+const assignTest = reactive({ key: '', dueDate: '' })
+const gradeRange = (t: TestOption) => (t.minGrade ? (t.maxGrade && t.maxGrade !== t.minGrade ? `${t.minGrade}.º–${t.maxGrade}.º` : `${t.minGrade}.º`) : '')
+const testLabel = (t: TestOption) => `${t.title} (${t.questionCount} preguntas${gradeRange(t) ? `, ${gradeRange(t)}` : ''})`
 const msg = ref<{ tone: 'success' | 'error'; text: string } | null>(null)
 const busy = ref(false)
 
@@ -44,6 +69,13 @@ const addAssignment = () =>
     assign.slug = ''
     assign.dueDate = ''
   }, 'Curso asignado.')
+const addTest = () =>
+  call(async () => {
+    await $fetch(`/api/teacher/groups/${id}/tests`, { method: 'POST', body: { testKey: assignTest.key, dueDate: assignTest.dueDate || null } })
+    assignTest.key = ''
+    assignTest.dueDate = ''
+  }, 'Prueba asignada.')
+const removeTest = (key: string) => call(() => $fetch(`/api/teacher/groups/${id}/tests/${key}`, { method: 'DELETE' }), 'Prueba quitada del grupo.')
 const removeAssignment = (slug: string) => call(() => $fetch(`/api/teacher/groups/${id}/assignments/${slug}`, { method: 'DELETE' }), 'Curso quitado del grupo.')
 const removeMember = (m: { id: string; alias: string }) => {
   if (!confirm(`¿Retirar a ${m.alias} del grupo? Su progreso personal no se borra.`)) return
@@ -147,17 +179,56 @@ const selectClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 t
       </form>
     </section>
 
+    <!-- Pruebas asignadas -->
+    <section class="pixel-frame p-5" aria-labelledby="pruebas-asignadas">
+      <h2 id="pruebas-asignadas" class="font-bold">Simulacros y diagnósticos asignados</h2>
+      <ul v-if="group.tests.length" class="mt-3 flex flex-col gap-2">
+        <li v-for="t in group.tests" :key="t.key" class="flex flex-wrap items-center gap-3 rounded border-2 border-border p-3">
+          <div class="min-w-48 flex-1">
+            <p class="font-bold">📝 {{ t.title }}</p>
+            <p class="text-xs text-muted">
+              {{ t.type === 'diagnostic' ? 'Diagnóstico' : 'Simulacro' }} · Fecha límite: {{ fmt(t.dueDate) }} · {{ t.submittedCount }}/{{ group.members.length }} la presentaron
+            </p>
+          </div>
+          <p class="text-sm">Promedio: <strong>{{ t.avgPct === null ? '—' : `${t.avgPct}%` }}</strong></p>
+          <button type="button" class="text-sm underline text-muted hover:text-danger" :disabled="busy" @click="removeTest(t.key)">Quitar</button>
+        </li>
+      </ul>
+      <p v-else class="mt-2 text-sm text-muted">Aún no has asignado pruebas. Los estudiantes las verán en su perfil, en «Mis grupos».</p>
+
+      <form class="mt-4 grid gap-3 border-t-2 border-border pt-4 sm:grid-cols-[1fr_180px_auto] sm:items-end" @submit.prevent="addTest">
+        <div class="flex flex-col gap-1.5">
+          <label for="t-test" class="font-bold">Asignar una prueba</label>
+          <select id="t-test" v-model="assignTest.key" :class="selectClass" required>
+            <option value="" disabled>Elige un simulacro o diagnóstico</option>
+            <optgroup v-if="availableTests.mock.length" label="Simulacros">
+              <option v-for="t in availableTests.mock" :key="t.key" :value="t.key">{{ testLabel(t) }}</option>
+            </optgroup>
+            <optgroup v-if="availableTests.diag.length" label="Diagnósticos">
+              <option v-for="t in availableTests.diag" :key="t.key" :value="t.key">{{ testLabel(t) }}</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label for="t-due" class="font-bold">Fecha límite (opcional)</label>
+          <input id="t-due" v-model="assignTest.dueDate" type="date" :class="selectClass">
+        </div>
+        <button class="btn btn-primary" :disabled="busy || !assignTest.key">Asignar</button>
+      </form>
+    </section>
+
     <!-- Estudiantes -->
     <section class="pixel-frame p-5" aria-labelledby="estudiantes">
       <h2 id="estudiantes" class="font-bold">Estudiantes</h2>
       <p v-if="!group.members.length" class="mt-2 text-sm text-muted">Nadie se ha unido todavía.</p>
       <div v-else class="mt-3 overflow-x-auto">
         <table class="w-full min-w-[560px] text-sm">
-          <caption class="sr-only">Avance de cada estudiante en los cursos asignados</caption>
+          <caption class="sr-only">Avance de cada estudiante en los cursos y pruebas asignados</caption>
           <thead>
             <tr class="text-left text-muted">
               <th scope="col" class="py-2 pr-3 font-normal">Estudiante</th>
               <th v-for="a in group.assignments" :key="a.slug" scope="col" class="py-2 pr-3 font-normal">{{ a.title }}</th>
+              <th v-for="t in group.tests" :key="t.key" scope="col" class="py-2 pr-3 font-normal">📝 {{ t.title }}</th>
               <th scope="col" class="py-2 pr-3 font-normal">Última actividad</th>
               <th scope="col" class="py-2"><span class="sr-only">Acciones</span></th>
             </tr>
@@ -169,6 +240,10 @@ const selectClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 t
               </th>
               <td v-for="p in m.progress" :key="p.slug" class="py-2 pr-3">
                 <span :class="p.completed ? 'font-bold text-accent' : p.pct ? '' : 'text-muted'">{{ p.completed ? '✓ Completo' : `${p.pct}%` }}</span>
+              </td>
+              <td v-for="t in m.tests" :key="t.key" class="py-2 pr-3">
+                <span v-if="t.pct === null" class="text-muted">Pendiente</span>
+                <span v-else :title="t.late ? 'Entregada después de la fecha límite' : undefined">{{ t.pct }}%<span v-if="t.late" class="text-xs text-warning"> (tarde)</span></span>
               </td>
               <td class="py-2 pr-3 text-muted">{{ fmt(m.lastActivityAt) }}</td>
               <td class="py-2 text-right">

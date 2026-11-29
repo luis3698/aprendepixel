@@ -50,8 +50,14 @@ export async function buildGroupReport(group: OwnedGroup) {
     const total = Number(a.lessonCount)
     return total ? Math.round(((done.get(`${u}:${a.courseId}`) ?? 0) / total) * 100) : 0
   }
+  const tests = await assignedTests([group.id])
+  const results = await latestTestResults(userIds, tests)
   const rows = members.map((m) => {
     const progress = assigned.map((a) => ({ slug: a.slug, pct: pct(m.userId, a), completed: completed.some((c) => c.u === m.userId && c.c === a.courseId) }))
+    const testResults = tests.map((t) => {
+      const r = results.get(`${m.userId}:${t.assessmentId}`)
+      return { key: t.key, pct: r?.pct ?? null, submittedAt: r?.submittedAt ?? null, late: r?.late ?? false }
+    })
     return {
       id: m.publicId,
       alias: m.alias,
@@ -59,6 +65,7 @@ export async function buildGroupReport(group: OwnedGroup) {
       joinedAt: m.joinedAt,
       lastActivityAt: lastActivity.find((l) => l.u === m.userId)?.at ?? null,
       progress,
+      tests: testResults,
       overallPct: progress.length ? Math.round(progress.reduce((s, p) => s + p.pct, 0) / progress.length) : null,
     }
   })
@@ -78,6 +85,17 @@ export async function buildGroupReport(group: OwnedGroup) {
         avgPct: values.length ? Math.round(values.reduce((s, v) => s + v.pct, 0) / values.length) : 0,
         completedCount: values.filter((v) => v.completed).length,
         startedCount: values.filter((v) => v.pct > 0).length,
+      }
+    }),
+    tests: tests.map((t) => {
+      const done = rows.map((r) => r.tests.find((x) => x.key === t.key)!).filter((x) => x.pct !== null)
+      return {
+        key: t.key,
+        title: t.title,
+        type: t.type,
+        dueDate: t.dueDate,
+        submittedCount: done.length,
+        avgPct: done.length ? Math.round(done.reduce((s, x) => s + x.pct!, 0) / done.length) : null,
       }
     }),
     members: rows,

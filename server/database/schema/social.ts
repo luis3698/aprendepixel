@@ -2,6 +2,7 @@ import { sql } from 'drizzle-orm'
 import { char, check, date, datetime, index, mysqlEnum, mysqlTable, primaryKey, uniqueIndex, varchar } from 'drizzle-orm/mysql-core'
 import { fk, id, timestamps } from './_columns'
 import { courses } from './catalog'
+import { assessments } from './assessment'
 import { users } from './identity'
 import { grades } from './reference'
 import { schools } from './profile'
@@ -89,4 +90,17 @@ export const guardianLinks = mysqlTable(
     index('idx_guardian_links_student').on(t.studentUserId, t.status),
     check('chk_guardian_links_not_self', sql`${t.guardianUserId} <> ${t.studentUserId}`),
   ],
+)
+
+/** Simulacros y diagnósticos asignados a un grupo (fecha límite opcional). */
+export const classGroupTestAssignments = mysqlTable(
+  'class_group_test_assignments',
+  {
+    id: id(),
+    groupId: fk('group_id').notNull().references(() => classGroups.id, { onDelete: 'cascade' }),
+    assessmentId: fk('assessment_id').notNull().references(() => assessments.id, { onDelete: 'cascade' }),
+    dueDate: date('due_date', { mode: 'string' }),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_class_group_test_assignments_group_test').on(t.groupId, t.assessmentId)],
 )

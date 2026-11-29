@@ -8,7 +8,11 @@ type List = {
   tests: { key: string; title: string; minGrade: number | null; maxGrade: number | null; questionCount: number; recommended: boolean; last: { pct: number } | null }[]
 }
 const { data } = await useFetch<List>('/api/tests', { query: { type: 'diagnostic' } })
-const selected = ref<string | null>(data.value?.recommendedKey ?? data.value?.tests[0]?.key ?? null)
+// Si llega desde una prueba asignada por el docente (?prueba=clave), se preselecciona.
+const requested = String(useRoute().query.prueba ?? '')
+const selected = ref<string | null>(
+  data.value?.tests.some((t) => t.key === requested) ? requested : (data.value?.recommendedKey ?? data.value?.tests[0]?.key ?? null),
+)
 const band = (t: List['tests'][number]) => (t.minGrade === t.maxGrade ? `${t.minGrade}.º` : `${t.minGrade}.º a ${t.maxGrade}.º`)
 </script>
 

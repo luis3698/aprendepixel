@@ -21,6 +21,8 @@ export default defineEventHandler(async (event) => {
     .where(inArray(classGroupAssignments.groupId, groups.map((g) => g.id)))
   const progress = await courseProgressMap(student.id, [...new Set(assigned.map((a) => a.courseId))])
   const today = colombiaDate()
+  const tests = await assignedTests(groups.map((g) => g.id))
+  const results = await latestTestResults([student.id], tests)
 
   return groups.map((g) => ({
     id: g.publicId,
@@ -32,6 +34,20 @@ export default defineEventHandler(async (event) => {
         const p = progress.get(a.courseId)
         const pct = p?.total ? Math.round((p.done / p.total) * 100) : 0
         return { slug: a.slug, title: a.title, dueDate: a.dueDate, pct, completed: !!p?.completed, overdue: !!a.dueDate && a.dueDate < today && !p?.completed }
+      }),
+    tests: tests
+      .filter((t) => t.groupId === g.id)
+      .map((t) => {
+        const r = results.get(`${student.id}:${t.assessmentId}`)
+        return {
+          key: t.key,
+          title: t.title,
+          type: t.type,
+          dueDate: t.dueDate,
+          pct: r?.pct ?? null,
+          done: !!r,
+          overdue: !!t.dueDate && t.dueDate < today && !r,
+        }
       }),
   }))
 })

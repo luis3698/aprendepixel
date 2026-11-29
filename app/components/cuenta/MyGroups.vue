@@ -5,6 +5,7 @@ type Group = {
   name: string
   teacherAlias: string
   assignments: { slug: string; title: string; dueDate: string | null; pct: number; completed: boolean; overdue: boolean }[]
+  tests: { key: string; title: string; type: 'diagnostic' | 'mock_exam'; dueDate: string | null; pct: number | null; done: boolean; overdue: boolean }[]
 }
 const { data: groups, refresh } = await useFetch<Group[]>('/api/groups/mine', { default: () => [] })
 const code = ref('')
@@ -31,6 +32,7 @@ async function leave(g: Group) {
   await refresh()
 }
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('es-CO', { day: 'numeric', month: 'short' })
+const testLink = (t: { key: string; type: string }) => (t.type === 'diagnostic' ? `/diagnostico?prueba=${t.key}` : `/simulacros/${t.key}`)
 </script>
 
 <template>
@@ -52,10 +54,19 @@ const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('es-CO'
             <span class="text-sm font-bold" :class="a.completed ? 'text-accent' : ''">{{ a.completed ? '✓ Completo' : `${a.pct}%` }}</span>
           </li>
         </ul>
-        <p v-else class="mt-2 text-sm text-muted">Tu docente aún no ha asignado cursos.</p>
+        <p v-else-if="!g.tests.length" class="mt-2 text-sm text-muted">Tu docente aún no ha asignado cursos.</p>
+        <ul v-if="g.tests.length" class="mt-3 flex flex-col gap-2 border-t border-border pt-3">
+          <li v-for="t in g.tests" :key="t.key" class="flex flex-wrap items-center gap-3">
+            <NuxtLink :to="testLink(t)" class="flex-1 hover:text-accent">📝 {{ t.title }}</NuxtLink>
+            <span v-if="t.dueDate" class="text-xs" :class="t.overdue ? 'font-bold text-warning' : 'text-muted'">
+              {{ t.overdue ? 'Venció el' : 'Para el' }} {{ fmt(t.dueDate) }}
+            </span>
+            <span class="text-sm font-bold" :class="t.done ? 'text-accent' : ''">{{ t.done ? `✓ ${t.pct}%` : 'Pendiente' }}</span>
+          </li>
+        </ul>
       </li>
     </ul>
-    <p v-else class="text-sm text-muted">Si tu docente te dio un código de grupo, escríbelo aquí. Solo verá tu alias y tu avance en los cursos que asigne.</p>
+    <p v-else class="text-sm text-muted">Si tu docente te dio un código de grupo, escríbelo aquí. Solo verá tu alias y tu avance en los cursos y pruebas que asigne.</p>
 
     <form class="flex flex-wrap items-end gap-3" novalidate @submit.prevent="join">
       <div class="min-w-48 flex-1">

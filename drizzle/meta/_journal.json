@@ -92,6 +92,13 @@
       "when": 1795980934049,
       "tag": "0012_course_certificates",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "5",
+      "when": 1795981201122,
+      "tag": "0013_group_test_assignments",
+      "breakpoints": true
     }
   ]
 }
