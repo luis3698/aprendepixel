@@ -3,7 +3,16 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–5 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`). Siguiente: Fase 6 (docentes y acudientes), más cursos o más simulacros.
+**Estado:** Fases 1–6 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`; hay commits locales sin subir). Siguiente: Fase 7 (PWA sin conexión y accesibilidad ampliada), más cursos o más simulacros.
+
+## Fase 6 — Docentes y acudientes
+- Migración 0008: `class_groups` (código de 8 caracteres único), `class_group_members`, `class_group_assignments` (fecha límite), `guardian_link_codes` (solo hash, un uso, 48 h), `guardian_links` (activo/revocado, CHECK no auto-vínculo); `auth_rate_limits` con acciones `join_code` y `guardian_code`.
+- Registro con `accountType` (student/teacher/guardian) → rol; docentes y acudientes no hacen la configuración académica. `GET /api/auth/me` devuelve `roles`; `homeFor` envía a `/docente` o `/acudiente`; el correo verificado redirige al panel según rol. Middleware de página `role`.
+- Servidor: `server/utils/roles.ts` (`requireRole`, `generateCode` con `crypto.randomInt`), `groups.ts` (`getOwnedGroup` responde 404 si el grupo no es del docente; `lessonsDoneBy` agrupado), `guardian.ts` (`getLinkedStudent`).
+- API docente `/api/teacher/groups` (+ `/:id`, PATCH renombrar/código nuevo/archivar, `/assignments`, `/members/:member`). Estudiante: `/api/groups/join`, `/api/groups/mine`, `/api/groups/:id/membership`. Acudiente: `/api/guardian/codes` (lo genera el estudiante), `/my-guardians` (+ DELETE), `/link`, `/students` (+ `/:id/privacy`, DELETE). Nunca se expone el correo.
+- UI: `/docente`, `/docente/grupos/:id`, `/acudiente`; en `/perfil` del estudiante `CuentaMyGroups` y `CuentaMyGuardians`.
+- Pruebas: `tests/unit/codes.test.ts`. Cuentas de prueba en `tests/fixtures/demo-accounts.json` (docente, segundo docente, acudiente).
+- Pendiente para producción: verificar cuentas docentes con la institución.
 
 ## Fase 5B — Diagnóstico y simulacros
 - `content/tests/*.json` (esquema `standaloneTestSchema`): diagnósticos 1-3, 4-5, 6-8, 9-11 (10 preguntas, 2 por área) y `simulacro-saber11-1` (25 preguntas, 45 min, con textos/tablas compartidos). Preguntas con prefijo `test-<clave>.`; toda pregunta exige competencia (define el área).

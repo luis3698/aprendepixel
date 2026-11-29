@@ -80,6 +80,12 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - **Puntajes destacados** mensuales e históricos (por puntos o por días de estudio), a nivel nacional, departamental, municipal y por colegio.
 - Ranking con **participación voluntaria**, alias, privacidad por defecto y **umbral mínimo de participantes**.
 
+### Docentes y acudientes
+- **Tipo de cuenta** al registrarse: estudiante, docente o acudiente.
+- **Modo docente**: grupos con código para unirse, cursos asignados con fecha límite y tabla de avance por estudiante (solo alias; nunca el correo).
+- **Panel de acudiente**: el estudiante genera un código personal de un solo uso (vence en 48 h); el acudiente ve su progreso, racha y diagnóstico, y puede ajustar su visibilidad en los puntajes (queda registrado como consentimiento).
+- El estudiante controla todo: puede salir de un grupo o desvincular a un acudiente cuando quiera.
+
 ### Accesibilidad
 - Navegación completa con teclado, foco visible, enlace "Saltar al contenido" y regiones `aria-live`.
 - Contrastes de color verificados para WCAG AA y tipografía de alta legibilidad.
@@ -202,7 +208,7 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 
 ## Modelo de datos
 
-Base de datos relacional normalizada (3FN) con **49 tablas** organizadas por dominio, claves foráneas, restricciones `CHECK` y `UNIQUE`, y tablas de hechos *append-only* (intentos, respuestas y libro de puntos) que permiten auditar y recalcular cualquier total.
+Base de datos relacional normalizada (3FN) con **54 tablas** organizadas por dominio, claves foráneas, restricciones `CHECK` y `UNIQUE`, y tablas de hechos *append-only* (intentos, respuestas y libro de puntos) que permiten auditar y recalcular cualquier total.
 
 | Dominio | Tablas principales |
 |---|---|
@@ -213,6 +219,7 @@ Base de datos relacional normalizada (3FN) con **49 tablas** organizadas por dom
 | Evaluación | `assessments`, `questions`, `question_options`, respuestas numéricas y de texto |
 | Progreso | `enrollments`, `lesson_progress`, `assessment_attempts`, `attempt_answers`, `review_items` |
 | Motivación | `activity_days`, `streaks`, `point_rules`, `point_ledger`, `badges`, `user_badges` |
+| Acompañamiento | `class_groups`, `class_group_members`, `class_group_assignments`, `guardian_link_codes`, `guardian_links` |
 
 Las entidades expuestas en URLs usan identificadores públicos ULID; los identificadores internos nunca se exponen.
 
@@ -277,7 +284,7 @@ Los archivos de `data/` conservan la licencia CC BY-SA 4.0 de sus titulares. Del
 - [x] **Fase 5 (parte A)** — Repaso espaciado, rutas de aprendizaje y mapa de mundos
 - [x] **Fase 5 (parte B)** — Diagnóstico inicial y simulacros tipo Saber 11
 - [ ] Ampliación del catálogo (meta: 40 cursos)
-- [ ] **Fase 6** — Modo docente y panel de acudientes
+- [x] **Fase 6** — Modo docente y panel de acudientes
 - [ ] **Fase 7** — Aplicación instalable sin conexión y accesibilidad ampliada
 - [ ] **Fase 8** — Despliegue a producción
 
