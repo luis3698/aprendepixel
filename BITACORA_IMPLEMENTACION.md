@@ -3,7 +3,19 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–6 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`; hay commits locales sin subir). Siguiente: Fase 7 (PWA sin conexión y accesibilidad ampliada), más cursos o más simulacros.
+**Estado:** Fases 1–7 funcionales (siguiente: Fase 8, producción). Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`; hay commits locales sin subir). Siguiente: Fase 7 (PWA sin conexión y accesibilidad ampliada), más cursos o más simulacros.
+
+## Fase 7 — Accesibilidad ampliada y app sin conexión
+- Preferencias (`usePreferences`, `PATCH /api/profile/preferences`, columnas ya existentes en `profiles`): tamaño de texto (escala `--text-scale` en `<html>`), `data-contrast="high"` (tokens redefinidos en `main.css`), `data-motion="reduce"`. Script en `<head>` aplica lo guardado en localStorage antes de pintar. Menú `AccessibilityMenu` ("Aa").
+- `ReadAloud`: Web Speech API, por frases, sin autoplay; inglés en en-US. Botón en lecciones; en preguntas si `ttsEnabled`.
+- Glosario: tabla `glossary_terms` (migración 0009), `glossary` en `course.json`, `findTermsInText` (sin tildes/mayúsculas, plural simple, palabra completa; pruebas en `text.test.ts`).
+- PWA con `@vite-pwa/nuxt` 2.x: estrategia **buildSW** (no injectManifest: falla con SW en TypeScript), `client.registerPlugin: true` (sin esto no se registra), SW en `app/service-worker/sw.ts`. Página sin conexión servida por `server/routes/offline.get.ts` (el módulo convierte `.html` en ruta limpia → el precache pedía "offline" → 404 → instalación fallida).
+- SW: precache de assets; NetworkFirst solo para páginas de estudio (`/cursos*`, `/perfil`, `/repaso`) y API de lectura permitida; resto de navegaciones NetworkOnly + página sin conexión. Mensajes `CACHE_URLS` (descargar curso), `SET_USER` (si cambia la persona se borran copias; se envía en cada montaje de la app), `CLEAR_USER_DATA`.
+- Cola sin conexión (`useOffline`, IndexedDB `aprendepixel/pendientes`, por usuario): respuestas de práctica/repaso y "completar lección"; se envía en orden al volver la red; errores 4xx se descartan. Guardar copia plana (los Proxy de Vue no se pueden clonar).
+- Cierre de sesión seguro: exige respuesta del servidor (sin red se bloquea); luego borra copias, cola y descargas.
+- Íconos: `npm run icons` (PNG generado con zlib, sin dependencias). Prueba local: `npm run build` + `npm run serve:prod` (puerto 3001).
+- Nota: el navegador integrado de la app de escritorio no conserva registros de service worker; probar con Chrome/Playwright.
+- Verificado con Playwright (Chromium real): SW activo con 60 archivos; descarga de curso; sin red abren lecciones descargadas y lo demás muestra la página sin conexión; 2 respuestas + lección completada en cola → al reconectar llegan a la BD en orden (correctas, primer intento); cierre de sesión sin red bloqueado; al iniciar sesión otra cuenta se borran las copias de la anterior.
 
 ## Fase 6 — Docentes y acudientes
 - Migración 0008: `class_groups` (código de 8 caracteres único), `class_group_members`, `class_group_assignments` (fecha límite), `guardian_link_codes` (solo hash, un uso, 48 h), `guardian_links` (activo/revocado, CHECK no auto-vínculo); `auth_rate_limits` con acciones `join_code` y `guardian_code`.

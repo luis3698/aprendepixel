@@ -86,7 +86,16 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - **Panel de acudiente**: el estudiante genera un código personal de un solo uso (vence en 48 h); el acudiente ve su progreso, racha y diagnóstico, y puede ajustar su visibilidad en los puntajes (queda registrado como consentimiento).
 - El estudiante controla todo: puede salir de un grupo o desvincular a un acudiente cuando quiera.
 
+### App instalable y sin conexión
+- Se puede **instalar** en el celular o el computador (manifiesto e íconos propios).
+- **Descargar un curso** para estudiarlo sin internet: lecciones, prácticas y glosario.
+- Las respuestas y lecciones completadas sin conexión se guardan en el dispositivo y **se envían solas al reconectar**, en orden.
+- Privacidad en equipos compartidos: las copias guardadas pertenecen a una sola persona y se borran al cerrar sesión o si inicia sesión otra cuenta; el cierre de sesión exige conexión para revocar la sesión en el servidor.
+
 ### Accesibilidad
+- Menú **"Aa"**: tamaño de texto (90 % a 150 %), **alto contraste** y **movimiento reducido**, guardados en la cuenta.
+- **Lectura en voz alta** de lecciones y preguntas con la voz del navegador (sin reproducción automática).
+- **Glosario** por curso y palabras clave en cada lección.
 - Navegación completa con teclado, foco visible, enlace "Saltar al contenido" y regiones `aria-live`.
 - Contrastes de color verificados para WCAG AA y tipografía de alta legibilidad.
 - Diseño *mobile first* con barra de navegación inferior en celulares.
@@ -175,6 +184,8 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 | `npm run content:check` | Verificar la coherencia de las claves de respuesta |
 | `npm run gamification:sync` | Recalcular puntos, rachas e insignias |
 | `npm run review:backfill` | Cargar al repaso los errores anteriores |
+| `npm run icons` | Regenerar los íconos PNG de la app instalable |
+| `npm run serve:prod` | Servir la compilación de producción en el puerto 3001 (para probar el modo sin conexión) |
 
 ## Estructura del proyecto
 
@@ -208,14 +219,14 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 
 ## Modelo de datos
 
-Base de datos relacional normalizada (3FN) con **54 tablas** organizadas por dominio, claves foráneas, restricciones `CHECK` y `UNIQUE`, y tablas de hechos *append-only* (intentos, respuestas y libro de puntos) que permiten auditar y recalcular cualquier total.
+Base de datos relacional normalizada (3FN) con **55 tablas** organizadas por dominio, claves foráneas, restricciones `CHECK` y `UNIQUE`, y tablas de hechos *append-only* (intentos, respuestas y libro de puntos) que permiten auditar y recalcular cualquier total.
 
 | Dominio | Tablas principales |
 |---|---|
 | Referencia | `departments`, `municipalities`, `grades`, `subject_areas`, `data_sources` |
 | Identidad | `users`, `roles`, `sessions`, tokens de verificación y recuperación, `consents` |
 | Perfil | `profiles`, `schools`, `school_campuses`, `avatars`, `school_requests` |
-| Catálogo | `courses`, `modules`, `lessons`, `competencies`, `course_*`, `learning_paths` |
+| Catálogo | `courses`, `modules`, `lessons`, `competencies`, `course_*`, `learning_paths`, `glossary_terms` |
 | Evaluación | `assessments`, `questions`, `question_options`, respuestas numéricas y de texto |
 | Progreso | `enrollments`, `lesson_progress`, `assessment_attempts`, `attempt_answers`, `review_items` |
 | Motivación | `activity_days`, `streaks`, `point_rules`, `point_ledger`, `badges`, `user_badges` |
@@ -285,7 +296,7 @@ Los archivos de `data/` conservan la licencia CC BY-SA 4.0 de sus titulares. Del
 - [x] **Fase 5 (parte B)** — Diagnóstico inicial y simulacros tipo Saber 11
 - [ ] Ampliación del catálogo (meta: 40 cursos)
 - [x] **Fase 6** — Modo docente y panel de acudientes
-- [ ] **Fase 7** — Aplicación instalable sin conexión y accesibilidad ampliada
+- [x] **Fase 7** — Aplicación instalable sin conexión y accesibilidad ampliada
 - [ ] **Fase 8** — Despliegue a producción
 
 ## Licencia
