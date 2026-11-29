@@ -25,16 +25,18 @@ export default defineEventHandler(async (event) => {
   if (t.needsChecks && !checksPass(await courseChecks(found.id))) {
     throw createError({ statusCode: 409, statusMessage: 'El curso tiene errores en las revisiones automáticas. Corrígelos antes de continuar.' })
   }
-  if (action === 'approve') {
-    const blocker = approvalBlocker(user.id, await lastSubmitter(found.id), (await getUserRoles(user.id)).includes('admin'))
-    if (blocker) throw createError({ statusCode: 403, statusMessage: blocker })
-  }
+  const isAdmin = (await getUserRoles(user.id)).includes('admin')
 
   return db.transaction(async (tx) => {
     // Bloqueo de la fila: dos editores no pueden mover el mismo curso a la vez.
     const [row] = await tx.select({ id: courses.id, status: courses.status }).from(courses).where(eq(courses.id, found.id)).for('update')
     if (!row || !t.from.includes(row.status)) {
       throw createError({ statusCode: 409, statusMessage: `El curso está «${COURSE_STATUS_LABELS[row?.status ?? 'draft']}»: esa acción ya no aplica. Recarga la página.` })
+    }
+    // Regla de los cuatro ojos: se comprueba con la fila bloqueada, para que nadie reenvíe el curso entre la revisión y la aprobación.
+    if (action === 'approve') {
+      const blocker = approvalBlocker(user.id, await lastSubmitter(row.id, tx), isAdmin)
+      if (blocker) throw createError({ statusCode: 403, statusMessage: blocker })
     }
     await tx
       .update(courses)

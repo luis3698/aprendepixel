@@ -41,9 +41,12 @@ export async function answerSummaries(ids: number[]) {
   return out
 }
 
-/** Quién envió el curso a revisión por última vez (para la regla de los cuatro ojos). */
-export async function lastSubmitter(courseId: number) {
-  const [row] = await useDb()
+/**
+ * Quién envió el curso a revisión por última vez (para la regla de los cuatro ojos).
+ * Acepta la transacción en curso para leerlo mientras la fila del curso está bloqueada.
+ */
+export async function lastSubmitter(courseId: number, db: Pick<ReturnType<typeof useDb>, 'select'> = useDb()) {
+  const [row] = await db
     .select({ actorUserId: courseReviewEvents.actorUserId })
     .from(courseReviewEvents)
     .where(and(eq(courseReviewEvents.courseId, courseId), eq(courseReviewEvents.action, 'submit')))
