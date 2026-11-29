@@ -19,6 +19,13 @@ export default defineNuxtConfig({
         { name: 'description', content: 'Plataforma educativa gratuita con estilo retro para estudiantes de primaria y secundaria en Colombia.' },
         { name: 'theme-color', content: '#0b120e' },
       ],
+      // Aplica las preferencias guardadas antes de pintar (evita un destello sin alto contraste o con texto pequeño).
+      script: [
+        {
+          innerHTML: `try{var p=JSON.parse(localStorage.getItem('ap-preferencias')||'{}'),h=document.documentElement;if(p.textSize)h.style.setProperty('--text-scale',p.textSize/100);if(p.highContrast)h.dataset.contrast='high';if(p.reducedMotion)h.dataset.motion='reduce'}catch(e){}`,
+          tagPosition: 'head',
+        },
+      ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },

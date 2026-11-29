@@ -31,8 +31,46 @@
   --font-pixel: "Press Start 2P", ui-monospace, monospace;
 }
 
+/*
+ * Alto contraste (preferencia del estudiante): negro puro, blanco puro y acentos más luminosos.
+ * Redefine los mismos tokens, así que todos los componentes lo heredan.
+ */
+html[data-contrast='high'] {
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-surface-2: #111111;
+  --color-border: #ffffff;
+  --color-text: #ffffff;
+  --color-muted: #f2f2f2;
+  --color-accent: #7dff9e;
+  --color-accent-strong: #7dff9e;
+  --color-accent-ink: #000000;
+  --color-focus: #ffff00;
+  --color-danger: #ff9e9e;
+  --color-warning: #ffe066;
+  --color-info: #9fe3ff;
+}
+html[data-contrast='high'] body {
+  background-image: none;
+}
+html[data-contrast='high'] a:not(.btn) {
+  text-decoration: underline;
+}
+
+/* Movimiento reducido elegido en la app (además del ajuste del sistema operativo). */
+html[data-motion='reduce'] *,
+html[data-motion='reduce'] *::before,
+html[data-motion='reduce'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
 @layer base {
   html {
+    /* Tamaño de texto elegido por el estudiante: escala todas las medidas en rem. */
+    font-size: calc(100% * var(--text-scale, 1));
     background: var(--color-bg);
     color: var(--color-text);
     font-family: var(--font-sans);

@@ -17,6 +17,8 @@ const error = ref('')
 const attempt = ref(0) // fuerza a reiniciar el control al reintentar
 const uid = useId()
 const { show: showRewards } = useRewards()
+const { prefs } = usePreferences()
+const stem = ref<HTMLElement>()
 
 async function check() {
   if (!response.value) {
@@ -51,7 +53,8 @@ function retry() {
 <template>
   <article class="pixel-frame flex flex-col gap-4 p-5" :aria-labelledby="`${uid}-stem`">
     <p class="text-xs font-bold uppercase tracking-wide text-muted">Pregunta {{ index }} de {{ total }}<template v-if="label"> · {{ label }}</template></p>
-    <div :id="`${uid}-stem`" class="prose-pixel !max-w-none" v-html="question.stemHtml" />
+    <div :id="`${uid}-stem`" ref="stem" class="prose-pixel !max-w-none" v-html="question.stemHtml" />
+    <ReadAloud v-if="prefs.ttsEnabled" :target="() => stem" compact label="Escuchar la pregunta" />
 
     <QuizQuestionInput :key="attempt" :question="question" :labelledby="`${uid}-stem`" :disabled="!!feedback" :solution="feedback?.correct === false ? null : feedback?.solution" @change="response = $event" />
 

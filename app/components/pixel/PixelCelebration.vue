@@ -7,6 +7,7 @@
  */
 const props = defineProps<{ trigger: number }>()
 const visible = ref(false)
+const { reduceMotion } = usePreferences()
 let timer: ReturnType<typeof setTimeout> | undefined
 
 watch(
@@ -38,12 +39,12 @@ const sparkles = [
     <div v-if="visible" class="pointer-events-none fixed inset-0 z-50 flex items-center justify-center" aria-hidden="true">
       <div class="celebrate-stage relative">
         <span
-          v-for="(s, i) in sparkles"
+          v-for="(s, i) in (reduceMotion ? [] : sparkles)"
           :key="i"
           class="sparkle absolute left-1/2 top-1/2 size-3"
           :style="{ '--x': `${s.x}px`, '--y': `${s.y}px`, background: s.c, animationDelay: `${s.d}ms` }"
         />
-        <div class="pixi-jump rounded border-2 border-accent bg-surface p-3 shadow-[4px_4px_0_0_#14532d]">
+        <div :class="!reduceMotion && 'pixi-jump'" class="rounded border-2 border-accent bg-surface p-3 shadow-[4px_4px_0_0_#14532d]">
           <PixelPixiMascot :size="88" mood="happy" />
           <p class="pixel-title mt-2 text-center text-xs text-accent">¡Bien!</p>
         </div>

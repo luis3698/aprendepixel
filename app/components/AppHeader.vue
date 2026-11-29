@@ -27,11 +27,14 @@ const links = [
           </li>
         </ul>
       </nav>
-      <NuxtLink v-if="user" :to="homeFor(user)" class="flex items-center gap-2 font-bold" :aria-label="`Tu cuenta: ${user.profile?.alias}`">
-        <PixelAvatar :code="user.profile?.avatarCode" :size="28" />
-        <span class="hidden max-w-32 truncate sm:inline">{{ user.profile?.alias }}</span>
-      </NuxtLink>
-      <NuxtLink v-else to="/acceso" class="btn btn-primary !min-h-10 !py-2 text-sm">Ingresar</NuxtLink>
+      <div class="flex items-center gap-3">
+        <ClientOnly><AccessibilityMenu /></ClientOnly>
+        <NuxtLink v-if="user" :to="homeFor(user)" class="flex items-center gap-2 font-bold" :aria-label="`Tu cuenta: ${user.profile?.alias}`">
+          <PixelAvatar :code="user.profile?.avatarCode" :size="28" />
+          <span class="hidden max-w-32 truncate sm:inline">{{ user.profile?.alias }}</span>
+        </NuxtLink>
+        <NuxtLink v-else to="/acceso" class="btn btn-primary !min-h-10 !py-2 text-sm">Ingresar</NuxtLink>
+      </div>
     </div>
   </header>
 

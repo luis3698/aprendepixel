@@ -16,6 +16,10 @@ export type Me = {
     schoolId: number | null
     schoolName: string | null
     rankingVisibility: 'private' | 'school' | 'public'
+    textSize: number
+    highContrast: boolean
+    reducedMotion: boolean
+    ttsEnabled: boolean
     onboardingDone: boolean
   } | null
 }

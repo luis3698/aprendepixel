@@ -17,6 +17,10 @@ export default defineEventHandler(async (event) => {
       schoolId: schools.id,
       schoolName: schools.name,
       rankingVisibility: profiles.rankingVisibility,
+      textSize: profiles.textSize,
+      highContrast: profiles.highContrast,
+      reducedMotion: profiles.reducedMotion,
+      ttsEnabled: profiles.ttsEnabled,
       onboardingCompletedAt: profiles.onboardingCompletedAt,
     })
     .from(profiles)
