@@ -71,6 +71,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - Progreso persistente y botón **"Continuar estudiando"**.
 - **Repaso inteligente** (repetición espaciada con el sistema Leitner): las preguntas falladas vuelven en 1, 3, 7, 14 y 30 días hasta dominarlas.
 - **Práctica adaptativa**: las preguntas se ajustan al nivel del estudiante en cada área (sube si acierta, baja si falla) y un modo refuerzo trabaja el área más débil.
+- **Ejercicios interactivos**: ubicar puntos en la recta numérica, sombrear fracciones en figuras y construir gráficas de barras, también con teclado y en el celular.
 - **Rutas de aprendizaje**: secuencias de cursos hacia una meta, con progreso global.
 - **Mapa de mundos**: cada área es un mundo pixel art con estaciones por banda de grados.
 - **Diagnóstico inicial** por banda de grados (10 preguntas, 2 por área) con resultados por área y cursos recomendados adecuados a la edad.

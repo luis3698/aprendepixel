@@ -10,7 +10,13 @@ const html = computed(() => {
   if (s.options) return s.options.map(label).join(' · ')
   if (s.order) return s.order.map((k, i) => `${i + 1}. ${label(k)}`).join(' → ')
   if (s.pairs) return Object.entries(s.pairs).map(([k, v]) => `${label(k)} → ${v}`).join(' · ')
-  if (s.value !== undefined) return `${String(s.value).replace('.', ',')}${props.question.unit ? ` ${props.question.unit}` : ''}`
+  if (s.value !== undefined) {
+    const w = props.question.widget
+    if (w?.kind === 'fraction') return `sombrear ${s.value} de ${w.parts} partes`
+    if (w?.kind === 'number_line') return numberLabel(s.value, w.step, w.fractions)
+    if (w?.kind === 'bar_chart' && w.ask !== undefined) return `la barra «${w.bars[w.ask]!.label}» llega a ${numberLabel(s.value, w.step, false)}${w.unit ? ` ${w.unit}` : ''}`
+    return `${String(s.value).replace('.', ',')}${props.question.unit ? ` ${props.question.unit}` : ''}`
+  }
   if (s.text) return s.text
   return ''
 })

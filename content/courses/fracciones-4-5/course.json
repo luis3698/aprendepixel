@@ -74,6 +74,50 @@
               "explanation": "2 → medios, 3 → tercios, 8 → octavos.",
               "difficulty": 1,
               "competency": "MAT-1"
+            },
+            {
+              "key": "p1-sombrear",
+              "type": "numeric",
+              "stem": "La arepa se partió en **8 partes iguales**. Sombrea **3/8** de la arepa.",
+              "widget": {
+                "kind": "fraction",
+                "shape": "circle",
+                "parts": 8
+              },
+              "value": 3,
+              "explanation": "El denominador 8 dice en cuántas partes iguales se partió la arepa y el numerador 3 dice cuántas tomamos: se sombrean **3 de las 8 partes**.",
+              "hint": "El numerador te dice cuántas partes sombrear.",
+              "difficulty": 1,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p1-figura",
+              "type": "single_choice",
+              "stem": "¿Qué fracción de la barra está **sombreada**?",
+              "widget": {
+                "kind": "fraction",
+                "shape": "bar",
+                "parts": 5,
+                "shaded": 2
+              },
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2/5",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "3/5"
+                },
+                {
+                  "key": "c",
+                  "label": "2/3"
+                }
+              ],
+              "explanation": "La barra tiene **5 partes iguales** (denominador) y **2 están sombreadas** (numerador): 2/5. Ojo: 2/3 compara las sombreadas con las que no lo están.",
+              "difficulty": 1,
+              "competency": "MAT-1"
             }
           ]
         },
@@ -138,6 +182,56 @@
                 { "key": "d", "label": "5/4" }
               ],
               "explanation": "Todas tienen denominador 4: avanzan 1, 2, 3 y 5 saltos de un cuarto desde el 0.",
+              "difficulty": 2,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p3-ubicar",
+              "type": "numeric",
+              "stem": "Ubica **3/4** en la recta numérica.",
+              "widget": {
+                "kind": "number_line",
+                "min": 0,
+                "max": 2,
+                "step": 0.25,
+                "labelEvery": 4,
+                "fractions": true
+              },
+              "value": 0.75,
+              "explanation": "Entre 0 y 1 hay **4 saltos de un cuarto**. 3/4 está a 3 saltos del 0, justo antes de llegar al 1.",
+              "hint": "Cuenta los saltos de un cuarto desde el 0.",
+              "difficulty": 2,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p3-punto",
+              "type": "single_choice",
+              "stem": "La recta va de 0 a 1 y está dividida en partes iguales. ¿Qué fracción marca el **punto azul**?",
+              "widget": {
+                "kind": "number_line",
+                "min": 0,
+                "max": 1,
+                "step": 0.2,
+                "labelEvery": 5,
+                "fractions": true,
+                "point": 0.6
+              },
+              "options": [
+                {
+                  "key": "a",
+                  "label": "3/5",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "3/6"
+                },
+                {
+                  "key": "c",
+                  "label": "2/5"
+                }
+              ],
+              "explanation": "De 0 a 1 hay **5 partes iguales**, así que cada salto es 1/5. El punto está a 3 saltos del 0: **3/5**. (Contar las 6 rayitas en vez de los 5 espacios lleva al error 3/6).",
               "difficulty": 2,
               "competency": "MAT-1"
             }
@@ -226,6 +320,21 @@
               "explanation": "De 3 a 12 se multiplica por 4, así que el numerador también: 2 × 4 = **8**. Entonces 2/3 = 8/12.",
               "hint": "¿Por cuánto se multiplicó el 3 para llegar a 12?",
               "difficulty": 2,
+              "competency": "MAT-2"
+            },
+            {
+              "key": "p4-sombrear-equivalente",
+              "type": "numeric",
+              "stem": "La cuadrícula tiene **12 partes iguales**. Sombrea una parte **equivalente a 3/4** de la cuadrícula.",
+              "widget": {
+                "kind": "fraction",
+                "shape": "grid",
+                "parts": 12
+              },
+              "value": 9,
+              "explanation": "Para pasar de cuartos a doceavos se multiplica por 3 arriba y abajo: 3/4 = **9/12**. Debes sombrear 9 partes.",
+              "hint": "¿Por cuánto multiplicas 4 para llegar a 12?",
+              "difficulty": 3,
               "competency": "MAT-2"
             }
           ]
@@ -443,6 +552,89 @@
               "hint": "Primero divide entre el denominador.",
               "difficulty": 3,
               "competency": "MAT-2"
+            },
+            {
+              "key": "p9-grafica",
+              "type": "numeric",
+              "stem": "En la tienda escolar se vendieron 6 empanadas, 4 arepas, **8 jugos** y 5 frutas. La gráfica está incompleta: **construye la barra de jugos**.",
+              "widget": {
+                "kind": "bar_chart",
+                "title": "Ventas del lunes",
+                "unit": "unidades",
+                "max": 10,
+                "step": 1,
+                "bars": [
+                  {
+                    "label": "Empanadas",
+                    "value": 6
+                  },
+                  {
+                    "label": "Arepas",
+                    "value": 4
+                  },
+                  {
+                    "label": "Jugos"
+                  },
+                  {
+                    "label": "Frutas",
+                    "value": 5
+                  }
+                ],
+                "ask": 2
+              },
+              "value": 8,
+              "explanation": "Los datos dicen que se vendieron **8 jugos**, así que la barra debe llegar hasta la línea del 8.",
+              "difficulty": 1,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p9-leer-grafica",
+              "type": "single_choice",
+              "stem": "Según la gráfica, ¿qué **fracción** de las 20 ventas del martes fueron empanadas?",
+              "widget": {
+                "kind": "bar_chart",
+                "title": "Ventas del martes",
+                "unit": "unidades",
+                "max": 10,
+                "step": 1,
+                "bars": [
+                  {
+                    "label": "Empanadas",
+                    "value": 5
+                  },
+                  {
+                    "label": "Arepas",
+                    "value": 3
+                  },
+                  {
+                    "label": "Jugos",
+                    "value": 8
+                  },
+                  {
+                    "label": "Frutas",
+                    "value": 4
+                  }
+                ]
+              },
+              "options": [
+                {
+                  "key": "a",
+                  "label": "5/20, es decir 1/4",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "5/15, es decir 1/3"
+                },
+                {
+                  "key": "c",
+                  "label": "1/5"
+                }
+              ],
+              "explanation": "Se vendieron 5 + 3 + 8 + 4 = 20 productos y 5 fueron empanadas: **5/20**, que simplificada es **1/4**.",
+              "hint": "Suma todas las barras para saber el total.",
+              "difficulty": 3,
+              "competency": "MAT-1"
             }
           ]
         }

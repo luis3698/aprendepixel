@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { widgetProblems, widgetSchema } from '../../shared/utils/widgets'
 
 /**
  * Formato de los archivos de contenido: content/courses/<slug>/course.json
@@ -17,11 +18,13 @@ const base = {
   difficulty: z.number().int().min(1).max(5),
   competency: z.string().optional(),
   points: z.number().int().min(1).max(10).default(1),
+  /** Ejercicio interactivo opcional; ver shared/utils/widgets.ts. */
+  widget: widgetSchema.optional(),
 }
 
 const option = z.object({ key: z.string().regex(/^[a-z0-9]{1,10}$/), label: md.max(500), correct: z.boolean().default(false) })
 
-export const questionSchema = z.discriminatedUnion('type', [
+const questionUnion = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('single_choice'), options: z.array(option).min(2).max(6) }).refine(
     (q) => q.options.filter((o) => o.correct).length === 1,
     'single_choice requiere exactamente 1 opción correcta',
@@ -45,6 +48,12 @@ export const questionSchema = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('numeric'), value: z.number(), tolerance: z.number().min(0).default(0), unit: z.string().max(30).optional() }),
   z.object({ ...base, type: z.literal('short_text'), accepted: z.array(z.string().trim().min(1).max(255)).min(1) }),
 ])
+
+/** Pregunta + coherencia de su ejercicio interactivo con la respuesta. */
+export const questionSchema = questionUnion.superRefine((q, ctx) => {
+  if (!q.widget) return
+  for (const message of widgetProblems(q.widget, q.type, q.type === 'numeric' ? q.value : undefined)) ctx.addIssue({ code: 'custom', message: `${q.key}: ${message}` })
+})
 
 const assessment = z.object({
   title: z.string().min(1).max(160),

@@ -3,7 +3,7 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–7 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
+**Estado:** Fases 1–7 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (193 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
 
 ## Mejoras seleccionadas por el usuario (en orden de implementación)
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
@@ -13,7 +13,7 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - [x] 5. Exportar avance del grupo: botones en el grupo del docente. CSV para Excel (separador «;», BOM UTF-8, protegido contra fórmulas) y página `/docente/informe/:id` imprimible en PDF (A4 horizontal) con resumen por curso y avance por estudiante. Solo alias; solo el docente dueño del grupo puede exportar.
 - [x] 6. Simulacros y diagnósticos asignados a grupos: tabla `class_group_test_assignments` (migración 0013). El docente los asigna con fecha límite opcional y ve quién la presentó, su porcentaje y si la entregó tarde; solo cuentan los intentos posteriores a la asignación. El estudiante las ve en «Mis grupos» con enlace directo. Incluidas en el CSV y el informe PDF.
 - [x] 7. Práctica adaptativa en `/practica`: nivel por área de 1 a 5 (modelo tipo Elo), la siguiente pregunta se elige cerca de la zona de reto y evitando repetir; modo refuerzo que elige el área más débil; sesiones de 10 preguntas; los errores pasan al repaso y no otorga puntos. Solo usa preguntas de práctica de lección (no revela retos, finales ni simulacros). Tablas `adaptive_skills` y `adaptive_answers` (migración 0014).
-- [ ] 8. Ejercicios interactivos (recta numérica, fracciones con figuras, gráficas)
+- [x] 8. Ejercicios interactivos: campo opcional `widget` en las preguntas (migración 0015, `shared/utils/widgets.ts`). Recta numérica (ubicar un punto, con fracciones o decimales), fracción con figura (sombrear partes de un círculo, barra o cuadrícula) y gráfica de barras (construir la barra que falta). En preguntas numéricas la figura es la forma de responder; en las demás solo se muestra. Funcionan con mouse, dedo y teclado (flechas, Inicio/Fin, Enter), se adaptan al ancho del celular y tienen tabla equivalente para lectores de pantalla. La configuración nunca incluye la respuesta y el importador rechaza ejercicios incoherentes. 7 preguntas nuevas en «Fracciones» (4.º–5.º).
 - [ ] 9. Panel de editores (borrador → revisión → publicado)
 - [ ] 10. Pruebas de práctica tipo Saber para 3.º, 4.º, 5.º y 9.º (no oficiales)
 - [ ] 11. Más simulacros Saber 11 y simulacros por área
@@ -99,6 +99,7 @@ Cuenta de prueba local: `tests/fixtures/demo-accounts.json`.
 - `content/competencies.json`: competencias por área (códigos LC-, MAT-, SC-, CN-, ING-). Referencia ICFES a validar contra la guía vigente.
 - `content/courses/<slug>/course.json` + `lessons/<clave>.md`. Esquema Zod en `server/content/schema.ts` (valida claves únicas, 1 correcta en single_choice, etc.).
 - 7 tipos de pregunta: single_choice, multi_choice, true_false (`answer`), matching (`pairs`), ordering (`items` en orden correcto), numeric (`value`, `tolerance`, `unit`), short_text (`accepted`).
+- Ejercicio interactivo opcional en cualquier pregunta: `widget` con `kind` = `number_line` (`min`, `max`, `step`, `labelEvery`, `fractions`, `point` solo si no es numérica), `fraction` (`shape`: circle/bar/grid, `parts`, `shaded` solo si no es numérica) o `bar_chart` (`max`, `step`, `bars`, `ask` = barra que construye el estudiante, sin valor). En preguntas numéricas la respuesta es el número que se forma con la figura.
 - El importador usa claves estables: reimportar NO duplica ni borra progreso (verificado). Lecciones/módulos eliminados del JSON se borran (cascada a su progreso); preguntas eliminadas pasan a `retired`.
 
 ## Estructura clave

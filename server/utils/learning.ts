@@ -14,6 +14,7 @@ import {
   questionTextAnswers,
 } from '../database/schema'
 import type { AnswerKey } from './grading'
+import type { Widget } from '../../shared/utils/widgets'
 
 export const SCORING_VERSION = '2026.1'
 
@@ -49,7 +50,7 @@ function shuffle<T>(arr: T[]): T[] {
 /** Preguntas de una evaluación en formato PÚBLICO: sin ninguna pista de la respuesta correcta. */
 export async function getPublicQuestions(assessmentId: number) {
   const rows = await useDb()
-    .select({ id: questions.id, publicId: questions.publicId, type: questions.type, stemMd: questions.stemMd, hintMd: questions.hintMd, points: assessmentQuestions.points })
+    .select({ id: questions.id, publicId: questions.publicId, type: questions.type, stemMd: questions.stemMd, hintMd: questions.hintMd, widget: questions.widget, points: assessmentQuestions.points })
     .from(assessmentQuestions)
     .innerJoin(questions, eq(questions.id, assessmentQuestions.questionId))
     .where(and(eq(assessmentQuestions.assessmentId, assessmentId), eq(questions.status, 'published')))
@@ -61,14 +62,14 @@ export async function getPublicQuestions(assessmentId: number) {
 export async function getPublicQuestionsByIds(ids: number[]) {
   if (!ids.length) return []
   const rows = await useDb()
-    .select({ id: questions.id, publicId: questions.publicId, type: questions.type, stemMd: questions.stemMd, hintMd: questions.hintMd, points: sql<number>`1` })
+    .select({ id: questions.id, publicId: questions.publicId, type: questions.type, stemMd: questions.stemMd, hintMd: questions.hintMd, widget: questions.widget, points: sql<number>`1` })
     .from(questions)
     .where(and(inArray(questions.id, ids), eq(questions.status, 'published')))
   const byId = new Map(rows.map((r) => [r.id, r]))
   return toPublicQuestions(ids.map((id) => byId.get(id)).filter((r) => !!r))
 }
 
-type QuestionRow = { id: number; publicId: string; type: (typeof questions.type.enumValues)[number]; stemMd: string; hintMd: string | null; points: number }
+type QuestionRow = { id: number; publicId: string; type: (typeof questions.type.enumValues)[number]; stemMd: string; hintMd: string | null; widget: Widget | null; points: number }
 
 async function toPublicQuestions(rows: QuestionRow[]) {
   const db = useDb()
@@ -85,7 +86,7 @@ async function toPublicQuestions(rows: QuestionRow[]) {
 
   return rows.map((q) => {
     const own = opts.filter((o) => o.questionId === q.id)
-    const base = { id: q.publicId, type: q.type, stemHtml: renderMd(q.stemMd), hintHtml: q.hintMd ? renderMd(q.hintMd) : null, points: q.points }
+    const base = { id: q.publicId, type: q.type, stemHtml: renderMd(q.stemMd), hintHtml: q.hintMd ? renderMd(q.hintMd) : null, points: q.points, widget: q.widget ?? null }
     switch (q.type) {
       case 'true_false':
         return { ...base, options: own.map((o) => ({ key: o.key, labelHtml: renderMdInline(o.labelMd) })) }

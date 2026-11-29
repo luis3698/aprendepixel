@@ -1,3 +1,5 @@
+import type { Widget } from '#shared/utils/widgets'
+
 /** Tipos compartidos de la interfaz de aprendizaje (reflejan las respuestas de la API). */
 export type CourseSummary = {
   slug: string
@@ -26,6 +28,8 @@ export type PublicQuestion = {
   options?: { key: string; labelHtml: string }[]
   choices?: string[]
   unit?: string | null
+  /** Ejercicio interactivo opcional (recta numérica, fracción, gráfica de barras). */
+  widget?: Widget | null
 }
 
 export type Solution = {

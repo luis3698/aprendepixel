@@ -55,6 +55,7 @@ async function upsertQuestion(tx: Tx, slug: string, q: QuestionContent, competen
     stemMd: q.stem,
     explanationMd: q.explanation,
     hintMd: q.hint ?? null,
+    widget: q.widget ?? null,
     difficulty: q.difficulty,
     competencyId: competencyId ?? null,
     status: 'published' as const,

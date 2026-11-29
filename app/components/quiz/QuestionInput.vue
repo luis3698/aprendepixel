@@ -5,6 +5,7 @@ import type { PublicQuestion, Response, Solution } from '~/types/learning'
  * Control de respuesta para los 7 tipos de pregunta. Accesible con teclado:
  * - ordenar: botones Subir/Bajar (sin arrastrar).
  * - emparejar: un selector por elemento.
+ * - ejercicios interactivos (recta, fracción, gráfica): reemplazan la casilla numérica.
  * Emite la respuesta normalizada o null si está incompleta.
  */
 const props = defineProps<{ question: PublicQuestion; disabled?: boolean; solution?: Solution | null; labelledby?: string }>()
@@ -17,6 +18,9 @@ const order = ref<string[]>(props.question.type === 'ordering' ? props.question.
 const pairs = reactive<Record<string, string>>({})
 const numeric = ref('')
 const text = ref('')
+const widgetValue = ref<number | null>(null)
+/** La figura es la forma de responder (solo en preguntas numéricas). */
+const interactive = computed(() => !!props.question.widget && props.question.type === 'numeric')
 const live = ref('')
 
 const labelOf = (key: string) => props.question.options?.find((o) => o.key === key)?.labelHtml ?? key
@@ -34,6 +38,7 @@ const response = computed<Response | null>(() => {
     case 'matching':
       return q.options!.every((o) => pairs[o.key]) ? { pairs: { ...pairs } } : null
     case 'numeric': {
+      if (interactive.value) return widgetValue.value !== null ? { value: widgetValue.value } : null
       const n = parseColombianNumber(numeric.value)
       return n !== null ? { value: n } : null
     }
@@ -67,6 +72,16 @@ const inputClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 te
 
 <template>
   <div class="flex flex-col gap-3">
+    <QuizInteractiveWidget
+      v-if="question.widget"
+      v-model="widgetValue"
+      :widget="question.widget"
+      :interactive="interactive"
+      :disabled="disabled"
+      :correct-value="interactive ? solution?.value : undefined"
+      :labelledby="labelledby"
+    />
+
     <!-- Selección única / verdadero-falso -->
     <div v-if="question.type === 'single_choice' || question.type === 'true_false'" role="radiogroup" :aria-labelledby="labelledby" class="grid gap-2" :class="question.type === 'true_false' && 'sm:grid-cols-2'">
       <label v-for="o in question.options" :key="o.key" class="flex cursor-pointer items-center gap-3 rounded border-2 border-border p-3 hover:border-accent/60" :class="[single === o.key && 'border-accent/80', optionState(o.key)]">
@@ -111,7 +126,7 @@ const inputClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 te
     </div>
 
     <!-- Numérica -->
-    <div v-else-if="question.type === 'numeric'" class="flex items-center gap-3">
+    <div v-else-if="question.type === 'numeric' && !interactive" class="flex items-center gap-3">
       <label :for="`${uid}-num`" class="sr-only">Tu respuesta numérica</label>
       <input :id="`${uid}-num`" v-model="numeric" type="text" inputmode="decimal" autocomplete="off" placeholder="Escribe un número" :disabled="disabled" :class="[inputClass, 'max-w-48']">
       <span v-if="question.unit" class="text-muted">{{ question.unit }}</span>

@@ -6,6 +6,7 @@ import {
   datetime,
   decimal,
   index,
+  json,
   mysqlEnum,
   mysqlTable,
   primaryKey,
@@ -19,6 +20,7 @@ import { fk, id, timestamps } from './_columns'
 import { competencies, courses, lessons, modules } from './catalog'
 import { dataSources } from './reference'
 import { users } from './identity'
+import type { Widget } from '../../../shared/utils/widgets'
 
 /**
  * Dominio: evaluación.
@@ -79,6 +81,8 @@ export const questions = mysqlTable(
     stemMd: text('stem_md').notNull(),
     explanationMd: text('explanation_md').notNull(),
     hintMd: text('hint_md'),
+    /** Ejercicio interactivo opcional (recta numérica, fracción con figura, gráfica). Nunca incluye la respuesta. */
+    widget: json('widget').$type<Widget>(),
     difficulty: tinyint('difficulty', { unsigned: true }).notNull(),
     competencyId: fk('competency_id').references(() => competencies.id, { onDelete: 'restrict' }),
     sourceId: fk('source_id').references(() => dataSources.id, { onDelete: 'restrict' }),
