@@ -1,6 +1,6 @@
-import { asc, count, desc, eq, inArray } from 'drizzle-orm'
+import { count, desc, eq } from 'drizzle-orm'
 import { z } from 'zod'
-import { profiles, questionNumericAnswers, questionOptions, questionReports, questions, questionTextAnswers } from '../../../database/schema'
+import { profiles, questionReports, questions } from '../../../database/schema'
 
 /**
  * GET /api/editor/reports?status=open — cola de reportes para editores y administradores.
@@ -64,26 +64,3 @@ export default defineEventHandler(async (event) => {
   }
   return { openTotal: openTotal?.n ?? 0, items: [...groups.values()] }
 })
-
-/** Respuesta correcta en texto legible para que el editor pueda verificar el reporte. */
-async function answerSummaries(ids: number[]) {
-  const out = new Map<number, string[]>()
-  if (!ids.length) return out
-  const db = useDb()
-  const [opts, nums, texts] = await Promise.all([
-    db.select().from(questionOptions).where(inArray(questionOptions.questionId, ids)).orderBy(asc(questionOptions.questionId), asc(questionOptions.position)),
-    db.select().from(questionNumericAnswers).where(inArray(questionNumericAnswers.questionId, ids)),
-    db.select().from(questionTextAnswers).where(inArray(questionTextAnswers.questionId, ids)),
-  ])
-  const add = (id: number, line: string) => out.set(id, [...(out.get(id) ?? []), line])
-  for (const o of opts) {
-    if (o.matchKey) add(o.questionId, `${o.labelMd} → ${o.matchKey}`)
-    else if (o.correctPosition != null) add(o.questionId, `${o.correctPosition}. ${o.labelMd}`)
-    else add(o.questionId, `${o.isCorrect ? '✔' : '✘'} ${o.labelMd}`)
-  }
-  for (const n of nums) add(n.questionId, `= ${Number(n.value)}${Number(n.tolerance) ? ` (± ${Number(n.tolerance)})` : ''}`)
-  for (const t of texts) add(t.questionId, `Aceptada: ${t.acceptedText}`)
-  // El ordenamiento se muestra en el orden correcto.
-  for (const [id, lines] of out) if (/^\d+\. /.test(lines[0] ?? '')) out.set(id, [...lines].sort((a, b) => parseInt(a) - parseInt(b)))
-  return out
-}

@@ -40,6 +40,22 @@ export type Solution = {
   text?: string
 }
 
+/** Pregunta en la vista de revisión de editores (incluye la respuesta). */
+export type EditorQuestion = {
+  id: string
+  key: string
+  type: string
+  difficulty: number
+  stemHtml: string
+  explanationHtml: string
+  hintHtml: string | null
+  widget: Widget | null
+  answer: string[]
+  /** Valor correcto de las preguntas numéricas (para dibujarlo en el ejercicio). */
+  correctValue: number | null
+  openReports: number
+}
+
 export type Feedback = { correct: boolean; explanationHtml: string; solution: Solution }
 
 export type Response =

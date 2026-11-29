@@ -10,47 +10,7 @@ import { eq, inArray } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/mysql2'
 import mysql from 'mysql2/promise'
 import * as s from '../schema'
-import { grade, solutionFor, type AnswerKey } from '../../utils/grading'
-
-function correctResponse(k: AnswerKey): unknown {
-  const sol = solutionFor(k) as Record<string, unknown>
-  switch (k.type) {
-    case 'single_choice':
-    case 'true_false':
-      return { option: (sol.options as string[])[0] }
-    case 'multi_choice':
-      return { options: sol.options }
-    case 'ordering':
-      return { order: sol.order }
-    case 'matching':
-      return { pairs: sol.pairs }
-    case 'numeric':
-      return { value: sol.value }
-    case 'short_text':
-      return { text: sol.text }
-  }
-}
-
-function wrongResponse(k: AnswerKey): unknown {
-  switch (k.type) {
-    case 'single_choice':
-    case 'true_false':
-      return { option: k.options.find((o) => !o.isCorrect)?.key ?? 'zz' }
-    case 'multi_choice':
-      return { options: k.options.filter((o) => !o.isCorrect).map((o) => o.key) }
-    case 'ordering':
-      return { order: [...(solutionFor(k) as { order: string[] }).order].reverse() }
-    case 'matching': {
-      const keys = k.options.map((o) => o.key)
-      const vals = k.options.map((o) => o.matchKey!)
-      return { pairs: Object.fromEntries(keys.map((key, i) => [key, vals[(i + 1) % vals.length]])) }
-    }
-    case 'numeric':
-      return { value: (k.numeric?.value ?? 0) + (k.numeric?.tolerance ?? 0) + 1 }
-    case 'short_text':
-      return { text: 'respuesta-incorrecta-de-prueba' }
-  }
-}
+import { answerKeyProblems, type AnswerKey } from '../../utils/grading'
 
 async function main() {
   const pool = mysql.createPool({ uri: process.env.NUXT_DATABASE_URL!, timezone: 'Z' })
@@ -74,8 +34,7 @@ async function main() {
       numeric: n ? { value: Number(n.value), tolerance: Number(n.tolerance) } : null,
       accepted: texts.filter((t) => t.questionId === q.id).map((t) => t.acceptedText),
     }
-    if (!grade(key, correctResponse(key))) problems.push(`✗ ${q.key}: la respuesta correcta NO se acepta`)
-    if (grade(key, wrongResponse(key))) problems.push(`✗ ${q.key}: una respuesta incorrecta se acepta`)
+    for (const p of answerKeyProblems(key)) problems.push(`✗ ${q.key}: ${p}`)
   }
 
   console.log(`Preguntas revisadas: ${qs.length} · por tipo: ${JSON.stringify(byType)}`)

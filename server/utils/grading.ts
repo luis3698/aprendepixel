@@ -79,3 +79,38 @@ export function solutionFor(key: AnswerKey) {
       return { text: key.accepted?.[0] }
   }
 }
+
+/**
+ * Respuestas de muestra para revisar la coherencia de una clave:
+ * la correcta debe aceptarse y la incorrecta rechazarse (lo usan content:check y el panel de editores).
+ */
+export function sampleResponses(k: AnswerKey): { correct: unknown; wrong: unknown } {
+  const sol = solutionFor(k) as Record<string, unknown>
+  switch (k.type) {
+    case 'single_choice':
+    case 'true_false':
+      return { correct: { option: (sol.options as string[])[0] }, wrong: { option: k.options.find((o) => !o.isCorrect)?.key ?? 'zz' } }
+    case 'multi_choice':
+      return { correct: { options: sol.options }, wrong: { options: k.options.filter((o) => !o.isCorrect).map((o) => o.key) } }
+    case 'ordering':
+      return { correct: { order: sol.order }, wrong: { order: [...(sol.order as string[])].reverse() } }
+    case 'matching': {
+      const keys = k.options.map((o) => o.key)
+      const vals = k.options.map((o) => o.matchKey!)
+      return { correct: { pairs: sol.pairs }, wrong: { pairs: Object.fromEntries(keys.map((key, i) => [key, vals[(i + 1) % vals.length]])) } }
+    }
+    case 'numeric':
+      return { correct: { value: sol.value }, wrong: { value: (k.numeric?.value ?? 0) + (k.numeric?.tolerance ?? 0) + 1 } }
+    case 'short_text':
+      return { correct: { text: sol.text }, wrong: { text: 'respuesta-incorrecta-de-prueba' } }
+  }
+}
+
+/** Problemas de una clave de respuesta (vacío = coherente). */
+export function answerKeyProblems(k: AnswerKey): string[] {
+  const { correct, wrong } = sampleResponses(k)
+  const out: string[] = []
+  if (!grade(k, correct)) out.push('la respuesta correcta NO se acepta')
+  if (grade(k, wrong)) out.push('una respuesta incorrecta se acepta')
+  return out
+}

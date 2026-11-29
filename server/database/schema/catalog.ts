@@ -17,6 +17,7 @@ import {
 } from 'drizzle-orm/mysql-core'
 import { fk, id, timestamps } from './_columns'
 import { dataSources, grades, subjectAreas } from './reference'
+import { users } from './identity'
 
 /**
  * Dominio: currículo y catálogo de cursos.
@@ -186,4 +187,29 @@ export const lessons = mysqlTable(
     ...timestamps,
   },
   (t) => [uniqueIndex('uq_lessons_module_key').on(t.moduleId, t.key), index('idx_lessons_module_position').on(t.moduleId, t.position)],
+)
+
+/** Estados editoriales de un curso (ver shared/utils/editorial.ts). */
+export const COURSE_STATUSES = ['draft', 'review', 'published', 'archived'] as const
+
+/**
+ * Historial editorial de cada curso (append-only): quién lo movió de estado, cuándo y por qué.
+ * from_status NULL = el curso se creó al importar el contenido. from = to = contenido reimportado.
+ * Si se borra la cuenta de quien actuó, el evento se conserva sin autor (SET NULL).
+ */
+export const courseReviewEvents = mysqlTable(
+  'course_review_events',
+  {
+    id: id(),
+    courseId: fk('course_id')
+      .notNull()
+      .references(() => courses.id, { onDelete: 'cascade' }),
+    fromStatus: mysqlEnum('from_status', COURSE_STATUSES),
+    toStatus: mysqlEnum('to_status', COURSE_STATUSES).notNull(),
+    action: varchar('action', { length: 30 }).notNull(),
+    actorUserId: fk('actor_user_id').references(() => users.id, { onDelete: 'set null' }),
+    note: varchar('note', { length: 500 }),
+    ...timestamps,
+  },
+  (t) => [index('idx_course_review_events_course').on(t.courseId, t.createdAt)],
 )

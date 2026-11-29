@@ -76,6 +76,7 @@ export const courseSchema = z
     license: z.string().min(2),
     version: z.string().min(1),
     reviewedAt: z.string().date(),
+    /** Estado inicial (solo al crear el curso); luego se cambia desde el panel de editores. */
     status: z.enum(['draft', 'review', 'published']).default('published'),
     competencies: z.array(z.string()).default([]),
     prerequisites: z.array(z.string()).default([]),

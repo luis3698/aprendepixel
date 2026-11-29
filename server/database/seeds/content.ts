@@ -174,7 +174,6 @@ async function importCourse(db: Db, c: CourseContent, lessonMd: Map<string, stri
       areaId: area!.id,
       difficulty: c.difficulty,
       estimatedMinutes: c.estimatedMinutes,
-      status: c.status,
       isDemo: true,
       author: c.author,
       license: c.license,
@@ -182,9 +181,18 @@ async function importCourse(db: Db, c: CourseContent, lessonMd: Map<string, stri
       reviewedAt: new Date(c.reviewedAt),
       contentHash: hash,
     }
-    await tx.insert(s.courses).values({ publicId: ulid(), slug: c.slug, ...values }).onDuplicateKeyUpdate({ set: values })
-    const [course] = await tx.select({ id: s.courses.id }).from(s.courses).where(eq(s.courses.slug, c.slug))
-    const courseId = course!.id
+    // El estado del archivo solo se usa al crear el curso; después lo maneja el panel de editores (/editor/cursos).
+    const [prev] = await tx.select({ id: s.courses.id, status: s.courses.status }).from(s.courses).where(eq(s.courses.slug, c.slug))
+    let courseId: number
+    if (prev) {
+      await tx.update(s.courses).set(values).where(eq(s.courses.id, prev.id))
+      courseId = prev.id
+      await tx.insert(s.courseReviewEvents).values({ courseId, fromStatus: prev.status, toStatus: prev.status, action: 'import', note: `Contenido actualizado desde los archivos (versión ${c.version}).` })
+    } else {
+      const [res] = await tx.insert(s.courses).values({ publicId: ulid(), slug: c.slug, status: c.status, ...values }).$returningId()
+      courseId = res!.id
+      await tx.insert(s.courseReviewEvents).values({ courseId, fromStatus: null, toStatus: c.status, action: 'import', note: `Curso creado desde los archivos (versión ${c.version}).` })
+    }
 
     // Relaciones simples: se reemplazan.
     await tx.delete(s.courseObjectives).where(eq(s.courseObjectives.courseId, courseId))

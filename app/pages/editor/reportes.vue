@@ -43,6 +43,7 @@ async function setStatus(item: Item, next: Status, only?: Report) {
 
 <template>
   <div class="mx-auto flex max-w-4xl flex-col gap-6">
+    <EditorNav />
     <header class="flex flex-col gap-2">
       <h1 class="pixel-title text-base">Reportes de preguntas</h1>
       <p class="text-muted">
