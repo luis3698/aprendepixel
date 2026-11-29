@@ -71,6 +71,8 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - **Repaso inteligente** (repetición espaciada con el sistema Leitner): las preguntas falladas vuelven en 1, 3, 7, 14 y 30 días hasta dominarlas.
 - **Rutas de aprendizaje**: secuencias de cursos hacia una meta, con progreso global.
 - **Mapa de mundos**: cada área es un mundo pixel art con estaciones por banda de grados.
+- **Diagnóstico inicial** por banda de grados (10 preguntas, 2 por área) con resultados por área y cursos recomendados adecuados a la edad.
+- **Simulacros tipo Saber 11** con tiempo límite controlado por el servidor, preguntas con textos y tablas de contexto, y resultados por área y competencia (orientativos, sin la escala del ICFES).
 
 ### Motivación y comunidad
 - **Puntos** por aprendizaje verificable, con reglas publicadas y sin repeticiones.
@@ -226,6 +228,8 @@ content/courses/fracciones-4-5/
     └── …
 ```
 
+Las pruebas independientes (diagnósticos y simulacros) viven en `content/tests/<clave>.json` y las rutas de aprendizaje en `content/paths.json`.
+
 El importador valida cada archivo antes de tocar la base de datos, usa claves estables para actualizar sin duplicar y **conserva el progreso de los estudiantes** al reimportar.
 
 | Curso | Área | Grados |
@@ -241,7 +245,7 @@ Los cursos actuales son **contenido de demostración** y deben ser revisados por
 ## Pruebas y calidad
 
 ```bash
-npm test                 # Calificación de los 7 tipos de pregunta, rachas, semanas ISO, niveles
+npm test                 # Calificación, rachas, repaso espaciado, resultados por área, recomendaciones y números en formato colombiano
 npm run typecheck        # Tipado estricto
 npm run content:check    # Cada pregunta acepta su respuesta correcta y rechaza una incorrecta
 ```
@@ -271,7 +275,7 @@ Los archivos de `data/` conservan la licencia CC BY-SA 4.0 de sus titulares. Del
 - [x] **Fase 3** — Catálogo, lecciones, evaluaciones y progreso
 - [x] **Fase 4** — Puntos, rachas, insignias, retos y ranking
 - [x] **Fase 5 (parte A)** — Repaso espaciado, rutas de aprendizaje y mapa de mundos
-- [ ] **Fase 5 (parte B)** — Diagnóstico inicial y simulacros tipo Saber 11
+- [x] **Fase 5 (parte B)** — Diagnóstico inicial y simulacros tipo Saber 11
 - [ ] Ampliación del catálogo (meta: 40 cursos)
 - [ ] **Fase 6** — Modo docente y panel de acudientes
 - [ ] **Fase 7** — Aplicación instalable sin conexión y accesibilidad ampliada

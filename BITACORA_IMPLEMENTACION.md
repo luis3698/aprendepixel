@@ -3,7 +3,15 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–4 y Fase 5 parte A funcionales. Catálogo: 5 cursos, 25 lecciones, 121 preguntas, 2 rutas. Repositorio privado: github.com/luis3698/aprendepixel (rama `main`). Siguiente: Fase 5 parte B (diagnóstico y simulacros: requieren bancos de preguntas nuevos) o más cursos.
+**Estado:** Fases 1–5 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 1 simulacro (186 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`). Siguiente: Fase 6 (docentes y acudientes), más cursos o más simulacros.
+
+## Fase 5B — Diagnóstico y simulacros
+- `content/tests/*.json` (esquema `standaloneTestSchema`): diagnósticos 1-3, 4-5, 6-8, 9-11 (10 preguntas, 2 por área) y `simulacro-saber11-1` (25 preguntas, 45 min, con textos/tablas compartidos). Preguntas con prefijo `test-<clave>.`; toda pregunta exige competencia (define el área).
+- Migración 0007: `assessments.description_md`, `min_grade`, `max_grade`, CHECK de grados y columna generada VIRTUAL `standalone_key` con UNIQUE (unicidad de pruebas sin curso).
+- Lógica pura `shared/utils/tests.ts` (desglose por área/competencia, niveles orientativos, `recommendCourses` que nunca sugiere cursos que empiezan más de 1 grado por encima). `parseColombianNumber` en `shared/utils/text.ts` ("68.000" = 68000; la coma es decimal).
+- API `/api/tests?type=`, `/api/tests/:key`, `/start` (el servidor guarda la hora de inicio; reanuda intentos vigentes), `/submit` (califica, marca fuera de tiempo con 30 s de gracia, 409 si ya se entregó, errores al repaso, sin puntos; cuenta como día de racha).
+- UI: `pruebas/TestRunner` (intro, temporizador con avisos aria-live a 10/5/1 min y entrega automática, resultados, revisión), `/diagnostico` (elige por grado), `/simulacros`, `/simulacros/:key`; invitación al diagnóstico en `/perfil`; `CursosNav` con Diagnóstico y Simulacros.
+- Nota: el servidor de desarrollo puede caer con "worker exited" tras muchas recargas en caliente; se soluciona reiniciando `npm run dev`.
 
 ## Fase 5A — Repaso, rutas y mapa
 - Repaso Leitner (`shared/utils/review.ts`, pruebas en `tests/unit/review.test.ts`): cajas 1–5, intervalos 1/3/7/14/30 días; acierto en caja 5 = dominada. Tabla `review_items` (migración 0006). Entran: primer intento fallido en práctica y respuestas incorrectas de retos/finales (`server/utils/review-queue.ts`). `GET /api/review` (máx. 10 para hoy), `POST /api/review/answer` (409 si aún no toca; no da puntos). Página `/repaso`; aviso en `/perfil` (`reviewDue` en `/api/me/learning`). `npm run review:backfill` carga errores anteriores.
