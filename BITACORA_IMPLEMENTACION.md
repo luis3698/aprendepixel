@@ -3,7 +3,14 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–4 funcionales (MVP del documento completo en lo técnico). Catálogo: 5 cursos (uno por área), 25 lecciones, 121 preguntas. Siguiente: más cursos por lotes y/o Fase 5 (diagnóstico, rutas, repaso, simulacros, mapa).
+**Estado:** Fases 1–4 y Fase 5 parte A funcionales. Catálogo: 5 cursos, 25 lecciones, 121 preguntas, 2 rutas. Repositorio privado: github.com/luis3698/aprendepixel (rama `main`). Siguiente: Fase 5 parte B (diagnóstico y simulacros: requieren bancos de preguntas nuevos) o más cursos.
+
+## Fase 5A — Repaso, rutas y mapa
+- Repaso Leitner (`shared/utils/review.ts`, pruebas en `tests/unit/review.test.ts`): cajas 1–5, intervalos 1/3/7/14/30 días; acierto en caja 5 = dominada. Tabla `review_items` (migración 0006). Entran: primer intento fallido en práctica y respuestas incorrectas de retos/finales (`server/utils/review-queue.ts`). `GET /api/review` (máx. 10 para hoy), `POST /api/review/answer` (409 si aún no toca; no da puntos). Página `/repaso`; aviso en `/perfil` (`reviewDue` en `/api/me/learning`). `npm run review:backfill` carga errores anteriores.
+- Rutas: `content/paths.json` → `learning_paths` + `learning_path_courses` (las importa `db:seed:content`; valida que los cursos existan). `GET /api/paths`, `GET /api/paths/:slug` (continuar = curso empezado sin terminar, si no el primero pendiente). Páginas `/cursos/rutas`, `/cursos/rutas/:slug`.
+- Mapa de mundos `/cursos/mapa`: 5 mundos × 4 estaciones (bandas de grado), "Próximamente" donde falta curso; lista ordenada accesible con estado de cada curso.
+- Subnavegación `CursosNav` (Catálogo, Rutas, Mapa, Repaso) para mantener la navegación principal en 4 opciones.
+- `getPublicQuestionsByIds` y `courseProgressMap` en `server/utils/learning.ts`.
 
 ## Fase 4 — Motivación y ranking
 - Reglas PUBLICADAS en `shared/utils/gamification.ts` (POINT_RULES, STREAK_RULES, SCORING_NOTES, LEVELS, BADGES, CHALLENGES); se muestran en /puntajes#reglas y /ayuda. Fechas en hora de Colombia (UTC−5).

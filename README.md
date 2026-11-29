@@ -68,6 +68,9 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - Retroalimentación inmediata con explicación, pista opcional y reintentos sin penalización.
 - **Animación pixel art** en las respuestas correctas, que no bloquea la navegación y respeta `prefers-reduced-motion`.
 - Progreso persistente y botón **"Continuar estudiando"**.
+- **Repaso inteligente** (repetición espaciada con el sistema Leitner): las preguntas falladas vuelven en 1, 3, 7, 14 y 30 días hasta dominarlas.
+- **Rutas de aprendizaje**: secuencias de cursos hacia una meta, con progreso global.
+- **Mapa de mundos**: cada área es un mundo pixel art con estaciones por banda de grados.
 
 ### Motivación y comunidad
 - **Puntos** por aprendizaje verificable, con reglas publicadas y sin repeticiones.
@@ -163,6 +166,7 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 | `npm run db:seed:demo` | Estudiantes de demostración (solo desarrollo) |
 | `npm run content:check` | Verificar la coherencia de las claves de respuesta |
 | `npm run gamification:sync` | Recalcular puntos, rachas e insignias |
+| `npm run review:backfill` | Cargar al repaso los errores anteriores |
 
 ## Estructura del proyecto
 
@@ -196,16 +200,16 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 
 ## Modelo de datos
 
-Base de datos relacional normalizada (3FN) con **46 tablas** organizadas por dominio, claves foráneas, restricciones `CHECK` y `UNIQUE`, y tablas de hechos *append-only* (intentos, respuestas y libro de puntos) que permiten auditar y recalcular cualquier total.
+Base de datos relacional normalizada (3FN) con **49 tablas** organizadas por dominio, claves foráneas, restricciones `CHECK` y `UNIQUE`, y tablas de hechos *append-only* (intentos, respuestas y libro de puntos) que permiten auditar y recalcular cualquier total.
 
 | Dominio | Tablas principales |
 |---|---|
 | Referencia | `departments`, `municipalities`, `grades`, `subject_areas`, `data_sources` |
 | Identidad | `users`, `roles`, `sessions`, tokens de verificación y recuperación, `consents` |
 | Perfil | `profiles`, `schools`, `school_campuses`, `avatars`, `school_requests` |
-| Catálogo | `courses`, `modules`, `lessons`, `competencies`, `course_*` |
+| Catálogo | `courses`, `modules`, `lessons`, `competencies`, `course_*`, `learning_paths` |
 | Evaluación | `assessments`, `questions`, `question_options`, respuestas numéricas y de texto |
-| Progreso | `enrollments`, `lesson_progress`, `assessment_attempts`, `attempt_answers` |
+| Progreso | `enrollments`, `lesson_progress`, `assessment_attempts`, `attempt_answers`, `review_items` |
 | Motivación | `activity_days`, `streaks`, `point_rules`, `point_ledger`, `badges`, `user_badges` |
 
 Las entidades expuestas en URLs usan identificadores públicos ULID; los identificadores internos nunca se exponen.
@@ -266,8 +270,9 @@ Los archivos de `data/` conservan la licencia CC BY-SA 4.0 de sus titulares. Del
 - [x] **Fase 2** — Cuentas, verificación, recuperación y perfil académico
 - [x] **Fase 3** — Catálogo, lecciones, evaluaciones y progreso
 - [x] **Fase 4** — Puntos, rachas, insignias, retos y ranking
+- [x] **Fase 5 (parte A)** — Repaso espaciado, rutas de aprendizaje y mapa de mundos
+- [ ] **Fase 5 (parte B)** — Diagnóstico inicial y simulacros tipo Saber 11
 - [ ] Ampliación del catálogo (meta: 40 cursos)
-- [ ] **Fase 5** — Diagnóstico inicial, rutas de aprendizaje, repaso espaciado, simulacros y mapa de mundos
 - [ ] **Fase 6** — Modo docente y panel de acudientes
 - [ ] **Fase 7** — Aplicación instalable sin conexión y accesibilidad ampliada
 - [ ] **Fase 8** — Despliegue a producción
