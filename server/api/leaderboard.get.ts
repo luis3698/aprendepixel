@@ -52,8 +52,22 @@ export default defineEventHandler(async (event) => {
   // Resolver el ámbito.
   let scopeFilter = sql`TRUE`
   let scopeName = 'Colombia'
+  // El ranking por colegio incluye perfiles "solo mi colegio": únicamente lo ve un compañero del mismo colegio.
+  // Por eso exige sesión y SIEMPRE usa el colegio propio (se ignora cualquier `code` recibido).
+  if (q.scope === 'school') {
+    if (!user) {
+      // Visitante: no se devuelve ningún dato; la interfaz invita a iniciar sesión.
+      return { needsScope: true, scope: q.scope, period: q.period, metric: q.metric, entries: [], me: null, participants: 0, hidden: false, minParticipants, scopeName: null, myStatus: 'visitor' as const }
+    }
+    if (q.code && q.code !== String(mine?.schoolId ?? '')) {
+      throw createError({ statusCode: 403, statusMessage: 'Solo puedes ver el ranking de tu propio colegio.' })
+    }
+  }
   if (q.scope !== 'national') {
-    const code = q.code ?? (q.scope === 'department' ? mine?.departmentCode : q.scope === 'municipality' ? mine?.municipalityCode : mine?.schoolId ? String(mine.schoolId) : undefined)
+    const code =
+      q.scope === 'school'
+        ? mine?.schoolId ? String(mine.schoolId) : undefined
+        : q.code ?? (q.scope === 'department' ? mine?.departmentCode : mine?.municipalityCode)
     if (!code) {
       return { needsScope: true, scope: q.scope, period: q.period, metric: q.metric, entries: [], me: null, participants: 0, hidden: false, minParticipants, scopeName: null }
     }
