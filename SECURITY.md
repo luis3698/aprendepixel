@@ -8,7 +8,7 @@ El proyecto se encuentra en fase de desarrollo (MVP). Solo la rama principal rec
 
 | Versión | Soporte |
 |---|---|
-| Rama principal (`master`) | ✅ |
+| Rama principal (`main`) | ✅ |
 | Versiones anteriores | ❌ |
 
 ## Cómo reportar una vulnerabilidad
