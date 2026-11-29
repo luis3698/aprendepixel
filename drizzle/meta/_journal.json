@@ -43,6 +43,13 @@
       "when": 1795956501544,
       "tag": "0005_gamification",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1795958585229,
+      "tag": "0006_review_and_paths",
+      "breakpoints": true
     }
   ]
 }

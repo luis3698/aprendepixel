@@ -46,7 +46,8 @@ const selectClass = 'min-h-11 w-full rounded border-2 border-border bg-bg px-3 t
   <div class="flex flex-col gap-6">
     <header class="flex flex-col gap-2">
       <h1 class="pixel-title text-lg">Cursos</h1>
-      <p class="text-muted">Todos los cursos son gratuitos. Filtra por área, grado, dificultad o duración.</p>
+      <CursosNav />
+      <p class="mt-2 text-muted">Todos los cursos son gratuitos. Filtra por área, grado, dificultad o duración.</p>
       <button
         v-if="myGrade"
         type="button"

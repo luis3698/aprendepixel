@@ -48,13 +48,30 @@ function shuffle<T>(arr: T[]): T[] {
 
 /** Preguntas de una evaluación en formato PÚBLICO: sin ninguna pista de la respuesta correcta. */
 export async function getPublicQuestions(assessmentId: number) {
-  const db = useDb()
-  const rows = await db
+  const rows = await useDb()
     .select({ id: questions.id, publicId: questions.publicId, type: questions.type, stemMd: questions.stemMd, hintMd: questions.hintMd, points: assessmentQuestions.points })
     .from(assessmentQuestions)
     .innerJoin(questions, eq(questions.id, assessmentQuestions.questionId))
     .where(and(eq(assessmentQuestions.assessmentId, assessmentId), eq(questions.status, 'published')))
     .orderBy(asc(assessmentQuestions.position))
+  return toPublicQuestions(rows)
+}
+
+/** Preguntas públicas a partir de ids internos, en el orden recibido (p. ej. para el repaso). */
+export async function getPublicQuestionsByIds(ids: number[]) {
+  if (!ids.length) return []
+  const rows = await useDb()
+    .select({ id: questions.id, publicId: questions.publicId, type: questions.type, stemMd: questions.stemMd, hintMd: questions.hintMd, points: sql<number>`1` })
+    .from(questions)
+    .where(and(inArray(questions.id, ids), eq(questions.status, 'published')))
+  const byId = new Map(rows.map((r) => [r.id, r]))
+  return toPublicQuestions(ids.map((id) => byId.get(id)).filter((r) => !!r))
+}
+
+type QuestionRow = { id: number; publicId: string; type: (typeof questions.type.enumValues)[number]; stemMd: string; hintMd: string | null; points: number }
+
+async function toPublicQuestions(rows: QuestionRow[]) {
+  const db = useDb()
   if (!rows.length) return []
   const ids = rows.map((r) => r.id)
   const opts = await db
@@ -131,6 +148,40 @@ export async function questionIdsByPublicId(assessmentId: number) {
     .where(and(eq(assessmentQuestions.assessmentId, assessmentId), eq(questions.status, 'published')))
     .orderBy(asc(assessmentQuestions.position))
   return rows
+}
+
+/** Lecciones totales y completadas por curso (y si el curso está terminado) para un estudiante. */
+export async function courseProgressMap(userId: number | null, courseIds: number[]) {
+  const map = new Map<number, { total: number; done: number; completed: boolean; enrolled: boolean }>()
+  if (!courseIds.length) return map
+  const db = useDb()
+  const totals = await db
+    .select({ courseId: modules.courseId, n: sql<number>`COUNT(${lessons.id})` })
+    .from(lessons)
+    .innerJoin(modules, eq(modules.id, lessons.moduleId))
+    .where(inArray(modules.courseId, courseIds))
+    .groupBy(modules.courseId)
+  for (const t of totals) map.set(t.courseId, { total: Number(t.n), done: 0, completed: false, enrolled: false })
+  if (!userId) return map
+  const [done, enr] = await Promise.all([
+    db
+      .select({ courseId: modules.courseId, n: sql<number>`COUNT(*)` })
+      .from(lessonProgress)
+      .innerJoin(lessons, eq(lessons.id, lessonProgress.lessonId))
+      .innerJoin(modules, eq(modules.id, lessons.moduleId))
+      .where(and(eq(lessonProgress.userId, userId), eq(lessonProgress.status, 'completed'), inArray(modules.courseId, courseIds)))
+      .groupBy(modules.courseId),
+    db.select({ courseId: enrollments.courseId, completedAt: enrollments.completedAt }).from(enrollments).where(and(eq(enrollments.userId, userId), inArray(enrollments.courseId, courseIds))),
+  ])
+  for (const d of done) {
+    const m = map.get(d.courseId)
+    if (m) m.done = Number(d.n)
+  }
+  for (const e of enr) {
+    const m = map.get(e.courseId)
+    if (m) Object.assign(m, { enrolled: true, completed: !!e.completedAt })
+  }
+  return map
 }
 
 /** Inscribe al estudiante (si no lo está) y registra la última lección vista. */

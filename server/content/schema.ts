@@ -104,6 +104,16 @@ export const courseSchema = z
 export type CourseContent = z.infer<typeof courseSchema>
 export type QuestionContent = z.infer<typeof questionSchema>
 
+export const pathsFileSchema = z.array(
+  z.object({
+    slug: z.string().regex(/^[a-z0-9-]{3,120}$/),
+    title: z.string().min(3).max(160),
+    summary: z.string().min(10).max(300),
+    description: z.string().trim().min(1),
+    courses: z.array(z.string()).min(1).max(30),
+  }),
+)
+
 export const competencyFileSchema = z.array(
   z.object({
     code: z.string().min(2).max(60),

@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "primeros-pasos",
+    "title": "Primeros pasos",
+    "summary": "Bases de lectura, números e inglés para primaria. Ideal para empezar en AprendePixel.",
+    "description": "Una ruta para **1.º a 5.º** que combina comprensión de cuentos, fracciones y el inglés de la rutina diaria. Puedes tomar los cursos en orden o saltar al que más te interese.",
+    "courses": ["lectura-cuentos-1-3", "fracciones-4-5", "ingles-rutina-4-5"]
+  },
+  {
+    "slug": "rumbo-a-saber-11",
+    "title": "Rumbo a Saber 11",
+    "summary": "Fortalece competencias de Ciencias Naturales y de Sociales y Ciudadanas para secundaria y media.",
+    "description": "Una ruta para **6.º a 11.º** que trabaja conocimientos y competencias relacionadas con las pruebas de Ciencias Naturales y Sociales y Ciudadanas. Es práctica de preparación gradual: **no es material oficial del ICFES** ni predice resultados.",
+    "courses": ["ciencias-celula-6-8", "sociales-constitucion-9-11"]
+  }
+]

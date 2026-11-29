@@ -114,6 +114,36 @@ export const coursePrerequisites = mysqlTable(
   ],
 )
 
+/** Rutas de aprendizaje: secuencias de cursos hacia una meta. */
+export const learningPaths = mysqlTable(
+  'learning_paths',
+  {
+    id: id(),
+    slug: varchar('slug', { length: 120 }).notNull(),
+    title: varchar('title', { length: 160 }).notNull(),
+    summary: varchar('summary', { length: 300 }).notNull(),
+    descriptionMd: text('description_md').notNull(),
+    sortOrder: tinyint('sort_order', { unsigned: true }).notNull().default(0),
+    status: mysqlEnum('status', ['draft', 'published', 'archived']).notNull().default('published'),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_learning_paths_slug').on(t.slug)],
+)
+
+export const learningPathCourses = mysqlTable(
+  'learning_path_courses',
+  {
+    pathId: fk('path_id').notNull().references(() => learningPaths.id, { onDelete: 'cascade' }),
+    courseId: fk('course_id').notNull().references(() => courses.id, { onDelete: 'cascade' }),
+    position: tinyint('position', { unsigned: true }).notNull(),
+    ...timestamps,
+  },
+  (t) => [
+    primaryKey({ name: 'pk_learning_path_courses', columns: [t.pathId, t.courseId] }),
+    uniqueIndex('uq_learning_path_courses_position').on(t.pathId, t.position),
+  ],
+)
+
 export const modules = mysqlTable(
   'modules',
   {

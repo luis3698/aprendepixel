@@ -15,7 +15,7 @@ import { drizzle } from 'drizzle-orm/mysql2'
 import mysql from 'mysql2/promise'
 import { ulid } from 'ulid'
 import * as s from '../schema'
-import { competencyFileSchema, courseSchema, type CourseContent, type QuestionContent } from '../../content/schema'
+import { competencyFileSchema, courseSchema, pathsFileSchema, type CourseContent, type QuestionContent } from '../../content/schema'
 import { normalizeAnswer } from '../../utils/grading'
 
 const ROOT = 'content'
@@ -243,6 +243,19 @@ async function main() {
     const pre = course.prerequisites.map((p) => ({ courseId, prerequisiteCourseId: ids.get(p) })).filter((p) => p.prerequisiteCourseId)
     if (pre.length) await db.insert(s.coursePrerequisites).values(pre as { courseId: number; prerequisiteCourseId: number }[])
   }
+
+  // 3. Rutas de aprendizaje (siempre se sincronizan: son pocas filas).
+  const paths = pathsFileSchema.parse(JSON.parse(readFileSync(join(ROOT, 'paths.json'), 'utf8')))
+  for (const [i, p] of paths.entries()) {
+    const missing = p.courses.filter((slug) => !ids.has(slug))
+    if (missing.length) throw new Error(`La ruta ${p.slug} referencia cursos inexistentes: ${missing.join(', ')}`)
+    const v = { title: p.title, summary: p.summary, descriptionMd: p.description, sortOrder: i + 1, status: 'published' as const }
+    await db.insert(s.learningPaths).values({ slug: p.slug, ...v }).onDuplicateKeyUpdate({ set: v })
+    const [row] = await db.select({ id: s.learningPaths.id }).from(s.learningPaths).where(eq(s.learningPaths.slug, p.slug))
+    await db.delete(s.learningPathCourses).where(eq(s.learningPathCourses.pathId, row!.id))
+    await db.insert(s.learningPathCourses).values(p.courses.map((slug, pos) => ({ pathId: row!.id, courseId: ids.get(slug)!, position: pos + 1 })))
+  }
+  await db.update(s.learningPaths).set({ status: 'archived' }).where(notInArray(s.learningPaths.slug, paths.map((p) => p.slug)))
 
   const [[n]] = (await pool.query(`SELECT (SELECT COUNT(*) FROM courses) c, (SELECT COUNT(*) FROM lessons) l, (SELECT COUNT(*) FROM questions WHERE status='published') q`)) as any
   console.log(`✓ Contenido: ${imported} curso(s) importado(s) · total ${n.c} cursos, ${n.l} lecciones, ${n.q} preguntas publicadas`)
