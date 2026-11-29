@@ -17,11 +17,17 @@ function idb<T>(mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<
     open.onupgradeneeded = () => open.result.createObjectStore(STORE, { keyPath: 'id', autoIncrement: true })
     open.onerror = () => reject(open.error)
     open.onsuccess = () => {
-      const tx = open.result.transaction(STORE, mode)
-      const req = fn(tx.objectStore(STORE))
-      req.onsuccess = () => resolve(req.result)
-      req.onerror = () => reject(req.error)
-      tx.oncomplete = () => open.result.close()
+      // Cualquier error síncrono (p. ej. datos que no se pueden copiar) debe rechazar la promesa, no dejarla colgada.
+      try {
+        const tx = open.result.transaction(STORE, mode)
+        const req = fn(tx.objectStore(STORE))
+        req.onsuccess = () => resolve(req.result)
+        req.onerror = () => reject(req.error)
+        tx.oncomplete = () => open.result.close()
+      } catch (e) {
+        open.result.close()
+        reject(e)
+      }
     }
   })
 }
@@ -51,7 +57,9 @@ export function useOffline() {
 
   async function enqueue(item: Omit<Pending, 'createdAt' | 'userId'>) {
     if (!user.value) return
-    await idb('readwrite', (s) => s.add({ ...item, createdAt: Date.now(), userId: user.value!.id }))
+    // Copia plana: los objetos reactivos de Vue (Proxy) no se pueden guardar en IndexedDB.
+    const plain = JSON.parse(JSON.stringify({ ...item, createdAt: Date.now(), userId: user.value.id })) as Pending
+    await idb('readwrite', (s) => s.add(plain))
     await countPending()
   }
 

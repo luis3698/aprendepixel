@@ -41,9 +41,13 @@ async function check() {
   } catch (e) {
     if (isNetworkError(e)) {
       // Sin conexión: la respuesta se guarda en el dispositivo y se califica al reconectar.
-      await enqueue({ url: props.endpoint, method: 'POST', body: { questionId: props.question.id, response: response.value }, label: 'Respuesta de práctica' })
-      savedOffline.value = true
-      emit('answered', { id: props.question.id, correct: false })
+      try {
+        await enqueue({ url: props.endpoint, method: 'POST', body: { questionId: props.question.id, response: response.value }, label: 'Respuesta de práctica' })
+        savedOffline.value = true
+        emit('answered', { id: props.question.id, correct: false })
+      } catch {
+        error.value = 'No hay conexión y no pudimos guardar tu respuesta en este dispositivo. Intenta de nuevo con internet.'
+      }
     } else {
       error.value = apiError(e).message
     }
