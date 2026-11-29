@@ -280,6 +280,7 @@ const barClass = (k?: string) => (k === 'fuerte' ? 'bg-accent' : k === 'medio' ?
             <div class="prose-pixel !max-w-none text-sm" v-html="q.stemHtml" />
             <QuizSolutionText v-if="byId.get(q.id)" :question="q" :solution="byId.get(q.id)!.solution" />
             <div class="prose-pixel !max-w-none text-sm text-muted" v-html="byId.get(q.id)?.explanationHtml" />
+            <QuizReportQuestion :question-id="q.id" />
           </div>
         </details>
       </section>

@@ -13,6 +13,8 @@ const LIMITS: Record<Action, { max: number; windowMin: number; blockMin: number 
   // Códigos de grupo y de acudiente: evita adivinarlos por fuerza bruta.
   join_code: { max: 10, windowMin: 15, blockMin: 30 },
   guardian_code: { max: 8, windowMin: 15, blockMin: 30 },
+  // Reportes de errores en preguntas: evita llenar la cola con spam.
+  question_report: { max: 10, windowMin: 60, blockMin: 60 },
 }
 
 /**

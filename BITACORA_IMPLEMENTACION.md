@@ -7,7 +7,7 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 
 ## Mejoras seleccionadas por el usuario (en orden de implementación)
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
-- [ ] 2. Reportar error en una pregunta (cola de revisión)
+- [x] 2. Reportar error en una pregunta: botón "Reportar un error" tras responder (lecciones, repaso y revisión de pruebas), tabla `question_reports` (migración 0010) y cola en `/editor/reportes` para editores y administradores (pendientes, resueltos, descartados; muestra la respuesta registrada). Roles con `npm run user:role`.
 - [ ] 3. Avatares que se desbloquean con el avance en pruebas y cursos
 - [ ] 4. Certificados de curso completado (PDF imprimible, interno y no oficial)
 - [ ] 5. Exportar avance del grupo (Excel/CSV y PDF) para docentes

@@ -118,9 +118,10 @@ async function savePrivacy() {
       <CuentaMyGroups />
       <CuentaMyGuardians />
     </template>
-    <section v-if="user?.roles.includes('teacher') || user?.roles.includes('guardian')" class="pixel-frame flex flex-wrap gap-3 p-5">
+    <section v-if="user?.roles.some((r) => ['teacher', 'guardian', 'editor', 'admin'].includes(r))" class="pixel-frame flex flex-wrap gap-3 p-5">
       <NuxtLink v-if="user?.roles.includes('teacher')" to="/docente" class="btn btn-secondary">Ir al panel docente</NuxtLink>
       <NuxtLink v-if="user?.roles.includes('guardian')" to="/acudiente" class="btn btn-secondary">Ir al panel de acudiente</NuxtLink>
+      <NuxtLink v-if="user?.roles.includes('editor') || user?.roles.includes('admin')" to="/editor/reportes" class="btn btn-secondary">Reportes de preguntas</NuxtLink>
     </section>
 
     <CuentaAccountSettings />

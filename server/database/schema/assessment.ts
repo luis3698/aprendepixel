@@ -3,6 +3,7 @@ import {
   boolean,
   char,
   check,
+  datetime,
   decimal,
   index,
   mysqlEnum,
@@ -17,6 +18,7 @@ import {
 import { fk, id, timestamps } from './_columns'
 import { competencies, courses, lessons, modules } from './catalog'
 import { dataSources } from './reference'
+import { users } from './identity'
 
 /**
  * Dominio: evaluación.
@@ -142,5 +144,36 @@ export const assessmentQuestions = mysqlTable(
   (t) => [
     primaryKey({ name: 'pk_assessment_questions', columns: [t.assessmentId, t.questionId] }),
     index('idx_assessment_questions_position').on(t.assessmentId, t.position),
+  ],
+)
+
+/** Motivos por los que alguien reporta una pregunta. */
+export const QUESTION_REPORT_REASONS = ['wrong_answer', 'unclear', 'typo', 'inappropriate', 'other'] as const
+
+/**
+ * Reportes de errores en preguntas (cola de revisión de editores).
+ * Si se borra la cuenta de quien reporta, el reporte se conserva de forma anónima (SET NULL).
+ */
+export const questionReports = mysqlTable(
+  'question_reports',
+  {
+    id: id(),
+    questionId: fk('question_id')
+      .notNull()
+      .references(() => questions.id, { onDelete: 'cascade' }),
+    reporterUserId: fk('reporter_user_id').references(() => users.id, { onDelete: 'set null' }),
+    reason: mysqlEnum('reason', QUESTION_REPORT_REASONS).notNull(),
+    comment: varchar('comment', { length: 500 }),
+    status: mysqlEnum('status', ['open', 'resolved', 'dismissed']).notNull().default('open'),
+    resolutionNote: varchar('resolution_note', { length: 500 }),
+    resolvedByUserId: fk('resolved_by_user_id').references(() => users.id, { onDelete: 'set null' }),
+    resolvedAt: datetime('resolved_at', { mode: 'date', fsp: 3 }),
+    ...timestamps,
+  },
+  (t) => [
+    index('idx_question_reports_status_created').on(t.status, t.createdAt),
+    index('idx_question_reports_question').on(t.questionId, t.status),
+    index('idx_question_reports_reporter').on(t.reporterUserId, t.questionId),
+    check('chk_question_reports_resolution', sql`(${t.status} = 'open') = (${t.resolvedAt} IS NULL)`),
   ],
 )

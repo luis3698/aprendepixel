@@ -20,6 +20,7 @@
     "content:check": "tsx server/database/seeds/check-content.ts",
     "gamification:sync": "tsx server/database/seeds/sync-gamification.ts",
     "db:seed:demo": "tsx server/database/seeds/demo-students.ts",
+    "user:role": "tsx server/database/seeds/grant-role.ts",
     "review:backfill": "tsx server/database/seeds/backfill-review.ts",
     "icons": "node scripts/generate-icons.mjs",
     "serve:prod": "node scripts/serve-prod.mjs"

@@ -183,6 +183,7 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 | `npm run db:seed:demo` | Estudiantes de demostración (solo desarrollo) |
 | `npm run content:check` | Verificar la coherencia de las claves de respuesta |
 | `npm run gamification:sync` | Recalcular puntos, rachas e insignias |
+| `npm run user:role -- <correo> <rol> [--quitar]` | Asignar o quitar un rol (p. ej. `editor`) a una cuenta |
 | `npm run review:backfill` | Cargar al repaso los errores anteriores |
 | `npm run icons` | Regenerar los íconos PNG de la app instalable |
 | `npm run serve:prod` | Servir la compilación de producción en el puerto 3001 (para probar el modo sin conexión) |

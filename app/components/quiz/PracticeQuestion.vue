@@ -99,5 +99,6 @@ function retry() {
       <button v-else-if="feedback && !feedback.correct && allowRetry" type="button" class="btn btn-secondary" @click="retry">Intentar de nuevo</button>
       <slot name="after" :feedback="feedback" />
     </div>
+    <QuizReportQuestion v-if="feedback" :question-id="question.id" />
   </article>
 </template>
