@@ -1,6 +1,9 @@
 {
   "_nota": "Cuentas de PRUEBA solo para la base de datos local de desarrollo. Nunca usar en producción.",
   "accounts": [
-    { "email": "demo.estudiante1@example.com", "alias": "PixelExplorador", "password": "Demo2026pixel" }
+    { "email": "demo.estudiante1@example.com", "alias": "PixelExplorador", "role": "student", "password": "Demo2026pixel" },
+    { "email": "demo.docente1@example.com", "alias": "Profe_Demo", "role": "teacher", "password": "Demo2026pixel" },
+    { "email": "demo.docente2@example.com", "alias": "Profe_Demo2", "role": "teacher", "password": "Demo2026pixel" },
+    { "email": "demo.acudiente1@example.com", "alias": "Acudiente_Demo", "role": "guardian", "password": "Demo2026pixel" }
   ]
 }

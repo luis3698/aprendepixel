@@ -19,10 +19,11 @@ export default defineEventHandler(async (event) => {
     userId = await db.transaction(async (tx) => {
       const [res] = await tx.insert(users).values({ publicId: ulid(), email: data.email, passwordHash, status: 'pending' }).$returningId()
       const id = res!.id
-      const [student] = await tx.select({ id: roles.id }).from(roles).where(eq(roles.code, 'student'))
-      await tx.insert(userRoles).values({ userId: id, roleId: student!.id })
-      await tx.insert(profiles).values({ userId: id, alias: data.alias })
+      const [role] = await tx.select({ id: roles.id }).from(roles).where(eq(roles.code, data.accountType))
+      await tx.insert(userRoles).values({ userId: id, roleId: role!.id })
       const now = new Date()
+      // Docentes y acudientes no necesitan la configuración académica de estudiante.
+      await tx.insert(profiles).values({ userId: id, alias: data.alias, onboardingCompletedAt: data.accountType === 'student' ? null : now })
       await tx.insert(consents).values([
         { userId: id, type: 'terms', version: CONSENT_VERSION, grantedAt: now },
         { userId: id, type: 'privacy', version: CONSENT_VERSION, grantedAt: now },

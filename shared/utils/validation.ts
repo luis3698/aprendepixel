@@ -28,6 +28,7 @@ export const registerSchema = z
     emailConfirm: emailSchema,
     password: passwordSchema,
     alias: aliasSchema,
+    accountType: z.enum(['student', 'teacher', 'guardian']).default('student'),
     acceptTerms: z.literal(true, { error: 'Debes aceptar los términos y el aviso de privacidad.' }),
   })
   .refine((d) => d.email === d.emailConfirm, { path: ['emailConfirm'], message: 'Los correos no coinciden.' })
@@ -44,3 +45,18 @@ export const onboardingSchema = z.object({
 })
 
 export const CONSENT_VERSION = '2026-11'
+
+export const ACCOUNT_TYPES = [
+  { value: 'student', label: 'Estudiante', hint: 'Quiero aprender y practicar.' },
+  { value: 'teacher', label: 'Docente', hint: 'Quiero crear grupos y seguir el avance de mi clase.' },
+  { value: 'guardian', label: 'Acudiente', hint: 'Quiero acompañar el progreso de un estudiante.' },
+] as const
+
+/** Códigos de grupo y de acudiente: 8 caracteres sin letras ni números que se confundan (0/O, 1/I/L). */
+export const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'
+export const codeSchema = z
+  .string()
+  .trim()
+  .toUpperCase()
+  .transform((v) => v.replace(/[\s-]/g, ''))
+  .pipe(z.string().length(8, 'El código tiene 8 caracteres.').regex(new RegExp(`^[${CODE_ALPHABET}]+$`), 'El código no es válido.'))

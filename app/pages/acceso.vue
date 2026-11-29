@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { ACCOUNT_TYPES } from '#shared/utils/validation'
+
 definePageMeta({ middleware: 'guest' })
 useSeoMeta({ title: 'Ingresar' })
 
@@ -8,7 +10,15 @@ const loading = ref(false)
 const formError = ref('')
 const errors = reactive<Record<string, string>>({})
 
-const form = reactive({ email: '', emailConfirm: '', password: '', passwordConfirm: '', alias: '', acceptTerms: false })
+const form = reactive({
+  email: '',
+  emailConfirm: '',
+  password: '',
+  passwordConfirm: '',
+  alias: '',
+  accountType: 'student' as 'student' | 'teacher' | 'guardian',
+  acceptTerms: false,
+})
 const { refresh, homeFor } = useAuth()
 const route = useRoute()
 /** El correo se pasa a /recuperar en memoria, nunca en la URL (privacidad). */
@@ -91,10 +101,17 @@ async function submitRegister() {
   try {
     await $fetch('/api/auth/register', {
       method: 'POST',
-      body: { email: form.email, emailConfirm: form.emailConfirm, password: form.password, alias: form.alias, acceptTerms: form.acceptTerms },
+      body: {
+        email: form.email,
+        emailConfirm: form.emailConfirm,
+        password: form.password,
+        alias: form.alias,
+        accountType: form.accountType,
+        acceptTerms: form.acceptTerms,
+      },
     })
     await refresh()
-    await navigateTo('/verificar-correo?nuevo=1')
+    await navigateTo('/verificar-correo')
   } catch (e) {
     const { message, field } = apiError(e)
     if (field) errors[field] = message
@@ -148,6 +165,18 @@ function changeEmail() {
           No encontramos una cuenta con <strong class="break-all text-text">{{ form.email }}</strong>.
           <button type="button" class="ml-1 underline hover:text-text" @click="changeEmail">Cambiar correo</button>
         </p>
+        <fieldset class="flex flex-col gap-2">
+          <legend class="mb-1 font-bold">¿Cómo usarás AprendePixel?</legend>
+          <label
+            v-for="t in ACCOUNT_TYPES"
+            :key="t.value"
+            class="flex cursor-pointer items-start gap-3 rounded border-2 border-border p-3"
+            :class="form.accountType === t.value && '!border-accent'"
+          >
+            <input v-model="form.accountType" type="radio" name="accountType" :value="t.value" class="mt-1 accent-[var(--color-accent)]">
+            <span><strong>{{ t.label }}</strong><span class="block text-sm text-muted">{{ t.hint }}</span></span>
+          </label>
+        </fieldset>
         <UiField
           v-model="form.emailConfirm"
           label="Escribe de nuevo tu correo"

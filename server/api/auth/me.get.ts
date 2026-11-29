@@ -29,6 +29,7 @@ export default defineEventHandler(async (event) => {
     .limit(1)
 
   return {
+    roles: await getUserRoles(user.id),
     id: user.publicId,
     email: user.email,
     status: user.status,

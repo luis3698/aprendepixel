@@ -1,6 +1,7 @@
 import type { FetchError } from 'ofetch'
 
 export type Me = {
+  roles: ('student' | 'teacher' | 'guardian' | 'editor' | 'admin')[]
   id: string
   email: string
   status: 'pending' | 'active' | 'suspended' | 'deleted'
@@ -41,6 +42,8 @@ export function useAuth() {
   function homeFor(me: Me | null) {
     if (!me) return '/acceso'
     if (me.status === 'pending') return '/verificar-correo'
+    if (me.roles.includes('teacher')) return '/docente'
+    if (me.roles.includes('guardian')) return '/acudiente'
     if (!me.profile?.onboardingDone) return '/bienvenida'
     return '/perfil'
   }

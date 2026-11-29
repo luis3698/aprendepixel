@@ -7,7 +7,7 @@ export default defineEventHandler(async (event) => {
   if (token.length < 20 || token.length > 100) return sendRedirect(event, '/verificar-correo?estado=invalido')
 
   const db = useDb()
-  const ok = await db.transaction(async (tx) => {
+  const userId = await db.transaction(async (tx) => {
     const [row] = await tx
       .select()
       .from(emailVerificationTokens)
@@ -19,12 +19,15 @@ export default defineEventHandler(async (event) => {
         ),
       )
       .for('update')
-    if (!row) return false
+    if (!row) return null
     const now = new Date()
     await tx.update(emailVerificationTokens).set({ usedAt: now }).where(eq(emailVerificationTokens.id, row.id))
     await tx.update(users).set({ emailVerifiedAt: now, status: 'active' }).where(and(eq(users.id, row.userId), eq(users.status, 'pending')))
-    return true
+    return row.userId
   })
 
-  return sendRedirect(event, ok ? '/bienvenida?verificado=1' : '/verificar-correo?estado=invalido')
+  if (!userId) return sendRedirect(event, '/verificar-correo?estado=invalido')
+  const roleList = await getUserRoles(userId)
+  const home = roleList.includes('teacher') ? '/docente' : roleList.includes('guardian') ? '/acudiente' : '/bienvenida'
+  return sendRedirect(event, `${home}?verificado=1`)
 })
