@@ -1,0 +1,138 @@
+import { sql } from 'drizzle-orm'
+import {
+  boolean,
+  char,
+  check,
+  decimal,
+  index,
+  mysqlEnum,
+  mysqlTable,
+  primaryKey,
+  smallint,
+  text,
+  tinyint,
+  uniqueIndex,
+  varchar,
+} from 'drizzle-orm/mysql-core'
+import { fk, id, timestamps } from './_columns'
+import { competencies, courses, lessons, modules } from './catalog'
+import { dataSources } from './reference'
+
+/**
+ * Dominio: evaluación.
+ * Las respuestas correctas (is_correct, match_key, correct_position, valores numéricos y textos aceptados)
+ * nunca se envían al cliente antes de que el estudiante responda: la calificación es siempre en el servidor.
+ */
+
+export const QUESTION_TYPES = ['single_choice', 'multi_choice', 'true_false', 'matching', 'ordering', 'numeric', 'short_text'] as const
+
+export const assessments = mysqlTable(
+  'assessments',
+  {
+    id: id(),
+    publicId: char('public_id', { length: 26 }).notNull(),
+    key: varchar('key', { length: 60 }).notNull(),
+    type: mysqlEnum('type', ['practice', 'module_quiz', 'final_exam', 'diagnostic', 'mock_exam']).notNull(),
+    courseId: fk('course_id').references(() => courses.id, { onDelete: 'cascade' }),
+    moduleId: fk('module_id').references(() => modules.id, { onDelete: 'cascade' }),
+    lessonId: fk('lesson_id').references(() => lessons.id, { onDelete: 'cascade' }),
+    title: varchar('title', { length: 160 }).notNull(),
+    timeLimitSeconds: smallint('time_limit_seconds', { unsigned: true }),
+    passingScorePct: tinyint('passing_score_pct', { unsigned: true }).notNull().default(60),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex('uq_assessments_public_id').on(t.publicId),
+    uniqueIndex('uq_assessments_course_key').on(t.courseId, t.key),
+    index('idx_assessments_lesson').on(t.lessonId),
+    index('idx_assessments_module').on(t.moduleId),
+    check('chk_assessments_passing', sql`${t.passingScorePct} BETWEEN 0 AND 100`),
+    // Cada tipo cuelga del padre correcto.
+    check(
+      'chk_assessments_parent',
+      sql`(${t.type} = 'practice' AND ${t.lessonId} IS NOT NULL)
+       OR (${t.type} = 'module_quiz' AND ${t.moduleId} IS NOT NULL AND ${t.lessonId} IS NULL)
+       OR (${t.type} = 'final_exam' AND ${t.courseId} IS NOT NULL AND ${t.moduleId} IS NULL AND ${t.lessonId} IS NULL)
+       OR (${t.type} IN ('diagnostic', 'mock_exam') AND ${t.moduleId} IS NULL AND ${t.lessonId} IS NULL)`,
+    ),
+  ],
+)
+
+export const questions = mysqlTable(
+  'questions',
+  {
+    id: id(),
+    publicId: char('public_id', { length: 26 }).notNull(),
+    /** Clave global estable: "<slug-curso>.<clave-pregunta>". */
+    key: varchar('key', { length: 120 }).notNull(),
+    type: mysqlEnum('type', QUESTION_TYPES).notNull(),
+    stemMd: text('stem_md').notNull(),
+    explanationMd: text('explanation_md').notNull(),
+    hintMd: text('hint_md'),
+    difficulty: tinyint('difficulty', { unsigned: true }).notNull(),
+    competencyId: fk('competency_id').references(() => competencies.id, { onDelete: 'restrict' }),
+    sourceId: fk('source_id').references(() => dataSources.id, { onDelete: 'restrict' }),
+    status: mysqlEnum('status', ['draft', 'published', 'retired']).notNull().default('published'),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex('uq_questions_public_id').on(t.publicId),
+    uniqueIndex('uq_questions_key').on(t.key),
+    index('idx_questions_competency').on(t.competencyId),
+    check('chk_questions_difficulty', sql`${t.difficulty} BETWEEN 1 AND 5`),
+  ],
+)
+
+/** Opciones de selección, V/F, emparejamiento (match_key) y ordenamiento (correct_position). */
+export const questionOptions = mysqlTable(
+  'question_options',
+  {
+    id: id(),
+    questionId: fk('question_id').notNull().references(() => questions.id, { onDelete: 'cascade' }),
+    key: varchar('key', { length: 10 }).notNull(),
+    position: tinyint('position', { unsigned: true }).notNull(),
+    labelMd: varchar('label_md', { length: 500 }).notNull(),
+    isCorrect: boolean('is_correct').notNull().default(false),
+    matchKey: varchar('match_key', { length: 255 }),
+    correctPosition: tinyint('correct_position', { unsigned: true }),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_question_options_question_key').on(t.questionId, t.key)],
+)
+
+export const questionNumericAnswers = mysqlTable('question_numeric_answers', {
+  questionId: fk('question_id')
+    .primaryKey()
+    .references(() => questions.id, { onDelete: 'cascade' }),
+  value: decimal('value', { precision: 14, scale: 4 }).notNull(),
+  tolerance: decimal('tolerance', { precision: 14, scale: 4 }).notNull().default('0'),
+  unit: varchar('unit', { length: 30 }),
+  ...timestamps,
+})
+
+/** Respuestas cortas aceptadas, ya normalizadas (minúsculas, sin tildes ni espacios extra). */
+export const questionTextAnswers = mysqlTable(
+  'question_text_answers',
+  {
+    id: id(),
+    questionId: fk('question_id').notNull().references(() => questions.id, { onDelete: 'cascade' }),
+    acceptedText: varchar('accepted_text', { length: 255 }).notNull(),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_question_text_answers').on(t.questionId, t.acceptedText)],
+)
+
+export const assessmentQuestions = mysqlTable(
+  'assessment_questions',
+  {
+    assessmentId: fk('assessment_id').notNull().references(() => assessments.id, { onDelete: 'cascade' }),
+    questionId: fk('question_id').notNull().references(() => questions.id, { onDelete: 'cascade' }),
+    position: tinyint('position', { unsigned: true }).notNull(),
+    points: tinyint('points', { unsigned: true }).notNull().default(1),
+    ...timestamps,
+  },
+  (t) => [
+    primaryKey({ name: 'pk_assessment_questions', columns: [t.assessmentId, t.questionId] }),
+    index('idx_assessment_questions_position').on(t.assessmentId, t.position),
+  ],
+)

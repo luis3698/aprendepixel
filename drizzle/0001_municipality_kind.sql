@@ -1,0 +1,1 @@
+ALTER TABLE `municipalities` ADD `kind` enum('municipio','isla','area_no_municipalizada') DEFAULT 'municipio' NOT NULL;

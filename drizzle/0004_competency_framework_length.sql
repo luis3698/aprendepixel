@@ -1,0 +1,1 @@
+ALTER TABLE `competencies` MODIFY COLUMN `framework_version` varchar(150);

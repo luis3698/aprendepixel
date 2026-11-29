@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1795919709076,
+      "tag": "0000_init_reference",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1795927570607,
+      "tag": "0001_municipality_kind",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1795927627165,
+      "tag": "0002_identity_profile",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1795928481063,
+      "tag": "0003_catalog_assessment_progress",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1795955289615,
+      "tag": "0004_competency_framework_length",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1795956501544,
+      "tag": "0005_gamification",
+      "breakpoints": true
+    }
+  ]
+}
