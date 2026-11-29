@@ -1,4 +1,9 @@
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
 import tailwindcss from '@tailwindcss/vite'
+
+/** Revisión de la página sin conexión: cambia cuando cambia su contenido (para que el service worker la actualice). */
+const offlineRevision = createHash('sha256').update(readFileSync('server/routes/offline.get.ts')).digest('hex').slice(0, 16)
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
@@ -37,8 +42,10 @@ export default defineNuxtConfig({
     },
     buildSW: {
       swSrc: 'app/service-worker/sw.ts',
-      globPatterns: ['**/*.{js,css,png,svg,ico,woff2}', 'offline.html'],
+      globPatterns: ['**/*.{js,css,png,svg,ico,woff2}'],
     },
+    // Página sin conexión (ruta del servidor /offline, contenido fijo sin datos personales).
+    additionalManifestEntries: [{ url: '/offline', revision: offlineRevision }],
     // registerPlugin: el módulo v2 solo registra el service worker si se activa explícitamente.
     client: { registerPlugin: true, installPrompt: true, periodicSyncForUpdates: 3600 },
     devOptions: { enabled: false },

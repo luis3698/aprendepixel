@@ -33,6 +33,7 @@ export function useAuth() {
     const fetcher = import.meta.server ? useRequestFetch() : $fetch
     user.value = await fetcher<Me | null>('/api/auth/me').catch(() => null)
     loaded.value = true
+    syncServiceWorkerUser(user.value)
     return user.value
   }
 
@@ -41,10 +42,25 @@ export function useAuth() {
     // Intentar enviar lo pendiente antes de salir; lo que no se pueda enviar se pierde (no puede quedar a nombre de otra persona).
     await offline.flush()
     if (offline.pending.value && !confirm(`Tienes ${offline.pending.value} respuestas sin enviar porque no hay conexión. Si cierras sesión se perderán. ¿Cerrar sesión de todos modos?`)) return
-    await $fetch('/api/auth/logout', { method: 'POST' }).catch(() => {})
+    // Cierre seguro: solo se da por cerrada la sesión si el servidor la revocó.
+    // Sin conexión, la cookie seguiría siendo válida en el servidor: en un equipo compartido otra persona podría entrar.
+    try {
+      await $fetch('/api/auth/logout', { method: 'POST' })
+    } catch {
+      alert('Necesitas conexión a internet para cerrar sesión de forma segura. Inténtalo de nuevo cuando vuelva la señal.')
+      return
+    }
     await offline.clearUserData()
     user.value = null
     await navigateTo('/')
+  }
+
+  /** Indica al service worker de quién son los datos guardados: si cambia la persona (o no hay sesión), se borran. */
+  function syncServiceWorkerUser(me: Me | null) {
+    if (import.meta.server || !('serviceWorker' in navigator)) return
+    navigator.serviceWorker.ready
+      .then((reg) => reg.active?.postMessage({ type: 'SET_USER', id: me?.id ?? null }))
+      .catch(() => {})
   }
 
   /** Destino correcto según el estado de la cuenta. */
@@ -57,7 +73,7 @@ export function useAuth() {
     return '/perfil'
   }
 
-  return { user, loaded, refresh, logout, homeFor, isLoggedIn: computed(() => !!user.value) }
+  return { user, loaded, refresh, logout, homeFor, syncServiceWorkerUser, isLoggedIn: computed(() => !!user.value) }
 }
 
 /** Extrae un mensaje legible y el campo con error de una respuesta de la API. */
