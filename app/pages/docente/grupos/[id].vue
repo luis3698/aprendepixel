@@ -97,6 +97,18 @@ const selectClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 t
     </UiAlert>
     <UiAlert v-if="msg" :tone="msg.tone">{{ msg.text }}</UiAlert>
 
+    <!-- Exportar el avance -->
+    <section v-if="group.members.length" class="pixel-frame flex flex-col gap-3 p-5 sm:flex-row sm:items-center" aria-labelledby="exportar-title">
+      <div class="flex-1">
+        <h2 id="exportar-title" class="font-bold">Exportar el avance</h2>
+        <p class="text-sm text-muted">Solo incluye alias y avance; nunca correos ni datos personales.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a :href="`/api/teacher/groups/${id}/export.csv`" class="btn btn-secondary" download>Descargar Excel (CSV)</a>
+        <NuxtLink :to="`/docente/informe/${id}`" class="btn btn-secondary">Informe en PDF</NuxtLink>
+      </div>
+    </section>
+
     <!-- Cursos asignados -->
     <section class="pixel-frame p-5" aria-labelledby="asignados">
       <h2 id="asignados" class="font-bold">Cursos asignados</h2>

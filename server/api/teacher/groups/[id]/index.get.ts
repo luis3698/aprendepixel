@@ -1,84 +1,8 @@
-import { and, asc, eq, inArray, sql } from 'drizzle-orm'
-import { avatars, classGroupAssignments, classGroupMembers, courses, enrollments, grades, lessons, modules, profiles, users } from '../../../../database/schema'
-
 /**
  * GET /api/teacher/groups/:id — detalle del grupo con el avance de cada estudiante en los cursos asignados.
  * Solo alias y avatar del estudiante: nunca correo ni otros datos personales.
  */
 export default defineEventHandler(async (event) => {
   const { group } = await getOwnedGroup(event)
-  const db = useDb()
-
-  const [gradeRow] = group.gradeId ? await db.select({ n: grades.number }).from(grades).where(eq(grades.id, group.gradeId)) : []
-  const assigned = await db
-    .select({
-      courseId: courses.id,
-      slug: courses.slug,
-      title: courses.title,
-      dueDate: classGroupAssignments.dueDate,
-      lessonCount: sql<number>`(SELECT COUNT(*) FROM ${lessons} JOIN ${modules} ON ${modules.id} = ${lessons.moduleId} WHERE ${modules.courseId} = ${courses.id})`,
-    })
-    .from(classGroupAssignments)
-    .innerJoin(courses, eq(courses.id, classGroupAssignments.courseId))
-    .where(eq(classGroupAssignments.groupId, group.id))
-    .orderBy(asc(classGroupAssignments.createdAt))
-
-  const members = await db
-    .select({ userId: users.id, publicId: users.publicId, alias: profiles.alias, avatar: avatars.code, joinedAt: classGroupMembers.joinedAt })
-    .from(classGroupMembers)
-    .innerJoin(users, eq(users.id, classGroupMembers.studentUserId))
-    .innerJoin(profiles, eq(profiles.userId, users.id))
-    .leftJoin(avatars, eq(avatars.id, profiles.avatarId))
-    .where(eq(classGroupMembers.groupId, group.id))
-    .orderBy(asc(profiles.alias))
-
-  const userIds = members.map((m) => m.userId)
-  const courseIds = assigned.map((a) => a.courseId)
-  const done = await lessonsDoneBy(userIds, courseIds)
-  const completed = userIds.length && courseIds.length
-    ? await db
-        .select({ u: enrollments.userId, c: enrollments.courseId })
-        .from(enrollments)
-        .where(and(inArray(enrollments.userId, userIds), inArray(enrollments.courseId, courseIds), sql`${enrollments.completedAt} IS NOT NULL`))
-    : []
-  const lastActivity = userIds.length
-    ? await db.select({ u: enrollments.userId, at: sql<Date>`MAX(${enrollments.lastActivityAt})` }).from(enrollments).where(inArray(enrollments.userId, userIds)).groupBy(enrollments.userId)
-    : []
-
-  const pct = (u: number, a: (typeof assigned)[number]) => {
-    const total = Number(a.lessonCount)
-    return total ? Math.round(((done.get(`${u}:${a.courseId}`) ?? 0) / total) * 100) : 0
-  }
-  const rows = members.map((m) => {
-    const progress = assigned.map((a) => ({ slug: a.slug, pct: pct(m.userId, a), completed: completed.some((c) => c.u === m.userId && c.c === a.courseId) }))
-    return {
-      id: m.publicId,
-      alias: m.alias,
-      avatar: m.avatar,
-      joinedAt: m.joinedAt,
-      lastActivityAt: lastActivity.find((l) => l.u === m.userId)?.at ?? null,
-      progress,
-      overallPct: progress.length ? Math.round(progress.reduce((s, p) => s + p.pct, 0) / progress.length) : null,
-    }
-  })
-
-  return {
-    id: group.publicId,
-    name: group.name,
-    joinCode: group.joinCode,
-    gradeNumber: gradeRow?.n ?? null,
-    assignments: assigned.map((a) => {
-      const values = rows.map((r) => r.progress.find((p) => p.slug === a.slug)!)
-      return {
-        slug: a.slug,
-        title: a.title,
-        dueDate: a.dueDate,
-        lessonCount: Number(a.lessonCount),
-        avgPct: values.length ? Math.round(values.reduce((s, v) => s + v.pct, 0) / values.length) : 0,
-        completedCount: values.filter((v) => v.completed).length,
-        startedCount: values.filter((v) => v.pct > 0).length,
-      }
-    }),
-    members: rows,
-  }
+  return buildGroupReport(group)
 })

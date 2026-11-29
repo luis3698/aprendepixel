@@ -84,6 +84,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 ### Docentes y acudientes
 - **Tipo de cuenta** al registrarse: estudiante, docente o acudiente.
 - **Modo docente**: grupos con código para unirse, cursos asignados con fecha límite y tabla de avance por estudiante (solo alias; nunca el correo).
+- **Exportar el avance** del grupo a Excel (CSV) o a un informe en PDF.
 - **Panel de acudiente**: el estudiante genera un código personal de un solo uso (vence en 48 h); el acudiente ve su progreso, racha y diagnóstico, y puede ajustar su visibilidad en los puntajes (queda registrado como consentimiento).
 - El estudiante controla todo: puede salir de un grupo o desvincular a un acudiente cuando quiera.
 
