@@ -159,6 +159,7 @@ Paso a paso completo, cuotas y seguridad: **[docs/MANUAL.md § 9](docs/MANUAL.md
 | `npm run user:role -- <correo> <rol> [--quitar]` | Dar o quitar un rol |
 | `npm run db:seed:demo` | Estudiantes de demostración (solo desarrollo) |
 | `npm run db:studio` | Explorador visual de la base de datos |
+| `npm run tunel` | Compartir el sitio por internet desde tu computador (ver el manual) |
 
 ## ▸ 3-2 · Mapa del proyecto
 

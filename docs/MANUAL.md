@@ -328,6 +328,36 @@ Las cuentas del emulador no existen en el proyecto real: con Firebase real se em
 
 **Tareas automáticas**: el servidor envía cada 5 minutos los recordatorios del plan de estudio (tarea `study:reminders`). No hay que configurar nada más: corre mientras el servidor esté encendido.
 
+### Compartir el sitio desde tu computador (túnel)
+Sirve para mostrarle AprendePixel a alguien en otra red, sin contratar un servidor.
+
+1. La primera vez, instala el programa del túnel:
+   ```powershell
+   winget install --id Cloudflare.cloudflared
+   ```
+2. Compila el proyecto. Hazlo la primera vez y cada vez que cambie el código:
+   ```powershell
+   npm.cmd run build
+   ```
+3. Con Docker encendido (`npm.cmd run db:up`), abre el túnel:
+   ```powershell
+   npm.cmd run tunel
+   ```
+4. En la terminal aparece un enlace como `https://palabras-al-azar.trycloudflare.com`. Compártelo.
+5. Para cerrarlo, pulsa **Ctrl + C**; si Windows pregunta «¿Desea terminar el trabajo por lotes?», responde **S**.
+
+Qué hace el comando automáticamente:
+- inicia el sitio en modo producción, en el puerto 3001, usando el enlace para los correos de Firebase;
+- autoriza ese dominio en Firebase Authentication y quita los de túneles anteriores;
+- al cerrarlo, quita el dominio de Firebase.
+
+Ten en cuenta:
+- El enlace **cambia cada vez** que abres el túnel.
+- Tu computador y Docker deben seguir encendidos mientras otras personas lo usen.
+- Para que el **chat educativo** funcione por el túnel, la clave web de Fraud Defense (Google Cloud → Seguridad → reCAPTCHA) debe tener en sus dominios `trycloudflare.com`. Se agrega una sola vez y sirve para todos los enlaces del túnel.
+- Mientras el túnel está abierto, el sitio es **público**: compártelo solo con quien deba verlo.
+- Es para demostraciones y pruebas. Para el uso diario con estudiantes se recomienda un servidor (VPS).
+
 **Copias de seguridad**: la información vive en MySQL. En producción usa un MySQL administrado con copias automáticas diarias, o `mysqldump` programado.
 
 **Despliegue**: servidor Node.js 22+ con HTTPS, MySQL 8 y las variables del `.env` (en producción `NUXT_PUBLIC_SITE_URL` debe ser la URL pública con `https`).

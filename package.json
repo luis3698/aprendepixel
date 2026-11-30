@@ -27,7 +27,8 @@
     "usuarios:prueba": "tsx server/database/seeds/test-accounts.ts",
     "review:backfill": "tsx server/database/seeds/backfill-review.ts",
     "icons": "node scripts/generate-icons.mjs",
-    "serve:prod": "node scripts/serve-prod.mjs"
+    "serve:prod": "node scripts/serve-prod.mjs",
+    "tunel": "node scripts/tunel.mjs"
   },
   "dependencies": {
     "chart.js": "^4.6.2",
