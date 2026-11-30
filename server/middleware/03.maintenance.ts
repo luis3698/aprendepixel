@@ -6,6 +6,8 @@
 const ALWAYS_OPEN = [/^\/_nuxt\//, /^\/__nuxt/, /^\/_nitro\//, /^\/api\/admin\//, /^\/api\/auth\//, /^\/api\/site\/status$/, /^\/admin(\/|$)/, /^\/icons\//, /\.(js|css|png|jpg|svg|ico|webmanifest|woff2?)$/]
 
 export default defineEventHandler(async (event) => {
+  // Al generar las páginas estáticas (compilación) no se consulta la base de datos.
+  if (import.meta.prerender) return
   const path = event.path.split('?')[0] ?? '/'
   if (ALWAYS_OPEN.some((re) => re.test(path))) return
   const m = await getMaintenance()
