@@ -100,7 +100,7 @@ Un segundo sitio, con diseño sencillo y su propio ingreso (solo cuentas con rol
 - **Estudiantes**: listado con ubicación, avance, puntos y última actividad; búsqueda y orden.
 - **Usuarios y roles**: dar o quitar roles (docente, editor, administrador…) y suspender cuentas (también en Firebase).
 - **Contenido**: crear y editar cursos (módulos, lecciones en Markdown, preguntas de los 7 tipos, retos y evaluación final), pruebas y rutas; revisión y publicación con el flujo editorial; editor JSON avanzado.
-- **Contenido personalizado**: cualquier curso, ruta o prueba se puede limitar a ciertos colegios y/o grados.
+- **Contenido personalizado**: cualquier curso, ruta o prueba se puede limitar a ciertos colegios y/o grados. El colegio se confirma con los grupos de los docentes (no con lo que cada estudiante escribe en su perfil).
 - **Solicitudes de colegios**: registrar lo que pide un colegio, crear el contenido, vincularlo (queda limitado a ese colegio y grados) y seguir su estado.
 
 ### App instalable y sin conexión

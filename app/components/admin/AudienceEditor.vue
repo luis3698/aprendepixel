@@ -47,8 +47,9 @@ async function save() {
 <template>
   <div class="adm-field" style="gap: 10px">
     <p class="adm-muted">
-      Si no agregas reglas, lo ven <strong>todos</strong>. Con reglas, solo lo ven los estudiantes que coinciden con alguna
-      (colegio y/o grado). Los docentes de esos colegios también lo ven para asignarlo.
+      Si no agregas reglas, lo ven <strong>todos</strong>. Con reglas, solo lo ven quienes coinciden con alguna.
+      <strong>Por colegio</strong>: el colegio se confirma con los grupos, no con el perfil. Lo ven los estudiantes que
+      están en un grupo de un docente de ese colegio y los docentes con grupos de ese colegio (para asignarlo).
     </p>
     <ul v-if="rules.length" style="display: flex; flex-direction: column; gap: 4px">
       <li v-for="(r, i) in rules" :key="i" class="adm-row" style="align-items: center; gap: 8px">
