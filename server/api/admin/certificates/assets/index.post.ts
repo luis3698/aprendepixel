@@ -30,5 +30,6 @@ export default defineEventHandler(async (event) => {
     data: file.data,
     createdByUserId: admin.id,
   })
+  await audit(event, 'certificate.asset_upload', 'certificate_asset', publicId, `Subió la imagen «${name}» (${kind})`)
   return { id: publicId, name, kind, width: info.width, height: info.height }
 })

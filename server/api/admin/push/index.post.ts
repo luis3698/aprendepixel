@@ -50,5 +50,6 @@ export default defineEventHandler(async (event) => {
       failed: res.failed,
       createdByUserId: admin.id,
     })
+  await audit(event, 'push.broadcast', 'push', data.audience, `Envió el aviso «${data.title}» a ${ids.length} cuenta(s) (${res.delivered} entregados)`)
   return { users: ids.length, ...res }
 })

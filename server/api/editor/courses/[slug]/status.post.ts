@@ -27,7 +27,7 @@ export default defineEventHandler(async (event) => {
   }
   const isAdmin = (await getUserRoles(user.id)).includes('admin')
 
-  return db.transaction(async (tx) => {
+  const result = await db.transaction(async (tx) => {
     // Bloqueo de la fila: dos editores no pueden mover el mismo curso a la vez.
     const [row] = await tx.select({ id: courses.id, status: courses.status }).from(courses).where(eq(courses.id, found.id)).for('update')
     if (!row || !t.from.includes(row.status)) {
@@ -45,4 +45,6 @@ export default defineEventHandler(async (event) => {
     await tx.insert(courseReviewEvents).values({ courseId: row.id, fromStatus: row.status, toStatus: t.to, action, actorUserId: user.id, note: note || null })
     return { status: t.to }
   })
+  await audit(event, `course.${action}`, 'course', getRouterParam(event, 'slug') ?? '', `Curso ${getRouterParam(event, 'slug')}: ${action} → ${t.to}${note ? ` («${note.slice(0, 120)}»)` : ''}`)
+  return result
 })

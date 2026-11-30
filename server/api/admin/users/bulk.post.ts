@@ -40,5 +40,6 @@ export default defineEventHandler(async (event) => {
     else await setAccountSuspended(t.id, t.firebase_uid, data.action === 'suspend')
     done++
   }
+  await audit(event, `users.bulk_${data.action}`, 'user', null, `Acción en bloque «${word}» sobre ${done} cuenta(s)${data.filter.school ? ` del colegio ${data.filter.school}` : ''}${data.filter.package ? ` del paquete ${data.filter.package}` : ''}`)
   return { count: done }
 })

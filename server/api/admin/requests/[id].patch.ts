@@ -38,5 +38,6 @@ export default defineEventHandler(async (event) => {
     if (!data.status && req.status === 'received') patch.status = 'in_progress'
   }
   if (Object.keys(patch).length) await db.update(schoolContentRequests).set(patch).where(eq(schoolContentRequests.id, id))
+  if (Object.keys(patch).length) await audit(event, 'request.update', 'school_request', id, `Actualizó la solicitud ${id}${patch.status ? ` (estado: ${patch.status})` : ''}${data.link ? ' y vinculó contenido' : ''}`)
   return { ok: true }
 })

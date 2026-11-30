@@ -21,5 +21,6 @@ export default defineEventHandler(async (event) => {
   } else {
     throw createError({ statusCode: 400, message: 'Los cursos se publican con el flujo de revisión.' })
   }
+  await audit(event, published ? 'content.publish' : 'content.unpublish', String(kind), key, `${published ? 'Publicó' : 'Despublicó'} ${kind}/${key}`)
   return { ok: true }
 })

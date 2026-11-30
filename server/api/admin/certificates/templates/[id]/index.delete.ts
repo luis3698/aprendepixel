@@ -9,5 +9,6 @@ export default defineEventHandler(async (event) => {
   await requireRole(event, 'admin')
   const t = await getTemplateOr404(getRouterParam(event, 'id') ?? '')
   await useDb().delete(certificateTemplates).where(eq(certificateTemplates.id, t.id))
+  await audit(event, 'certificate.delete', 'certificate_template', t.publicId, `Borró la plantilla «${t.name}»`)
   return { ok: true }
 })

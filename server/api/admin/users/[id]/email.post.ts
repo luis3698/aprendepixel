@@ -28,5 +28,6 @@ export default defineEventHandler(async (event) => {
   await db.update(users).set({ email, emailVerifiedAt: new Date() }).where(eq(users.id, target.id))
   await revokeAllSessions(target.id)
   if (sendReset) await sendFirebasePasswordReset(email)
+  await audit(event, 'user.email', 'user', getRouterParam(event, 'id') ?? '', `Cambió el correo ${target.email} → ${email}${sendReset ? ' y envió restablecimiento' : ''}`)
   return { ok: true }
 })

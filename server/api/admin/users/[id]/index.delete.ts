@@ -9,6 +9,7 @@ export default defineEventHandler(async (event) => {
   const [target] = await useDb().select({ id: users.id, firebaseUid: users.firebaseUid }).from(users).where(eq(users.publicId, getRouterParam(event, 'id') ?? ''))
   if (!target) throw createError({ statusCode: 404, message: 'Cuenta no encontrada.' })
   if (target.id === admin.id) throw createError({ statusCode: 400, message: 'No puedes eliminar tu propia cuenta desde aquí.' })
+  await audit(event, 'user.delete', 'user', getRouterParam(event, 'id') ?? '', `Eliminó la cuenta ${target.id} y todos sus datos`)
   await deleteAccountCompletely(target.id, target.firebaseUid)
   return { ok: true }
 })

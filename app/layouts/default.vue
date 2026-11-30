@@ -4,6 +4,7 @@
     <DemoBanner />
     <ClientOnly><OfflineBanner /></ClientOnly>
     <AppHeader />
+    <ClientOnly><AnnouncementBanner /></ClientOnly>
     <main id="contenido" class="mx-auto w-full max-w-6xl flex-1 px-4 py-8" tabindex="-1">
       <slot />
     </main>

@@ -14,6 +14,11 @@ const LINKS = [
   { to: '/admin/contenido', label: 'Contenido' },
   { to: '/admin/certificados', label: 'Certificados' },
   { to: '/admin/solicitudes', label: 'Solicitudes de colegios' },
+  { to: '/admin/reportes', label: 'Reportes' },
+  { to: '/admin/preguntas', label: 'Banco de preguntas' },
+  { to: '/admin/anuncios', label: 'Anuncios' },
+  { to: '/admin/auditoria', label: 'Auditoría' },
+  { to: '/admin/ajustes', label: 'Ajustes del sitio' },
 ]
 const active = (l: { to: string; exact?: boolean }) => (l.exact ? route.path === l.to : route.path.startsWith(l.to))
 const showNav = computed(() => route.path !== '/admin/acceso' && !!user.value?.roles.includes('admin'))

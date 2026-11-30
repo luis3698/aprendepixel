@@ -21,5 +21,6 @@ export default defineEventHandler(async (event) => {
       await tx.insert(courseCertificateTemplates).values({ courseId, templateId: t.id }).onDuplicateKeyUpdate({ set: { templateId: t.id } })
     }
   })
+  await audit(event, 'certificate.courses', 'certificate_template', t.publicId, `Asignó «${t.name}» a ${ids.length} curso(s)`)
   return { ok: true, courses: ids.length }
 })

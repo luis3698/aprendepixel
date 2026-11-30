@@ -70,5 +70,6 @@ export default defineEventHandler(async (event) => {
       results.push({ email, ok: false, message: msg })
     }
   }
+  await audit(event, 'package.accounts', 'package', pkg.publicId, `Creó ${results.filter((r) => r.ok).length} de ${results.length} cuenta(s) en «${pkg.name}»`)
   return { created: results.filter((r) => r.ok).length, results }
 })

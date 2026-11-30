@@ -12,5 +12,6 @@ export default defineEventHandler(async (event) => {
   })
   if (usedBy.length) throw createError({ statusCode: 409, message: `La imagen se usa en: ${usedBy.map((t) => t.name).join(', ')}. Quítala de esas plantillas primero.` })
   await useDb().delete(certificateAssets).where(eq(certificateAssets.publicId, id))
+  await audit(event, 'certificate.asset_delete', 'certificate_asset', id, 'Borró una imagen de certificados')
   return { ok: true }
 })

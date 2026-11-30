@@ -33,5 +33,7 @@ export default defineEventHandler(async (event) => {
     // También en Firebase, para que no pueda obtener tokens nuevos.
     await setAccountSuspended(target.id, target.firebaseUid, data.status === 'suspended')
   }
+  const changes = [data.addRole && `agregó el rol ${data.addRole}`, data.removeRole && `quitó el rol ${data.removeRole}`, data.status && data.status !== target.status && (data.status === 'suspended' ? 'bloqueó la cuenta' : 'reactivó la cuenta')].filter(Boolean)
+  if (changes.length) await audit(event, 'user.update', 'user', getRouterParam(event, 'id') ?? '', `Cuenta ${target.id}: ${changes.join(', ')}`)
   return { ok: true }
 })

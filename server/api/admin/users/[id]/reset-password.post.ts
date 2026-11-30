@@ -7,5 +7,6 @@ export default defineEventHandler(async (event) => {
   const [target] = await useDb().select({ email: users.email, status: users.status }).from(users).where(eq(users.publicId, getRouterParam(event, 'id') ?? ''))
   if (!target || target.status === 'deleted') throw createError({ statusCode: 404, message: 'Cuenta no encontrada.' })
   await sendFirebasePasswordReset(target.email)
+  await audit(event, 'user.reset_password', 'user', getRouterParam(event, 'id') ?? '', `Envió restablecimiento de contraseña a ${target.email}`)
   return { ok: true, email: target.email }
 })

@@ -26,5 +26,6 @@ export default defineEventHandler(async (event) => {
   // Sin reglas repetidas.
   const unique = [...new Map(rules.map((r) => [`${r.schoolId}-${r.grade}`, { schoolId: r.schoolId, gradeId: gradeId(r.grade) }])).values()]
   await replaceAudience(target, unique)
+  await audit(event, 'content.audience', getRouterParam(event, 'kind') ?? '', getRouterParam(event, 'key') ?? '', unique.length ? `Limitó el contenido a ${unique.length} regla(s) de colegio/grado` : 'Abrió el contenido a todos')
   return { ok: true, rules: unique.length }
 })

@@ -30,5 +30,6 @@ export default defineEventHandler(async (event) => {
       createdByUserId: user.id,
     })
     .$returningId()
+  await audit(event, 'request.create', 'school_request', res!.id, `Registró una solicitud del colegio ${data.schoolId}`)
   return { id: res!.id }
 })
