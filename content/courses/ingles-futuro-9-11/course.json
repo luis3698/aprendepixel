@@ -1,0 +1,471 @@
+{
+  "slug": "ingles-futuro-9-11",
+  "title": "Future Plans and Conditionals",
+  "summary": "Habla de planes, predicciones y condiciones en inglés con will, going to y los condicionales cero y uno.",
+  "description": "Un curso de inglés para **9.º a 11.º** sobre el futuro (*will* y *be going to*) y los condicionales (*zero* y *first conditional*), con temas como la universidad y el medio ambiente.",
+  "area": "ingles",
+  "grades": [
+    9,
+    10,
+    11
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 55,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "ING-1",
+    "ING-2",
+    "ING-3"
+  ],
+  "objectives": [
+    "Diferenciar will y be going to.",
+    "Formar los condicionales cero y uno.",
+    "Expresar planes y consecuencias en contexto."
+  ],
+  "glossary": [
+    {
+      "term": "will",
+      "definition": "Futuro para decisiones del momento, promesas y predicciones."
+    },
+    {
+      "term": "be going to",
+      "definition": "Futuro para planes ya decididos y predicciones con evidencia."
+    },
+    {
+      "term": "conditional",
+      "definition": "Oración con if que expresa una condición y su resultado."
+    }
+  ],
+  "modules": [
+    {
+      "key": "future",
+      "title": "The future",
+      "lessons": [
+        {
+          "key": "will-going",
+          "title": "Will vs. going to",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p1-plan",
+              "type": "single_choice",
+              "stem": "Completa: «I bought the tickets. We ___ visit Cartagena in July».",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are going to",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "will"
+                },
+                {
+                  "key": "c",
+                  "label": "went"
+                }
+              ],
+              "explanation": "Es un plan ya decidido.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p1-decision",
+              "type": "single_choice",
+              "stem": "«It's cold here.» — «I ___ close the window.» (decisión en el momento)",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "'ll",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "am going to"
+                },
+                {
+                  "key": "c",
+                  "label": "closed"
+                }
+              ],
+              "explanation": "Decisión espontánea: **will**.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "predictions",
+          "title": "Predictions and promises",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-might",
+              "type": "single_choice",
+              "stem": "«It might rain this afternoon.» ¿Qué expresa?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que es posible que llueva.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que lloverá con seguridad."
+                },
+                {
+                  "key": "c",
+                  "label": "Que llovió ayer."
+                }
+              ],
+              "explanation": "Might = posibilidad.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p2-promise",
+              "type": "single_choice",
+              "stem": "¿Cuál es una promesa?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I'll send you the notes tonight.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "It's going to rain."
+                },
+                {
+                  "key": "c",
+                  "label": "I sent the notes."
+                }
+              ],
+              "explanation": "Will para prometer.",
+              "difficulty": 2,
+              "competency": "ING-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: The future",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-evidence",
+            "type": "single_choice",
+            "stem": "The road is wet and the driver is going very fast. Which sentence is a prediction based on evidence?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Watch out! He's going to crash!",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "I think people will travel to Mars one day."
+              },
+              {
+                "key": "c",
+                "label": "I'll take a taxi."
+              }
+            ],
+            "explanation": "Evidencia presente → **going to**.",
+            "difficulty": 4,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q1-wont",
+            "type": "single_choice",
+            "stem": "«Won't» es la forma corta de:",
+            "options": [
+              {
+                "key": "a",
+                "label": "will not",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "want not"
+              },
+              {
+                "key": "c",
+                "label": "would not"
+              }
+            ],
+            "explanation": "won't = will not.",
+            "difficulty": 2,
+            "competency": "ING-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "conditionals",
+      "title": "Conditionals",
+      "lessons": [
+        {
+          "key": "zero-first",
+          "title": "Zero and first conditional",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p3-first",
+              "type": "single_choice",
+              "stem": "Completa: «If I ___ enough money, I will buy a bike».",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "save",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "will save"
+                },
+                {
+                  "key": "c",
+                  "label": "saved"
+                }
+              ],
+              "explanation": "Después de if: presente.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p3-zero",
+              "type": "single_choice",
+              "stem": "¿Qué tipo de condicional es «If you mix blue and yellow, you get green»?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Zero conditional.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "First conditional."
+                },
+                {
+                  "key": "c",
+                  "label": "No es un condicional."
+                }
+              ],
+              "explanation": "Es una verdad general.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "consequences",
+          "title": "Consequences and choices",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p4-consequence",
+              "type": "single_choice",
+              "stem": "According to the text, what will happen if we protect the páramos?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cities will have clean water.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "The oceans will be full of waste."
+                },
+                {
+                  "key": "c",
+                  "label": "Species will disappear."
+                }
+              ],
+              "explanation": "Primera oración del texto.",
+              "difficulty": 3,
+              "competency": "ING-1"
+            },
+            {
+              "key": "p4-unless",
+              "type": "single_choice",
+              "stem": "«Unless we act now, many species will disappear» means:",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "If we don't act now, many species will disappear.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "If we act now, many species will disappear."
+                },
+                {
+                  "key": "c",
+                  "label": "Species disappeared in the past."
+                }
+              ],
+              "explanation": "Unless = if not.",
+              "difficulty": 4,
+              "competency": "ING-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Conditionals",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-error",
+            "type": "single_choice",
+            "stem": "Find the correct sentence.",
+            "options": [
+              {
+                "key": "a",
+                "label": "If she calls, I will answer.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "If she will call, I answer."
+              },
+              {
+                "key": "c",
+                "label": "If she called, I will answer."
+              }
+            ],
+            "explanation": "If + presente, will + verbo.",
+            "difficulty": 4,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q2-plan-b",
+            "type": "single_choice",
+            "stem": "Your friend says: «If I don't pass the exam, I'll…». What is a logical ending?",
+            "options": [
+              {
+                "key": "a",
+                "label": "take it again next semester.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "passed it yesterday."
+              },
+              {
+                "key": "c",
+                "label": "am going to the beach yesterday."
+              }
+            ],
+            "explanation": "Consecuencia futura lógica.",
+            "difficulty": 3,
+            "competency": "ING-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Future Plans and Conditionals",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-going",
+        "type": "single_choice",
+        "stem": "Completa: «Look at the sky! It ___ rain».",
+        "options": [
+          {
+            "key": "a",
+            "label": "is going to",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "will"
+          },
+          {
+            "key": "c",
+            "label": "rains"
+          }
+        ],
+        "explanation": "Predicción con evidencia.",
+        "difficulty": 3,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-if",
+        "type": "single_choice",
+        "stem": "Completa: «If you ___ late, the bus will leave without you».",
+        "options": [
+          {
+            "key": "a",
+            "label": "are",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "will be"
+          },
+          {
+            "key": "c",
+            "label": "were"
+          }
+        ],
+        "explanation": "If + presente.",
+        "difficulty": 3,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-zero",
+        "type": "single_choice",
+        "stem": "Which sentence is a zero conditional?",
+        "options": [
+          {
+            "key": "a",
+            "label": "If you freeze water, it becomes ice.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "If I win, I will celebrate."
+          },
+          {
+            "key": "c",
+            "label": "I will travel next year."
+          }
+        ],
+        "explanation": "Verdad general: presente + presente.",
+        "difficulty": 3,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-will",
+        "type": "single_choice",
+        "stem": "Your friend can't carry all her books. You offer help:",
+        "options": [
+          {
+            "key": "a",
+            "label": "I'll help you!",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "I'm going to help you last week."
+          },
+          {
+            "key": "c",
+            "label": "I helped you tomorrow."
+          }
+        ],
+        "explanation": "Ofrecimiento espontáneo: will.",
+        "difficulty": 2,
+        "competency": "ING-3"
+      }
+    ]
+  }
+}

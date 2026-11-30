@@ -1,0 +1,473 @@
+{
+  "slug": "ingles-familia-1-3",
+  "title": "My Family and My School",
+  "summary": "Presenta a tu familia, saluda y nombra los objetos del salón en inglés.",
+  "description": "Un curso de inglés para **1.º a 3.º** sobre saludos, presentarse, los miembros de la familia y los objetos del colegio.",
+  "area": "ingles",
+  "grades": [
+    1,
+    2,
+    3
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 40,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "ING-1",
+    "ING-2",
+    "ING-3"
+  ],
+  "objectives": [
+    "Saludar y presentarse.",
+    "Nombrar a los miembros de la familia.",
+    "Nombrar objetos del salón de clase."
+  ],
+  "glossary": [
+    {
+      "term": "hello",
+      "definition": "Hola."
+    },
+    {
+      "term": "mother",
+      "definition": "Mamá (mom)."
+    },
+    {
+      "term": "pencil",
+      "definition": "Lápiz."
+    }
+  ],
+  "modules": [
+    {
+      "key": "hello-family",
+      "title": "Hello and Family",
+      "lessons": [
+        {
+          "key": "greetings",
+          "title": "Greetings",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p1-name",
+              "type": "single_choice",
+              "stem": "Te preguntan «What's your name?». ¿Qué respondes?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "My name is Andrés.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "I'm eight years old."
+                },
+                {
+                  "key": "c",
+                  "label": "Good morning."
+                }
+              ],
+              "explanation": "Preguntan tu **nombre**.",
+              "difficulty": 1,
+              "competency": "ING-3"
+            },
+            {
+              "key": "p1-morning",
+              "type": "single_choice",
+              "stem": "¿Qué significa «Good morning»?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Buenos días.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Buenas noches."
+                },
+                {
+                  "key": "c",
+                  "label": "Adiós."
+                }
+              ],
+              "explanation": "Morning = mañana.",
+              "difficulty": 1,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "family",
+          "title": "My family",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p2-family",
+              "type": "matching",
+              "stem": "Relaciona cada palabra con su significado.",
+              "pairs": [
+                {
+                  "key": "a",
+                  "left": "sister",
+                  "right": "hermana"
+                },
+                {
+                  "key": "b",
+                  "left": "father",
+                  "right": "papá"
+                },
+                {
+                  "key": "c",
+                  "left": "grandma",
+                  "right": "abuela"
+                }
+              ],
+              "explanation": "Sister hermana, father papá, grandma abuela.",
+              "difficulty": 1,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p2-brothers",
+              "type": "single_choice",
+              "stem": "¿Qué significa «I have one sister»?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tengo una hermana.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Tengo un hermano."
+                },
+                {
+                  "key": "c",
+                  "label": "Mi hermana tiene uno."
+                }
+              ],
+              "explanation": "Sister = hermana.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Hello and Family",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-old",
+            "type": "single_choice",
+            "stem": "«How old are you?» ¿Qué te preguntan?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cuántos años tienes.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Cómo te llamas."
+              },
+              {
+                "key": "c",
+                "label": "Dónde vives."
+              }
+            ],
+            "explanation": "Old = edad.",
+            "difficulty": 2,
+            "competency": "ING-3"
+          },
+          {
+            "key": "q1-grandpa",
+            "type": "single_choice",
+            "stem": "¿Cómo se dice **abuelo**?",
+            "options": [
+              {
+                "key": "a",
+                "label": "grandfather",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "father"
+              },
+              {
+                "key": "c",
+                "label": "brother"
+              }
+            ],
+            "explanation": "Abuelo = grandfather / grandpa.",
+            "difficulty": 1,
+            "competency": "ING-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "school",
+      "title": "My School",
+      "lessons": [
+        {
+          "key": "classroom",
+          "title": "In the classroom",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p3-book",
+              "type": "single_choice",
+              "stem": "¿Qué es un **notebook**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un cuaderno.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un libro."
+                },
+                {
+                  "key": "c",
+                  "label": "Un lápiz."
+                }
+              ],
+              "explanation": "Notebook = cuaderno.",
+              "difficulty": 1,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p3-eraser",
+              "type": "single_choice",
+              "stem": "¿Cómo se dice **borrador**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "eraser",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "ruler"
+                },
+                {
+                  "key": "c",
+                  "label": "desk"
+                }
+              ],
+              "explanation": "Borrador = **eraser**.",
+              "difficulty": 1,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "instructions",
+          "title": "Classroom instructions",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p4-sit",
+              "type": "single_choice",
+              "stem": "La profe dice «Sit down!». ¿Qué haces?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Me siento.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Me pongo de pie."
+                },
+                {
+                  "key": "c",
+                  "label": "Abro el libro."
+                }
+              ],
+              "explanation": "Sit down = siéntense.",
+              "difficulty": 1,
+              "competency": "ING-1"
+            },
+            {
+              "key": "p4-hand",
+              "type": "single_choice",
+              "stem": "«Raise your hand» significa:",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Levanta la mano.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Lávate las manos."
+                },
+                {
+                  "key": "c",
+                  "label": "Cierra la mano."
+                }
+              ],
+              "explanation": "Raise = levantar; hand = mano.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: My School",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-open",
+            "type": "single_choice",
+            "stem": "¿Qué significa «Open your book»?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Abre tu libro.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Cierra tu libro."
+              },
+              {
+                "key": "c",
+                "label": "Lee tu cuaderno."
+              }
+            ],
+            "explanation": "Open = abrir.",
+            "difficulty": 1,
+            "competency": "ING-1"
+          },
+          {
+            "key": "q2-please",
+            "type": "single_choice",
+            "stem": "¿Qué palabra hace más cortés una petición?",
+            "options": [
+              {
+                "key": "a",
+                "label": "please",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "stand"
+              },
+              {
+                "key": "c",
+                "label": "board"
+              }
+            ],
+            "explanation": "Please = por favor.",
+            "difficulty": 2,
+            "competency": "ING-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: My Family and My School",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-hi",
+        "type": "single_choice",
+        "stem": "Llegas al colegio a las 7 a. m. ¿Qué saludo usas?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Good morning!",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Goodbye!"
+          },
+          {
+            "key": "c",
+            "label": "Good night!"
+          }
+        ],
+        "explanation": "En la mañana: good morning.",
+        "difficulty": 1,
+        "competency": "ING-3"
+      },
+      {
+        "key": "f-mom",
+        "type": "single_choice",
+        "stem": "¿Quién es «mom»?",
+        "options": [
+          {
+            "key": "a",
+            "label": "La mamá.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El papá."
+          },
+          {
+            "key": "c",
+            "label": "La hermana."
+          }
+        ],
+        "explanation": "Mom = mamá.",
+        "difficulty": 1,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-ruler",
+        "type": "single_choice",
+        "stem": "¿Qué es «a ruler»?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una regla.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Un borrador."
+          },
+          {
+            "key": "c",
+            "label": "Un tablero."
+          }
+        ],
+        "explanation": "Ruler = regla.",
+        "difficulty": 1,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-stand",
+        "type": "single_choice",
+        "stem": "¿Qué significa «Stand up»?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pónganse de pie.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Siéntense."
+          },
+          {
+            "key": "c",
+            "label": "Escuchen."
+          }
+        ],
+        "explanation": "Stand up = levantarse.",
+        "difficulty": 2,
+        "competency": "ING-1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "slug": "ingles-pasado-6-8",
+  "title": "Telling Stories in the Past",
+  "summary": "Cuenta experiencias y lee historias usando el pasado simple con verbos regulares e irregulares.",
+  "description": "Un curso de inglés para **6.º a 8.º** sobre el *past simple*: verbos regulares e irregulares, preguntas y negaciones, y conectores para narrar.",
+  "area": "ingles",
+  "grades": [
+    6,
+    7,
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 55,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "ING-1",
+    "ING-2",
+    "ING-3"
+  ],
+  "objectives": [
+    "Formar el pasado de verbos regulares e irregulares.",
+    "Hacer preguntas y negaciones en pasado.",
+    "Leer y escribir relatos cortos con conectores de secuencia."
+  ],
+  "glossary": [
+    {
+      "term": "past simple",
+      "definition": "Tiempo verbal para acciones terminadas en el pasado."
+    },
+    {
+      "term": "regular verb",
+      "definition": "Verbo que forma su pasado con -ed: play → played."
+    },
+    {
+      "term": "irregular verb",
+      "definition": "Verbo con pasado propio: go → went."
+    }
+  ],
+  "modules": [
+    {
+      "key": "past-forms",
+      "title": "Past forms",
+      "lessons": [
+        {
+          "key": "regular",
+          "title": "Regular verbs",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-studied",
+              "type": "single_choice",
+              "stem": "¿Cuál es el pasado de **study**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "studied",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "studyed"
+                },
+                {
+                  "key": "c",
+                  "label": "studied ed"
+                }
+              ],
+              "explanation": "Consonante + y → **-ied**.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p1-yesterday",
+              "type": "single_choice",
+              "stem": "Completa: «Yesterday I ___ football with my friends».",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "played",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "play"
+                },
+                {
+                  "key": "c",
+                  "label": "plays"
+                }
+              ],
+              "explanation": "Yesterday → pasado: **played**.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "irregular",
+          "title": "Irregular verbs",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-irregular",
+              "type": "matching",
+              "stem": "Relaciona cada verbo con su pasado.",
+              "pairs": [
+                {
+                  "key": "a",
+                  "left": "go",
+                  "right": "went"
+                },
+                {
+                  "key": "b",
+                  "left": "eat",
+                  "right": "ate"
+                },
+                {
+                  "key": "c",
+                  "left": "buy",
+                  "right": "bought"
+                }
+              ],
+              "explanation": "Son verbos irregulares.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p2-were",
+              "type": "single_choice",
+              "stem": "Completa: «We ___ very tired after the trip».",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "were",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "was"
+                },
+                {
+                  "key": "c",
+                  "label": "are"
+                }
+              ],
+              "explanation": "Con we, el pasado de be es **were**.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Past forms",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-saw",
+            "type": "single_choice",
+            "stem": "¿Cuál es el pasado de **see**?",
+            "options": [
+              {
+                "key": "a",
+                "label": "saw",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "seed"
+              },
+              {
+                "key": "c",
+                "label": "seen"
+              }
+            ],
+            "explanation": "See → **saw**.",
+            "difficulty": 2,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q1-ago",
+            "type": "single_choice",
+            "stem": "«I bought this book two days ago.» ¿Cuándo compró el libro?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Hace dos días.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Dentro de dos días."
+              },
+              {
+                "key": "c",
+                "label": "Hoy."
+              }
+            ],
+            "explanation": "Ago = hace (tiempo).",
+            "difficulty": 2,
+            "competency": "ING-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stories",
+      "title": "Questions and stories",
+      "lessons": [
+        {
+          "key": "did",
+          "title": "Questions and negatives with did",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-didnt",
+              "type": "single_choice",
+              "stem": "¿Cuál oración es correcta?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "She didn't go to the party.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "She didn't went to the party."
+                },
+                {
+                  "key": "c",
+                  "label": "She not went to the party."
+                }
+              ],
+              "explanation": "Después de didn't, el verbo va en forma base.",
+              "difficulty": 3,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p3-question",
+              "type": "single_choice",
+              "stem": "Quieres saber qué comió tu amigo ayer. ¿Qué preguntas?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "What did you eat yesterday?",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "What you ate yesterday?"
+                },
+                {
+                  "key": "c",
+                  "label": "What did you ate yesterday?"
+                }
+              ],
+              "explanation": "Wh- + did + sujeto + verbo base.",
+              "difficulty": 3,
+              "competency": "ING-3"
+            }
+          ]
+        },
+        {
+          "key": "sequence",
+          "title": "Sequence words",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-order",
+              "type": "ordering",
+              "stem": "Ordena los hechos del relato.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "They took a bus."
+                },
+                {
+                  "key": "b",
+                  "label": "They visited a coffee farm."
+                },
+                {
+                  "key": "c",
+                  "label": "They had lunch."
+                },
+                {
+                  "key": "d",
+                  "label": "They watched the sunset."
+                }
+              ],
+              "explanation": "Lo indican first, then, after that, finally.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            },
+            {
+              "key": "p4-finally",
+              "type": "single_choice",
+              "stem": "¿Qué indica **finally**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La última acción.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La primera acción."
+                },
+                {
+                  "key": "c",
+                  "label": "Una pregunta."
+                }
+              ],
+              "explanation": "Finally = por último.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Questions and stories",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-where",
+            "type": "single_choice",
+            "stem": "In the story, where did they go?",
+            "options": [
+              {
+                "key": "a",
+                "label": "To the Coffee Region.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "To the beach."
+              },
+              {
+                "key": "c",
+                "label": "To Bogotá."
+              }
+            ],
+            "explanation": "They took a bus to the Coffee Region.",
+            "difficulty": 2,
+            "competency": "ING-1"
+          },
+          {
+            "key": "q2-did-answer",
+            "type": "single_choice",
+            "stem": "«Did you like the trip?» Respuesta afirmativa corta:",
+            "options": [
+              {
+                "key": "a",
+                "label": "Yes, I did.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Yes, I liked."
+              },
+              {
+                "key": "c",
+                "label": "Yes, I do."
+              }
+            ],
+            "explanation": "Short answer: **Yes, I did**.",
+            "difficulty": 2,
+            "competency": "ING-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Telling Stories in the Past",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-went",
+        "type": "single_choice",
+        "stem": "Completa: «Last year my family ___ to Cartagena».",
+        "options": [
+          {
+            "key": "a",
+            "label": "went",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "go"
+          },
+          {
+            "key": "c",
+            "label": "goed"
+          }
+        ],
+        "explanation": "Go → **went**.",
+        "difficulty": 2,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-watched",
+        "type": "single_choice",
+        "stem": "¿Cuál es el pasado de **watch**?",
+        "options": [
+          {
+            "key": "a",
+            "label": "watched",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "watchd"
+          },
+          {
+            "key": "c",
+            "label": "wotch"
+          }
+        ],
+        "explanation": "Regular: **-ed**.",
+        "difficulty": 2,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-neg",
+        "type": "single_choice",
+        "stem": "Elige la negación correcta.",
+        "options": [
+          {
+            "key": "a",
+            "label": "They didn't buy anything.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "They didn't bought anything."
+          },
+          {
+            "key": "c",
+            "label": "They don't bought anything."
+          }
+        ],
+        "explanation": "didn't + verbo base.",
+        "difficulty": 3,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-then",
+        "type": "single_choice",
+        "stem": "¿Para qué sirve **then** en un relato?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Para indicar lo que pasó después.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Para terminar el relato."
+          },
+          {
+            "key": "c",
+            "label": "Para hacer una pregunta."
+          }
+        ],
+        "explanation": "Then = luego.",
+        "difficulty": 2,
+        "competency": "ING-1"
+      }
+    ]
+  }
+}

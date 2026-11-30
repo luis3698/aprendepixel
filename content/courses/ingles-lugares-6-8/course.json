@@ -1,0 +1,463 @@
+{
+  "slug": "ingles-lugares-6-8",
+  "title": "Places and Directions",
+  "summary": "Describe tu ciudad, ubica lugares y da o pide direcciones en inglés.",
+  "description": "Un curso de inglés para **6.º a 8.º** sobre lugares de la ciudad, preposiciones de lugar, *there is / there are* y cómo dar direcciones.",
+  "area": "ingles",
+  "grades": [
+    6,
+    7,
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 50,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "ING-1",
+    "ING-2",
+    "ING-3"
+  ],
+  "objectives": [
+    "Nombrar lugares de la ciudad.",
+    "Usar there is / there are y preposiciones de lugar.",
+    "Pedir y dar direcciones."
+  ],
+  "glossary": [
+    {
+      "term": "there is",
+      "definition": "Hay (una cosa)."
+    },
+    {
+      "term": "there are",
+      "definition": "Hay (varias cosas)."
+    },
+    {
+      "term": "next to",
+      "definition": "Al lado de."
+    },
+    {
+      "term": "turn left",
+      "definition": "Gira a la izquierda."
+    }
+  ],
+  "modules": [
+    {
+      "key": "my-town",
+      "title": "My town",
+      "lessons": [
+        {
+          "key": "places",
+          "title": "Places in town",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-library",
+              "type": "single_choice",
+              "stem": "¿Qué es una **library**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una biblioteca.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una librería que vende libros."
+                },
+                {
+                  "key": "c",
+                  "label": "Un banco."
+                }
+              ],
+              "explanation": "Library = biblioteca (falso amigo).",
+              "difficulty": 1,
+              "competency": "ING-2"
+            },
+            {
+              "key": "p1-there-are",
+              "type": "single_choice",
+              "stem": "Completa: «There ___ three bakeries on my street».",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "is"
+                },
+                {
+                  "key": "c",
+                  "label": "am"
+                }
+              ],
+              "explanation": "Plural: **there are**.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            }
+          ]
+        },
+        {
+          "key": "prepositions",
+          "title": "Prepositions of place",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-between",
+              "type": "single_choice",
+              "stem": "«The drugstore is between the bank and the bakery.» ¿Dónde está la droguería?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En medio del banco y la panadería.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Detrás del banco."
+                },
+                {
+                  "key": "c",
+                  "label": "Al frente de la panadería."
+                }
+              ],
+              "explanation": "Between = entre.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            },
+            {
+              "key": "p2-next",
+              "type": "single_choice",
+              "stem": "¿Cómo se dice **al lado de**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "next to",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "behind"
+                },
+                {
+                  "key": "c",
+                  "label": "across from"
+                }
+              ],
+              "explanation": "Al lado de = **next to**.",
+              "difficulty": 2,
+              "competency": "ING-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: My town",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-falso",
+            "type": "single_choice",
+            "stem": "¿Por qué «library» es un falso amigo?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Porque parece «librería» pero significa biblioteca.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Porque significa banco."
+              },
+              {
+                "key": "c",
+                "label": "Porque no existe en inglés."
+              }
+            ],
+            "explanation": "Se parece a una palabra del español pero significa otra cosa.",
+            "difficulty": 3,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q1-is",
+            "type": "single_choice",
+            "stem": "Completa: «There ___ a hospital near my house».",
+            "options": [
+              {
+                "key": "a",
+                "label": "is",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "are"
+              },
+              {
+                "key": "c",
+                "label": "be"
+              }
+            ],
+            "explanation": "Singular: **there is**.",
+            "difficulty": 2,
+            "competency": "ING-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "directions",
+      "title": "Directions",
+      "lessons": [
+        {
+          "key": "asking",
+          "title": "Asking for directions",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-right",
+              "type": "single_choice",
+              "stem": "«Turn right» significa:",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Gire a la derecha.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Gire a la izquierda."
+                },
+                {
+                  "key": "c",
+                  "label": "Siga derecho."
+                }
+              ],
+              "explanation": "Right = derecha.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            },
+            {
+              "key": "p3-polite",
+              "type": "single_choice",
+              "stem": "¿Cómo inicias con cortesía una pregunta a un desconocido?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Excuse me…",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Hey you!"
+                },
+                {
+                  "key": "c",
+                  "label": "Give me…"
+                }
+              ],
+              "explanation": "Excuse me = disculpe.",
+              "difficulty": 2,
+              "competency": "ING-3"
+            }
+          ]
+        },
+        {
+          "key": "route",
+          "title": "Following a route",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-blocks",
+              "type": "numeric",
+              "stem": "En total, ¿cuántas cuadras camina la persona según la ruta?",
+              "value": 3,
+              "tolerance": 0,
+              "explanation": "2 cuadras + 1 cuadra = **3**.",
+              "difficulty": 2,
+              "competency": "ING-1",
+              "unit": "cuadras"
+            },
+            {
+              "key": "p4-where",
+              "type": "single_choice",
+              "stem": "According to the directions, the library is…",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "on the right, next to the bakery.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "on the left, behind the bank."
+                },
+                {
+                  "key": "c",
+                  "label": "across from the church."
+                }
+              ],
+              "explanation": "Lo dice la última parte de la ruta.",
+              "difficulty": 2,
+              "competency": "ING-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Directions",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-straight",
+            "type": "single_choice",
+            "stem": "¿Qué significa «Go straight»?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Siga derecho.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Gire a la derecha."
+              },
+              {
+                "key": "c",
+                "label": "Deténgase."
+              }
+            ],
+            "explanation": "Straight = derecho, recto.",
+            "difficulty": 2,
+            "competency": "ING-2"
+          },
+          {
+            "key": "q2-get",
+            "type": "single_choice",
+            "stem": "Quieres saber cómo llegar al hospital. ¿Qué preguntas?",
+            "options": [
+              {
+                "key": "a",
+                "label": "How can I get to the hospital?",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "How many hospitals?"
+              },
+              {
+                "key": "c",
+                "label": "What is the hospital?"
+              }
+            ],
+            "explanation": "**How can I get to…?** pide la ruta.",
+            "difficulty": 3,
+            "competency": "ING-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Places and Directions",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-bakery",
+        "type": "single_choice",
+        "stem": "¿Qué es una **bakery**?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una panadería.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Un banco."
+          },
+          {
+            "key": "c",
+            "label": "Una biblioteca."
+          }
+        ],
+        "explanation": "Bakery = panadería.",
+        "difficulty": 1,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-across",
+        "type": "single_choice",
+        "stem": "«The bank is across from the church.» ¿Dónde está el banco?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Al frente de la iglesia.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Detrás de la iglesia."
+          },
+          {
+            "key": "c",
+            "label": "Dentro de la iglesia."
+          }
+        ],
+        "explanation": "Across from = al frente de.",
+        "difficulty": 3,
+        "competency": "ING-1"
+      },
+      {
+        "key": "f-left",
+        "type": "single_choice",
+        "stem": "¿Cómo dices «gire a la izquierda»?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Turn left.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Turn right."
+          },
+          {
+            "key": "c",
+            "label": "Go left straight."
+          }
+        ],
+        "explanation": "Left = izquierda.",
+        "difficulty": 2,
+        "competency": "ING-2"
+      },
+      {
+        "key": "f-there",
+        "type": "single_choice",
+        "stem": "Completa: «Are there ___ parks in your town?»",
+        "options": [
+          {
+            "key": "a",
+            "label": "any",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "some"
+          },
+          {
+            "key": "c",
+            "label": "a"
+          }
+        ],
+        "explanation": "En preguntas: **any**.",
+        "difficulty": 2,
+        "competency": "ING-2"
+      }
+    ]
+  }
+}
