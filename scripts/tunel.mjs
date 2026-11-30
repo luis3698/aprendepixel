@@ -56,7 +56,7 @@ async function setAuthorizedDomain(domain, add) {
 }
 
 console.log('\n⏳ Abriendo el túnel de Cloudflare…')
-const tunnel = spawn(cloudflaredPath(), ['tunnel', '--no-autoupdate', '--url', `http://localhost:${PORT}`], { stdio: ['ignore', 'pipe', 'pipe'] })
+const tunnel = spawn(cloudflaredPath(), ['tunnel', '--no-autoupdate', '--url', `http://127.0.0.1:${PORT}`], { stdio: ['ignore', 'pipe', 'pipe'] })
 tunnel.on('error', () => {
   console.error('\n✘ No se encontró cloudflared. Instálalo con:  winget install --id Cloudflare.cloudflared\n')
   process.exit(1)
@@ -86,7 +86,8 @@ await setAuthorizedDomain(domain, true).catch((e) => console.warn('⚠ No se pud
 console.log('⏳ Iniciando AprendePixel en modo producción…')
 const server = spawn(process.execPath, ['scripts/serve-prod.mjs'], {
   stdio: 'inherit',
-  env: { ...process.env, PORT, NUXT_PUBLIC_SITE_URL: publicUrl, NUXT_TRUST_PROXY: 'true' },
+  // Solo escucha en este equipo: desde la red local nadie puede saltarse el túnel (ni inventar la IP del visitante).
+  env: { ...process.env, PORT, HOST: '127.0.0.1', NITRO_HOST: '127.0.0.1', NUXT_PUBLIC_SITE_URL: publicUrl, NUXT_TRUST_PROXY: 'true' },
 })
 
 const line = '═'.repeat(publicUrl.length + 4)

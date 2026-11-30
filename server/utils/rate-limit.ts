@@ -20,11 +20,22 @@ const LIMITS: Record<Action, { max: number; windowMin: number; blockMin: number 
 }
 
 /**
- * IP del cliente. X-Forwarded-For solo se usa si se configuró un proxy de confianza;
- * si no, cualquiera podría falsificarlo para evadir los límites.
+ * IP del cliente (para los límites de intentos).
+ * - Sin proxy de confianza: la IP de la conexión (los encabezados se ignoran porque cualquiera puede falsificarlos).
+ * - Con proxy de confianza (NUXT_TRUST_PROXY=true):
+ *   · Túnel de Cloudflare: si la conexión viene del propio equipo (donde corre cloudflared), se usa CF-Connecting-IP,
+ *     que Cloudflare llena con la IP real del visitante y no se puede falsificar a través del túnel.
+ *   · Otros proxies: la ÚLTIMA IP de X-Forwarded-For, que es la que agrega el proxy (las primeras las puede inventar el visitante).
  */
 export function clientIp(event: H3Event) {
-  return getRequestIP(event, { xForwardedFor: Boolean(useRuntimeConfig(event).trustProxy) })
+  const direct = getRequestIP(event)
+  if (!useRuntimeConfig(event).trustProxy) return direct
+  const loopback = !direct || direct === '127.0.0.1' || direct === '::1' || direct === '::ffff:127.0.0.1'
+  const cf = getHeader(event, 'cf-connecting-ip')?.trim()
+  if (loopback && cf && /^[0-9a-fA-F:.]{3,45}$/.test(cf)) return cf
+  const xff = getHeader(event, 'x-forwarded-for')
+  const last = xff?.split(',').map((s) => s.trim()).filter(Boolean).at(-1)
+  return last ?? direct
 }
 
 /**
