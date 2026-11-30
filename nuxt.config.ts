@@ -120,8 +120,8 @@ export default defineNuxtConfig({
         aiFallbackModel: 'gemini-flash-lite-latest',
         /** Clave de sitio de reCAPTCHA para Firebase App Check (protege el chat de abusos). */
         appCheckSiteKey: '',
-        /** Tipo de reCAPTCHA de App Check: 'v3' (gratuito) o 'enterprise'. */
-        appCheckProvider: 'v3',
+        /** Tipo de reCAPTCHA de App Check: 'enterprise' (Fraud Defense, el que acepta Firebase) o 'v3' (clásico, obsoleto). */
+        appCheckProvider: 'enterprise',
         /** URL del emulador de Authentication (vacío en producción). */
         authEmulatorUrl: '',
       },

@@ -135,7 +135,7 @@ En la consola de Firebase de tu proyecto:
 | 3 | Cloud Messaging → Certificados push web | Clave pública en `NUXT_PUBLIC_FIREBASE_VAPID_KEY` |
 | 4 | Cuentas de servicio → Generar clave privada | Guardar el JSON como `secrets/firebase-admin.json` (nunca se sube a git) |
 | 5 | AI Logic → Comenzar | Elegir **Gemini Developer API** |
-| 6 | App Check (recomendado) | Clave de reCAPTCHA Enterprise en `NUXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY` |
+| 6 | App Check (recomendado) | Clave web de Fraud Defense (reCAPTCHA Enterprise) en `NUXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY` |
 
 Paso a paso completo, cuotas y seguridad: **[docs/MANUAL.md § 9](docs/MANUAL.md#9-configurar-el-proyecto-real-de-firebase)**.
 
