@@ -8,7 +8,8 @@ const route = useRoute()
 const LINKS = [
   { to: '/admin', label: 'Tablero', exact: true },
   { to: '/admin/estudiantes', label: 'Estudiantes' },
-  { to: '/admin/usuarios', label: 'Usuarios y roles' },
+  { to: '/admin/usuarios', label: 'Usuarios' },
+  { to: '/admin/paquetes', label: 'Paquetes de cuentas' },
   { to: '/admin/contenido', label: 'Contenido' },
   { to: '/admin/solicitudes', label: 'Solicitudes de colegios' },
 ]

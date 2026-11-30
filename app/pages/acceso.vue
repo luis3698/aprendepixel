@@ -23,6 +23,7 @@ const form = reactive({
   alias: '',
   accountType: 'student' as 'student' | 'teacher' | 'guardian',
   acceptTerms: false,
+  packageCode: '',
 })
 const { startSession, homeFor } = useAuth()
 /** La cuenta existe en Firebase pero falta el perfil (registro interrumpido): se completa sin crearla de nuevo. */
@@ -108,7 +109,7 @@ async function submitLogin() {
 
 async function submitRegister() {
   resetErrors()
-  const profile = { alias: form.alias, accountType: form.accountType, acceptTerms: form.acceptTerms }
+  const profile = { alias: form.alias, accountType: form.accountType, acceptTerms: form.acceptTerms, packageCode: form.packageCode.trim() || undefined }
   if (completing.value) {
     // La cuenta de Firebase ya existe y la persona acaba de ingresar: solo falta el perfil.
     if (!validate(registerProfileSchema, profile)) {
@@ -252,6 +253,13 @@ function changeEmail() {
           :error="errors.password"
         />
         <UiField v-if="!completing" v-model="form.passwordConfirm" label="Repite la contraseña" type="password" autocomplete="new-password" :error="errors.passwordConfirm" />
+        <UiField
+          v-model="form.packageCode"
+          label="Código de tu colegio (opcional)"
+          hint="Si tu colegio te dio un código como PX-7K3MQ2, escríbelo aquí."
+          autocomplete="off"
+          :error="errors.packageCode"
+        />
         <div class="flex flex-col gap-1">
           <label class="flex items-start gap-3">
             <input v-model="form.acceptTerms" type="checkbox" class="mt-1 size-5 accent-[var(--color-accent)]" :aria-invalid="!!errors.acceptTerms">

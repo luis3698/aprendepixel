@@ -2,6 +2,7 @@ import { sql } from 'drizzle-orm'
 import {
   char,
   check,
+  date,
   datetime,
   index,
   mysqlEnum,
@@ -80,9 +81,24 @@ export const sessions = mysqlTable(
     userAgent: varchar('user_agent', { length: 255 }),
     expiresAt: dt('expires_at').notNull(),
     revokedAt: dt('revoked_at'),
+    /** Última actividad (se actualiza como máximo una vez por minuto): usuarios conectados ahora. */
+    lastSeenAt: dt('last_seen_at'),
     ...timestamps,
   },
   (t) => [uniqueIndex('uq_sessions_token_hash').on(t.tokenHash), index('idx_sessions_user_expires').on(t.userId, t.expiresAt)],
+)
+
+/** Cuentas activas por día (fecha de Colombia), para el tablero: activos diarios y semanales por rol y colegio. */
+export const dailyActiveUsers = mysqlTable(
+  'daily_active_users',
+  {
+    activityDate: date('activity_date', { mode: 'string' }).notNull(),
+    userId: fk('user_id')
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    ...timestamps,
+  },
+  (t) => [primaryKey({ name: 'pk_daily_active_users', columns: [t.activityDate, t.userId] }), index('idx_daily_active_users_user').on(t.userId)],
 )
 
 /** Límite de intentos (login, registro, recuperación) por clave anónima (hash de IP o correo). */

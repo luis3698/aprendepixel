@@ -38,6 +38,8 @@ export const registerProfileSchema = z.object({
   alias: aliasSchema,
   accountType: z.enum(['student', 'teacher', 'guardian']).default('student'),
   acceptTerms: z.literal(true, { error: 'Debes aceptar los términos y el aviso de privacidad.' }),
+  /** Código de paquete que entrega el colegio (opcional). */
+  packageCode: z.string().trim().max(20).optional(),
 })
 
 export const onboardingSchema = z.object({

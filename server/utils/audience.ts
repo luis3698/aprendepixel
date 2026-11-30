@@ -1,6 +1,6 @@
 import type { H3Event } from 'h3'
 import { and, eq, isNotNull, isNull, sql, type AnyColumn, type SQL } from 'drizzle-orm'
-import { classGroupMembers, classGroups, profiles } from '../database/schema'
+import { accountPackages, classGroupMembers, classGroups, profiles } from '../database/schema'
 
 /**
  * Contenido personalizado para colegios y grados (tabla content_audiences).
@@ -10,6 +10,7 @@ import { classGroupMembers, classGroups, profiles } from '../database/schema'
  * El COLEGIO no se toma del perfil (lo elige cada persona): se confirma por pertenencia a un grupo.
  * - Estudiante: colegios de los grupos activos a los que se unió con el código de su docente.
  * - Docente: colegios de sus propios grupos activos.
+ * - Cualquiera: el colegio de su paquete de cuentas (lo fija el administrador).
  */
 export type Viewer = {
   /** Editores y administradores: sin restricción. */
@@ -36,7 +37,11 @@ export async function viewerFor(event: H3Event): Promise<Viewer> {
 export async function viewerForUser(userId: number): Promise<Viewer> {
   const db = useDb()
   const roles = await getUserRoles(userId)
-  const [p] = await db.select({ gradeId: profiles.gradeId }).from(profiles).where(eq(profiles.userId, userId))
+  const [p] = await db
+    .select({ gradeId: profiles.gradeId, packageSchoolId: accountPackages.schoolId })
+    .from(profiles)
+    .leftJoin(accountPackages, eq(accountPackages.id, profiles.packageId))
+    .where(eq(profiles.userId, userId))
   const [asStudent, asTeacher] = await Promise.all([
     db
       .selectDistinct({ schoolId: classGroups.schoolId })
@@ -50,7 +55,7 @@ export async function viewerForUser(userId: number): Promise<Viewer> {
   ])
   return {
     privileged: roles.includes('admin') || roles.includes('editor'),
-    schoolIds: [...new Set([...asStudent, ...asTeacher].map((r) => r.schoolId!))],
+    schoolIds: [...new Set([...asStudent, ...asTeacher].map((r) => r.schoolId!).concat(p?.packageSchoolId ? [p.packageSchoolId] : []))],
     gradeId: p?.gradeId ?? null,
     anyGrade: !roles.includes('student'),
   }

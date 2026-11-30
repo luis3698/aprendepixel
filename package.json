@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "nuxt dev",
+    "dev:emulador": "node scripts/dev-emulador.mjs",
     "firebase:emulador": "firebase emulators:start --only auth --project demo-aprendepixel --import=./.firebase-emulador --export-on-exit=./.firebase-emulador",
     "build": "nuxt build",
     "preview": "nuxt preview",

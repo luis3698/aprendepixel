@@ -48,3 +48,23 @@ export async function verifyFirebaseToken(idToken: string, opts: { maxAgeSeconds
   if (!decoded.email) throw createError({ statusCode: 400, statusMessage: 'La cuenta no tiene correo electrónico.' })
   return decoded
 }
+
+/**
+ * Pide a Firebase que envíe su correo de restablecimiento de contraseña (lo usa el administrador).
+ * Usa la API pública de Authentication con la clave web del proyecto (o el emulador en desarrollo).
+ */
+export async function sendFirebasePasswordReset(email: string) {
+  const config = useRuntimeConfig()
+  const apiKey = config.public.firebase.apiKey as string
+  const emulator = config.firebaseAuthEmulatorHost as string
+  const base = emulator ? `http://${emulator}/identitytoolkit.googleapis.com` : 'https://identitytoolkit.googleapis.com'
+  const continueUrl = `${(config.public.siteUrl as string).replace(/\/$/, '')}/acceso`
+  try {
+    await $fetch(`${base}/v1/accounts:sendOobCode?key=${encodeURIComponent(apiKey)}`, {
+      method: 'POST',
+      body: { requestType: 'PASSWORD_RESET', email, continueUrl },
+    })
+  } catch {
+    throw createError({ statusCode: 502, statusMessage: 'Firebase no pudo enviar el correo de restablecimiento. Revisa la configuración del proyecto.' })
+  }
+}

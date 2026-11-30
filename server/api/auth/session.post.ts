@@ -41,6 +41,8 @@ export default defineEventHandler(async (event) => {
     await assertRateLimit(event, 'register')
     const [aliasTaken] = await db.select({ id: profiles.userId }).from(profiles).where(eq(profiles.alias, reg.alias)).limit(1)
     if (aliasTaken) throw createError({ statusCode: 409, statusMessage: 'Ese alias ya está en uso. Prueba con otro.', data: { field: 'alias' } })
+    // Código de paquete del colegio (opcional): vincula la cuenta y fija su colegio.
+    const pkg = reg.packageCode ? await usablePackage(reg.packageCode) : null
     try {
       const id = await db.transaction(async (tx) => {
         const now = new Date()
@@ -51,7 +53,13 @@ export default defineEventHandler(async (event) => {
         const [role] = await tx.select({ id: roles.id }).from(roles).where(eq(roles.code, reg.accountType))
         await tx.insert(userRoles).values({ userId: res!.id, roleId: role!.id })
         // Docentes y acudientes no necesitan la configuración académica de estudiante.
-        await tx.insert(profiles).values({ userId: res!.id, alias: reg.alias, onboardingCompletedAt: reg.accountType === 'student' ? null : now })
+        await tx.insert(profiles).values({
+          userId: res!.id,
+          alias: reg.alias,
+          packageId: pkg?.id ?? null,
+          schoolId: pkg?.schoolId ?? null,
+          onboardingCompletedAt: reg.accountType === 'student' ? null : now,
+        })
         await tx.insert(consents).values([
           { userId: res!.id, type: 'terms', version: CONSENT_VERSION, grantedAt: now },
           { userId: res!.id, type: 'privacy', version: CONSENT_VERSION, grantedAt: now },

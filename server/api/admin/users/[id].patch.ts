@@ -30,13 +30,8 @@ export default defineEventHandler(async (event) => {
   }
   if (data.removeRole) await db.delete(userRoles).where(and(eq(userRoles.userId, target.id), eq(userRoles.roleId, await roleId(data.removeRole))))
   if (data.status && data.status !== target.status) {
-    if (target.status === 'pending' && data.status === 'active') throw createError({ statusCode: 400, statusMessage: 'La cuenta debe verificar su correo para activarse.' })
-    await db.update(users).set({ status: data.status }).where(eq(users.id, target.id))
-    if (data.status === 'suspended') await revokeAllSessions(target.id)
-    // En Firebase también, para que no pueda obtener tokens nuevos.
-    if (!target.firebaseUid.startsWith('demo-sin-acceso')) {
-      await firebaseAuth().updateUser(target.firebaseUid, { disabled: data.status === 'suspended' }).catch(() => {})
-    }
+    // También en Firebase, para que no pueda obtener tokens nuevos.
+    await setAccountSuspended(target.id, target.firebaseUid, data.status === 'suspended')
   }
   return { ok: true }
 })

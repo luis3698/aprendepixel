@@ -148,6 +148,13 @@
       "when": 1796003802483,
       "tag": "0020_admin_content",
       "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "5",
+      "when": 1796040730387,
+      "tag": "0021_packages_activity",
+      "breakpoints": true
     }
   ]
 }

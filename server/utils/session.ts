@@ -1,6 +1,6 @@
 import type { H3Event } from 'h3'
-import { and, eq, gt, isNull } from 'drizzle-orm'
-import { profiles, sessions, users } from '../database/schema'
+import { and, eq, gt, isNull, lt, or } from 'drizzle-orm'
+import { dailyActiveUsers, profiles, sessions, users } from '../database/schema'
 
 export const SESSION_COOKIE = 'ap_session'
 const SESSION_DAYS = 30
@@ -58,6 +58,7 @@ export async function getSessionUser(event: H3Event): Promise<SessionUser | null
       .limit(1)
     if (row && row.status !== 'deleted' && row.status !== 'suspended') {
       user = { ...row, emailVerified: !!row.emailVerifiedAt }
+      await touchSession(row.sessionId, row.id)
     }
   }
   event.context.user = user
@@ -98,5 +99,20 @@ export async function getProfileSummary(userId: number) {
 declare module 'h3' {
   interface H3EventContext {
     user?: SessionUser | null
+  }
+}
+
+/**
+ * Marca actividad de la sesión (como máximo una vez por minuto) y registra a la persona como activa hoy.
+ * Alimenta «conectados ahora» y los activos diarios del tablero de administración.
+ */
+async function touchSession(sessionId: number, userId: number) {
+  const db = useDb()
+  const [res] = await db
+    .update(sessions)
+    .set({ lastSeenAt: new Date() })
+    .where(and(eq(sessions.id, sessionId), or(isNull(sessions.lastSeenAt), lt(sessions.lastSeenAt, new Date(Date.now() - 60_000)))))
+  if (res.affectedRows) {
+    await db.insert(dailyActiveUsers).values({ activityDate: colombiaDate(), userId }).onDuplicateKeyUpdate({ set: { userId } })
   }
 }
