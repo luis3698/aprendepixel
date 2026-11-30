@@ -21,7 +21,21 @@ describe('moderación del foro', () => {
   })
 
   it('bloquea datos personales y redes sociales', () => {
-    for (const t of ['escríbeme al 300 123 4567', 'mi correo es ana@gmail.com', 'mira www.ejemplo.com', 'pásame tu wasap', 'sígueme en insta', 'entra a juegos.co']) {
+    for (const t of [
+      'escríbeme al 300 123 4567',
+      'mi correo es ana@gmail.com',
+      'mira www.ejemplo.com',
+      'pásame tu wasap',
+      'sígueme en insta',
+      'entra a juegos.co',
+      // Trucos para saltar el filtro.
+      'mi número: ３００１２３４５６７',
+      'llama al ٣٠٠١٢٣٤٥٦٧',
+      'tres cero cero uno dos tres cuatro cinco',
+      'ana arroba correo punto com',
+      'ana (at) correo.co',
+      '(300) 123-45-67',
+    ]) {
       expect(moderateText(t)).toMatchObject({ ok: false, reason: 'personal' })
     }
   })
