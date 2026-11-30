@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { ChatSession } from 'firebase/ai'
+import type { Content, GenerativeModel } from 'firebase/ai'
 
 /**
  * Chat educativo flotante («Tutor Pixel»): responde solo sobre AprendePixel y lo que el estudiante está estudiando.
@@ -19,8 +19,12 @@ const field = ref<HTMLTextAreaElement>()
 const demo = computed(() => import.meta.client && firebaseIsDemo())
 const hidden = computed(() => chatHiddenOn(route.path))
 
-let chat: ChatSession | null = null
+/** Historial de la conversación (se envía al modelo en cada pregunta). */
+let history: Content[] = []
 let lastContextKey = ''
+const models = new Map<string, GenerativeModel>()
+/** Si el modelo no empieza a responder en este tiempo, se intenta con el de respaldo. */
+const FIRST_CHUNK_MS = 20_000
 const RATE_KEY = 'ap-chat-envios'
 
 const SUGGESTIONS = computed(() =>
@@ -37,18 +41,46 @@ watch(open, async (v) => {
 // Si aparece una prueba con nota, el chat se cierra.
 watch(hidden, (h) => h && (open.value = false))
 
-async function getChat() {
-  if (chat) return chat
+/** Modelo principal y de respaldo (se usa si el principal está saturado o no responde a tiempo). */
+function modelNames() {
+  const cfg = firebasePublicConfig()
+  return [...new Set([cfg.aiModel || 'gemini-3.8-flash', cfg.aiFallbackModel || 'gemini-flash-lite-latest'])]
+}
+
+async function getModel(name: string) {
+  const cached = models.get(name)
+  if (cached) return cached
   await ensureAppCheck()
   const { getAI, getGenerativeModel, GoogleAIBackend } = await import('firebase/ai')
   const ai = getAI(useFirebaseApp(), { backend: new GoogleAIBackend(), useLimitedUseAppCheckTokens: !!firebasePublicConfig().appCheckSiteKey })
   const model = getGenerativeModel(ai, {
-    model: firebasePublicConfig().aiModel || 'gemini-2.5-flash',
+    model: name,
     systemInstruction: TUTOR_SYSTEM_INSTRUCTION,
     generationConfig: { maxOutputTokens: 700, temperature: 0.4 },
   })
-  chat = model.startChat()
-  return chat
+  models.set(name, model)
+  return model
+}
+
+/** Pide la respuesta en streaming; falla si no llega el primer fragmento a tiempo. */
+async function ask(name: string, prompt: string, onText: (t: string) => void) {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), FIRST_CHUNK_MS)
+  try {
+    const chat = (await getModel(name)).startChat({ history: [...history] })
+    const result = await chat.sendMessageStream(prompt, { signal: controller.signal })
+    let first = true
+    for await (const chunk of result.stream) {
+      if (first) {
+        clearTimeout(timer)
+        first = false
+      }
+      onText(chunk.text())
+    }
+    return chat
+  } finally {
+    clearTimeout(timer)
+  }
 }
 
 function rateAllowed() {
@@ -93,24 +125,40 @@ async function send(text = input.value) {
     const key = `${route.path}|${context.value?.title ?? ''}`
     const prompt = buildTutorMessage(question, { path: route.path, pageTitle: document.title.replace(/ · AprendePixel$/, ''), grade: user.value?.profile?.gradeNumber ?? null, context: context.value }, key !== lastContextKey)
     lastContextKey = key
-    const result = await (await getChat()).sendMessageStream(prompt)
-    for await (const chunk of result.stream) {
-      answer.text += chunk.text()
-      await scrollDown()
+    let lastError: unknown = null
+    let chat: Awaited<ReturnType<typeof ask>> | null = null
+    for (const name of modelNames()) {
+      try {
+        answer.text = ''
+        chat = await ask(name, prompt, (t) => {
+          answer.text += t
+          scrollDown()
+        })
+        lastError = null
+        break
+      } catch (e) {
+        lastError = e
+        // Si ya se mostró parte de la respuesta, no se repite con otro modelo.
+        if (answer.text) break
+      }
     }
+    if (lastError) throw lastError
+    // Solo se conservan los últimos 12 mensajes para no gastar de más.
+    if (chat) history = (await chat.getHistory()).slice(-12)
     if (!answer.text.trim()) answer.text = 'No tengo una respuesta para eso. ¿Puedes preguntarlo de otra forma?'
   } catch (e) {
     console.error('[chat]', e)
     answer.error = true
     answer.text = navigator.onLine ? 'El tutor no está disponible en este momento. Inténtalo de nuevo en unos minutos.' : 'No hay conexión a internet. El tutor necesita internet para responder.'
-    // La sesión del chat se rehace en el siguiente intento.
-    chat = null
     lastContextKey = ''
   } finally {
     sending.value = false
     await scrollDown()
   }
 }
+
+/** Quita las marcas de Markdown (negritas, títulos) para mostrar texto limpio; nunca se interpreta como HTML. */
+const plain = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '$1').replace(/__(.+?)__/g, '$1').replace(/^#{1,6}\s+/gm, '').replace(/^\s*\*\s+/gm, '- ')
 
 function onKey(e: KeyboardEvent) {
   if (e.key === 'Enter' && !e.shiftKey) {
@@ -121,7 +169,7 @@ function onKey(e: KeyboardEvent) {
 
 function reset() {
   messages.value = []
-  chat = null
+  history = []
   lastContextKey = ''
 }
 </script>
@@ -150,7 +198,7 @@ function reset() {
         <template v-else>
           <p v-if="!messages.length" class="tutor-msg model">¡Hola, {{ user.profile?.alias ?? 'estudiante' }}! Pregúntame sobre lo que estás estudiando o sobre cómo usar AprendePixel.</p>
           <p v-for="(m, i) in messages" :key="i" class="tutor-msg" :class="[m.role, m.error && 'error']">
-            <span class="sr-only">{{ m.role === 'user' ? 'Tú:' : 'Tutor:' }}</span>{{ m.text }}<span v-if="sending && i === messages.length - 1 && !m.text" class="tutor-dots" aria-label="Escribiendo">▮▮▮</span>
+            <span class="sr-only">{{ m.role === 'user' ? 'Tú:' : 'Tutor:' }}</span>{{ m.role === 'model' ? plain(m.text) : m.text }}<span v-if="sending && i === messages.length - 1 && !m.text" class="tutor-dots" aria-label="Escribiendo">▮▮▮</span>
           </p>
           <div v-if="!messages.length" class="flex flex-wrap gap-2">
             <button v-for="s in SUGGESTIONS" :key="s" type="button" class="tutor-chip" @click="send(s)">{{ s }}</button>

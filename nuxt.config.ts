@@ -115,7 +115,9 @@ export default defineNuxtConfig({
         /** Clave pública para notificaciones push web (Cloud Messaging → Certificados push web). */
         vapidKey: '',
         /** Modelo de Gemini para el chat educativo (Firebase AI Logic). */
-        aiModel: 'gemini-2.5-flash',
+        aiModel: 'gemini-3.8-flash',
+        /** Modelo de respaldo si el principal está saturado o no responde a tiempo. */
+        aiFallbackModel: 'gemini-flash-lite-latest',
         /** Clave de sitio de reCAPTCHA para Firebase App Check (protege el chat de abusos). */
         appCheckSiteKey: '',
         /** Tipo de reCAPTCHA de App Check: 'v3' (gratuito) o 'enterprise'. */

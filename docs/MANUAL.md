@@ -213,7 +213,7 @@ En <https://console.firebase.google.com>, con tu proyecto:
 
 5. **Configuración del proyecto → Cloud Messaging → Certificados push web**: genera el par de claves y copia la clave pública en `NUXT_PUBLIC_FIREBASE_VAPID_KEY`.
 6. **Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada**: guarda el archivo JSON como `secrets/firebase-admin.json`. La carpeta `secrets/` nunca se sube a git. **No compartas este archivo con nadie.**
-7. **Firebase AI Logic** (menú *Compilación* / *AI Logic*): pulsa *Comenzar* y elige **Gemini Developer API**. El modelo se cambia con `NUXT_PUBLIC_FIREBASE_AI_MODEL` (por defecto `gemini-2.5-flash`).
+7. **Firebase AI Logic** (menú *Compilación* / *AI Logic*): pulsa *Comenzar* y elige **Gemini Developer API**. El modelo se cambia con `NUXT_PUBLIC_FIREBASE_AI_MODEL` (por defecto `gemini-3.8-flash`). Si está saturado o no responde en 20 segundos, el chat usa el modelo de respaldo `NUXT_PUBLIC_FIREBASE_AI_FALLBACK_MODEL` (por defecto `gemini-flash-lite-latest`).
 8. **Muy recomendado – App Check** (si «Aplicar» está activo para AI Logic, el chat no funciona sin esto):
    1. En <https://www.google.com/recaptcha/admin/create> crea una clave **reCAPTCHA v3** (gratuita) con los dominios `localhost` y el de producción.
    2. Copia la **clave de sitio** en `NUXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY` (y deja `NUXT_PUBLIC_FIREBASE_APP_CHECK_PROVIDER=v3`).

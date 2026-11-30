@@ -7,7 +7,7 @@ import { connectAuthEmulator, getAuth, type Auth } from 'firebase/auth'
  */
 let auth: Auth | undefined
 
-export type PublicFirebaseConfig = { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; vapidKey: string; authEmulatorUrl: string; aiModel?: string; appCheckSiteKey?: string; appCheckProvider?: 'v3' | 'enterprise' }
+export type PublicFirebaseConfig = { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; vapidKey: string; authEmulatorUrl: string; aiModel?: string; aiFallbackModel?: string; appCheckSiteKey?: string; appCheckProvider?: 'v3' | 'enterprise' }
 
 export const firebasePublicConfig = () => useRuntimeConfig().public.firebase as PublicFirebaseConfig
 
