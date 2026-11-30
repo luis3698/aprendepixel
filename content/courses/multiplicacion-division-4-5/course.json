@@ -1,0 +1,323 @@
+{
+  "slug": "multiplicacion-division-4-5",
+  "title": "Multiplicar y dividir",
+  "summary": "Usa la multiplicación y la división para repartir, agrupar y resolver problemas de la vida diaria.",
+  "description": "Un curso para **4.º y 5.º** sobre el sentido de multiplicar y dividir, las tablas, la división con residuo y problemas de dos pasos.",
+  "area": "matematicas",
+  "grades": [
+    4,
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 55,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "objectives": [
+    "Interpretar la multiplicación como suma repetida y arreglo.",
+    "Dividir con y sin residuo.",
+    "Resolver problemas de dos pasos."
+  ],
+  "glossary": [
+    {
+      "term": "producto",
+      "definition": "Resultado de una multiplicación."
+    },
+    {
+      "term": "cociente",
+      "definition": "Resultado de una división."
+    },
+    {
+      "term": "residuo",
+      "definition": "Lo que **sobra** al dividir."
+    }
+  ],
+  "modules": [
+    {
+      "key": "multiplicar",
+      "title": "Multiplicar",
+      "lessons": [
+        {
+          "key": "sentido-mult",
+          "title": "Grupos iguales",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-huerta",
+              "type": "numeric",
+              "stem": "Hay 7 cajas con 9 mangos cada una. ¿Cuántos mangos hay?",
+              "value": 63,
+              "tolerance": 0,
+              "explanation": "7 × 9 = **63**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "unit": "mangos"
+            },
+            {
+              "key": "p1-ceros",
+              "type": "numeric",
+              "stem": "¿Cuánto es 56 × 100?",
+              "value": 5600,
+              "tolerance": 0,
+              "explanation": "Se agregan dos ceros: **5.600**.",
+              "difficulty": 2,
+              "competency": "MAT-2"
+            }
+          ]
+        },
+        {
+          "key": "mult-larga",
+          "title": "Multiplicar por dos cifras",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p2-mult",
+              "type": "numeric",
+              "stem": "¿Cuánto es 32 × 15?",
+              "value": 480,
+              "tolerance": 0,
+              "explanation": "32 × 5 = 160; 32 × 10 = 320; 160 + 320 = **480**.",
+              "difficulty": 3,
+              "competency": "MAT-2"
+            },
+            {
+              "key": "p2-estimar",
+              "type": "single_choice",
+              "stem": "Juan calculó 48 × 21 = 108. ¿Es razonable?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No: 48 × 21 es cerca de 50 × 20 = 1.000.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Sí, es exacto."
+                },
+                {
+                  "key": "c",
+                  "label": "No se puede estimar."
+                }
+              ],
+              "explanation": "La estimación muestra que debe estar cerca de 1.000 (es 1.008).",
+              "difficulty": 2,
+              "competency": "MAT-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Multiplicar",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-buses",
+            "type": "numeric",
+            "stem": "Un bus escolar lleva 35 estudiantes. ¿Cuántos llevan 4 buses llenos?",
+            "value": 140,
+            "tolerance": 0,
+            "explanation": "35 × 4 = **140**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "unit": "estudiantes"
+          },
+          {
+            "key": "q1-conmutativa",
+            "type": "true_false",
+            "stem": "9 × 4 da lo mismo que 4 × 9.",
+            "answer": true,
+            "explanation": "Propiedad **conmutativa**.",
+            "difficulty": 1,
+            "competency": "MAT-3"
+          }
+        ]
+      }
+    },
+    {
+      "key": "dividir",
+      "title": "Dividir",
+      "lessons": [
+        {
+          "key": "repartir",
+          "title": "Repartir en partes iguales",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-repartir",
+              "type": "numeric",
+              "stem": "Se reparten 96 lápices en 8 cajas iguales. ¿Cuántos van en cada caja?",
+              "value": 12,
+              "tolerance": 0,
+              "explanation": "96 ÷ 8 = **12**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "unit": "lápices"
+            },
+            {
+              "key": "p3-residuo",
+              "type": "numeric",
+              "stem": "Se reparten 30 galletas entre 7 niños por igual. ¿Cuántas sobran?",
+              "value": 2,
+              "tolerance": 0,
+              "explanation": "7 × 4 = 28; sobran **2**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "unit": "galletas"
+            }
+          ]
+        },
+        {
+          "key": "dos-pasos",
+          "title": "Problemas de dos pasos",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p4-dos-pasos",
+              "type": "numeric",
+              "stem": "Hay 6 cajas con 15 naranjas. Se reparten entre 9 familias por igual. ¿Cuántas recibe cada familia?",
+              "value": 10,
+              "tolerance": 0,
+              "explanation": "6 × 15 = 90; 90 ÷ 9 = **10**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "unit": "naranjas"
+            },
+            {
+              "key": "p4-pasos",
+              "type": "ordering",
+              "stem": "Ordena los pasos para resolver un problema.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "Leer y entender la pregunta."
+                },
+                {
+                  "key": "b",
+                  "label": "Identificar los datos."
+                },
+                {
+                  "key": "c",
+                  "label": "Hacer los cálculos."
+                },
+                {
+                  "key": "d",
+                  "label": "Comprobar si la respuesta tiene sentido."
+                }
+              ],
+              "explanation": "Entender, planear, calcular y revisar.",
+              "difficulty": 2,
+              "competency": "MAT-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Dividir",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-viaje",
+            "type": "numeric",
+            "stem": "Para una salida van 130 estudiantes y cada buseta lleva 25. ¿Cuántas busetas se necesitan como mínimo?",
+            "value": 6,
+            "tolerance": 0,
+            "explanation": "130 ÷ 25 = 5 y sobran 5: se necesita **una más**, 6.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "unit": "busetas",
+            "hint": "¿Qué pasa con los estudiantes que sobran?"
+          },
+          {
+            "key": "q2-comprobar",
+            "type": "single_choice",
+            "stem": "¿Cómo compruebas que 47 ÷ 5 = 9 con residuo 2?",
+            "options": [
+              {
+                "key": "a",
+                "label": "5 × 9 + 2 = 47.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "47 − 9 = 38."
+              },
+              {
+                "key": "c",
+                "label": "5 + 9 + 2 = 16."
+              }
+            ],
+            "explanation": "divisor × cociente + residuo = dividendo.",
+            "difficulty": 2,
+            "competency": "MAT-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Multiplicar y dividir",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-mult",
+        "type": "numeric",
+        "stem": "¿Cuánto es 24 × 6?",
+        "value": 144,
+        "tolerance": 0,
+        "explanation": "24 × 6 = **144**.",
+        "difficulty": 2,
+        "competency": "MAT-2"
+      },
+      {
+        "key": "f-div",
+        "type": "numeric",
+        "stem": "¿Cuánto es 72 ÷ 9?",
+        "value": 8,
+        "tolerance": 0,
+        "explanation": "9 × 8 = 72.",
+        "difficulty": 2,
+        "competency": "MAT-2"
+      },
+      {
+        "key": "f-residuo",
+        "type": "numeric",
+        "stem": "¿Cuál es el residuo de 50 ÷ 6?",
+        "value": 2,
+        "tolerance": 0,
+        "explanation": "6 × 8 = 48; 50 − 48 = **2**.",
+        "difficulty": 3,
+        "competency": "MAT-2"
+      },
+      {
+        "key": "f-operacion",
+        "type": "single_choice",
+        "stem": "Tienes 4 bolsas con 25 canicas. ¿Qué operación da el total?",
+        "options": [
+          {
+            "key": "a",
+            "label": "4 × 25",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "25 ÷ 4"
+          },
+          {
+            "key": "c",
+            "label": "25 − 4"
+          }
+        ],
+        "explanation": "Grupos iguales: **multiplicación**.",
+        "difficulty": 2,
+        "competency": "MAT-2"
+      }
+    ]
+  }
+}

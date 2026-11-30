@@ -1,0 +1,316 @@
+{
+  "slug": "suma-resta-1-3",
+  "title": "Sumas y restas en la tienda",
+  "summary": "Resuelve problemas de sumar y restar con dinero, frutas y juegos, con y sin llevar.",
+  "description": "Un curso para **1.º a 3.º** que enseña a sumar y restar paso a paso y a decidir qué operación usar en problemas cotidianos.",
+  "area": "matematicas",
+  "grades": [
+    1,
+    2,
+    3
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 45,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "objectives": [
+    "Sumar y restar números de dos y tres cifras.",
+    "Reconocer cuándo sumar y cuándo restar.",
+    "Comprobar resultados."
+  ],
+  "glossary": [
+    {
+      "term": "suma",
+      "definition": "Operación para **juntar** o **agregar** cantidades."
+    },
+    {
+      "term": "resta",
+      "definition": "Operación para **quitar**, **separar** o hallar la **diferencia**."
+    }
+  ],
+  "modules": [
+    {
+      "key": "sumar",
+      "title": "Sumar",
+      "lessons": [
+        {
+          "key": "juntar",
+          "title": "Juntar cantidades",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p1-suma",
+              "type": "numeric",
+              "stem": "Luisa tiene 32 láminas y compra 15 más. ¿Cuántas tiene en total?",
+              "value": 47,
+              "tolerance": 0,
+              "explanation": "32 + 15 = **47**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "unit": "láminas"
+            },
+            {
+              "key": "p1-palabra",
+              "type": "single_choice",
+              "stem": "«¿Cuántos hay **en total**?» Esa pregunta suele resolverse con:",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una suma.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una resta."
+                },
+                {
+                  "key": "c",
+                  "label": "No se necesita operación."
+                }
+              ],
+              "explanation": "«En total» indica **juntar**.",
+              "difficulty": 1,
+              "competency": "MAT-2"
+            }
+          ]
+        },
+        {
+          "key": "llevar",
+          "title": "Sumar llevando",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-llevar",
+              "type": "numeric",
+              "stem": "¿Cuánto es 47 + 36?",
+              "value": 83,
+              "tolerance": 0,
+              "explanation": "7 + 6 = 13 (escribo 3, llevo 1); 4 + 3 + 1 = 8 → **83**.",
+              "difficulty": 2,
+              "competency": "MAT-2"
+            },
+            {
+              "key": "p2-tienda",
+              "type": "numeric",
+              "stem": "Un pan cuesta $1.400 y una leche $2.600. ¿Cuánto se paga por los dos?",
+              "value": 4000,
+              "tolerance": 0,
+              "explanation": "1.400 + 2.600 = **4.000**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "unit": "pesos"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Sumar",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-suma3",
+            "type": "numeric",
+            "stem": "¿Cuánto es 125 + 248?",
+            "value": 373,
+            "tolerance": 0,
+            "explanation": "5 + 8 = 13 (llevo 1); 2 + 4 + 1 = 7; 1 + 2 = 3 → **373**.",
+            "difficulty": 2,
+            "competency": "MAT-2"
+          },
+          {
+            "key": "q1-error",
+            "type": "single_choice",
+            "stem": "Tomás sumó 28 + 15 y obtuvo 33. ¿Qué error cometió?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Olvidó llevar la decena: la respuesta es 43.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Ninguno."
+              },
+              {
+                "key": "c",
+                "label": "Restó en vez de sumar."
+              }
+            ],
+            "explanation": "8 + 5 = 13: hay que llevar 1.",
+            "difficulty": 3,
+            "competency": "MAT-3"
+          }
+        ]
+      }
+    },
+    {
+      "key": "restar",
+      "title": "Restar",
+      "lessons": [
+        {
+          "key": "quitar",
+          "title": "Quitar y comparar",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p3-quedan",
+              "type": "numeric",
+              "stem": "Había 56 empanadas y se vendieron 24. ¿Cuántas quedan?",
+              "value": 32,
+              "tolerance": 0,
+              "explanation": "56 − 24 = **32**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "unit": "empanadas"
+            },
+            {
+              "key": "p3-comparar",
+              "type": "numeric",
+              "stem": "Sara tiene 45 años y su hija 12. ¿Cuántos años más tiene Sara?",
+              "value": 33,
+              "tolerance": 0,
+              "explanation": "45 − 12 = **33**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "unit": "años"
+            }
+          ]
+        },
+        {
+          "key": "prestar",
+          "title": "Restar desagrupando",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-desagrupar",
+              "type": "numeric",
+              "stem": "¿Cuánto es 63 − 28?",
+              "value": 35,
+              "tolerance": 0,
+              "explanation": "Desagrupo: 13 − 8 = 5; 5 − 2 = 3 → **35**.",
+              "difficulty": 2,
+              "competency": "MAT-2"
+            },
+            {
+              "key": "p4-comprobar",
+              "type": "single_choice",
+              "stem": "¿Cómo compruebas que 70 − 26 = 44?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sumando 44 + 26 y viendo que da 70.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Restando 70 − 44."
+                },
+                {
+                  "key": "c",
+                  "label": "No se puede comprobar."
+                }
+              ],
+              "explanation": "La suma comprueba la resta.",
+              "difficulty": 2,
+              "competency": "MAT-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Restar",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-vueltas",
+            "type": "numeric",
+            "stem": "Pagas con $5.000 un jugo de $3.500. ¿Cuánto te devuelven?",
+            "value": 1500,
+            "tolerance": 0,
+            "explanation": "5.000 − 3.500 = **1.500**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "unit": "pesos"
+          },
+          {
+            "key": "q2-operacion",
+            "type": "single_choice",
+            "stem": "«Juan tenía 30 canicas y perdió 12». ¿Qué operación resuelve cuántas le quedan?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Resta: 30 − 12.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Suma: 30 + 12."
+              },
+              {
+                "key": "c",
+                "label": "No se puede saber."
+              }
+            ],
+            "explanation": "Perder = quitar = **resta**.",
+            "difficulty": 2,
+            "competency": "MAT-2"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sumas y restas en la tienda",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-suma",
+        "type": "numeric",
+        "stem": "¿Cuánto es 41 + 26?",
+        "value": 67,
+        "tolerance": 0,
+        "explanation": "1 + 6 = 7; 4 + 2 = 6 → **67**.",
+        "difficulty": 1,
+        "competency": "MAT-2"
+      },
+      {
+        "key": "f-resta",
+        "type": "numeric",
+        "stem": "¿Cuánto es 90 − 45?",
+        "value": 45,
+        "tolerance": 0,
+        "explanation": "90 − 45 = **45**.",
+        "difficulty": 2,
+        "competency": "MAT-2"
+      },
+      {
+        "key": "f-problema",
+        "type": "numeric",
+        "stem": "En un bus van 27 personas; suben 18. ¿Cuántas van ahora?",
+        "value": 45,
+        "tolerance": 0,
+        "explanation": "27 + 18 = **45**.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "unit": "personas"
+      },
+      {
+        "key": "f-comprobar",
+        "type": "true_false",
+        "stem": "Para comprobar una resta se puede usar una suma.",
+        "answer": true,
+        "explanation": "Resultado + lo que se restó = número inicial.",
+        "difficulty": 2,
+        "competency": "MAT-3"
+      }
+    ]
+  }
+}

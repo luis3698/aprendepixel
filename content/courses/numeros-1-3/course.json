@@ -1,0 +1,396 @@
+{
+  "slug": "numeros-1-3",
+  "title": "Números hasta 1.000",
+  "summary": "Cuenta, lee, escribe y compara números hasta el 1.000 usando unidades, decenas y centenas.",
+  "description": "Un curso para **1.º a 3.º** con situaciones cotidianas (frutas en la plaza, pasajes del bus) para entender el valor posicional, comparar y ordenar números.",
+  "area": "matematicas",
+  "grades": [
+    1,
+    2,
+    3
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 45,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "objectives": [
+    "Reconocer unidades, decenas y centenas.",
+    "Leer y escribir números hasta 1.000.",
+    "Comparar y ordenar números."
+  ],
+  "glossary": [
+    {
+      "term": "unidad",
+      "definition": "Un solo elemento: 1."
+    },
+    {
+      "term": "decena",
+      "definition": "Grupo de **10** unidades."
+    },
+    {
+      "term": "centena",
+      "definition": "Grupo de **100** unidades (10 decenas)."
+    }
+  ],
+  "modules": [
+    {
+      "key": "valor-posicional",
+      "title": "Unidades, decenas y centenas",
+      "lessons": [
+        {
+          "key": "decenas",
+          "title": "Agrupamos de 10 en 10",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p1-mandarinas",
+              "type": "numeric",
+              "stem": "Doña Rosa tiene 5 bolsas de 10 mandarinas y 2 sueltas. ¿Cuántas mandarinas tiene?",
+              "value": 52,
+              "tolerance": 0,
+              "explanation": "5 decenas = 50 y 2 unidades: **52**.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "unit": "mandarinas"
+            },
+            {
+              "key": "p1-lugar",
+              "type": "single_choice",
+              "stem": "En el número 47, ¿qué cifra está en el lugar de las decenas?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "4",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "7"
+                },
+                {
+                  "key": "c",
+                  "label": "47"
+                }
+              ],
+              "explanation": "En 47: 4 decenas y 7 unidades.",
+              "difficulty": 1,
+              "competency": "MAT-1"
+            }
+          ]
+        },
+        {
+          "key": "centenas",
+          "title": "Llegamos a las centenas",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p2-descomponer",
+              "type": "numeric",
+              "stem": "¿Qué número es 3 centenas, 0 decenas y 8 unidades?",
+              "value": 308,
+              "tolerance": 0,
+              "explanation": "300 + 0 + 8 = **308**.",
+              "difficulty": 2,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p2-leer",
+              "type": "single_choice",
+              "stem": "¿Cómo se lee 520?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Quinientos veinte.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cincuenta y dos."
+                },
+                {
+                  "key": "c",
+                  "label": "Quinientos dos."
+                }
+              ],
+              "explanation": "5 centenas y 2 decenas: quinientos veinte.",
+              "difficulty": 1,
+              "competency": "MAT-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Unidades, decenas y centenas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-valor",
+            "type": "numeric",
+            "stem": "¿Cuánto vale el 6 en el número 642?",
+            "value": 600,
+            "tolerance": 0,
+            "explanation": "El 6 está en las centenas: vale **600**.",
+            "difficulty": 2,
+            "competency": "MAT-1"
+          },
+          {
+            "key": "q1-mil",
+            "type": "single_choice",
+            "stem": "¿Cuántas centenas tiene el número 1.000?",
+            "options": [
+              {
+                "key": "a",
+                "label": "10",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "100"
+              },
+              {
+                "key": "c",
+                "label": "1"
+              }
+            ],
+            "explanation": "1.000 = 10 × 100.",
+            "difficulty": 2,
+            "competency": "MAT-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "comparar",
+      "title": "Comparar y ordenar",
+      "lessons": [
+        {
+          "key": "mayor-menor",
+          "title": "Mayor y menor",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p3-mayor",
+              "type": "single_choice",
+              "stem": "¿Qué número es mayor: 389 o 398?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "398",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "389"
+                },
+                {
+                  "key": "c",
+                  "label": "Son iguales."
+                }
+              ],
+              "explanation": "Centenas iguales; decenas: 9 > 8.",
+              "difficulty": 1,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p3-simbolo",
+              "type": "single_choice",
+              "stem": "¿Qué símbolo va en 614 __ 641?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "<",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": ">"
+                },
+                {
+                  "key": "c",
+                  "label": "="
+                }
+              ],
+              "explanation": "614 es menor que 641.",
+              "difficulty": 2,
+              "competency": "MAT-1"
+            }
+          ]
+        },
+        {
+          "key": "ordenar",
+          "title": "Ordenar números",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p4-orden",
+              "type": "ordering",
+              "stem": "Ordena de **menor a mayor**.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "105"
+                },
+                {
+                  "key": "b",
+                  "label": "150"
+                },
+                {
+                  "key": "c",
+                  "label": "501"
+                },
+                {
+                  "key": "d",
+                  "label": "510"
+                }
+              ],
+              "explanation": "Se comparan centenas, luego decenas.",
+              "difficulty": 2,
+              "competency": "MAT-1"
+            },
+            {
+              "key": "p4-recta",
+              "type": "true_false",
+              "stem": "En la recta numérica, los números aumentan hacia la derecha.",
+              "answer": true,
+              "explanation": "A la derecha están los mayores.",
+              "difficulty": 1,
+              "competency": "MAT-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Comparar y ordenar",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-entre",
+            "type": "single_choice",
+            "stem": "¿Qué número está entre 249 y 251?",
+            "options": [
+              {
+                "key": "a",
+                "label": "250",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "252"
+              },
+              {
+                "key": "c",
+                "label": "248"
+              }
+            ],
+            "explanation": "249 < 250 < 251.",
+            "difficulty": 2,
+            "competency": "MAT-2"
+          },
+          {
+            "key": "q2-razon",
+            "type": "single_choice",
+            "stem": "Ana dice que 90 es mayor que 100 porque 9 es mayor que 1. ¿Tiene razón?",
+            "options": [
+              {
+                "key": "a",
+                "label": "No: 100 tiene centenas y 90 no, así que 100 es mayor.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Sí, porque 9 > 1."
+              },
+              {
+                "key": "c",
+                "label": "Son iguales."
+              }
+            ],
+            "explanation": "Hay que mirar **cuántas cifras** y su lugar.",
+            "difficulty": 3,
+            "competency": "MAT-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Números hasta 1.000",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-componer",
+        "type": "numeric",
+        "stem": "¿Qué número es 7 decenas y 5 unidades?",
+        "value": 75,
+        "tolerance": 0,
+        "explanation": "70 + 5 = **75**.",
+        "difficulty": 1,
+        "competency": "MAT-1"
+      },
+      {
+        "key": "f-valor",
+        "type": "single_choice",
+        "stem": "En 935, ¿cuánto vale el 3?",
+        "options": [
+          {
+            "key": "a",
+            "label": "30",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "3"
+          },
+          {
+            "key": "c",
+            "label": "300"
+          }
+        ],
+        "explanation": "El 3 está en las decenas.",
+        "difficulty": 2,
+        "competency": "MAT-1"
+      },
+      {
+        "key": "f-comparar",
+        "type": "single_choice",
+        "stem": "¿Cuál es el mayor?",
+        "options": [
+          {
+            "key": "a",
+            "label": "709",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "97"
+          },
+          {
+            "key": "c",
+            "label": "690"
+          }
+        ],
+        "explanation": "709 tiene 7 centenas.",
+        "difficulty": 1,
+        "competency": "MAT-1"
+      },
+      {
+        "key": "f-siguiente",
+        "type": "numeric",
+        "stem": "¿Qué número sigue después de 399?",
+        "value": 400,
+        "tolerance": 0,
+        "explanation": "399 + 1 = **400**.",
+        "difficulty": 2,
+        "competency": "MAT-2"
+      }
+    ]
+  }
+}
