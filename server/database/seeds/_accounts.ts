@@ -33,17 +33,22 @@ type Db = ReturnType<typeof openDb>['db']
 type Role = (typeof s.roles.code.enumValues)[number]
 
 /**
- * Crea (o reutiliza) la cuenta en Firebase con el correo ya verificado y la cuenta local enlazada,
- * con sus roles y perfil. Si ya existe, actualiza la contraseña y agrega los roles que falten.
+ * Crea la cuenta en Firebase con el correo ya verificado y la cuenta local enlazada, con sus roles y perfil.
+ * Si el correo YA tiene cuenta (en Firebase o local), se niega salvo `force`: así nadie puede registrar antes
+ * un correo para quedarse con los permisos que luego se le den. Con `force`, la cuenta de Firebase se recrea
+ * (nueva contraseña, nuevo uid) y se cierran todas las sesiones abiertas de esa cuenta.
  */
-export async function ensureAccount(db: Db, opts: { email: string; password: string; alias: string; roles: Role[] }) {
+export async function ensureAccount(db: Db, opts: { email: string; password: string; alias: string; roles: Role[]; force?: boolean }) {
   const auth = adminAuth()
   const email = opts.email.trim().toLowerCase()
-  let fbUser = await auth.getUserByEmail(email).catch(() => null)
-  if (fbUser) fbUser = await auth.updateUser(fbUser.uid, { password: opts.password, emailVerified: true })
-  else fbUser = await auth.createUser({ email, password: opts.password, emailVerified: true })
-
+  const existingFb = await auth.getUserByEmail(email).catch(() => null)
   let [user] = await db.select({ id: s.users.id }).from(s.users).where(eq(s.users.email, email))
+  if ((existingFb || user) && !opts.force) {
+    throw new Error(`El correo ${email} ya tiene una cuenta. Si estás seguro de que es tuya, repite el comando con --forzar.`)
+  }
+  if (existingFb) await auth.deleteUser(existingFb.uid)
+  const fbUser = await auth.createUser({ email, password: opts.password, emailVerified: true })
+  if (user) await db.update(s.sessions).set({ revokedAt: new Date() }).where(eq(s.sessions.userId, user.id))
   const now = new Date()
   if (!user) {
     const [res] = await db.insert(s.users).values({ publicId: ulid(), firebaseUid: fbUser.uid, email, status: 'active', emailVerifiedAt: now }).$returningId()

@@ -31,6 +31,11 @@ export const users = mysqlTable(
     /** Identificador de la cuenta en Firebase Authentication (las contraseñas viven en Firebase, nunca aquí). */
     firebaseUid: varchar('firebase_uid', { length: 128 }).notNull(),
     emailVerifiedAt: dt('email_verified_at'),
+    /**
+     * Última vez que Firebase invalidó los tokens de la cuenta (cambio de contraseña o de correo).
+     * Si cambia, se cierran todas las sesiones propias abiertas antes.
+     */
+    credentialsValidSince: dt('credentials_valid_since'),
     status: mysqlEnum('status', ['pending', 'active', 'suspended', 'deleted']).notNull().default('pending'),
     lastLoginAt: dt('last_login_at'),
     deletedAt: dt('deleted_at'),

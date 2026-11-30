@@ -25,7 +25,13 @@ export default defineEventHandler(async (event) => {
   const verified = token.email_verified === true
   const db = useDb()
 
-  let [user] = await db.select({ id: users.id, email: users.email, status: users.status, emailVerifiedAt: users.emailVerifiedAt }).from(users).where(eq(users.firebaseUid, token.uid))
+  let [user] = await db
+    .select({ id: users.id, email: users.email, status: users.status, emailVerifiedAt: users.emailVerifiedAt, credentialsValidSince: users.credentialsValidSince })
+    .from(users)
+    .where(eq(users.firebaseUid, token.uid))
+  // Momento desde el que Firebase considera válidos los tokens (cambia al cambiar contraseña o correo).
+  const record = await firebaseAuth().getUser(token.uid)
+  const validSince = record.tokensValidAfterTime ? new Date(record.tokensValidAfterTime) : null
 
   if (!user) {
     if (!data.register) {
@@ -40,7 +46,7 @@ export default defineEventHandler(async (event) => {
         const now = new Date()
         const [res] = await tx
           .insert(users)
-          .values({ publicId: ulid(), firebaseUid: token.uid, email, status: verified ? 'active' : 'pending', emailVerifiedAt: verified ? now : null })
+          .values({ publicId: ulid(), firebaseUid: token.uid, email, status: verified ? 'active' : 'pending', emailVerifiedAt: verified ? now : null, credentialsValidSince: validSince })
           .$returningId()
         const [role] = await tx.select({ id: roles.id }).from(roles).where(eq(roles.code, reg.accountType))
         await tx.insert(userRoles).values({ userId: res!.id, roleId: role!.id })
@@ -52,7 +58,7 @@ export default defineEventHandler(async (event) => {
         ])
         return res!.id
       })
-      user = { id, email, status: verified ? 'active' : 'pending', emailVerifiedAt: verified ? new Date() : null }
+      user = { id, email, status: verified ? 'active' : 'pending', emailVerifiedAt: verified ? new Date() : null, credentialsValidSince: validSince }
     } catch (e: any) {
       if (e?.cause?.code === 'ER_DUP_ENTRY' || e?.code === 'ER_DUP_ENTRY') {
         throw createError({ statusCode: 409, statusMessage: 'No pudimos crear la cuenta con esos datos. Si ya tienes cuenta, inicia sesión.' })
@@ -63,7 +69,14 @@ export default defineEventHandler(async (event) => {
     if (user.status === 'suspended' || user.status === 'deleted') throw createError({ statusCode: 403, statusMessage: 'Esta cuenta no está disponible.' })
     // Sincroniza el correo (si se cambió en Firebase) y su verificación.
     const patch: Partial<typeof users.$inferInsert> = { lastLoginAt: new Date() }
-    if (user.email !== email) patch.email = email
+    if (user.email !== email) {
+      // Solo se acepta un correo nuevo si Firebase confirma que la persona lo verificó.
+      if (!verified) throw createError({ statusCode: 403, statusMessage: 'Primero confirma tu correo nuevo con el enlace que te enviamos.' })
+      patch.email = email
+    }
+    // Si Firebase invalidó los tokens (cambio de contraseña o de correo), se cierran todas las sesiones abiertas antes.
+    const credentialsChanged = !!validSince && (!user.credentialsValidSince || validSince.getTime() > user.credentialsValidSince.getTime())
+    if (credentialsChanged) patch.credentialsValidSince = validSince
     if (verified && !user.emailVerifiedAt) {
       patch.emailVerifiedAt = new Date()
       if (user.status === 'pending') patch.status = 'active'
@@ -75,6 +88,7 @@ export default defineEventHandler(async (event) => {
       throw e
     }
     if (patch.status) user.status = patch.status
+    if (credentialsChanged && user.credentialsValidSince) await revokeAllSessions(user.id)
   }
 
   if (data.revokeOthers) await revokeAllSessions(user.id)

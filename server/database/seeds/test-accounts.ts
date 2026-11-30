@@ -18,7 +18,8 @@ async function main() {
   const { pool, db } = openDb()
   for (const a of fixture.accounts) {
     const roles = a.role.split('+') as ('student' | 'teacher' | 'guardian' | 'editor' | 'admin')[]
-    await ensureAccount(db, { email: a.email, password: a.password, alias: a.alias, roles })
+    // Son cuentas de prueba del emulador: se pueden recrear sin preguntar.
+    await ensureAccount(db, { email: a.email, password: a.password, alias: a.alias, roles, force: true })
     console.log(`  ✓ ${a.email} (${a.role})`)
   }
   console.log(`✓ ${fixture.accounts.length} cuentas de prueba listas en el emulador`)

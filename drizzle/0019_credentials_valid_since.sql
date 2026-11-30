@@ -1,0 +1,1 @@
+ALTER TABLE `users` ADD `credentials_valid_since` datetime(3);

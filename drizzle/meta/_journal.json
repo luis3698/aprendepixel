@@ -134,6 +134,13 @@
       "when": 1796002875570,
       "tag": "0018_drop_password_hash",
       "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "5",
+      "when": 1796003406375,
+      "tag": "0019_credentials_valid_since",
+      "breakpoints": true
     }
   ]
 }
