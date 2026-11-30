@@ -116,8 +116,10 @@ export default defineNuxtConfig({
         vapidKey: '',
         /** Modelo de Gemini para el chat educativo (Firebase AI Logic). */
         aiModel: 'gemini-2.5-flash',
-        /** Clave de sitio de reCAPTCHA Enterprise para Firebase App Check (protege el chat de abusos). */
+        /** Clave de sitio de reCAPTCHA para Firebase App Check (protege el chat de abusos). */
         appCheckSiteKey: '',
+        /** Tipo de reCAPTCHA de App Check: 'v3' (gratuito) o 'enterprise'. */
+        appCheckProvider: 'v3',
         /** URL del emulador de Authentication (vacío en producción). */
         authEmulatorUrl: '',
       },

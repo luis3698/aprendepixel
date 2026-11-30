@@ -214,7 +214,11 @@ En <https://console.firebase.google.com>, con tu proyecto:
 5. **Configuración del proyecto → Cloud Messaging → Certificados push web**: genera el par de claves y copia la clave pública en `NUXT_PUBLIC_FIREBASE_VAPID_KEY`.
 6. **Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada**: guarda el archivo JSON como `secrets/firebase-admin.json`. La carpeta `secrets/` nunca se sube a git. **No compartas este archivo con nadie.**
 7. **Firebase AI Logic** (menú *Compilación* / *AI Logic*): pulsa *Comenzar* y elige **Gemini Developer API**. El modelo se cambia con `NUXT_PUBLIC_FIREBASE_AI_MODEL` (por defecto `gemini-2.5-flash`).
-8. **Muy recomendado – App Check**: crea una clave de sitio de **reCAPTCHA Enterprise** para tu dominio, regístrala en *App Check* para la app web y copia la clave de sitio en `NUXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY`. Cuando funcione, activa **Aplicar (Enforce)** para Firebase AI Logic. Así nadie puede usar tu cuota de Gemini desde fuera del sitio.
+8. **Muy recomendado – App Check** (si «Aplicar» está activo para AI Logic, el chat no funciona sin esto):
+   1. En <https://www.google.com/recaptcha/admin/create> crea una clave **reCAPTCHA v3** (gratuita) con los dominios `localhost` y el de producción.
+   2. Copia la **clave de sitio** en `NUXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY` (y deja `NUXT_PUBLIC_FIREBASE_APP_CHECK_PROVIDER=v3`).
+   3. En Firebase → *App Check* → *Apps* → tu app web → *reCAPTCHA*: pega la **clave secreta** y guarda.
+   4. Activa **Aplicar (Enforce)** para Firebase AI Logic. Así nadie puede usar tu cuota de Gemini desde fuera del sitio.
 9. **Google Cloud → APIs → Cuotas y presupuesto**: define un límite de peticiones a la API de Gemini y una alerta de presupuesto.
 10. Deja **vacías** `NUXT_PUBLIC_FIREBASE_AUTH_EMULATOR_URL` y `NUXT_FIREBASE_AUTH_EMULATOR_HOST`.
 11. Crea la cuenta de administración: `npm run admin:crear -- tu-correo@dominio.com`.
