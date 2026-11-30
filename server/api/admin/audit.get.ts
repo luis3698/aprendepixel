@@ -3,7 +3,7 @@ import { z } from 'zod'
 
 const query = z.object({
   q: z.string().trim().max(80).optional(),
-  area: z.enum(['user', 'users', 'package', 'content', 'course', 'certificate', 'push', 'forum', 'request', 'announcement', 'settings']).optional(),
+  area: z.enum(['user', 'users', 'package', 'content', 'course', 'certificate', 'push', 'forum', 'request', 'announcement', 'settings', 'report', 'question']).optional(),
   from: z.string().date().optional(),
   to: z.string().date().optional(),
   page: z.coerce.number().int().min(1).max(500).default(1),

@@ -17,6 +17,8 @@ const AREAS = {
   request: 'Solicitudes de colegios',
   announcement: 'Anuncios',
   settings: 'Ajustes del sitio',
+  report: 'Reportes descargados',
+  question: 'Banco de preguntas',
 } as const
 
 const q = ref('')
