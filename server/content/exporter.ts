@@ -2,7 +2,7 @@
  * Exporta contenido de la base de datos al mismo formato JSON de content/ (para editarlo en /admin).
  * Las respuestas cortas aceptadas se guardan normalizadas (sin tildes ni mayúsculas): así se exportan.
  */
-import { and, asc, eq, inArray, isNull } from 'drizzle-orm'
+import { and, asc, eq, inArray, isNull, sql } from 'drizzle-orm'
 import * as s from '../database/schema'
 import type { Db } from './importer'
 
@@ -17,6 +17,23 @@ async function exportQuestions(db: Db, assessmentId: number, keyPrefix: string) 
     .leftJoin(s.competencies, eq(s.competencies.id, s.questions.competencyId))
     .where(and(eq(s.assessmentQuestions.assessmentId, assessmentId), eq(s.questions.status, 'published')))
     .orderBy(asc(s.assessmentQuestions.position))
+  return formatQuestions(db, links, keyPrefix)
+}
+
+/** Una pregunta cualquiera en el formato de contenido (para reutilizarla desde el banco de preguntas). */
+export async function exportQuestionById(db: Db, questionId: number) {
+  const links = await db
+    .select({ q: s.questions, points: sql<number>`1`, competency: s.competencies.code })
+    .from(s.questions)
+    .leftJoin(s.competencies, eq(s.competencies.id, s.questions.competencyId))
+    .where(eq(s.questions.id, questionId))
+  const [q] = await formatQuestions(db, links, '')
+  return q ?? null
+}
+
+type QuestionLink = { q: typeof s.questions.$inferSelect; points: number; competency: string | null }
+
+async function formatQuestions(db: Db, links: QuestionLink[], keyPrefix: string) {
   const ids = links.map((l) => l.q.id)
   if (!ids.length) return []
   const [opts, nums, texts] = await Promise.all([
