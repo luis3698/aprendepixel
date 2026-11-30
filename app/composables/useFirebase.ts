@@ -1,4 +1,4 @@
-import { getApps, initializeApp } from 'firebase/app'
+import { getApps, initializeApp, type FirebaseApp } from 'firebase/app'
 import { connectAuthEmulator, getAuth, type Auth } from 'firebase/auth'
 
 /**
@@ -7,14 +7,31 @@ import { connectAuthEmulator, getAuth, type Auth } from 'firebase/auth'
  */
 let auth: Auth | undefined
 
+export type PublicFirebaseConfig = { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; vapidKey: string; authEmulatorUrl: string; aiModel?: string }
+
+export const firebasePublicConfig = () => useRuntimeConfig().public.firebase as PublicFirebaseConfig
+
+/** true si el sitio usa el proyecto de demostración o el emulador (sin notificaciones push ni chat). */
+export const firebaseIsDemo = () => {
+  const cfg = firebasePublicConfig()
+  return !!cfg.authEmulatorUrl || cfg.projectId.startsWith('demo-')
+}
+
+/** App de Firebase del navegador (una sola instancia). */
+export function useFirebaseApp(): FirebaseApp {
+  if (import.meta.server) throw new Error('Firebase solo se usa en el navegador.')
+  const cfg = firebasePublicConfig()
+  return (
+    getApps()[0] ??
+    initializeApp({ apiKey: cfg.apiKey, authDomain: cfg.authDomain, projectId: cfg.projectId, messagingSenderId: cfg.messagingSenderId || undefined, appId: cfg.appId || undefined })
+  )
+}
+
 export function useFirebaseAuth(): Auth {
   if (import.meta.server) throw new Error('Firebase Auth solo se usa en el navegador.')
   if (auth) return auth
-  const cfg = useRuntimeConfig().public.firebase as { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; authEmulatorUrl: string }
-  const app =
-    getApps()[0] ??
-    initializeApp({ apiKey: cfg.apiKey, authDomain: cfg.authDomain, projectId: cfg.projectId, messagingSenderId: cfg.messagingSenderId || undefined, appId: cfg.appId || undefined })
-  auth = getAuth(app)
+  const cfg = firebasePublicConfig()
+  auth = getAuth(useFirebaseApp())
   auth.languageCode = 'es'
   if (cfg.authEmulatorUrl) connectAuthEmulator(auth, cfg.authEmulatorUrl, { disableWarnings: true })
   return auth

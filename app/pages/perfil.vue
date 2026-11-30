@@ -136,6 +136,8 @@ async function savePrivacy() {
       <NuxtLink v-if="user?.roles.includes('editor') || user?.roles.includes('admin')" to="/editor/cursos" class="btn btn-secondary">Panel de editores</NuxtLink>
     </section>
 
+    <ClientOnly><CuentaPushSettings /></ClientOnly>
+
     <CuentaAccountSettings />
   </div>
 </template>

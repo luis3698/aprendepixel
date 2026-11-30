@@ -1,6 +1,6 @@
 import type { H3Event } from 'h3'
 import { and, eq, isNull, sql } from 'drizzle-orm'
-import { classGroups } from '../database/schema'
+import { classGroupMembers, classGroups } from '../database/schema'
 
 /**
  * Devuelve el grupo solo si pertenece al docente en sesión.
@@ -41,4 +41,10 @@ export async function lessonsDoneBy(userIds: number[], courseIds: number[]) {
     GROUP BY lp.user_id, m.course_id`)) as unknown as [{ u: number; c: number; n: number }[]]
   for (const r of rows) map.set(`${r.u}:${r.c}`, Number(r.n))
   return map
+}
+
+/** Avisa por notificación push a los estudiantes del grupo (sin bloquear la respuesta al docente). */
+export async function notifyGroupMembers(groupId: number, msg: PushMessage) {
+  const members = await useDb().select({ id: classGroupMembers.studentUserId }).from(classGroupMembers).where(eq(classGroupMembers.groupId, groupId))
+  notifyInBackground(members.map((m) => m.id), msg)
 }

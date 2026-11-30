@@ -10,6 +10,7 @@ const LINKS = [
   { to: '/admin/estudiantes', label: 'Estudiantes' },
   { to: '/admin/usuarios', label: 'Usuarios' },
   { to: '/admin/paquetes', label: 'Paquetes de cuentas' },
+  { to: '/admin/notificaciones', label: 'Notificaciones' },
   { to: '/admin/contenido', label: 'Contenido' },
   { to: '/admin/solicitudes', label: 'Solicitudes de colegios' },
 ]
