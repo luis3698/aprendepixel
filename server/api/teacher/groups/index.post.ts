@@ -20,7 +20,7 @@ export default defineEventHandler(async (event) => {
     .select({ n: sql<number>`COUNT(*)` })
     .from(classGroups)
     .where(and(eq(classGroups.teacherUserId, teacher.id), isNull(classGroups.archivedAt)))) as [{ n: number }]
-  if (Number(n) >= MAX_GROUPS) throw createError({ statusCode: 409, statusMessage: `Puedes tener hasta ${MAX_GROUPS} grupos activos.` })
+  if (Number(n) >= MAX_GROUPS) throw createError({ statusCode: 409, message: `Puedes tener hasta ${MAX_GROUPS} grupos activos.` })
 
   const [grade] = data.gradeNumber ? await db.select({ id: grades.id }).from(grades).where(eq(grades.number, data.gradeNumber)) : []
   const [profile] = await db.select({ schoolId: profiles.schoolId }).from(profiles).where(eq(profiles.userId, teacher.id))

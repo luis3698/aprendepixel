@@ -21,12 +21,12 @@ export const normalizePackageCode = (code: string) => code.trim().toUpperCase().
 export async function usablePackage(code: string) {
   const db = useDb()
   const [pkg] = await db.select().from(accountPackages).where(eq(accountPackages.code, normalizePackageCode(code)))
-  if (!pkg) throw createError({ statusCode: 400, statusMessage: 'El código de paquete no existe. Revísalo con tu colegio.', data: { field: 'packageCode' } })
-  if (pkg.status !== 'active') throw createError({ statusCode: 400, statusMessage: 'Ese paquete ya no admite cuentas nuevas.', data: { field: 'packageCode' } })
-  if (pkg.expiresAt && pkg.expiresAt < new Date()) throw createError({ statusCode: 400, statusMessage: 'El código de paquete ya venció.', data: { field: 'packageCode' } })
+  if (!pkg) throw createError({ statusCode: 400, message: 'El código de paquete no existe. Revísalo con tu colegio.', data: { field: 'packageCode' } })
+  if (pkg.status !== 'active') throw createError({ statusCode: 400, message: 'Ese paquete ya no admite cuentas nuevas.', data: { field: 'packageCode' } })
+  if (pkg.expiresAt && pkg.expiresAt < new Date()) throw createError({ statusCode: 400, message: 'El código de paquete ya venció.', data: { field: 'packageCode' } })
   if (pkg.maxAccounts) {
     const [used] = await db.select({ n: count() }).from(profiles).where(and(eq(profiles.packageId, pkg.id)))
-    if ((used?.n ?? 0) >= pkg.maxAccounts) throw createError({ statusCode: 400, statusMessage: 'El paquete ya no tiene cupos disponibles.', data: { field: 'packageCode' } })
+    if ((used?.n ?? 0) >= pkg.maxAccounts) throw createError({ statusCode: 400, message: 'El paquete ya no tiene cupos disponibles.', data: { field: 'packageCode' } })
   }
   return pkg
 }

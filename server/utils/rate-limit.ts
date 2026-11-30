@@ -60,7 +60,7 @@ async function countAttempt(action: Action, keyHash: string) {
       return
     }
     if (row.blockedUntil && row.blockedUntil > now) {
-      throw createError({ statusCode: 429, statusMessage: 'Demasiados intentos. Espera unos minutos e inténtalo de nuevo.' })
+      throw createError({ statusCode: 429, message: 'Demasiados intentos. Espera unos minutos e inténtalo de nuevo.' })
     }
     const windowExpired = now.getTime() - row.windowStart.getTime() > windowMin * 60_000
     const attempts = windowExpired ? 1 : row.attempts + 1
@@ -70,7 +70,7 @@ async function countAttempt(action: Action, keyHash: string) {
       .set({ attempts, windowStart: windowExpired ? now : row.windowStart, blockedUntil })
       .where(eq(authRateLimits.id, row.id))
     if (blockedUntil) {
-      throw createError({ statusCode: 429, statusMessage: 'Demasiados intentos. Espera unos minutos e inténtalo de nuevo.' })
+      throw createError({ statusCode: 429, message: 'Demasiados intentos. Espera unos minutos e inténtalo de nuevo.' })
     }
   })
 }

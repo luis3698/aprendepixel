@@ -14,7 +14,7 @@ export function useDb(): ReturnType<typeof createDb> {
   if (!_db) {
     const { databaseUrl } = useRuntimeConfig()
     if (!databaseUrl) {
-      throw createError({ statusCode: 500, statusMessage: 'Falta NUXT_DATABASE_URL en .env' })
+      throw createError({ statusCode: 500, message: 'Falta NUXT_DATABASE_URL en .env' })
     }
     _db = createDb(databaseUrl)
   }

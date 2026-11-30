@@ -20,7 +20,7 @@ export default defineEventHandler(async (event) => {
   const admin = await requireRole(event, 'admin')
   const data = await readValidated(event, body)
   if (!data.ids?.length && !data.filter.school && !data.filter.package) {
-    throw createError({ statusCode: 400, statusMessage: 'Elige cuentas o filtra por colegio o paquete antes de una acción en bloque.' })
+    throw createError({ statusCode: 400, message: 'Elige cuentas o filtra por colegio o paquete antes de una acción en bloque.' })
   }
   const conds = [userWhere(data.filter), sql`u.id <> ${admin.id}`]
   // Se excluyen las cuentas con rol de administrador.
@@ -32,7 +32,7 @@ export default defineEventHandler(async (event) => {
 
   if (data.dryRun) return { count: targets.length }
   const word = { suspend: 'BLOQUEAR', activate: 'REACTIVAR', delete: 'ELIMINAR' }[data.action]
-  if (data.confirm?.trim().toUpperCase() !== word) throw createError({ statusCode: 400, statusMessage: `Escribe ${word} para confirmar.` })
+  if (data.confirm?.trim().toUpperCase() !== word) throw createError({ statusCode: 400, message: `Escribe ${word} para confirmar.` })
 
   let done = 0
   for (const t of targets) {

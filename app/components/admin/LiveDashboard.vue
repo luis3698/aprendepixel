@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Tablero en vivo con estética pixel art: conectados ahora, activos por día, por semana, por rol y por colegio.
+ * Tablero en vivo: conectados ahora, activos por día, por semana, por rol y por colegio.
  * Se actualiza solo cada 15 segundos (mientras la pestaña está visible).
  */
 type Live = {
@@ -34,28 +34,28 @@ const updated = computed(() => (data.value ? new Date(data.value.at).toLocaleTim
 </script>
 
 <template>
-  <section class="px-dash" aria-labelledby="live-title">
-    <div class="px-head">
-      <h2 id="live-title" class="px-title">EN VIVO</h2>
-      <span class="px-muted" aria-live="polite">Actualizado {{ updated }} · cada 15 s</span>
+  <section class="live" aria-labelledby="live-title">
+    <div class="live-head">
+      <h2 id="live-title" class="live-title"><span class="live-dot" aria-hidden="true" /> En vivo</h2>
+      <span class="adm-muted" aria-live="polite">Actualizado {{ updated }} · cada 15 s</span>
     </div>
-    <p v-if="error" class="px-muted">No se pudieron cargar las métricas en vivo.</p>
+    <p v-if="error" class="adm-alert error">No se pudieron cargar las métricas en vivo.</p>
     <template v-else-if="data">
-      <div class="px-kpis">
-        <div class="px-card px-kpi px-online">
-          <span class="px-label"><span class="px-dot" aria-hidden="true" /> Conectados ahora</span>
+      <div class="adm-kpis">
+        <div class="adm-card adm-kpi live-online">
+          <span class="adm-muted">Conectados ahora</span>
           <strong>{{ data.totals.online }}</strong>
-          <span class="px-muted">últimos 5 minutos</span>
+          <span class="adm-muted live-note">últimos 5 minutos</span>
         </div>
-        <div class="px-card px-kpi"><span class="px-label">Activos hoy</span><strong>{{ data.totals.today }}</strong></div>
-        <div class="px-card px-kpi"><span class="px-label">Activos 7 días</span><strong>{{ data.totals.week }}</strong></div>
-        <div class="px-card px-kpi"><span class="px-label">Activos 30 días</span><strong>{{ data.totals.month }}</strong></div>
+        <div class="adm-card adm-kpi"><span class="adm-muted">Activos hoy</span><strong>{{ data.totals.today }}</strong></div>
+        <div class="adm-card adm-kpi"><span class="adm-muted">Activos 7 días</span><strong>{{ data.totals.week }}</strong></div>
+        <div class="adm-card adm-kpi"><span class="adm-muted">Activos 30 días</span><strong>{{ data.totals.month }}</strong></div>
       </div>
 
-      <div class="px-grid">
-        <div class="px-card px-wide">
-          <h3 class="px-sub">Usuarios activos por día</h3>
-          <AdminPixelChart
+      <div class="live-grid">
+        <div class="adm-card live-wide">
+          <h3 class="live-sub">Usuarios activos por día</h3>
+          <AdminChart
             type="line"
             :labels="data.days.map(shortDay)"
             :datasets="dailyDatasets"
@@ -63,9 +63,9 @@ const updated = computed(() => (data.value ? new Date(data.value.at).toLocaleTim
             :summary="`Usuarios activos por día en los últimos 30 días, por rol. Hoy: ${data.totals.today}.`"
           />
         </div>
-        <div class="px-card">
-          <h3 class="px-sub">Conectados por rol</h3>
-          <AdminPixelChart
+        <div class="adm-card">
+          <h3 class="live-sub">Conectados por rol</h3>
+          <AdminChart
             v-if="data.onlineByRole.length"
             type="doughnut"
             :labels="data.onlineByRole.map((r) => ROLE[r.role] ?? r.role)"
@@ -73,11 +73,11 @@ const updated = computed(() => (data.value ? new Date(data.value.at).toLocaleTim
             :height="220"
             :summary="data.onlineByRole.map((r) => `${ROLE[r.role] ?? r.role}: ${r.n}`).join(', ')"
           />
-          <p v-else class="px-muted px-empty">Nadie conectado en este momento.</p>
+          <p v-else class="adm-muted live-empty">Nadie conectado en este momento.</p>
         </div>
-        <div class="px-card">
-          <h3 class="px-sub">Activos esta semana por rol</h3>
-          <AdminPixelChart
+        <div class="adm-card">
+          <h3 class="live-sub">Activos esta semana por rol</h3>
+          <AdminChart
             type="bar"
             :labels="data.weekByRole.map((r) => ROLE[r.role] ?? r.role)"
             :datasets="[{ label: 'Activos', data: data.weekByRole.map((r) => r.n) }]"
@@ -85,23 +85,23 @@ const updated = computed(() => (data.value ? new Date(data.value.at).toLocaleTim
             :summary="data.weekByRole.map((r) => `${ROLE[r.role] ?? r.role}: ${r.n}`).join(', ')"
           />
         </div>
-        <div class="px-card">
-          <h3 class="px-sub">Activos esta semana por colegio</h3>
-          <AdminPixelChart
+        <div class="adm-card">
+          <h3 class="live-sub">Activos esta semana por colegio</h3>
+          <AdminChart
             type="bar"
             horizontal
             :labels="data.weekBySchool.map((s) => short(s.school))"
-            :datasets="[{ label: 'Activos', data: data.weekBySchool.map((s) => s.n), color: '#7dd3fc' }]"
+            :datasets="[{ label: 'Activos', data: data.weekBySchool.map((s) => s.n), color: '#0891b2' }]"
             :height="220"
             :summary="data.weekBySchool.map((s) => `${s.school}: ${s.n}`).join(', ')"
           />
         </div>
-        <div class="px-card">
-          <h3 class="px-sub">Cuentas nuevas por día</h3>
-          <AdminPixelChart
+        <div class="adm-card">
+          <h3 class="live-sub">Cuentas nuevas por día</h3>
+          <AdminChart
             type="bar"
             :labels="data.days.map(shortDay)"
-            :datasets="[{ label: 'Cuentas nuevas', data: signupData, color: '#fcd34d' }]"
+            :datasets="[{ label: 'Cuentas nuevas', data: signupData, color: '#f59e0b' }]"
             :height="220"
             :summary="`Cuentas nuevas en 30 días: ${signupData.reduce((a, b) => a + b, 0)}.`"
           />
@@ -112,101 +112,61 @@ const updated = computed(() => (data.value ? new Date(data.value.at).toLocaleTim
 </template>
 
 <style scoped>
-.px-dash {
-  background: #0b120e;
-  color: #e8f3ec;
-  border: 4px solid #4ade80;
-  box-shadow: 6px 6px 0 #052e16;
-  padding: 18px;
+.live {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  image-rendering: pixelated;
-  background-image: radial-gradient(#17251d 1px, transparent 1px);
-  background-size: 8px 8px;
+  gap: 12px;
 }
-.px-head {
+.live-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
 }
-.px-title {
-  font-family: 'Press Start 2P', monospace;
-  font-size: 14px;
-  color: #4ade80;
-  text-shadow: 3px 3px 0 #052e16;
-}
-.px-sub {
-  font-family: 'Press Start 2P', monospace;
-  font-size: 10px;
-  line-height: 1.6;
-  color: #d9f99d;
-  margin-bottom: 10px;
-}
-.px-label {
-  font-family: 'Press Start 2P', monospace;
-  font-size: 9px;
-  line-height: 1.6;
-  color: #a3b8aa;
-}
-.px-muted {
-  color: #a3b8aa;
-  font-size: 0.8rem;
-}
-.px-card {
-  background: #111b15;
-  border: 3px solid #2a4033;
-  box-shadow: 4px 4px 0 #000;
-  padding: 14px;
-  min-width: 0;
-}
-.px-kpis {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 14px;
-}
-.px-kpi {
+.live-title {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
+  align-items: center;
+  gap: 8px;
 }
-.px-kpi strong {
-  font-family: 'Press Start 2P', monospace;
-  font-size: 26px;
-  color: #4ade80;
-  text-shadow: 3px 3px 0 #052e16;
-}
-.px-online {
-  border-color: #4ade80;
-}
-.px-dot {
-  display: inline-block;
+.live-dot {
   width: 10px;
   height: 10px;
-  background: #4ade80;
-  animation: px-blink 1s steps(2, start) infinite;
+  border-radius: 50%;
+  background: #16a34a;
+  box-shadow: 0 0 0 0 rgb(22 163 74 / 0.5);
+  animation: live-pulse 2s ease-out infinite;
+}
+@keyframes live-pulse {
+  70% { box-shadow: 0 0 0 8px rgb(22 163 74 / 0); }
+  100% { box-shadow: 0 0 0 0 rgb(22 163 74 / 0); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .px-dot {
-    animation: none;
-  }
+  .live-dot { animation: none; }
 }
-@keyframes px-blink {
-  to {
-    visibility: hidden;
-  }
+.live-online {
+  border-left: 4px solid #16a34a;
 }
-.px-grid {
+.live-note {
+  font-size: 0.8rem;
+}
+.live-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 14px;
+  gap: 12px;
 }
-.px-wide {
+.live-grid > * {
+  min-width: 0;
+}
+.live-wide {
   grid-column: 1 / -1;
 }
-.px-empty {
+.live-sub {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+.live-empty {
   padding: 40px 0;
   text-align: center;
 }

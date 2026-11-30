@@ -1,6 +1,6 @@
 import type { H3Event } from 'h3'
 import { and, eq, gt, isNull, lt, or } from 'drizzle-orm'
-import { dailyActiveUsers, profiles, pushTokens, sessions, users } from '../database/schema'
+import { dailyActiveUsers, pushTokens, sessions, users } from '../database/schema'
 
 export const SESSION_COOKIE = 'ap_session'
 const SESSION_DAYS = 30
@@ -68,9 +68,9 @@ export async function getSessionUser(event: H3Event): Promise<SessionUser | null
 /** Exige sesión. Con `verified: true`, exige además correo verificado (cuenta activa). */
 export async function requireUser(event: H3Event, opts: { verified?: boolean } = { verified: true }) {
   const user = await getSessionUser(event)
-  if (!user) throw createError({ statusCode: 401, statusMessage: 'Debes iniciar sesión.' })
+  if (!user) throw createError({ statusCode: 401, message: 'Debes iniciar sesión.' })
   if (opts.verified !== false && user.status !== 'active') {
-    throw createError({ statusCode: 403, statusMessage: 'Primero verifica tu correo electrónico.' })
+    throw createError({ statusCode: 403, message: 'Primero verifica tu correo electrónico.' })
   }
   return user
 }
@@ -90,12 +90,6 @@ export async function revokeAllSessions(userId: number) {
     .where(and(eq(sessions.userId, userId), isNull(sessions.revokedAt)))
   // Sin sesiones abiertas, sus dispositivos tampoco reciben notificaciones (se registran de nuevo al entrar y activarlas).
   await useDb().delete(pushTokens).where(eq(pushTokens.userId, userId))
-}
-
-/** Perfil mínimo para la interfaz (nunca incluye el hash ni datos de otros). */
-export async function getProfileSummary(userId: number) {
-  const [p] = await useDb().select().from(profiles).where(eq(profiles.userId, userId)).limit(1)
-  return p ?? null
 }
 
 declare module 'h3' {

@@ -61,7 +61,7 @@ Una aplicación web (celular, tableta y computador) con cursos cortos organizado
  │ ■ Retos dinámicos · Rachas      │  │ ■ Panel del acudiente          │
  │ ■ 18 insignias · 20 avatares    │  └────────────────────────────────┘
  │ ■ Chat educativo Tutor Pixel    │  ┌─ ADMINISTRACIÓN (/admin) ──────┐
- │ ■ Notificaciones push           │  │ ■ Tablero EN VIVO con gráficas │
+ │ ■ Notificaciones push           │  │ ■ Tablero en vivo con gráficas │
  │ ■ Certificados verificables     │  │ ■ Usuarios: buscar, bloquear,  │
  │ ■ Instalable y sin conexión     │  │   eliminar, cambiar correo     │
  │ ■ Accesibilidad: Aa, voz,       │  │ ■ Paquetes de cuentas          │

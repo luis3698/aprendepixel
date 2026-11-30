@@ -11,7 +11,7 @@ export default defineEventHandler(async (event) => {
   const { answers } = await readValidated(event, z.object({ answers: z.record(z.string().length(26), z.unknown()) }))
   const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '', event)
   const a = await getAssessmentByKey(course.id, getRouterParam(event, 'key') ?? '')
-  if (a.type === 'practice') throw createError({ statusCode: 400, statusMessage: 'Las prácticas se responden pregunta por pregunta.' })
+  if (a.type === 'practice') throw createError({ statusCode: 400, message: 'Las prácticas se responden pregunta por pregunta.' })
 
   const qs = await questionIdsByPublicId(a.id)
   const keys = await loadAnswerKeys(qs.map((q) => q.id))

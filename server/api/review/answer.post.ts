@@ -14,11 +14,11 @@ export default defineEventHandler(async (event) => {
     .from(reviewItems)
     .innerJoin(questions, eq(questions.id, reviewItems.questionId))
     .where(and(eq(reviewItems.userId, user.id), eq(questions.publicId, body.questionId), isNull(reviewItems.masteredAt)))
-  if (!row) throw createError({ statusCode: 404, statusMessage: 'Esta pregunta no está en tu repaso.' })
-  if (String(row.dueDate).slice(0, 10) > today) throw createError({ statusCode: 409, statusMessage: 'Esta pregunta aún no toca repasarla.' })
+  if (!row) throw createError({ statusCode: 404, message: 'Esta pregunta no está en tu repaso.' })
+  if (String(row.dueDate).slice(0, 10) > today) throw createError({ statusCode: 409, message: 'Esta pregunta aún no toca repasarla.' })
 
   const key = (await loadAnswerKeys([row.questionId])).get(row.questionId)!
-  if (!parseResponse(key.type, body.response)) throw createError({ statusCode: 400, statusMessage: 'Respuesta incompleta.' })
+  if (!parseResponse(key.type, body.response)) throw createError({ statusCode: 400, message: 'Respuesta incompleta.' })
   const correct = grade(key, body.response)
   const next = scheduleAfterReview(row.box, correct, today)
   const now = new Date()

@@ -39,11 +39,11 @@ export async function avatarsForUser(userId: number) {
 export async function usableAvatarId(userId: number, code: string) {
   const list = await avatarsForUser(userId)
   const avatar = list.find((a) => a.code === code)
-  if (!avatar) throw createError({ statusCode: 400, statusMessage: 'Avatar inválido.' })
+  if (!avatar) throw createError({ statusCode: 400, message: 'Avatar inválido.' })
   if (!avatar.unlocked) {
     const [current] = await useDb().select({ avatarId: profiles.avatarId }).from(profiles).where(eq(profiles.userId, userId))
     if (current?.avatarId !== avatar.id) {
-      throw createError({ statusCode: 403, statusMessage: `Este avatar se desbloquea con la insignia «${avatar.badge?.name}».` })
+      throw createError({ statusCode: 403, message: `Este avatar se desbloquea con la insignia «${avatar.badge?.name}».` })
     }
   }
   return avatar.id

@@ -34,7 +34,7 @@ export default defineEventHandler(async (event) => {
     ? await rows<{ n: number }>(sql`SELECT COUNT(*) AS n FROM push_tokens WHERE user_id IN (${sql.join(ids.map((i) => sql`${i}`), sql`, `)})`)
     : [{ n: 0 }]
   if (data.dryRun) return { users: ids.length, devices: Number(devices?.n ?? 0), available: pushAvailable() }
-  if (!pushAvailable()) throw createError({ statusCode: 409, statusMessage: 'Las notificaciones push necesitan el proyecto real de Firebase (revisa el archivo .env).' })
+  if (!pushAvailable()) throw createError({ statusCode: 409, message: 'Las notificaciones push necesitan el proyecto real de Firebase (revisa el archivo .env).' })
 
   const res = await sendPush(ids, { title: data.title, body: data.body, link: data.link ?? null })
   await useDb()

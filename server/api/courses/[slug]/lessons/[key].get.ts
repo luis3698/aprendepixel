@@ -15,7 +15,7 @@ export default defineEventHandler(async (event) => {
   // Orden global: por módulo y luego por posición.
   const ordered = mods.flatMap((m) => all.filter((l) => l.moduleId === m.id))
   const idx = ordered.findIndex((l) => l.key === key)
-  if (idx === -1) throw createError({ statusCode: 404, statusMessage: 'Lección no encontrada.' })
+  if (idx === -1) throw createError({ statusCode: 404, message: 'Lección no encontrada.' })
   const lesson = ordered[idx]!
   const mod = mods.find((m) => m.id === lesson.moduleId)!
 

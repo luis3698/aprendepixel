@@ -19,7 +19,7 @@ export default defineEventHandler(async (event) => {
   const data = await readValidated(event, body)
   const db = useDb()
   const [pkg] = await db.select().from(accountPackages).where(eq(accountPackages.publicId, getRouterParam(event, 'id') ?? ''))
-  if (!pkg) throw createError({ statusCode: 404, statusMessage: 'Paquete no encontrado.' })
+  if (!pkg) throw createError({ statusCode: 404, message: 'Paquete no encontrado.' })
   const [role] = await db.select({ id: roles.id }).from(roles).where(eq(roles.code, data.role))
 
   // Correos y alias ya usados (una sola consulta).
@@ -66,7 +66,7 @@ export default defineEventHandler(async (event) => {
       })
     } catch (e: any) {
       if (uid) await firebaseAuth().deleteUser(uid).catch(() => {})
-      const msg = e?.code === 'auth/email-already-exists' ? 'El correo ya tiene una cuenta en Firebase.' : (e?.statusMessage ?? 'No se pudo crear la cuenta.')
+      const msg = e?.code === 'auth/email-already-exists' ? 'El correo ya tiene una cuenta en Firebase.' : (e?.message ?? 'No se pudo crear la cuenta.')
       results.push({ email, ok: false, message: msg })
     }
   }

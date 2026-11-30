@@ -18,10 +18,10 @@ export default defineEventHandler(async (event) => {
   const data = await readValidated(event, body)
   const db = useDb()
   const [target] = await db.select({ id: users.id, firebaseUid: users.firebaseUid, status: users.status }).from(users).where(eq(users.publicId, getRouterParam(event, 'id') ?? ''))
-  if (!target || target.status === 'deleted') throw createError({ statusCode: 404, statusMessage: 'Cuenta no encontrada.' })
+  if (!target || target.status === 'deleted') throw createError({ statusCode: 404, message: 'Cuenta no encontrada.' })
   const self = target.id === admin.id
   if (self && (data.removeRole === 'admin' || data.status === 'suspended')) {
-    throw createError({ statusCode: 400, statusMessage: 'No puedes quitarte el rol de administración ni suspender tu propia cuenta.' })
+    throw createError({ statusCode: 400, message: 'No puedes quitarte el rol de administración ni suspender tu propia cuenta.' })
   }
   const roleId = async (code: string) => (await db.select({ id: roles.id }).from(roles).where(eq(roles.code, code as never)))[0]!.id
   if (data.addRole) {

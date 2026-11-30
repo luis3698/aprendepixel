@@ -42,7 +42,7 @@ export async function deleteAccountCompletely(userId: number, firebaseUid: strin
     try {
       await firebaseAuth().deleteUser(firebaseUid)
     } catch (e: any) {
-      if (e?.code !== 'auth/user-not-found') throw createError({ statusCode: 502, statusMessage: 'Firebase no pudo eliminar la cuenta. Intenta de nuevo.' })
+      if (e?.code !== 'auth/user-not-found') throw createError({ statusCode: 502, message: 'Firebase no pudo eliminar la cuenta. Intenta de nuevo.' })
     }
   }
   await useDb().delete(users).where(eq(users.id, userId))

@@ -28,7 +28,7 @@ export default defineEventHandler(async (event) => {
     .from(courses)
     .innerJoin(subjectAreas, eq(subjectAreas.id, courses.areaId))
     .where(eq(courses.slug, getRouterParam(event, 'slug') ?? ''))
-  if (!course) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado' })
+  if (!course) throw createError({ statusCode: 404, message: 'Curso no encontrado' })
   const c = course.course
 
   const [gradeRows, moduleRows, lessonRows, assessRows, history, checks, submitter, roles] = await Promise.all([

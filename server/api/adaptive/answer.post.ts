@@ -10,10 +10,10 @@ export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
   const body = await readValidated(event, z.object({ questionId: z.string().length(26), response: z.unknown() }))
   const q = await adaptiveQuestionArea(body.questionId, await viewerFor(event))
-  if (!q) throw createError({ statusCode: 404, statusMessage: 'Esta pregunta no está en la práctica adaptativa.' })
+  if (!q) throw createError({ statusCode: 404, message: 'Esta pregunta no está en la práctica adaptativa.' })
 
   const key = (await loadAnswerKeys([q.id])).get(q.id)!
-  if (!parseResponse(key.type, body.response)) throw createError({ statusCode: 400, statusMessage: 'Respuesta incompleta.' })
+  if (!parseResponse(key.type, body.response)) throw createError({ statusCode: 400, message: 'Respuesta incompleta.' })
   const correct = grade(key, body.response)
   const now = new Date()
 

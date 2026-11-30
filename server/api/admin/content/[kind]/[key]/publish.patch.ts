@@ -14,12 +14,12 @@ export default defineEventHandler(async (event) => {
   const db = useDb()
   if (kind === 'tests') {
     const [r] = await db.update(assessments).set({ isPublished: published }).where(and(isNull(assessments.courseId), eq(assessments.key, key)))
-    if (!r.affectedRows) throw createError({ statusCode: 404, statusMessage: 'Prueba no encontrada.' })
+    if (!r.affectedRows) throw createError({ statusCode: 404, message: 'Prueba no encontrada.' })
   } else if (kind === 'paths') {
     const [r] = await db.update(learningPaths).set({ status: published ? 'published' : 'draft' }).where(eq(learningPaths.slug, key))
-    if (!r.affectedRows) throw createError({ statusCode: 404, statusMessage: 'Ruta no encontrada.' })
+    if (!r.affectedRows) throw createError({ statusCode: 404, message: 'Ruta no encontrada.' })
   } else {
-    throw createError({ statusCode: 400, statusMessage: 'Los cursos se publican con el flujo de revisión.' })
+    throw createError({ statusCode: 400, message: 'Los cursos se publican con el flujo de revisión.' })
   }
   return { ok: true }
 })

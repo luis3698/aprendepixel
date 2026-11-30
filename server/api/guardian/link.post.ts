@@ -30,7 +30,7 @@ export default defineEventHandler(async (event) => {
     return row.studentUserId
   })
 
-  if (studentId === -1) throw createError({ statusCode: 400, statusMessage: 'No puedes vincular tu propia cuenta.' })
-  if (!studentId) throw createError({ statusCode: 400, statusMessage: 'El código no es válido o ya venció. Pídele al estudiante que genere uno nuevo.' })
+  if (studentId === -1) throw createError({ statusCode: 400, message: 'No puedes vincular tu propia cuenta.' })
+  if (!studentId) throw createError({ statusCode: 400, message: 'El código no es válido o ya venció. Pídele al estudiante que genere uno nuevo.' })
   return { ok: true }
 })

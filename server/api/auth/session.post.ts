@@ -35,12 +35,12 @@ export default defineEventHandler(async (event) => {
 
   if (!user) {
     if (!data.register) {
-      throw createError({ statusCode: 404, statusMessage: 'Tu registro no se completó. Vuelve a crear la cuenta con este correo.', data: { code: 'registro_incompleto' } })
+      throw createError({ statusCode: 404, message: 'Tu registro no se completó. Vuelve a crear la cuenta con este correo.', data: { code: 'registro_incompleto' } })
     }
     const reg = data.register
     await assertRateLimit(event, 'register')
     const [aliasTaken] = await db.select({ id: profiles.userId }).from(profiles).where(eq(profiles.alias, reg.alias)).limit(1)
-    if (aliasTaken) throw createError({ statusCode: 409, statusMessage: 'Ese alias ya está en uso. Prueba con otro.', data: { field: 'alias' } })
+    if (aliasTaken) throw createError({ statusCode: 409, message: 'Ese alias ya está en uso. Prueba con otro.', data: { field: 'alias' } })
     // Código de paquete del colegio (opcional): vincula la cuenta y fija su colegio.
     const pkg = reg.packageCode ? await usablePackage(reg.packageCode) : null
     try {
@@ -69,17 +69,17 @@ export default defineEventHandler(async (event) => {
       user = { id, email, status: verified ? 'active' : 'pending', emailVerifiedAt: verified ? new Date() : null, credentialsValidSince: validSince }
     } catch (e: any) {
       if (e?.cause?.code === 'ER_DUP_ENTRY' || e?.code === 'ER_DUP_ENTRY') {
-        throw createError({ statusCode: 409, statusMessage: 'No pudimos crear la cuenta con esos datos. Si ya tienes cuenta, inicia sesión.' })
+        throw createError({ statusCode: 409, message: 'No pudimos crear la cuenta con esos datos. Si ya tienes cuenta, inicia sesión.' })
       }
       throw e
     }
   } else {
-    if (user.status === 'suspended' || user.status === 'deleted') throw createError({ statusCode: 403, statusMessage: 'Esta cuenta no está disponible.' })
+    if (user.status === 'suspended' || user.status === 'deleted') throw createError({ statusCode: 403, message: 'Esta cuenta no está disponible.' })
     // Sincroniza el correo (si se cambió en Firebase) y su verificación.
     const patch: Partial<typeof users.$inferInsert> = { lastLoginAt: new Date() }
     if (user.email !== email) {
       // Solo se acepta un correo nuevo si Firebase confirma que la persona lo verificó.
-      if (!verified) throw createError({ statusCode: 403, statusMessage: 'Primero confirma tu correo nuevo con el enlace que te enviamos.' })
+      if (!verified) throw createError({ statusCode: 403, message: 'Primero confirma tu correo nuevo con el enlace que te enviamos.' })
       patch.email = email
     }
     // Si Firebase invalidó los tokens (cambio de contraseña o de correo), se cierran todas las sesiones abiertas antes.
@@ -92,7 +92,7 @@ export default defineEventHandler(async (event) => {
     try {
       await db.update(users).set(patch).where(eq(users.id, user.id))
     } catch (e: any) {
-      if (e?.cause?.code === 'ER_DUP_ENTRY' || e?.code === 'ER_DUP_ENTRY') throw createError({ statusCode: 409, statusMessage: 'Ese correo ya pertenece a otra cuenta.' })
+      if (e?.cause?.code === 'ER_DUP_ENTRY' || e?.code === 'ER_DUP_ENTRY') throw createError({ statusCode: 409, message: 'Ese correo ya pertenece a otra cuenta.' })
       throw e
     }
     if (patch.status) user.status = patch.status

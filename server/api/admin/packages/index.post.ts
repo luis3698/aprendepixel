@@ -17,7 +17,7 @@ export default defineEventHandler(async (event) => {
   const db = useDb()
   if (data.schoolId) {
     const [s] = await db.select({ id: schools.id }).from(schools).where(eq(schools.id, data.schoolId))
-    if (!s) throw createError({ statusCode: 400, statusMessage: 'El colegio no existe.' })
+    if (!s) throw createError({ statusCode: 400, message: 'El colegio no existe.' })
   }
   // Reintenta si (muy raramente) el código ya existe.
   for (let i = 0; i < 5; i++) {
@@ -37,5 +37,5 @@ export default defineEventHandler(async (event) => {
       if (e?.cause?.code !== 'ER_DUP_ENTRY' && e?.code !== 'ER_DUP_ENTRY') throw e
     }
   }
-  throw createError({ statusCode: 500, statusMessage: 'No se pudo generar un código único. Intenta de nuevo.' })
+  throw createError({ statusCode: 500, message: 'No se pudo generar un código único. Intenta de nuevo.' })
 })

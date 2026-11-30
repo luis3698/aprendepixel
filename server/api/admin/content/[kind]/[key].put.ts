@@ -7,5 +7,5 @@ export default defineEventHandler(async (event) => {
   if (kind === 'courses') return saveCourse(body, user.id, { create: false, slug: key })
   if (kind === 'tests') return saveTest(body, user.id, { create: false, key })
   if (kind === 'paths') return savePath(body, user.id, { create: false, slug: key })
-  throw createError({ statusCode: 404, statusMessage: 'Tipo de contenido desconocido.' })
+  throw createError({ statusCode: 404, message: 'Tipo de contenido desconocido.' })
 })

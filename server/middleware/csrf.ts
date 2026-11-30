@@ -9,7 +9,7 @@ export default defineEventHandler((event) => {
 
   const fetchSite = getRequestHeader(event, 'sec-fetch-site')
   if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
-    throw createError({ statusCode: 403, statusMessage: 'Origen no permitido.' })
+    throw createError({ statusCode: 403, message: 'Origen no permitido.' })
   }
   const origin = getRequestHeader(event, 'origin')
   if (origin) {
@@ -21,7 +21,7 @@ export default defineEventHandler((event) => {
       // Origen inválido o «null» (p. ej. iframes con sandbox): se rechaza.
     }
     if (!originHost || originHost !== host) {
-      throw createError({ statusCode: 403, statusMessage: 'Origen no permitido.' })
+      throw createError({ statusCode: 403, message: 'Origen no permitido.' })
     }
   }
 })

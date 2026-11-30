@@ -25,7 +25,7 @@ export default defineEventHandler(async (event) => {
     .select({ id: questions.id })
     .from(questions)
     .where(and(eq(questions.publicId, publicId), eq(questions.status, 'published')))
-  if (!question) throw createError({ statusCode: 404, statusMessage: 'No encontramos esa pregunta.' })
+  if (!question) throw createError({ statusCode: 404, message: 'No encontramos esa pregunta.' })
 
   const [existing] = await db
     .select({ id: questionReports.id })
@@ -35,7 +35,7 @@ export default defineEventHandler(async (event) => {
     // Tope de reportes abiertos por persona: evita llenar la cola aunque se repartan en el tiempo.
     const [open] = await db.select({ n: count() }).from(questionReports).where(and(eq(questionReports.reporterUserId, user.id), eq(questionReports.status, 'open')))
     if ((open?.n ?? 0) >= MAX_OPEN_REPORTS) {
-      throw createError({ statusCode: 429, statusMessage: 'Ya tienes muchos reportes pendientes. Espera a que los revisemos.' })
+      throw createError({ statusCode: 429, message: 'Ya tienes muchos reportes pendientes. Espera a que los revisemos.' })
     }
   }
   if (existing) await db.update(questionReports).set({ reason, comment }).where(eq(questionReports.id, existing.id))

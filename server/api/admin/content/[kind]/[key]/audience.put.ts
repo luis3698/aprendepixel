@@ -14,12 +14,12 @@ export default defineEventHandler(async (event) => {
   await requireRole(event, 'admin')
   const { rules } = await readValidated(event, body)
   const target = await contentTarget(getRouterParam(event, 'kind') ?? '', getRouterParam(event, 'key') ?? '')
-  if (!target) throw createError({ statusCode: 404, statusMessage: 'Contenido no encontrado.' })
+  if (!target) throw createError({ statusCode: 404, message: 'Contenido no encontrado.' })
   const db = useDb()
   const schoolIds = [...new Set(rules.map((r) => r.schoolId).filter((x): x is number => x !== null))]
   if (schoolIds.length) {
     const found = await db.select({ id: schools.id }).from(schools).where(inArray(schools.id, schoolIds))
-    if (found.length !== schoolIds.length) throw createError({ statusCode: 400, statusMessage: 'Algún colegio no existe.' })
+    if (found.length !== schoolIds.length) throw createError({ statusCode: 400, message: 'Algún colegio no existe.' })
   }
   const gradeRows = await db.select({ id: grades.id, n: grades.number }).from(grades)
   const gradeId = (n: number | null) => (n === null ? null : (gradeRows.find((g) => g.n === n)?.id ?? null))

@@ -21,13 +21,13 @@ export default defineEventHandler(async (event) => {
   const token = await verifyFirebaseToken(idToken, { maxAgeSeconds: 300 })
   const db = useDb()
   const [me] = await db.select({ firebaseUid: users.firebaseUid }).from(users).where(eq(users.id, user.id))
-  if (!me || me.firebaseUid !== token.uid) throw createError({ statusCode: 403, statusMessage: 'Esa no es tu cuenta.' })
+  if (!me || me.firebaseUid !== token.uid) throw createError({ statusCode: 403, message: 'Esa no es tu cuenta.' })
 
   // Primero en Firebase (si falla, no se borra nada local y se puede reintentar).
   try {
     await firebaseAuth().deleteUser(token.uid)
   } catch (e: any) {
-    if (e?.code !== 'auth/user-not-found') throw createError({ statusCode: 502, statusMessage: 'No pudimos eliminar la cuenta en este momento. Intenta de nuevo.' })
+    if (e?.code !== 'auth/user-not-found') throw createError({ statusCode: 502, message: 'No pudimos eliminar la cuenta en este momento. Intenta de nuevo.' })
   }
   await db.delete(users).where(eq(users.id, user.id))
   deleteCookie(event, SESSION_COOKIE, { path: '/' })

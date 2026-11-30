@@ -24,7 +24,7 @@ export function firebaseApp() {
   }
   const file = config.firebaseServiceAccountFile as string
   const raw = (config.firebaseServiceAccount as string) || (file ? readFileSync(resolve(file), 'utf8') : '')
-  if (!raw) throw createError({ statusCode: 500, statusMessage: 'Falta configurar Firebase en el servidor (NUXT_FIREBASE_SERVICE_ACCOUNT_FILE).' })
+  if (!raw) throw createError({ statusCode: 500, message: 'Falta configurar Firebase en el servidor (NUXT_FIREBASE_SERVICE_ACCOUNT_FILE).' })
   app = getApps()[0] ?? initializeApp({ credential: cert(JSON.parse(raw)), projectId })
   return app
 }
@@ -40,12 +40,12 @@ export async function verifyFirebaseToken(idToken: string, opts: { maxAgeSeconds
   try {
     decoded = await firebaseAuth().verifyIdToken(idToken, true)
   } catch {
-    throw createError({ statusCode: 401, statusMessage: 'Tu sesión de acceso no es válida o venció. Ingresa de nuevo.' })
+    throw createError({ statusCode: 401, message: 'Tu sesión de acceso no es válida o venció. Ingresa de nuevo.' })
   }
   if (opts.maxAgeSeconds && Date.now() / 1000 - decoded.auth_time > opts.maxAgeSeconds) {
-    throw createError({ statusCode: 401, statusMessage: 'Por seguridad, vuelve a escribir tu contraseña.' })
+    throw createError({ statusCode: 401, message: 'Por seguridad, vuelve a escribir tu contraseña.' })
   }
-  if (!decoded.email) throw createError({ statusCode: 400, statusMessage: 'La cuenta no tiene correo electrónico.' })
+  if (!decoded.email) throw createError({ statusCode: 400, message: 'La cuenta no tiene correo electrónico.' })
   return decoded
 }
 
@@ -65,6 +65,6 @@ export async function sendFirebasePasswordReset(email: string) {
       body: { requestType: 'PASSWORD_RESET', email, continueUrl },
     })
   } catch {
-    throw createError({ statusCode: 502, statusMessage: 'Firebase no pudo enviar el correo de restablecimiento. Revisa la configuración del proyecto.' })
+    throw createError({ statusCode: 502, message: 'Firebase no pudo enviar el correo de restablecimiento. Revisa la configuración del proyecto.' })
   }
 }

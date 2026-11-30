@@ -53,6 +53,8 @@ export default defineNuxtConfig({
 
   vite: {
     plugins: [tailwindcss()],
+    // Se preparan de antemano para que las gráficas y Firebase no fallen la primera vez en desarrollo.
+    optimizeDeps: { include: ['chart.js', 'vue-chartjs', 'firebase/ai', 'firebase/app-check', 'firebase/messaging'] },
   },
 
   app: {
@@ -84,15 +86,11 @@ export default defineNuxtConfig({
     },
   },
 
-  // Variables de servidor: se leen de .env (NUXT_DATABASE_URL, NUXT_SMTP_*)
+  // Variables de servidor: se leen de .env (NUXT_DATABASE_URL, NUXT_FIREBASE_*)
   runtimeConfig: {
     databaseUrl: '',
     /** Confiar en X-Forwarded-For solo si la app está detrás de un proxy propio (NUXT_TRUST_PROXY=true). */
     trustProxy: false,
-    smtpHost: 'smtp.gmail.com',
-    smtpPort: 465,
-    smtpUser: '',
-    smtpPass: '',
     /**
      * Firebase Admin (servidor). Con el emulador basta el projectId; en producción se usa la
      * cuenta de servicio en JSON (NUXT_FIREBASE_SERVICE_ACCOUNT). Nunca se envía al navegador.

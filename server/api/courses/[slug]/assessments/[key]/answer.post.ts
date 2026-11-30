@@ -12,12 +12,12 @@ export default defineEventHandler(async (event) => {
   const body = await readValidated(event, z.object({ questionId: z.string().length(26), response: z.unknown() }))
   const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '', event)
   const a = await getAssessmentByKey(course.id, getRouterParam(event, 'key') ?? '')
-  if (a.type !== 'practice') throw createError({ statusCode: 400, statusMessage: 'Esta evaluación se entrega completa al final.' })
+  if (a.type !== 'practice') throw createError({ statusCode: 400, message: 'Esta evaluación se entrega completa al final.' })
 
   const q = (await questionIdsByPublicId(a.id)).find((x) => x.publicId === body.questionId)
-  if (!q) throw createError({ statusCode: 404, statusMessage: 'Pregunta no encontrada.' })
+  if (!q) throw createError({ statusCode: 404, message: 'Pregunta no encontrada.' })
   const key = (await loadAnswerKeys([q.id])).get(q.id)!
-  if (!parseResponse(key.type, body.response)) throw createError({ statusCode: 400, statusMessage: 'Respuesta incompleta.' })
+  if (!parseResponse(key.type, body.response)) throw createError({ statusCode: 400, message: 'Respuesta incompleta.' })
   const correct = grade(key, body.response)
 
   const db = useDb()

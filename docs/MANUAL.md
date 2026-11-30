@@ -121,7 +121,7 @@ Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos**
 El sitio de administración está en `/admin`, con su propio ingreso (solo para el rol administrador).
 
 ### Tablero
-- **EN VIVO**: usuarios en línea ahora (con actividad en los últimos 5 minutos), activos hoy, en la semana y en el mes. Gráficas pixel art: activos por día y rol (30 días), en línea por rol, activos de la semana por rol y por colegio, y registros por día. Se actualiza cada 15 segundos mientras la pestaña esté visible.
+- **En vivo**: usuarios en línea ahora (con actividad en los últimos 5 minutos), activos hoy, en la semana y en el mes. Gráficas: activos por día y rol (30 días), en línea por rol, activos de la semana por rol y por colegio, y registros por día. Se actualiza cada 15 segundos mientras la pestaña esté visible.
 - **Avance de aprendizaje**: totales y desgloses por departamento, municipio, colegio, grado y curso, con filtros en cascada.
 
 ### Estudiantes

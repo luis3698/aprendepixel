@@ -14,7 +14,7 @@ export async function getUserRoles(userId: number): Promise<RoleCode[]> {
 export async function requireRole(event: H3Event, role: RoleCode) {
   const user = await requireUser(event)
   const list = await getUserRoles(user.id)
-  if (!list.includes(role)) throw createError({ statusCode: 403, statusMessage: 'No tienes permiso para esta sección.' })
+  if (!list.includes(role)) throw createError({ statusCode: 403, message: 'No tienes permiso para esta sección.' })
   return user
 }
 
@@ -29,6 +29,6 @@ export function generateCode(length = 8) {
 export async function requireAnyRole(event: H3Event, allowed: RoleCode[]) {
   const user = await requireUser(event)
   const list = await getUserRoles(user.id)
-  if (!allowed.some((r) => list.includes(r))) throw createError({ statusCode: 403, statusMessage: 'No tienes permiso para esta sección.' })
+  if (!allowed.some((r) => list.includes(r))) throw createError({ statusCode: 403, message: 'No tienes permiso para esta sección.' })
   return user
 }

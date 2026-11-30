@@ -30,7 +30,7 @@ export async function getStandaloneTest(key: string, event: H3Event) {
         visibleTo('assessment_id', assessments.id, viewer),
       ),
     )
-  if (!t) throw createError({ statusCode: 404, statusMessage: 'Prueba no encontrada.' })
+  if (!t) throw createError({ statusCode: 404, message: 'Prueba no encontrada.' })
   return t
 }
 

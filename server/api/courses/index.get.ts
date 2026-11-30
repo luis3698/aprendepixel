@@ -13,7 +13,7 @@ const querySchema = z.object({
 /** GET /api/courses — catálogo público con filtros; incluye progreso si hay sesión. */
 export default defineEventHandler(async (event) => {
   const parsed = querySchema.safeParse(getQuery(event))
-  if (!parsed.success) throw createError({ statusCode: 400, statusMessage: 'Filtros inválidos.' })
+  if (!parsed.success) throw createError({ statusCode: 400, message: 'Filtros inválidos.' })
   const f = parsed.data
   const db = useDb()
 

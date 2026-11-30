@@ -18,7 +18,7 @@ export default defineEventHandler(async (event) => {
   if (data.dueDate && data.dueDate < colombiaDate())
     throw createError({
       statusCode: 400,
-      statusMessage: "La fecha límite no puede estar en el pasado.",
+      message: "La fecha límite no puede estar en el pasado.",
     });
   const db = useDb();
   const [test] = await db
@@ -40,7 +40,7 @@ export default defineEventHandler(async (event) => {
   if (!test)
     throw createError({
       statusCode: 404,
-      statusMessage: "Prueba no encontrada.",
+      message: "Prueba no encontrada.",
     });
   await db
     .insert(classGroupTestAssignments)

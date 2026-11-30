@@ -12,18 +12,18 @@ export default defineEventHandler(async (event) => {
   const { newEmail, sendReset } = await readValidated(event, z.object({ newEmail: emailSchema, sendReset: z.boolean().default(true) }))
   const db = useDb()
   const [target] = await db.select({ id: users.id, firebaseUid: users.firebaseUid, email: users.email }).from(users).where(eq(users.publicId, getRouterParam(event, 'id') ?? ''))
-  if (!target) throw createError({ statusCode: 404, statusMessage: 'Cuenta no encontrada.' })
+  if (!target) throw createError({ statusCode: 404, message: 'Cuenta no encontrada.' })
   const email = normalizeEmail(newEmail)
-  if (email === target.email) throw createError({ statusCode: 400, statusMessage: 'Ese ya es el correo de la cuenta.' })
+  if (email === target.email) throw createError({ statusCode: 400, message: 'Ese ya es el correo de la cuenta.' })
   const [taken] = await db.select({ id: users.id }).from(users).where(eq(users.email, email))
-  if (taken) throw createError({ statusCode: 409, statusMessage: 'Ese correo ya pertenece a otra cuenta.', data: { field: 'newEmail' } })
+  if (taken) throw createError({ statusCode: 409, message: 'Ese correo ya pertenece a otra cuenta.', data: { field: 'newEmail' } })
 
   try {
     // El administrador responde por el correo: queda verificado.
     await firebaseAuth().updateUser(target.firebaseUid, { email, emailVerified: true })
   } catch (e: any) {
-    if (e?.code === 'auth/email-already-exists') throw createError({ statusCode: 409, statusMessage: 'Ese correo ya tiene una cuenta en Firebase.', data: { field: 'newEmail' } })
-    throw createError({ statusCode: 502, statusMessage: 'Firebase no pudo cambiar el correo.' })
+    if (e?.code === 'auth/email-already-exists') throw createError({ statusCode: 409, message: 'Ese correo ya tiene una cuenta en Firebase.', data: { field: 'newEmail' } })
+    throw createError({ statusCode: 502, message: 'Firebase no pudo cambiar el correo.' })
   }
   await db.update(users).set({ email, emailVerifiedAt: new Date() }).where(eq(users.id, target.id))
   await revokeAllSessions(target.id)

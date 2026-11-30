@@ -13,7 +13,7 @@ export async function getOwnedGroup(event: H3Event) {
     .select()
     .from(classGroups)
     .where(and(eq(classGroups.publicId, publicId), eq(classGroups.teacherUserId, teacher.id), isNull(classGroups.archivedAt)))
-  if (!g) throw createError({ statusCode: 404, statusMessage: 'Grupo no encontrado.' })
+  if (!g) throw createError({ statusCode: 404, message: 'Grupo no encontrado.' })
   return { teacher, group: g }
 }
 
@@ -24,7 +24,7 @@ export async function uniqueJoinCode() {
     const [exists] = await useDb().select({ id: classGroups.id }).from(classGroups).where(eq(classGroups.joinCode, code))
     if (!exists) return code
   }
-  throw createError({ statusCode: 500, statusMessage: 'No se pudo generar un código. Intenta de nuevo.' })
+  throw createError({ statusCode: 500, message: 'No se pudo generar un código. Intenta de nuevo.' })
 }
 
 /** Lecciones completadas por estudiante y curso (consulta agrupada, sin N+1). */

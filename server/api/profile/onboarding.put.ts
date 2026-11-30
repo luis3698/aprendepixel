@@ -8,13 +8,13 @@ export default defineEventHandler(async (event) => {
   const db = useDb()
 
   const [grade] = await db.select({ id: grades.id }).from(grades).where(eq(grades.number, data.gradeNumber))
-  if (!grade) throw createError({ statusCode: 400, statusMessage: 'Grado inválido.' })
+  if (!grade) throw createError({ statusCode: 400, message: 'Grado inválido.' })
   const avatarId = await usableAvatarId(user.id, data.avatarCode)
 
   let municipalityId: number | null = null
   if (data.municipalityCode) {
     const [m] = await db.select({ id: municipalities.id }).from(municipalities).where(eq(municipalities.daneCode, data.municipalityCode))
-    if (!m) throw createError({ statusCode: 400, statusMessage: 'Municipio inválido.' })
+    if (!m) throw createError({ statusCode: 400, message: 'Municipio inválido.' })
     municipalityId = m.id
   }
 
@@ -23,7 +23,7 @@ export default defineEventHandler(async (event) => {
     const [s] = await db.select({ id: schools.id, municipalityId: schools.municipalityId }).from(schools).where(eq(schools.id, data.schoolId))
     // El colegio debe pertenecer al municipio elegido (coherencia de datos).
     if (!s || s.municipalityId !== municipalityId) {
-      throw createError({ statusCode: 400, statusMessage: 'El colegio no corresponde al municipio elegido.' })
+      throw createError({ statusCode: 400, message: 'El colegio no corresponde al municipio elegido.' })
     }
     schoolId = s.id
   }

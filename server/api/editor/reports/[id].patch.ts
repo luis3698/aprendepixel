@@ -6,7 +6,7 @@ import { questionReports } from '../../../database/schema'
 export default defineEventHandler(async (event) => {
   const editor = await requireAnyRole(event, ['editor', 'admin'])
   const id = Number(getRouterParam(event, 'id'))
-  if (!Number.isInteger(id) || id <= 0) throw createError({ statusCode: 404, statusMessage: 'Reporte no encontrado.' })
+  if (!Number.isInteger(id) || id <= 0) throw createError({ statusCode: 404, message: 'Reporte no encontrado.' })
   const { status, note } = await readValidated(
     event,
     z.object({
@@ -24,6 +24,6 @@ export default defineEventHandler(async (event) => {
       resolvedByUserId: closing ? editor.id : null,
     })
     .where(eq(questionReports.id, id))
-  if (!res[0].affectedRows) throw createError({ statusCode: 404, statusMessage: 'Reporte no encontrado.' })
+  if (!res[0].affectedRows) throw createError({ statusCode: 404, message: 'Reporte no encontrado.' })
   return { ok: true }
 })

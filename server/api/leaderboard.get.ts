@@ -21,7 +21,7 @@ type Row = { user_id: number; alias: string; avatar: string | null; value: numbe
  */
 export default defineEventHandler(async (event) => {
   const parsed = querySchema.safeParse(getQuery(event))
-  if (!parsed.success) throw createError({ statusCode: 400, statusMessage: 'Filtros inválidos.' })
+  if (!parsed.success) throw createError({ statusCode: 400, message: 'Filtros inválidos.' })
   const q = parsed.data
   const db = useDb()
   const user = await getSessionUser(event)
@@ -60,7 +60,7 @@ export default defineEventHandler(async (event) => {
       return { needsScope: true, scope: q.scope, period: q.period, metric: q.metric, entries: [], me: null, participants: 0, hidden: false, minParticipants, scopeName: null, myStatus: 'visitor' as const }
     }
     if (q.code && q.code !== String(mine?.schoolId ?? '')) {
-      throw createError({ statusCode: 403, statusMessage: 'Solo puedes ver el ranking de tu propio colegio.' })
+      throw createError({ statusCode: 403, message: 'Solo puedes ver el ranking de tu propio colegio.' })
     }
   }
   if (q.scope !== 'national') {
@@ -73,17 +73,17 @@ export default defineEventHandler(async (event) => {
     }
     if (q.scope === 'department') {
       const [d] = await db.select().from(departments).where(eq(departments.daneCode, code.padStart(2, '0')))
-      if (!d) throw createError({ statusCode: 404, statusMessage: 'Departamento no encontrado.' })
+      if (!d) throw createError({ statusCode: 404, message: 'Departamento no encontrado.' })
       scopeFilter = sql`m.department_id = ${d.id}`
       scopeName = d.name
     } else if (q.scope === 'municipality') {
       const [m] = await db.select({ id: municipalities.id, name: municipalities.name, dep: departments.name }).from(municipalities).innerJoin(departments, eq(departments.id, municipalities.departmentId)).where(eq(municipalities.daneCode, code.padStart(5, '0')))
-      if (!m) throw createError({ statusCode: 404, statusMessage: 'Municipio no encontrado.' })
+      if (!m) throw createError({ statusCode: 404, message: 'Municipio no encontrado.' })
       scopeFilter = sql`p.municipality_id = ${m.id}`
       scopeName = `${m.name}, ${m.dep}`
     } else {
       const [s] = await db.select().from(schools).where(eq(schools.id, Number(code)))
-      if (!s) throw createError({ statusCode: 404, statusMessage: 'Colegio no encontrado.' })
+      if (!s) throw createError({ statusCode: 404, message: 'Colegio no encontrado.' })
       scopeFilter = sql`p.school_id = ${s.id}`
       scopeName = s.name
     }

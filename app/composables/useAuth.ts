@@ -92,7 +92,8 @@ export function useAuth() {
 /** Extrae un mensaje legible y el campo con error de una respuesta de la API. */
 export function apiError(e: unknown): { message: string; field?: string } {
   const err = e as FetchError<{ statusMessage?: string; message?: string; data?: { field?: string } }>
+  // El servidor envía el texto para la persona en «message» (o en «statusMessage» en respuestas antiguas).
   const message =
-    err?.data?.statusMessage ?? err?.statusMessage ?? (err?.statusCode ? undefined : 'Sin conexión. Revisa tu internet e intenta de nuevo.')
+    err?.data?.message ?? err?.data?.statusMessage ?? err?.statusMessage ?? (err?.statusCode ? undefined : 'Sin conexión. Revisa tu internet e intenta de nuevo.')
   return { message: message ?? 'Ocurrió un error inesperado. Intenta de nuevo.', field: err?.data?.data?.field }
 }

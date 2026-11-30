@@ -15,7 +15,7 @@ export default defineEventHandler(async (event) => {
   if (data.dueDate && data.dueDate < colombiaDate())
     throw createError({
       statusCode: 400,
-      statusMessage: "La fecha límite no puede estar en el pasado.",
+      message: "La fecha límite no puede estar en el pasado.",
     });
   const db = useDb();
   // El docente solo puede asignar cursos que puede ver (los personalizados son de un colegio o grado).
@@ -32,7 +32,7 @@ export default defineEventHandler(async (event) => {
   if (!course)
     throw createError({
       statusCode: 404,
-      statusMessage: "Curso no encontrado.",
+      message: "Curso no encontrado.",
     });
   await db
     .insert(classGroupAssignments)

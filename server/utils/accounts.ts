@@ -9,7 +9,7 @@ export async function readValidated<T extends z.ZodType>(event: H3Event, schema:
     const issue = parsed.error.issues[0]
     throw createError({
       statusCode: 400,
-      statusMessage: issue?.message ?? 'Datos inválidos.',
+      message: issue?.message ?? 'Datos inválidos.',
       data: { field: issue?.path.join('.') },
     })
   }

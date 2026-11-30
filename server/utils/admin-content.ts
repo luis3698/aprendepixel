@@ -14,7 +14,7 @@ import { importCourse, importPath, importStandaloneTest, setPrerequisites } from
 function invalid(issues: { path: PropertyKey[]; message: string }[]): never {
   throw createError({
     statusCode: 400,
-    statusMessage: 'Revisa el contenido: hay datos incompletos o inválidos.',
+    message: 'Revisa el contenido: hay datos incompletos o inválidos.',
     data: { issues: issues.slice(0, 12).map((i) => `${i.path.join(' › ') || 'general'}: ${i.message}`) },
   })
 }
@@ -51,8 +51,8 @@ export async function saveCourse(raw: unknown, userId: number, mode: { create: b
 
   const db = useDb()
   const [existing] = await db.select({ id: courses.id }).from(courses).where(eq(courses.slug, course.slug))
-  if (mode.create && existing) throw createError({ statusCode: 409, statusMessage: 'Ya existe un curso con ese identificador (slug).' })
-  if (!mode.create && !existing) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado.' })
+  if (mode.create && existing) throw createError({ statusCode: 409, message: 'Ya existe un curso con ese identificador (slug).' })
+  if (!mode.create && !existing) throw createError({ statusCode: 404, message: 'Curso no encontrado.' })
   // Los cursos nuevos siempre empiezan en borrador: se publican con el flujo de revisión.
   if (mode.create) course.status = 'draft'
 
@@ -61,7 +61,7 @@ export async function saveCourse(raw: unknown, userId: number, mode: { create: b
     const courseId = await importCourse(db, course, lessonMd, hash, await competencyIds(), { from: 'panel', actorUserId: userId })
     await setPrerequisites(db, courseId, course.prerequisites.filter((p) => p !== course.slug))
   } catch (e) {
-    throw createError({ statusCode: 400, statusMessage: e instanceof Error ? e.message.split('\n')[0]! : 'No se pudo guardar el curso.' })
+    throw createError({ statusCode: 400, message: e instanceof Error ? e.message.split('\n')[0]! : 'No se pudo guardar el curso.' })
   }
   await remember('course', course.slug, raw, userId)
   return { slug: course.slug }
@@ -75,13 +75,13 @@ export async function saveTest(raw: unknown, userId: number, mode: { create: boo
   if (!mode.create && t.key !== mode.key) invalid([{ path: ['key'], message: 'la clave de una prueba existente no se puede cambiar' }])
   const db = useDb()
   const [existing] = await db.select({ id: assessments.id }).from(assessments).where(and(isNull(assessments.courseId), eq(assessments.key, t.key)))
-  if (mode.create && existing) throw createError({ statusCode: 409, statusMessage: 'Ya existe una prueba con esa clave.' })
-  if (!mode.create && !existing) throw createError({ statusCode: 404, statusMessage: 'Prueba no encontrada.' })
+  if (mode.create && existing) throw createError({ statusCode: 409, message: 'Ya existe una prueba con esa clave.' })
+  if (!mode.create && !existing) throw createError({ statusCode: 404, message: 'Prueba no encontrada.' })
   let id: number
   try {
     id = await importStandaloneTest(db, t, await competencyIds())
   } catch (e) {
-    throw createError({ statusCode: 400, statusMessage: e instanceof Error ? e.message.split('\n')[0]! : 'No se pudo guardar la prueba.' })
+    throw createError({ statusCode: 400, message: e instanceof Error ? e.message.split('\n')[0]! : 'No se pudo guardar la prueba.' })
   }
   if (mode.create) await db.update(assessments).set({ isPublished: false }).where(eq(assessments.id, id))
   await remember('test', t.key, raw, userId)
@@ -104,12 +104,12 @@ export async function savePath(raw: unknown, userId: number, mode: { create: boo
   if (!mode.create && p.slug !== mode.slug) invalid([{ path: ['slug'], message: 'el identificador de una ruta existente no se puede cambiar' }])
   const db = useDb()
   const [existing] = await db.select({ id: learningPaths.id }).from(learningPaths).where(eq(learningPaths.slug, p.slug))
-  if (mode.create && existing) throw createError({ statusCode: 409, statusMessage: 'Ya existe una ruta con ese identificador.' })
-  if (!mode.create && !existing) throw createError({ statusCode: 404, statusMessage: 'Ruta no encontrada.' })
+  if (mode.create && existing) throw createError({ statusCode: 409, message: 'Ya existe una ruta con ese identificador.' })
+  if (!mode.create && !existing) throw createError({ statusCode: 404, message: 'Ruta no encontrada.' })
   try {
     await importPath(db, p, mode.create ? { status: 'draft' } : {})
   } catch (e) {
-    throw createError({ statusCode: 400, statusMessage: e instanceof Error ? e.message : 'No se pudo guardar la ruta.' })
+    throw createError({ statusCode: 400, message: e instanceof Error ? e.message : 'No se pudo guardar la ruta.' })
   }
   await remember('path', p.slug, raw, userId)
   return { slug: p.slug }

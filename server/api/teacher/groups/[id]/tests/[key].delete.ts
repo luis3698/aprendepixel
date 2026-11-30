@@ -7,7 +7,7 @@ export default defineEventHandler(async (event) => {
   const key = getRouterParam(event, 'key') ?? ''
   const db = useDb()
   const [test] = await db.select({ id: assessments.id }).from(assessments).where(and(eq(assessments.key, key), isNull(assessments.courseId)))
-  if (!test) throw createError({ statusCode: 404, statusMessage: 'Prueba no encontrada.' })
+  if (!test) throw createError({ statusCode: 404, message: 'Prueba no encontrada.' })
   await db.delete(classGroupTestAssignments).where(and(eq(classGroupTestAssignments.groupId, group.id), eq(classGroupTestAssignments.assessmentId, test.id)))
   return { ok: true }
 })

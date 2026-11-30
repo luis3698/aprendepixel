@@ -5,7 +5,7 @@ import { departments, municipalities } from '../../database/schema'
 export default defineCachedEventHandler(
   async (event) => {
     const dept = String(getQuery(event).department ?? '')
-    if (!/^\d{2}$/.test(dept)) throw createError({ statusCode: 400, statusMessage: 'Departamento inválido.' })
+    if (!/^\d{2}$/.test(dept)) throw createError({ statusCode: 400, message: 'Departamento inválido.' })
     return useDb()
       .select({ code: municipalities.daneCode, name: municipalities.name, kind: municipalities.kind })
       .from(municipalities)

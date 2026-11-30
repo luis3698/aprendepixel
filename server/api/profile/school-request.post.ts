@@ -13,7 +13,7 @@ export default defineEventHandler(async (event) => {
     }),
   )
   const [m] = await useDb().select({ id: municipalities.id }).from(municipalities).where(eq(municipalities.daneCode, data.municipalityCode))
-  if (!m) throw createError({ statusCode: 400, statusMessage: 'Municipio inválido.' })
+  if (!m) throw createError({ statusCode: 400, message: 'Municipio inválido.' })
   await useDb().insert(schoolRequests).values({ userId: user.id, name: data.name, municipalityId: m.id })
   return { ok: true }
 })

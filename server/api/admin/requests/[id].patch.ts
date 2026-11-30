@@ -16,13 +16,13 @@ export default defineEventHandler(async (event) => {
   const id = Number(getRouterParam(event, 'id'))
   const db = useDb()
   const [req] = await db.select().from(schoolContentRequests).where(eq(schoolContentRequests.id, id))
-  if (!req) throw createError({ statusCode: 404, statusMessage: 'Solicitud no encontrada.' })
+  if (!req) throw createError({ statusCode: 404, message: 'Solicitud no encontrada.' })
   const patch: Partial<typeof schoolContentRequests.$inferInsert> = {}
   if (data.status) patch.status = data.status
   if (data.notes !== undefined) patch.notes = data.notes || null
   if (data.link) {
     const target = await contentTarget(data.link.kind, data.link.key)
-    if (!target) throw createError({ statusCode: 404, statusMessage: 'No existe ese contenido.' })
+    if (!target) throw createError({ statusCode: 404, message: 'No existe ese contenido.' })
     patch.courseId = target.column === 'courseId' ? target.id : null
     patch.pathId = target.column === 'pathId' ? target.id : null
     patch.assessmentId = target.column === 'assessmentId' ? target.id : null

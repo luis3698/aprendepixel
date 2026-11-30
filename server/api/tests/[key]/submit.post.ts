@@ -20,8 +20,8 @@ export default defineEventHandler(async (event) => {
     .select()
     .from(assessmentAttempts)
     .where(and(eq(assessmentAttempts.publicId, body.attemptId), eq(assessmentAttempts.userId, user.id), eq(assessmentAttempts.assessmentId, t.id)))
-  if (!attempt) throw createError({ statusCode: 404, statusMessage: 'Intento no encontrado.' })
-  if (attempt.status === 'submitted') throw createError({ statusCode: 409, statusMessage: 'Este intento ya fue entregado.' })
+  if (!attempt) throw createError({ statusCode: 404, message: 'Intento no encontrado.' })
+  if (attempt.status === 'submitted') throw createError({ statusCode: 409, message: 'Este intento ya fue entregado.' })
 
   const qs = await questionIdsByPublicId(t.id)
   const keys = await loadAnswerKeys(qs.map((q) => q.id))

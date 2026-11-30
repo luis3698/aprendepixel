@@ -10,6 +10,6 @@ export async function getLinkedStudent(event: H3Event) {
     .from(guardianLinks)
     .innerJoin(users, eq(users.id, guardianLinks.studentUserId))
     .where(and(eq(guardianLinks.guardianUserId, guardian.id), eq(guardianLinks.status, 'active'), eq(users.publicId, getRouterParam(event, 'id') ?? '')))
-  if (!row) throw createError({ statusCode: 404, statusMessage: 'Estudiante no encontrado.' })
+  if (!row) throw createError({ statusCode: 404, message: 'Estudiante no encontrado.' })
   return { guardian, studentId: row.studentId }
 }

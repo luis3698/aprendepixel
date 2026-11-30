@@ -27,7 +27,7 @@ export async function getPublishedCourse(slug: string, event: H3Event) {
     .from(courses)
     .where(and(eq(courses.slug, slug), eq(courses.status, 'published'), visibleTo('course_id', courses.id, viewer)))
     .limit(1)
-  if (!c) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado.' })
+  if (!c) throw createError({ statusCode: 404, message: 'Curso no encontrado.' })
   return c
 }
 
@@ -37,7 +37,7 @@ export async function getAssessmentByKey(courseId: number, key: string) {
     .from(assessments)
     .where(and(eq(assessments.courseId, courseId), eq(assessments.key, key)))
     .limit(1)
-  if (!a) throw createError({ statusCode: 404, statusMessage: 'Evaluación no encontrada.' })
+  if (!a) throw createError({ statusCode: 404, message: 'Evaluación no encontrada.' })
   return a
 }
 

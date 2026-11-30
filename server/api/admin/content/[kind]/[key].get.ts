@@ -12,10 +12,10 @@ export default defineEventHandler(async (event) => {
   await requireRole(event, 'admin')
   const kind = KINDS[getRouterParam(event, 'kind') as keyof typeof KINDS]
   const key = getRouterParam(event, 'key') ?? ''
-  if (!kind) throw createError({ statusCode: 404, statusMessage: 'Tipo de contenido desconocido.' })
+  if (!kind) throw createError({ statusCode: 404, message: 'Tipo de contenido desconocido.' })
   const db = useDb()
   const fresh = kind === 'course' ? await exportCourse(db, key) : kind === 'test' ? await exportTest(db, key) : await exportPath(db, key)
-  if (!fresh) throw createError({ statusCode: 404, statusMessage: 'Contenido no encontrado.' })
+  if (!fresh) throw createError({ statusCode: 404, message: 'Contenido no encontrado.' })
   const [saved] = await db.select({ data: adminContent.data }).from(adminContent).where(and(eq(adminContent.kind, kind), eq(adminContent.key, key)))
   // Estado real (borrador/publicado) siempre desde la base de datos.
   const live = fresh as Record<string, unknown>

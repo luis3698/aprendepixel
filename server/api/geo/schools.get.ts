@@ -5,7 +5,7 @@ import { municipalities, schools } from '../../database/schema'
 export default defineEventHandler(async (event) => {
   const { municipality, q } = getQuery(event)
   const code = String(municipality ?? '')
-  if (!/^\d{5}$/.test(code)) throw createError({ statusCode: 400, statusMessage: 'Municipio inválido.' })
+  if (!/^\d{5}$/.test(code)) throw createError({ statusCode: 400, message: 'Municipio inválido.' })
   const search = normalizeName(String(q ?? '')).slice(0, 60)
 
   return useDb()

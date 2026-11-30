@@ -10,7 +10,7 @@ export default defineEventHandler(async (event) => {
     .select()
     .from(learningPaths)
     .where(and(eq(learningPaths.slug, getRouterParam(event, 'slug') ?? ''), eq(learningPaths.status, 'published'), visibleTo('path_id', learningPaths.id, viewer)))
-  if (!path) throw createError({ statusCode: 404, statusMessage: 'Ruta no encontrada.' })
+  if (!path) throw createError({ statusCode: 404, message: 'Ruta no encontrada.' })
 
   const rows = await db
     .select({

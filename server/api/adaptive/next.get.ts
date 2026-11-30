@@ -18,7 +18,7 @@ export default defineEventHandler(async (event) => {
     const usable = new Set(await areaIdsWithQuestions(areas.map((a) => a.id), grade, await viewerFor(event)))
     area = areas.filter((a) => usable.has(a.id)).sort((x, y) => x.rating - y.rating || x.answered - y.answered)[0]
   }
-  if (!area) throw createError({ statusCode: 404, statusMessage: 'No encontramos esa área.' })
+  if (!area) throw createError({ statusCode: 404, message: 'No encontramos esa área.' })
 
   const bank = await adaptiveBank(area.id, grade, await viewerFor(event))
   const seen = await seenQuestions(user.id, area.id)
@@ -27,7 +27,7 @@ export default defineEventHandler(async (event) => {
   if (!candidates.length) candidates = bank
   const target = targetDifficulty(area.rating)
   const picked = pickQuestion(candidates.map((q) => ({ ...q, timesSeen: seen.counts.get(q.id) ?? 0 })), target)
-  if (!picked) throw createError({ statusCode: 404, statusMessage: 'Aún no hay preguntas de esta área para tu grado.' })
+  if (!picked) throw createError({ statusCode: 404, message: 'Aún no hay preguntas de esta área para tu grado.' })
 
   const [question] = await getPublicQuestionsByIds([picked.id])
   const forKids = grade !== null && grade <= 5

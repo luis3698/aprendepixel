@@ -17,7 +17,7 @@ export default defineEventHandler(async (event) => {
   const data = await readValidated(event, body)
   const db = useDb()
   const [school] = await db.select({ id: schools.id }).from(schools).where(eq(schools.id, data.schoolId))
-  if (!school) throw createError({ statusCode: 400, statusMessage: 'El colegio no existe.' })
+  if (!school) throw createError({ statusCode: 400, message: 'El colegio no existe.' })
   const [res] = await db
     .insert(schoolContentRequests)
     .values({

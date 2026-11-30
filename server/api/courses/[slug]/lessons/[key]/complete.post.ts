@@ -16,7 +16,7 @@ export default defineEventHandler(async (event) => {
     .from(lessons)
     .innerJoin(modules, eq(modules.id, lessons.moduleId))
     .where(and(eq(modules.courseId, course.id), eq(lessons.key, key)))
-  if (!lesson) throw createError({ statusCode: 404, statusMessage: 'Lección no encontrada.' })
+  if (!lesson) throw createError({ statusCode: 404, message: 'Lección no encontrada.' })
 
   const [practice] = await db.select().from(assessments).where(and(eq(assessments.lessonId, lesson.id), eq(assessments.type, 'practice')))
   if (practice) {
@@ -34,7 +34,7 @@ export default defineEventHandler(async (event) => {
         )
       : new Set<number>()
     if (answered.size < qs.length) {
-      throw createError({ statusCode: 409, statusMessage: `Responde las ${qs.length} preguntas de práctica para completar la lección.` })
+      throw createError({ statusCode: 409, message: `Responde las ${qs.length} preguntas de práctica para completar la lección.` })
     }
   }
 
