@@ -17,7 +17,8 @@ const stripAccents = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '')
 
 /** Normaliza para comparar: minúsculas, sin tildes y con los reemplazos típicos de letras por números o signos. */
 export function normalizeForModeration(text: string): string {
-  return stripAccents(text.normalize('NFKC'))
+  return stripAccents(text.slice(0, 6000).normalize('NFKC'))
+    .replace(/\s+/g, ' ')
     .toLowerCase()
     .replace(/[4@]/g, 'a')
     .replace(/3/g, 'e')
@@ -46,12 +47,17 @@ const SPELLED_PHONE = new RegExp(`(^|\\s)(${NUMBER_WORD}\\s+){6,}${NUMBER_WORD}(
  * con palabras se convierten en «@» y «.com».
  */
 export function normalizeForPII(text: string): string {
-  return stripAccents(text.normalize('NFKC').replace(/\p{Nd}/gu, (d) => (/[0-9]/.test(d) ? d : '0')))
+  // Primero se limita el largo y se juntan los espacios: así ninguna expresión regular puede volverse lenta.
+  return stripAccents(text.slice(0, MAX_LEN).normalize('NFKC').replace(/\p{Nd}/gu, (d) => (/[0-9]/.test(d) ? d : '0')))
     .toLowerCase()
-    .replace(/\s*\(?\s*arroba\s*\)?\s*/g, '@')
-    .replace(/\s*\(at\)\s*/g, '@')
-    .replace(/\s+(punto|dot)\s+(?=[a-z]{2,4}\b)/g, '.')
+    .replace(/\s+/g, ' ')
+    .replace(/ ?\( ?arroba ?\) ?| ?arroba ?/g, '@')
+    .replace(/ ?\(at\) ?/g, '@')
+    .replace(/ (punto|dot) (?=[a-z]{2,4}\b)/g, '.')
 }
+
+/** Largo máximo que se analiza (los mensajes del foro tienen como máximo 3000 caracteres). */
+const MAX_LEN = 6000
 
 export function moderateText(text: string): ModerationResult {
   const raw = normalizeForPII(text)
