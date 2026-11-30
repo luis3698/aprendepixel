@@ -64,7 +64,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 
 ### Aprendizaje
 - Catálogo con búsqueda y filtros por **área, grado, dificultad y duración**, con atajo "Para mi grado".
-- Cursos con **módulos, lecciones, prácticas, retos de módulo y evaluación final**.
+- **40 cursos** (5 áreas × 4 bandas de grados, de 1.º a 11.º) con **módulos, lecciones, prácticas, retos de módulo y evaluación final**, y 5 rutas de aprendizaje.
 - **7 tipos de pregunta**: selección única y múltiple, verdadero/falso, emparejar, ordenar, respuesta numérica y respuesta corta.
 - Retroalimentación inmediata con explicación, pista opcional y reintentos sin penalización.
 - **Animación pixel art** en las respuestas correctas, que no bloquea la navegación y respeta `prefers-reduced-motion`.
@@ -337,7 +337,7 @@ Los archivos de `data/` conservan la licencia CC BY-SA 4.0 de sus titulares. Del
 - [x] **Fase 4** — Puntos, rachas, insignias, retos y ranking
 - [x] **Fase 5 (parte A)** — Repaso espaciado, rutas de aprendizaje y mapa de mundos
 - [x] **Fase 5 (parte B)** — Diagnóstico inicial y simulacros tipo Saber 11
-- [ ] Ampliación del catálogo (meta: 40 cursos)
+- [x] Catálogo completo: 40 cursos de las 5 áreas para 1.º a 11.º y 5 rutas de aprendizaje
 - [x] **Fase 6** — Modo docente y panel de acudientes
 - [x] **Fase 7** — Aplicación instalable sin conexión y accesibilidad ampliada
 - [ ] **Fase 8** — Despliegue a producción

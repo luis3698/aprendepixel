@@ -7,10 +7,31 @@
     "courses": ["lectura-cuentos-1-3", "fracciones-4-5", "ingles-rutina-4-5"]
   },
   {
+    "slug": "exploradores-1-3",
+    "title": "Exploradores de 1.º a 3.º",
+    "summary": "Todos los cursos de 1.º a 3.º: lectura, números, ciencias, convivencia e inglés.",
+    "description": "Una ruta para **1.º a 3.º** que recorre las cinco áreas: leer cuentos y avisos, contar y sumar, descubrir los seres vivos y el agua, convivir con respeto, conocer tu municipio y dar los primeros pasos en inglés.",
+    "courses": ["lectura-cuentos-1-3", "numeros-1-3", "seres-vivos-1-3", "convivencia-1-3", "ingles-colores-1-3", "lectura-avisos-1-3", "suma-resta-1-3", "agua-1-3", "mi-municipio-1-3", "ingles-familia-1-3"]
+  },
+  {
+    "slug": "primaria-4-5",
+    "title": "Aventura de 4.º y 5.º",
+    "summary": "Fábulas, noticias, operaciones, fracciones, regiones, derechos, ecosistemas, cuerpo humano e inglés.",
+    "description": "Una ruta para **4.º y 5.º** con los diez cursos de las cinco áreas. Es una buena preparación gradual para la prueba de práctica tipo Saber 5.º.",
+    "courses": ["lectura-fabulas-4-5", "multiplicacion-division-4-5", "regiones-4-5", "ecosistemas-4-5", "ingles-rutina-4-5", "lectura-noticias-4-5", "fracciones-4-5", "derechos-ninos-4-5", "cuerpo-humano-4-5", "ingles-comida-4-5"]
+  },
+  {
+    "slug": "secundaria-6-8",
+    "title": "Secundaria de 6.º a 8.º",
+    "summary": "Argumentos, poesía, proporcionalidad, enteros, democracia, historia, célula, materia e inglés.",
+    "description": "Una ruta para **6.º a 8.º** que fortalece las competencias de las cinco áreas con los diez cursos de esta etapa.",
+    "courses": ["lectura-argumentos-6-8", "proporcionalidad-6-8", "democracia-escolar-6-8", "ciencias-celula-6-8", "ingles-pasado-6-8", "lectura-poesia-6-8", "enteros-6-8", "independencia-6-8", "materia-6-8", "ingles-lugares-6-8"]
+  },
+  {
     "slug": "rumbo-a-saber-11",
     "title": "Rumbo a Saber 11",
-    "summary": "Fortalece competencias de Ciencias Naturales y de Sociales y Ciudadanas para secundaria y media.",
-    "description": "Una ruta para **6.º a 11.º** que trabaja conocimientos y competencias relacionadas con las pruebas de Ciencias Naturales y Sociales y Ciudadanas. Es práctica de preparación gradual: **no es material oficial del ICFES** ni predice resultados.",
-    "courses": ["ciencias-celula-6-8", "sociales-constitucion-9-11"]
+    "summary": "Los diez cursos de 9.º a 11.º para preparar las cinco pruebas de Saber 11 de forma gradual.",
+    "description": "Una ruta para **9.º a 11.º** que trabaja Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés. Es práctica de preparación gradual: **no es material oficial del ICFES** ni predice resultados.",
+    "courses": ["lectura-critica-9-11", "funciones-9-11", "sociales-constitucion-9-11", "energia-9-11", "ingles-lectura-9-11", "lectura-discontinuos-9-11", "estadistica-9-11", "economia-9-11", "quimica-9-11", "ingles-futuro-9-11"]
   }
 ]

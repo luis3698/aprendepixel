@@ -3,7 +3,7 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–7 funcionales. Contenido: 5 cursos, 25 lecciones, 2 rutas, 4 diagnósticos y 11 simulacros (344 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
+**Estado:** Fases 1–7 funcionales. Contenido: 40 cursos, 165 lecciones, 5 rutas, 4 diagnósticos y 11 simulacros (904 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
 
 ## Mejoras seleccionadas por el usuario (en orden de implementación)
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
@@ -17,7 +17,7 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - [x] 9. Panel de editores en `/editor/cursos`: flujo Borrador → En revisión → Publicado (y Archivado), con historial por curso (tabla `course_review_events`, migración 0016). Regla de los cuatro ojos: quien envía un curso a revisión no puede aprobarlo (salvo un administrador). Pedir cambios, despublicar o archivar exige una nota. Revisiones automáticas antes de enviar o publicar (lecciones vacías, claves de respuesta incoherentes = errores; lecciones sin práctica, sin examen final o con reportes pendientes = advertencias). Vista de revisión con todas las lecciones y preguntas con su respuesta (los ejercicios interactivos se dibujan resueltos). El importador ya no cambia el estado de cursos existentes: el `status` del archivo solo se usa al crear el curso.
 - [x] 10. Pruebas de práctica tipo Saber (no oficiales) en `content/tests/saber-{3,4,5,9}-practica.json`: 3.º (Lenguaje y Matemáticas, 20 preguntas, 40 min), 4.º como puente entre Saber 3.º y 5.º (Lenguaje, Matemáticas y Ciencias, 18 preguntas, 40 min), 5.º y 9.º (Lenguaje, Matemáticas, Ciencias Naturales y Competencias Ciudadanas, 24 preguntas, 60 y 80 min). 86 preguntas originales con textos y gráficas compartidas, competencia, dificultad y explicación. `/simulacros` ahora agrupa por nivel (básica y Saber 11) y marca la prueba recomendada para el grado del estudiante. Los docentes pueden asignarlas a sus grupos.
 - [x] 11. Más simulacros Saber 11: «Simulacro tipo Saber 11 · N.º 2» (25 preguntas, 45 min) y 5 simulacros por área (`saber11-<área>-1`: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés; 8 preguntas, 20 min). 65 preguntas originales. `/simulacros` muestra tres grupos: básica, Saber 11 completos y Saber 11 por área (claves que empiezan por `saber11-`).
-- [ ] 12. Completar el catálogo (~40 cursos, 15 bandas vacías)
+- [x] 12. Catálogo completo: 40 cursos (5 áreas × 4 bandas × 2). Los 35 nuevos tienen 2 módulos × 2 lecciones, 2 preguntas de práctica por lección, reto por módulo y evaluación final (16 preguntas cada uno). 5 rutas: Primeros pasos, Exploradores 1.º–3.º, Aventura 4.º–5.º, Secundaria 6.º–8.º y Rumbo a Saber 11. Revisar con docentes los datos históricos, legales y económicos antes de producción.
 
 ## Acceso con Firebase (solicitud del usuario, 2026-11-30)
 - Se empezó de cero: se borraron las cuentas locales anteriores (decisión del usuario).
@@ -81,15 +81,16 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - UI: `motivacion/StatsPanel` en /perfil (nivel, racha, calendario 5 semanas, retos, insignias, últimos puntos), /puntajes (periodo, medida puntos/constancia, ámbito, selectores de ubicación, estados ocultos/privados), `RewardToasts` (avisos aria-live).
 - Scripts: `npm run gamification:sync` (recalcula a todos), `npm run db:seed:demo` (14 estudiantes DEMO_ sin acceso, @example.com, con estudio simulado; solo desarrollo).
 
-## Catálogo actual (meta: 5 áreas × 4 bandas × 2 = 40)
+## Catálogo actual (completo: 5 áreas × 4 bandas × 2 = 40)
 | Área | 1.º–3.º | 4.º–5.º | 6.º–8.º | 9.º–11.º |
 |---|---|---|---|---|
-| Lectura | lectura-cuentos-1-3 | — | — | — |
-| Matemáticas | — | fracciones-4-5 (9 lecciones) | — | — |
-| Sociales | — | — | — | sociales-constitucion-9-11 |
-| Ciencias | — | — | ciencias-celula-6-8 | — |
-| Inglés | — | ingles-rutina-4-5 | — | — |
-Los cursos nuevos tienen 2 módulos × 2 lecciones, práctica en cada lección, reto por módulo y final. Sociales cita artículos de la Constitución (4, 7, 23, 86–88, 103) y Leyes 115/1994, 134/1994, 1755/2015, 1757/2015: revisar con docente antes de publicar en producción.
+| Lectura | lectura-cuentos-1-3, lectura-avisos-1-3 | lectura-fabulas-4-5, lectura-noticias-4-5 | lectura-argumentos-6-8, lectura-poesia-6-8 | lectura-critica-9-11, lectura-discontinuos-9-11 |
+| Matemáticas | numeros-1-3, suma-resta-1-3 | fracciones-4-5, multiplicacion-division-4-5 | proporcionalidad-6-8, enteros-6-8 | funciones-9-11, estadistica-9-11 |
+| Sociales | convivencia-1-3, mi-municipio-1-3 | regiones-4-5, derechos-ninos-4-5 | democracia-escolar-6-8, independencia-6-8 | sociales-constitucion-9-11, economia-9-11 |
+| Ciencias | seres-vivos-1-3, agua-1-3 | ecosistemas-4-5, cuerpo-humano-4-5 | ciencias-celula-6-8, materia-6-8 | energia-9-11, quimica-9-11 |
+| Inglés | ingles-colores-1-3, ingles-familia-1-3 | ingles-rutina-4-5, ingles-comida-4-5 | ingles-pasado-6-8, ingles-lugares-6-8 | ingles-lectura-9-11, ingles-futuro-9-11 |
+
+Contenido de demostración original. Antes de producción, revisar con docentes los datos legales (Constitución art. 44 y 86, Leyes 115/1994, 1620/2013, 1098/2006), históricos (1781, 1810, 1819, 1851) y económicos (IVA 19 %).
 
 ## Stack
 - Nuxt 4.7 + Vue 3 + TypeScript; Tailwind CSS 4; Zod (validación compartida en `shared/utils`); markdown-it (html deshabilitado).
