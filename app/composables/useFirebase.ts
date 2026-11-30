@@ -7,7 +7,7 @@ import { connectAuthEmulator, getAuth, type Auth } from 'firebase/auth'
  */
 let auth: Auth | undefined
 
-export type PublicFirebaseConfig = { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; vapidKey: string; authEmulatorUrl: string; aiModel?: string }
+export type PublicFirebaseConfig = { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; vapidKey: string; authEmulatorUrl: string; aiModel?: string; appCheckSiteKey?: string }
 
 export const firebasePublicConfig = () => useRuntimeConfig().public.firebase as PublicFirebaseConfig
 
@@ -25,6 +25,21 @@ export function useFirebaseApp(): FirebaseApp {
     getApps()[0] ??
     initializeApp({ apiKey: cfg.apiKey, authDomain: cfg.authDomain, projectId: cfg.projectId, messagingSenderId: cfg.messagingSenderId || undefined, appId: cfg.appId || undefined })
   )
+}
+
+let appCheckReady: Promise<void> | undefined
+
+/**
+ * Firebase App Check: demuestra que las llamadas vienen de este sitio (y no de un script que abuse del chat).
+ * Solo se activa si hay clave de sitio de reCAPTCHA Enterprise en la configuración.
+ */
+export function ensureAppCheck(): Promise<void> {
+  const key = firebasePublicConfig().appCheckSiteKey
+  if (!key) return Promise.resolve()
+  appCheckReady ??= import('firebase/app-check').then(({ initializeAppCheck, ReCaptchaEnterpriseProvider }) => {
+    initializeAppCheck(useFirebaseApp(), { provider: new ReCaptchaEnterpriseProvider(key), isTokenAutoRefreshEnabled: true })
+  })
+  return appCheckReady
 }
 
 export function useFirebaseAuth(): Auth {

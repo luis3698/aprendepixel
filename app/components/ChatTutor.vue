@@ -39,8 +39,9 @@ watch(hidden, (h) => h && (open.value = false))
 
 async function getChat() {
   if (chat) return chat
+  await ensureAppCheck()
   const { getAI, getGenerativeModel, GoogleAIBackend } = await import('firebase/ai')
-  const ai = getAI(useFirebaseApp(), { backend: new GoogleAIBackend() })
+  const ai = getAI(useFirebaseApp(), { backend: new GoogleAIBackend(), useLimitedUseAppCheckTokens: !!firebasePublicConfig().appCheckSiteKey })
   const model = getGenerativeModel(ai, {
     model: firebasePublicConfig().aiModel || 'gemini-2.5-flash',
     systemInstruction: TUTOR_SYSTEM_INSTRUCTION,

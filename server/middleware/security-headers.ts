@@ -12,17 +12,20 @@ const FIREBASE = [
   'https://firebasevertexai.googleapis.com',
   'https://firebaselogging.googleapis.com',
   'https://firebaseappcheck.googleapis.com',
+  'https://content-firebaseappcheck.googleapis.com',
+  'https://www.google.com/recaptcha/',
 ]
 
 const CSP = [
   "default-src 'self'",
   // Nuxt inserta el estado inicial en un <script> en línea.
-  "script-src 'self' 'unsafe-inline'",
+  // reCAPTCHA Enterprise (Firebase App Check del chat).
+  "script-src 'self' 'unsafe-inline' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data: blob:",
   `connect-src 'self' ${FIREBASE.join(' ')}`,
-  "frame-src 'self' https://*.firebaseapp.com",
+  "frame-src 'self' https://*.firebaseapp.com https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/",
   "worker-src 'self'",
   "manifest-src 'self'",
   "object-src 'none'",
