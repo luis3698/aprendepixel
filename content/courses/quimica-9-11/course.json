@@ -1,0 +1,452 @@
+{
+  "slug": "quimica-9-11",
+  "title": "Reacciones químicas",
+  "summary": "Identifica reacciones químicas, balancea ecuaciones sencillas y relaciona ácidos, bases y combustión con la vida diaria.",
+  "description": "Un curso para **9.º a 11.º** sobre cambios químicos, la ley de conservación de la masa, el balanceo de ecuaciones, el pH y la combustión.",
+  "area": "ciencias",
+  "grades": [
+    9,
+    10,
+    11
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 60,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "CN-1",
+    "CN-2",
+    "CN-3"
+  ],
+  "objectives": [
+    "Diferenciar cambios físicos y químicos.",
+    "Aplicar la conservación de la masa y balancear ecuaciones sencillas.",
+    "Interpretar el pH y la combustión en contextos cotidianos."
+  ],
+  "glossary": [
+    {
+      "term": "reactivo",
+      "definition": "Sustancia que se transforma en una reacción."
+    },
+    {
+      "term": "producto",
+      "definition": "Sustancia nueva que se forma en una reacción."
+    },
+    {
+      "term": "pH",
+      "definition": "Escala de 0 a 14 que indica qué tan ácida o básica es una sustancia."
+    }
+  ],
+  "modules": [
+    {
+      "key": "reacciones",
+      "title": "Cambios químicos",
+      "lessons": [
+        {
+          "key": "fisico-quimico",
+          "title": "Cambio físico o químico",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p1-quimicos",
+              "type": "multi_choice",
+              "stem": "Elige los cambios **químicos**.",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un clavo que se oxida.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La leña que se quema.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El hielo que se derrite."
+                },
+                {
+                  "key": "d",
+                  "label": "Una hoja que se rompe."
+                }
+              ],
+              "explanation": "Se forman sustancias nuevas.",
+              "difficulty": 3,
+              "competency": "CN-1"
+            },
+            {
+              "key": "p1-senal",
+              "type": "single_choice",
+              "stem": "Al mezclar vinagre y bicarbonato aparecen burbujas. ¿Qué indican?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que se formó un gas nuevo en una reacción química.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que el agua hierve."
+                },
+                {
+                  "key": "c",
+                  "label": "Un cambio físico."
+                }
+              ],
+              "explanation": "Liberación de gas = señal de reacción.",
+              "difficulty": 2,
+              "competency": "CN-2"
+            }
+          ]
+        },
+        {
+          "key": "masa",
+          "title": "Conservación de la masa",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p2-masa",
+              "type": "numeric",
+              "stem": "Reaccionan 10 g de una sustancia A con 15 g de B y solo se forma C. ¿Cuántos gramos de C se forman?",
+              "value": 25,
+              "tolerance": 0,
+              "explanation": "10 + 15 = **25 g**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "unit": "g"
+            },
+            {
+              "key": "p2-balance",
+              "type": "single_choice",
+              "stem": "¿Cuál ecuación está balanceada?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "CH₄ + O₂ → CO₂ + H₂O"
+                },
+                {
+                  "key": "c",
+                  "label": "CH₄ + 2 O₂ → CO₂ + H₂O"
+                }
+              ],
+              "explanation": "C: 1 = 1; H: 4 = 4; O: 4 = 4.",
+              "difficulty": 4,
+              "competency": "CN-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Cambios químicos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-vela",
+            "type": "single_choice",
+            "stem": "Una vela encendida pierde masa. ¿Contradice la conservación de la masa?",
+            "options": [
+              {
+                "key": "a",
+                "label": "No: la masa pasa a gases (CO₂ y vapor de agua) que se van al aire.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Sí, la masa desaparece."
+              },
+              {
+                "key": "c",
+                "label": "Sí, porque la llama crea materia."
+              }
+            ],
+            "explanation": "En un sistema cerrado la masa total se conserva.",
+            "difficulty": 4,
+            "competency": "CN-3"
+          },
+          {
+            "key": "q1-fisico",
+            "type": "single_choice",
+            "stem": "¿Cuál es un cambio físico?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Disolver azúcar en agua.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Hornear un pastel."
+              },
+              {
+                "key": "c",
+                "label": "Quemar papel."
+              }
+            ],
+            "explanation": "El azúcar sigue siendo azúcar.",
+            "difficulty": 2,
+            "competency": "CN-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "vida-diaria",
+      "title": "Química en la vida diaria",
+      "lessons": [
+        {
+          "key": "ph",
+          "title": "Ácidos y bases",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p3-ph",
+              "type": "single_choice",
+              "stem": "Una sustancia tiene pH 11. ¿Qué es?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Básica.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ácida."
+                },
+                {
+                  "key": "c",
+                  "label": "Neutra."
+                }
+              ],
+              "explanation": "pH > 7 → básica.",
+              "difficulty": 2,
+              "competency": "CN-1"
+            },
+            {
+              "key": "p3-antiacido",
+              "type": "single_choice",
+              "stem": "¿Por qué un antiácido alivia la acidez estomacal?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque es una base que neutraliza el exceso de ácido.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque es más ácido."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque enfría el estómago."
+                }
+              ],
+              "explanation": "Ácido + base → neutralización.",
+              "difficulty": 3,
+              "competency": "CN-2"
+            }
+          ]
+        },
+        {
+          "key": "combustion",
+          "title": "La combustión",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p4-apagar",
+              "type": "single_choice",
+              "stem": "¿Por qué tapar una sartén en llamas apaga el fuego?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque le quita el oxígeno.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque aumenta el combustible."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque calienta más."
+                }
+              ],
+              "explanation": "Sin comburente no hay combustión.",
+              "difficulty": 3,
+              "competency": "CN-2"
+            },
+            {
+              "key": "p4-monoxido",
+              "type": "single_choice",
+              "stem": "¿Por qué un calentador de gas debe estar en un lugar ventilado?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque con poco oxígeno se produce monóxido de carbono, que es tóxico.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque el gas se congela."
+                },
+                {
+                  "key": "c",
+                  "label": "No es necesario."
+                }
+              ],
+              "explanation": "La combustión incompleta produce CO.",
+              "difficulty": 3,
+              "competency": "CN-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Química en la vida diaria",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-triangulo",
+            "type": "single_choice",
+            "stem": "¿Qué elementos forman el triángulo del fuego?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Combustible, oxígeno y calor.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Agua, arena y viento."
+              },
+              {
+                "key": "c",
+                "label": "Hielo, sal y luz."
+              }
+            ],
+            "explanation": "Los tres son necesarios.",
+            "difficulty": 2,
+            "competency": "CN-1"
+          },
+          {
+            "key": "q2-indicador",
+            "type": "single_choice",
+            "stem": "Para saber si una sustancia es ácida o básica en casa, ¿qué puedes usar?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Extracto de repollo morado como indicador.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Un imán."
+              },
+              {
+                "key": "c",
+                "label": "Un termómetro."
+              }
+            ],
+            "explanation": "El indicador cambia de color con el pH.",
+            "difficulty": 3,
+            "competency": "CN-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Reacciones químicas",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-reaccion",
+        "type": "single_choice",
+        "stem": "¿Cuál es una señal de una reacción química?",
+        "options": [
+          {
+            "key": "a",
+            "label": "La formación de un gas o un cambio de color inesperado.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Que la sustancia cambie de forma."
+          },
+          {
+            "key": "c",
+            "label": "Que se rompa en pedazos."
+          }
+        ],
+        "explanation": "Indican sustancias nuevas.",
+        "difficulty": 2,
+        "competency": "CN-1"
+      },
+      {
+        "key": "f-masa",
+        "type": "numeric",
+        "stem": "Se queman 16 g de metano con 64 g de oxígeno y se forman 44 g de CO₂ y cierta cantidad de agua. ¿Cuántos gramos de agua se forman?",
+        "value": 36,
+        "tolerance": 0,
+        "explanation": "16 + 64 = 80; 80 − 44 = **36 g**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "unit": "g"
+      },
+      {
+        "key": "f-ph",
+        "type": "single_choice",
+        "stem": "¿Qué pH tiene el agua pura?",
+        "options": [
+          {
+            "key": "a",
+            "label": "7",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "0"
+          },
+          {
+            "key": "c",
+            "label": "14"
+          }
+        ],
+        "explanation": "Es neutra.",
+        "difficulty": 2,
+        "competency": "CN-1"
+      },
+      {
+        "key": "f-oxido",
+        "type": "single_choice",
+        "stem": "¿Por qué se oxida más rápido una puntilla en un lugar húmedo?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque el agua y el oxígeno favorecen la reacción de oxidación del hierro.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Porque la humedad la enfría."
+          },
+          {
+            "key": "c",
+            "label": "Porque el hierro se derrite."
+          }
+        ],
+        "explanation": "La oxidación necesita oxígeno y humedad.",
+        "difficulty": 3,
+        "competency": "CN-2"
+      }
+    ]
+  }
+}

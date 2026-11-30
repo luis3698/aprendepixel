@@ -1,0 +1,460 @@
+{
+  "slug": "agua-1-3",
+  "title": "El agua: estados y ciclo",
+  "summary": "Explora los estados del agua, el ciclo del agua y por qué es tan importante cuidarla.",
+  "description": "Un curso para **1.º a 3.º** sobre el agua sólida, líquida y gaseosa, sus cambios con el calor y el frío, el ciclo del agua y su cuidado en casa y en el colegio.",
+  "area": "ciencias",
+  "grades": [
+    1,
+    2,
+    3
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 40,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "CN-1",
+    "CN-2",
+    "CN-3"
+  ],
+  "objectives": [
+    "Reconocer los tres estados del agua.",
+    "Explicar el ciclo del agua.",
+    "Proponer formas de ahorrar agua."
+  ],
+  "glossary": [
+    {
+      "term": "sólido",
+      "definition": "Estado con forma propia, como el hielo."
+    },
+    {
+      "term": "líquido",
+      "definition": "Estado que toma la forma del recipiente, como el agua del vaso."
+    },
+    {
+      "term": "gaseoso",
+      "definition": "Estado en que el agua es vapor y se mezcla con el aire."
+    }
+  ],
+  "modules": [
+    {
+      "key": "estados",
+      "title": "Los estados del agua",
+      "lessons": [
+        {
+          "key": "tres-estados",
+          "title": "Hielo, agua y vapor",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p1-estados",
+              "type": "matching",
+              "stem": "Relaciona cada ejemplo con su estado.",
+              "pairs": [
+                {
+                  "key": "a",
+                  "left": "Hielo",
+                  "right": "sólido"
+                },
+                {
+                  "key": "b",
+                  "left": "Agua del río",
+                  "right": "líquido"
+                },
+                {
+                  "key": "c",
+                  "left": "Vapor de la olla",
+                  "right": "gaseoso"
+                }
+              ],
+              "explanation": "Hielo sólido, agua líquida, vapor gaseoso.",
+              "difficulty": 1,
+              "competency": "CN-1"
+            },
+            {
+              "key": "p1-calor",
+              "type": "single_choice",
+              "stem": "¿Qué le pasa a un cubo de hielo al sol?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se derrite y se vuelve agua líquida.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Se vuelve más duro."
+                },
+                {
+                  "key": "c",
+                  "label": "No le pasa nada."
+                }
+              ],
+              "explanation": "El **calor** derrite el hielo.",
+              "difficulty": 2,
+              "competency": "CN-2"
+            }
+          ]
+        },
+        {
+          "key": "experimento",
+          "title": "Experimento con un vaso frío",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p2-gotitas",
+              "type": "single_choice",
+              "stem": "¿De dónde vienen las gotitas que aparecen por fuera del vaso frío?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Del vapor de agua del aire que se enfría.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El agua atraviesa el vidrio."
+                },
+                {
+                  "key": "c",
+                  "label": "Del hielo que se escapa."
+                }
+              ],
+              "explanation": "Es **condensación** del vapor del aire.",
+              "difficulty": 3,
+              "competency": "CN-2"
+            },
+            {
+              "key": "p2-pasos",
+              "type": "ordering",
+              "stem": "Ordena los pasos del experimento.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "Secar el vaso por fuera."
+                },
+                {
+                  "key": "b",
+                  "label": "Esperar 5 minutos."
+                },
+                {
+                  "key": "c",
+                  "label": "Observar el exterior del vaso."
+                }
+              ],
+              "explanation": "Así se ve el resultado.",
+              "difficulty": 1,
+              "competency": "CN-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Los estados del agua",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-forma",
+            "type": "single_choice",
+            "stem": "¿Qué estado del agua toma la forma del recipiente?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Líquido.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Sólido."
+              },
+              {
+                "key": "c",
+                "label": "Ninguno."
+              }
+            ],
+            "explanation": "El agua líquida se adapta al recipiente.",
+            "difficulty": 2,
+            "competency": "CN-1"
+          },
+          {
+            "key": "q1-congelar",
+            "type": "single_choice",
+            "stem": "¿Qué pasa con el agua en el congelador?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Se congela y se vuelve hielo.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Se evapora."
+              },
+              {
+                "key": "c",
+                "label": "Se calienta."
+              }
+            ],
+            "explanation": "Con frío, de líquido a sólido.",
+            "difficulty": 2,
+            "competency": "CN-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ciclo",
+      "title": "El ciclo del agua",
+      "lessons": [
+        {
+          "key": "ciclo-agua",
+          "title": "El viaje del agua",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-ciclo",
+              "type": "ordering",
+              "stem": "Ordena las etapas del ciclo del agua.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "Evaporación"
+                },
+                {
+                  "key": "b",
+                  "label": "Condensación"
+                },
+                {
+                  "key": "c",
+                  "label": "Precipitación"
+                },
+                {
+                  "key": "d",
+                  "label": "El agua vuelve a ríos y mares"
+                }
+              ],
+              "explanation": "Sube como vapor, forma nubes, cae y regresa.",
+              "difficulty": 2,
+              "competency": "CN-2"
+            },
+            {
+              "key": "p3-nubes",
+              "type": "single_choice",
+              "stem": "¿Cómo se forman las nubes?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El vapor de agua sube, se enfría y se condensa.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Con el humo de los carros."
+                },
+                {
+                  "key": "c",
+                  "label": "Con algodón."
+                }
+              ],
+              "explanation": "Las nubes son gotitas de agua.",
+              "difficulty": 2,
+              "competency": "CN-2"
+            }
+          ]
+        },
+        {
+          "key": "cuidar-agua",
+          "title": "Cuidemos el agua",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p4-ahorro",
+              "type": "single_choice",
+              "stem": "¿Cuál es una forma de ahorrar agua?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cerrar la llave mientras me cepillo.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Dejar la manguera abierta."
+                },
+                {
+                  "key": "c",
+                  "label": "Bañarme por una hora."
+                }
+              ],
+              "explanation": "Cerrar la llave evita desperdiciar agua.",
+              "difficulty": 1,
+              "competency": "CN-3"
+            },
+            {
+              "key": "p4-dulce",
+              "type": "true_false",
+              "stem": "La mayor parte del agua de la Tierra es dulce y se puede beber.",
+              "answer": false,
+              "explanation": "La mayor parte es **salada**.",
+              "difficulty": 2,
+              "competency": "CN-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El ciclo del agua",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-lluvia",
+            "type": "single_choice",
+            "stem": "¿Cómo se llama la etapa en que el agua cae de las nubes?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Precipitación.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Evaporación."
+              },
+              {
+                "key": "c",
+                "label": "Condensación."
+              }
+            ],
+            "explanation": "La lluvia es **precipitación**.",
+            "difficulty": 2,
+            "competency": "CN-2"
+          },
+          {
+            "key": "q2-sol",
+            "type": "single_choice",
+            "stem": "¿Qué hace que el agua de los ríos se evapore?",
+            "options": [
+              {
+                "key": "a",
+                "label": "El calor del sol.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El frío de la noche."
+              },
+              {
+                "key": "c",
+                "label": "Los peces."
+              }
+            ],
+            "explanation": "El sol calienta el agua.",
+            "difficulty": 2,
+            "competency": "CN-2"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: El agua: estados y ciclo",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-vapor",
+        "type": "single_choice",
+        "stem": "¿En qué estado está el vapor de agua?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gaseoso.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Sólido."
+          },
+          {
+            "key": "c",
+            "label": "Líquido."
+          }
+        ],
+        "explanation": "El vapor es agua en estado gaseoso.",
+        "difficulty": 1,
+        "competency": "CN-1"
+      },
+      {
+        "key": "f-derretir",
+        "type": "single_choice",
+        "stem": "Una paleta de hielo se derrite. ¿Qué la hizo cambiar?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El calor.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El frío."
+          },
+          {
+            "key": "c",
+            "label": "La oscuridad."
+          }
+        ],
+        "explanation": "El calor cambia sólido a líquido.",
+        "difficulty": 2,
+        "competency": "CN-2"
+      },
+      {
+        "key": "f-ciclo",
+        "type": "ordering",
+        "stem": "Ordena: ¿cómo llega el agua del mar a la lluvia?",
+        "items": [
+          {
+            "key": "a",
+            "label": "El agua del mar se evapora."
+          },
+          {
+            "key": "b",
+            "label": "Se forman nubes."
+          },
+          {
+            "key": "c",
+            "label": "Llueve."
+          }
+        ],
+        "explanation": "Evaporación, condensación, precipitación.",
+        "difficulty": 2,
+        "competency": "CN-2"
+      },
+      {
+        "key": "f-cuidar",
+        "type": "single_choice",
+        "stem": "¿Por qué es importante proteger los páramos?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque allí nacen fuentes de agua.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Porque son calientes."
+          },
+          {
+            "key": "c",
+            "label": "Porque no tienen plantas."
+          }
+        ],
+        "explanation": "Los páramos regulan el agua.",
+        "difficulty": 2,
+        "competency": "CN-3"
+      }
+    ]
+  }
+}

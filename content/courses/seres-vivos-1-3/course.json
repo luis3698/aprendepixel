@@ -1,0 +1,422 @@
+{
+  "slug": "seres-vivos-1-3",
+  "title": "Seres vivos y no vivos",
+  "summary": "Descubre qué tienen en común los seres vivos, en qué se diferencian plantas y animales, y cómo cuidarlos.",
+  "description": "Un curso para **1.º a 3.º** que enseña a reconocer las características de los seres vivos, clasificar plantas y animales y observar como científicos.",
+  "area": "ciencias",
+  "grades": [
+    1,
+    2,
+    3
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 45,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "CN-1",
+    "CN-2",
+    "CN-3"
+  ],
+  "objectives": [
+    "Diferenciar seres vivos de objetos no vivos.",
+    "Reconocer partes de las plantas y grupos de animales.",
+    "Observar y registrar como un científico."
+  ],
+  "glossary": [
+    {
+      "term": "ser vivo",
+      "definition": "Lo que **nace, crece, se alimenta, se reproduce y muere**."
+    },
+    {
+      "term": "mamífero",
+      "definition": "Animal que toma **leche** de su madre al nacer."
+    },
+    {
+      "term": "observar",
+      "definition": "Mirar con atención y anotar lo que vemos."
+    }
+  ],
+  "modules": [
+    {
+      "key": "vivos",
+      "title": "¿Qué es un ser vivo?",
+      "lessons": [
+        {
+          "key": "caracteristicas",
+          "title": "Lo que hacen los seres vivos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p1-vivo",
+              "type": "single_choice",
+              "stem": "¿Cuál es un ser vivo?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un árbol de mango.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una piedra."
+                },
+                {
+                  "key": "c",
+                  "label": "Una pelota."
+                }
+              ],
+              "explanation": "El árbol nace, crece, se alimenta y se reproduce.",
+              "difficulty": 1,
+              "competency": "CN-1"
+            },
+            {
+              "key": "p1-carro",
+              "type": "true_false",
+              "stem": "Un carro está vivo porque se mueve.",
+              "answer": false,
+              "explanation": "Se mueve, pero no nace, ni crece, ni se alimenta.",
+              "difficulty": 2,
+              "competency": "CN-2"
+            }
+          ]
+        },
+        {
+          "key": "plantas-animales",
+          "title": "Plantas y animales",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p2-partes",
+              "type": "matching",
+              "stem": "Relaciona cada parte de la planta con su función.",
+              "pairs": [
+                {
+                  "key": "a",
+                  "left": "Raíz",
+                  "right": "toma agua del suelo"
+                },
+                {
+                  "key": "b",
+                  "left": "Tallo",
+                  "right": "sostiene la planta"
+                },
+                {
+                  "key": "c",
+                  "left": "Hojas",
+                  "right": "fabrican alimento"
+                }
+              ],
+              "explanation": "Cada parte cumple una función.",
+              "difficulty": 2,
+              "competency": "CN-1"
+            },
+            {
+              "key": "p2-ave",
+              "type": "single_choice",
+              "stem": "¿Cuál es un ave?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El colibrí.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La iguana."
+                },
+                {
+                  "key": "c",
+                  "label": "El bocachico."
+                }
+              ],
+              "explanation": "El colibrí tiene plumas y pico.",
+              "difficulty": 1,
+              "competency": "CN-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: ¿Qué es un ser vivo?",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-alimento",
+            "type": "single_choice",
+            "stem": "¿Qué necesitan las plantas para fabricar su alimento?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Luz del sol, agua y aire.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Comer insectos siempre."
+              },
+              {
+                "key": "c",
+                "label": "Oscuridad."
+              }
+            ],
+            "explanation": "Las plantas usan la luz del sol.",
+            "difficulty": 2,
+            "competency": "CN-2"
+          },
+          {
+            "key": "q1-mamifero",
+            "type": "single_choice",
+            "stem": "¿Cuál es un mamífero?",
+            "options": [
+              {
+                "key": "a",
+                "label": "La vaca.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La rana."
+              },
+              {
+                "key": "c",
+                "label": "El pato."
+              }
+            ],
+            "explanation": "La ternera toma leche de la vaca.",
+            "difficulty": 2,
+            "competency": "CN-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "cientifico",
+      "title": "Pienso como científico",
+      "lessons": [
+        {
+          "key": "observar",
+          "title": "Observar y registrar",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p3-crecio",
+              "type": "numeric",
+              "stem": "Según la tabla, ¿cuántos centímetros creció el fríjol entre el día 5 y el día 10?",
+              "value": 5,
+              "tolerance": 0,
+              "explanation": "8 − 3 = **5 cm**.",
+              "difficulty": 2,
+              "competency": "CN-3",
+              "unit": "cm"
+            },
+            {
+              "key": "p3-pasos",
+              "type": "ordering",
+              "stem": "Ordena lo que hace un científico.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "Observar con atención."
+                },
+                {
+                  "key": "b",
+                  "label": "Medir."
+                },
+                {
+                  "key": "c",
+                  "label": "Registrar los datos."
+                },
+                {
+                  "key": "d",
+                  "label": "Sacar una conclusión."
+                }
+              ],
+              "explanation": "Primero se observa y se mide; al final se concluye.",
+              "difficulty": 2,
+              "competency": "CN-3"
+            }
+          ]
+        },
+        {
+          "key": "cuidar",
+          "title": "Cuidar a los seres vivos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p4-silvestre",
+              "type": "true_false",
+              "stem": "Una guacamaya silvestre es una buena mascota para tener en casa.",
+              "answer": false,
+              "explanation": "Los animales silvestres deben vivir libres.",
+              "difficulty": 2,
+              "competency": "CN-2"
+            },
+            {
+              "key": "p4-cuidar",
+              "type": "single_choice",
+              "stem": "¿Cuál es una forma de cuidar a los seres vivos?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No botar basura en ríos y parques.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Arrancar flores."
+                },
+                {
+                  "key": "c",
+                  "label": "Lanzar piedras a los pájaros."
+                }
+              ],
+              "explanation": "La basura daña a plantas y animales.",
+              "difficulty": 1,
+              "competency": "CN-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Pienso como científico",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-registrar",
+            "type": "single_choice",
+            "stem": "¿Para qué sirve registrar los datos en una tabla?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Para comparar y sacar conclusiones.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Para decorar el cuaderno."
+              },
+              {
+                "key": "c",
+                "label": "No sirve para nada."
+              }
+            ],
+            "explanation": "Los registros permiten comparar.",
+            "difficulty": 2,
+            "competency": "CN-3"
+          },
+          {
+            "key": "q2-mascota",
+            "type": "single_choice",
+            "stem": "¿Qué necesita una mascota?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Agua, comida, cuidados y cariño.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Solo juguetes."
+              },
+              {
+                "key": "c",
+                "label": "Estar siempre encerrada sin comida."
+              }
+            ],
+            "explanation": "Tener una mascota es una responsabilidad.",
+            "difficulty": 1,
+            "competency": "CN-2"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Seres vivos y no vivos",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-vivo",
+        "type": "single_choice",
+        "stem": "¿Qué hacen todos los seres vivos?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Nacen, crecen, se alimentan y se reproducen.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Hablan."
+          },
+          {
+            "key": "c",
+            "label": "Vuelan."
+          }
+        ],
+        "explanation": "Son las características de la vida.",
+        "difficulty": 1,
+        "competency": "CN-1"
+      },
+      {
+        "key": "f-planta",
+        "type": "single_choice",
+        "stem": "¿Qué parte de la planta tiene las semillas?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El fruto.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La raíz."
+          },
+          {
+            "key": "c",
+            "label": "El tallo."
+          }
+        ],
+        "explanation": "Las semillas están dentro del fruto.",
+        "difficulty": 1,
+        "competency": "CN-1"
+      },
+      {
+        "key": "f-anfibio",
+        "type": "single_choice",
+        "stem": "¿Cuál es un anfibio?",
+        "options": [
+          {
+            "key": "a",
+            "label": "La rana.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El perro."
+          },
+          {
+            "key": "c",
+            "label": "La gallina."
+          }
+        ],
+        "explanation": "Las ranas viven en el agua y en la tierra.",
+        "difficulty": 2,
+        "competency": "CN-1"
+      },
+      {
+        "key": "f-observar",
+        "type": "true_false",
+        "stem": "Los científicos observan y anotan lo que ven.",
+        "answer": true,
+        "explanation": "Así pueden comparar y concluir.",
+        "difficulty": 1,
+        "competency": "CN-3"
+      }
+    ]
+  }
+}
