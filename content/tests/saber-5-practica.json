@@ -1,0 +1,685 @@
+{
+  "key": "saber-5-practica",
+  "type": "mock_exam",
+  "title": "Prueba de práctica tipo Saber 5.º",
+  "description": "24 preguntas de **Lenguaje**, **Matemáticas**, **Ciencias Naturales** y **Competencias Ciudadanas** (6 de cada una), áreas que han hecho parte de Saber 5.º, con **60 minutos**.\n\n**Importante:** Esta prueba es de **práctica** y fue creada por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por área y las explicaciones de cada pregunta.",
+  "minGrade": 5,
+  "maxGrade": 5,
+  "timeLimitSeconds": 3600,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "l1-habitat",
+      "type": "single_choice",
+      "stem": "**Lee el texto y responde las preguntas 1 a 6.**\n\n> **El jardinero de los Andes**\n>\n> El oso de anteojos es el único oso de Suramérica. Vive en los bosques de niebla y páramos de la cordillera de los Andes, entre los 1.000 y los 4.000 metros de altura. Se llama así por las manchas claras alrededor de sus ojos, que parecen unas gafas; cada oso tiene un dibujo distinto, como una huella digital.\n>\n> Aunque es grande, se alimenta sobre todo de plantas: frutos, bromelias y tallos tiernos. Al comer frutos y caminar largas distancias, dispersa semillas y ayuda a que el bosque se renueve.\n>\n> Hoy está en peligro por la tala de bosques y la cacería. Proteger su hogar también protege el agua que llega a muchas ciudades del país.\n\n**1.** ¿Dónde vive el oso de anteojos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "En los bosques de niebla y páramos de los Andes.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "En las playas del Caribe."
+        },
+        {
+          "key": "c",
+          "label": "En la selva amazónica, a nivel del mar."
+        },
+        {
+          "key": "d",
+          "label": "En los desiertos de La Guajira."
+        }
+      ],
+      "explanation": "El primer párrafo lo dice: «Vive en los bosques de niebla y páramos de la cordillera de los Andes».",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l2-nombre",
+      "type": "single_choice",
+      "stem": "**2.** ¿Por qué se le llama oso «de anteojos»?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Por las manchas claras alrededor de sus ojos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque ve mal."
+        },
+        {
+          "key": "c",
+          "label": "Porque usa gafas en los zoológicos."
+        },
+        {
+          "key": "d",
+          "label": "Porque vive cerca de las ciudades."
+        }
+      ],
+      "explanation": "Sus manchas claras alrededor de los ojos «parecen unas gafas».",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l3-huella",
+      "type": "single_choice",
+      "stem": "**3.** En el texto, la expresión «como una huella digital» sirve para explicar que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "El dibujo de las manchas es distinto en cada oso.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Los osos dejan huellas en el barro."
+        },
+        {
+          "key": "c",
+          "label": "Los osos tienen dedos como las personas."
+        },
+        {
+          "key": "d",
+          "label": "Es fácil atrapar a los osos."
+        }
+      ],
+      "explanation": "Las huellas digitales son únicas en cada persona; la comparación muestra que el dibujo de cada oso también es único.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l4-proposito",
+      "type": "single_choice",
+      "stem": "**4.** ¿Cuál es el propósito principal del texto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Informar sobre el oso de anteojos y la importancia de protegerlo.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Contar una aventura de un oso."
+        },
+        {
+          "key": "c",
+          "label": "Convencer de comprar un producto."
+        },
+        {
+          "key": "d",
+          "label": "Enseñar a cazar osos."
+        }
+      ],
+      "explanation": "Es un texto **informativo**: describe dónde vive, qué come, por qué es importante y por qué está en peligro.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l5-agua",
+      "type": "single_choice",
+      "stem": "**5.** Según el texto, ¿por qué proteger al oso de anteojos ayuda también a las personas?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque al cuidar su hogar se protege el agua que llega a las ciudades.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque el oso cuida las casas."
+        },
+        {
+          "key": "c",
+          "label": "Porque el oso produce alimentos para las personas."
+        },
+        {
+          "key": "d",
+          "label": "Porque el oso es pequeño y no hace daño."
+        }
+      ],
+      "explanation": "El texto termina así: «Proteger su hogar también protege el agua que llega a muchas ciudades». Los páramos y bosques de niebla regulan el agua.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l6-titulo",
+      "type": "single_choice",
+      "stem": "**6.** Además del título «El jardinero de los Andes», ¿cuál otro título resume bien el texto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "El oso de anteojos: un sembrador de bosques en peligro.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Cómo fabricar gafas."
+        },
+        {
+          "key": "c",
+          "label": "Los osos polares del Ártico."
+        },
+        {
+          "key": "d",
+          "label": "Recetas con frutos del bosque."
+        }
+      ],
+      "explanation": "Al dispersar semillas, el oso «siembra» el bosque, y el texto explica que está en peligro. Los otros títulos hablan de otros temas.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "m1-jugo",
+      "type": "single_choice",
+      "stem": "**7.** Una botella de 2 litros de jugo se sirve en vasos de 1/4 de litro. ¿Cuántos vasos se llenan?",
+      "options": [
+        {
+          "key": "a",
+          "label": "8 vasos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "4 vasos."
+        },
+        {
+          "key": "c",
+          "label": "6 vasos."
+        },
+        {
+          "key": "d",
+          "label": "2 vasos."
+        }
+      ],
+      "explanation": "En 1 litro caben 4 vasos de 1/4; en 2 litros caben 2 × 4 = **8**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-area",
+      "type": "single_choice",
+      "stem": "**8.** Un salón rectangular mide 7 m de largo y 5 m de ancho. ¿Cuál es su área?",
+      "options": [
+        {
+          "key": "a",
+          "label": "35 m²",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "24 m²"
+        },
+        {
+          "key": "c",
+          "label": "12 m²"
+        },
+        {
+          "key": "d",
+          "label": "70 m²"
+        }
+      ],
+      "explanation": "El área de un rectángulo es largo × ancho: 7 × 5 = **35 m²**. 24 m sería el perímetro.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m3-descuento",
+      "type": "single_choice",
+      "stem": "**9.** Unos tenis cuestan $80.000 y tienen 25 % de descuento. ¿Cuánto se paga?",
+      "options": [
+        {
+          "key": "a",
+          "label": "$60.000",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "$20.000"
+        },
+        {
+          "key": "c",
+          "label": "$55.000"
+        },
+        {
+          "key": "d",
+          "label": "$75.000"
+        }
+      ],
+      "explanation": "El 25 % es la cuarta parte: 80.000 ÷ 4 = 20.000 de descuento. Se paga 80.000 − 20.000 = **60.000**.",
+      "difficulty": 3,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m4-fraccion-grafica",
+      "type": "single_choice",
+      "stem": "**10.** Observa la gráfica. ¿Qué fracción de los 30 estudiantes llega **a pie**?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "¿Cómo llegan al colegio los 30 estudiantes de 5.º?",
+        "unit": "estudiantes",
+        "max": 15,
+        "step": 1,
+        "bars": [
+          {
+            "label": "A pie",
+            "value": 12
+          },
+          {
+            "label": "Bus",
+            "value": 8
+          },
+          {
+            "label": "Bicicleta",
+            "value": 6
+          },
+          {
+            "label": "Moto",
+            "value": 4
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "2/5",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "1/2"
+        },
+        {
+          "key": "c",
+          "label": "12/18"
+        },
+        {
+          "key": "d",
+          "label": "1/4"
+        }
+      ],
+      "explanation": "Llegan a pie 12 de 30: 12/30, que simplificada (÷ 6) es **2/5**.",
+      "difficulty": 3,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m5-promedio",
+      "type": "single_choice",
+      "stem": "**11.** Las notas de Julián son 3,5; 4,0 y 4,5. Él dice que su promedio es 4,0. ¿Tiene razón?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Sí, porque (3,5 + 4,0 + 4,5) ÷ 3 = 4,0.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "No, su promedio es 12,0."
+        },
+        {
+          "key": "c",
+          "label": "No, su promedio es 4,5 porque es la nota más alta."
+        },
+        {
+          "key": "d",
+          "label": "No, su promedio es 3,5 porque es la nota más baja."
+        }
+      ],
+      "explanation": "El promedio es la suma dividida entre la cantidad de notas: 12 ÷ 3 = **4,0**. 12 es la suma, no el promedio.",
+      "difficulty": 3,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m6-probabilidad",
+      "type": "single_choice",
+      "stem": "**12.** En una bolsa hay 5 bolas rojas, 3 azules y 2 verdes. Si sacas una sin mirar, ¿de qué color es **más probable** que salga?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Roja.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Azul."
+        },
+        {
+          "key": "c",
+          "label": "Verde."
+        },
+        {
+          "key": "d",
+          "label": "Todos los colores son igual de probables."
+        }
+      ],
+      "explanation": "Hay más bolas rojas (5 de 10), así que es más probable sacar una roja.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "c1-respiratorio",
+      "type": "single_choice",
+      "stem": "**13.** ¿Cuál es la función principal del sistema respiratorio?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Tomar oxígeno del aire y expulsar dióxido de carbono.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Digerir los alimentos."
+        },
+        {
+          "key": "c",
+          "label": "Bombear la sangre."
+        },
+        {
+          "key": "d",
+          "label": "Sostener el cuerpo."
+        }
+      ],
+      "explanation": "Los pulmones toman el oxígeno que necesitan las células y expulsan el dióxido de carbono.",
+      "difficulty": 1,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-conductor",
+      "type": "single_choice",
+      "stem": "**14.** Una cuchara de metal dentro de una sopa caliente se calienta rápido, pero una de madera no. ¿Por qué?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque el metal conduce mejor el calor que la madera.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque la madera es más pesada."
+        },
+        {
+          "key": "c",
+          "label": "Porque el metal es frío."
+        },
+        {
+          "key": "d",
+          "label": "Porque la madera absorbe la sopa."
+        }
+      ],
+      "explanation": "Los metales son **buenos conductores** del calor; la madera es un **aislante**.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c3-azucar",
+      "type": "single_choice",
+      "stem": "**15.** En tres vasos con la misma cantidad de agua se echó una cucharada de azúcar y se midió el tiempo que tardó en disolverse:\n\n| Agua | Tiempo |\n|---|---|\n| Fría | 60 s |\n| Tibia | 35 s |\n| Caliente | 15 s |\n\n¿Qué conclusión es correcta?",
+      "options": [
+        {
+          "key": "a",
+          "label": "El azúcar se disuelve más rápido cuanto más caliente está el agua.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El agua fría disuelve más rápido el azúcar."
+        },
+        {
+          "key": "c",
+          "label": "La temperatura no influye."
+        },
+        {
+          "key": "d",
+          "label": "El azúcar no se disuelve en agua fría."
+        }
+      ],
+      "explanation": "A mayor temperatura, menor tiempo de disolución. En el agua fría sí se disolvió, solo que tardó más.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "c4-mezcla",
+      "type": "single_choice",
+      "stem": "**16.** ¿Cuál mezcla se puede separar con un colador?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Agua con piedras pequeñas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Agua con sal disuelta."
+        },
+        {
+          "key": "c",
+          "label": "El aire."
+        },
+        {
+          "key": "d",
+          "label": "Leche con azúcar disuelta."
+        }
+      ],
+      "explanation": "El colador retiene las partes sólidas grandes. La sal y el azúcar disueltos pasan con el líquido.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c5-dia-noche",
+      "type": "single_choice",
+      "stem": "**17.** El día y la noche se producen porque:",
+      "options": [
+        {
+          "key": "a",
+          "label": "La Tierra gira sobre su propio eje.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La Tierra gira alrededor de la Luna."
+        },
+        {
+          "key": "c",
+          "label": "El Sol se apaga en la noche."
+        },
+        {
+          "key": "d",
+          "label": "Las nubes tapan el Sol."
+        }
+      ],
+      "explanation": "Al girar sobre su eje (rotación), una mitad de la Tierra mira hacia el Sol (día) y la otra no (noche).",
+      "difficulty": 1,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c6-pregunta",
+      "type": "single_choice",
+      "stem": "**18.** ¿Cuál de estas preguntas se puede responder con un experimento en el colegio?",
+      "options": [
+        {
+          "key": "a",
+          "label": "¿Las plantas de fríjol crecen más si reciben más horas de luz?",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "¿Cuál es la planta más bonita?"
+        },
+        {
+          "key": "c",
+          "label": "¿Qué piensan las plantas?"
+        },
+        {
+          "key": "d",
+          "label": "¿Cuántas plantas hay en el mundo?"
+        }
+      ],
+      "explanation": "Se puede medir: poner plantas con distintas horas de luz y comparar su altura. Las otras preguntas no se pueden comprobar con un experimento.",
+      "difficulty": 2,
+      "competency": "CN-3"
+    },
+    {
+      "key": "s1-alcalde",
+      "type": "single_choice",
+      "stem": "**19.** En Colombia, ¿quién elige al alcalde de un municipio?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Los ciudadanos, con su voto.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El presidente de la República."
+        },
+        {
+          "key": "c",
+          "label": "Los estudiantes del colegio."
+        },
+        {
+          "key": "d",
+          "label": "El rector del colegio."
+        }
+      ],
+      "explanation": "Los alcaldes se eligen por **voto popular** de los ciudadanos del municipio.",
+      "difficulty": 1,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-balon",
+      "type": "single_choice",
+      "stem": "**20.** En el recreo, Andrés y Valeria quieren usar el balón al mismo tiempo. ¿Cuál es la mejor forma de resolverlo?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Dialogar y acordar turnos o jugar juntos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Que el más fuerte se quede con el balón."
+        },
+        {
+          "key": "c",
+          "label": "Esconder el balón."
+        },
+        {
+          "key": "d",
+          "label": "Que nadie vuelva a jugar con el balón."
+        }
+      ],
+      "explanation": "El diálogo y los acuerdos resuelven el conflicto respetando a los dos.",
+      "difficulty": 1,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s3-huerta",
+      "type": "single_choice",
+      "stem": "**21.** El consejo estudiantil discute usar el patio para una huerta. Los de 5.º quieren la huerta y los de 1.º quieren seguir jugando ahí. ¿Qué propuesta tiene en cuenta a ambos grupos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Hacer la huerta en una parte del patio y dejar el resto para jugar.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Hacer la huerta en todo el patio."
+        },
+        {
+          "key": "c",
+          "label": "Prohibir el juego en el patio."
+        },
+        {
+          "key": "d",
+          "label": "Que decida solo el grado mayor."
+        }
+      ],
+      "explanation": "Esta propuesta busca un **acuerdo** que atiende los intereses de los dos grupos.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s4-personero",
+      "type": "single_choice",
+      "stem": "**22.** El personero o personera estudiantil sirve para:",
+      "options": [
+        {
+          "key": "a",
+          "label": "Promover y defender los derechos y deberes de los estudiantes.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Poner las notas."
+        },
+        {
+          "key": "c",
+          "label": "Cobrar la matrícula."
+        },
+        {
+          "key": "d",
+          "label": "Dirigir las clases de educación física."
+        }
+      ],
+      "explanation": "Es un estudiante elegido por sus compañeros para velar por sus derechos y deberes.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s5-aceite",
+      "type": "single_choice",
+      "stem": "**23.** Si muchas familias botan aceite de cocina por el lavaplatos, ¿qué consecuencia puede tener para todos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Se tapan las tuberías y se contamina el agua de ríos y quebradas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Las tuberías quedan más limpias."
+        },
+        {
+          "key": "c",
+          "label": "No pasa nada."
+        },
+        {
+          "key": "d",
+          "label": "El agua de la llave sale más caliente."
+        }
+      ],
+      "explanation": "Una acción pequeña repetida por muchos tiene efectos en todo el sistema: el aceite tapa tuberías y contamina el agua.",
+      "difficulty": 2,
+      "competency": "SC-3"
+    },
+    {
+      "key": "s6-acento",
+      "type": "single_choice",
+      "stem": "**24.** Un compañero nuevo habla con un acento diferente y algunos se burlan de él. ¿Qué acción respeta sus derechos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Incluirlo en los juegos y pedir a los demás que dejen de burlarse.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Reírse también."
+        },
+        {
+          "key": "c",
+          "label": "Ignorarlo."
+        },
+        {
+          "key": "d",
+          "label": "Pedirle que cambie su forma de hablar."
+        }
+      ],
+      "explanation": "Todos tenemos derecho a ser tratados con respeto y sin discriminación. Incluirlo y frenar las burlas lo protege.",
+      "difficulty": 2,
+      "competency": "SC-3"
+    }
+  ]
+}

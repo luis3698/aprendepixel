@@ -1,0 +1,685 @@
+{
+  "key": "saber-9-practica",
+  "type": "mock_exam",
+  "title": "Prueba de práctica tipo Saber 9.º",
+  "description": "24 preguntas de **Lenguaje**, **Matemáticas**, **Ciencias Naturales** y **Competencias Ciudadanas** (6 de cada una), áreas que han hecho parte de Saber 9.º, con **80 minutos**.\n\n**Importante:** Esta prueba es de **práctica** y fue creada por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por área y las explicaciones de cada pregunta.",
+  "minGrade": 9,
+  "maxGrade": 9,
+  "timeLimitSeconds": 4800,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "l1-argumento",
+      "type": "single_choice",
+      "stem": "**Lea el texto y responda las preguntas 1 a 5.**\n\n> **¿Celulares en el aula?**\n>\n> Cada vez más colegios discuten si prohibir los celulares en el aula. Quienes apoyan la prohibición señalan que las notificaciones interrumpen la concentración y que algunos estudiantes los usan para el ciberacoso. Quienes se oponen recuerdan que el celular también es una herramienta: permite consultar diccionarios, calculadoras o mapas, y en muchas zonas rurales es el único dispositivo con acceso a internet.\n>\n> A mi juicio, prohibir no educa. Una norma clara —celulares guardados, salvo cuando el docente proponga una actividad con ellos— enseña algo más valioso que la obediencia: a usar la tecnología con criterio. Al fin y al cabo, la escuela no prepara para un mundo sin pantallas, sino para vivir en uno lleno de ellas.\n\n**1.** Según el texto, ¿qué argumentos usan quienes apoyan la prohibición?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Las notificaciones interrumpen la concentración y hay casos de ciberacoso.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El celular es el único dispositivo con internet en zonas rurales."
+        },
+        {
+          "key": "c",
+          "label": "El celular permite consultar mapas y diccionarios."
+        },
+        {
+          "key": "d",
+          "label": "La escuela prepara para vivir con pantallas."
+        }
+      ],
+      "explanation": "Son los dos argumentos que el texto atribuye a quienes apoyan la prohibición. Las otras opciones son argumentos de la postura contraria o del autor.",
+      "difficulty": 2,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l2-a-mi-juicio",
+      "type": "single_choice",
+      "stem": "**2.** ¿Qué función cumple la expresión «A mi juicio» en el texto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Introduce la postura del autor.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Cita la opinión de un experto."
+        },
+        {
+          "key": "c",
+          "label": "Presenta un dato estadístico."
+        },
+        {
+          "key": "d",
+          "label": "Resume los argumentos de quienes apoyan la prohibición."
+        }
+      ],
+      "explanation": "Después de presentar las dos posturas, «A mi juicio» marca el paso a la **opinión propia** del autor.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l3-estructura",
+      "type": "single_choice",
+      "stem": "**3.** ¿Cómo está organizado el texto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Presenta dos posturas opuestas y luego la opinión del autor con una propuesta.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Narra una historia en orden cronológico."
+        },
+        {
+          "key": "c",
+          "label": "Da instrucciones paso a paso."
+        },
+        {
+          "key": "d",
+          "label": "Describe un objeto por sus partes."
+        }
+      ],
+      "explanation": "Primer párrafo: las dos posturas. Segundo párrafo: la postura del autor y su propuesta de norma clara.",
+      "difficulty": 3,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l4-refuerza",
+      "type": "single_choice",
+      "stem": "**4.** ¿Cuál de estos hallazgos **reforzaría** la postura del autor?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Un estudio en el que los estudiantes que aprendieron reglas de uso se distrajeron menos que antes.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Una encuesta en la que la mayoría de docentes pide prohibir los celulares."
+        },
+        {
+          "key": "c",
+          "label": "Un informe sobre el aumento del ciberacoso escolar."
+        },
+        {
+          "key": "d",
+          "label": "Una noticia sobre el precio de los celulares."
+        }
+      ],
+      "explanation": "El autor defiende **enseñar a usar** la tecnología con normas, no prohibirla. Un estudio que muestra que las reglas de uso funcionan apoya esa idea; las demás opciones apoyan la prohibición o no se relacionan.",
+      "difficulty": 4,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l5-conclusion",
+      "type": "single_choice",
+      "stem": "**5.** La frase final del texto sugiere que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "Es más útil aprender a usar la tecnología que evitarla.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Las pantallas deberían desaparecer."
+        },
+        {
+          "key": "c",
+          "label": "Los colegios deberían comprar más pantallas."
+        },
+        {
+          "key": "d",
+          "label": "Los estudiantes ya saben usar bien la tecnología."
+        }
+      ],
+      "explanation": "Si el mundo está «lleno de pantallas», la escuela debe preparar para usarlas bien, no para evitarlas.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l6-puntuacion",
+      "type": "single_choice",
+      "stem": "**6.** ¿Cuál oración está puntuada correctamente?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Llegamos tarde; sin embargo, alcanzamos a ver la obra.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Llegamos tarde sin embargo, alcanzamos a ver, la obra."
+        },
+        {
+          "key": "c",
+          "label": "Llegamos, tarde sin embargo alcanzamos a ver la obra."
+        },
+        {
+          "key": "d",
+          "label": "Llegamos tarde sin, embargo; alcanzamos a ver la obra."
+        }
+      ],
+      "explanation": "El conector «sin embargo» une dos ideas que se oponen: va precedido de punto y coma y seguido de coma.",
+      "difficulty": 3,
+      "competency": "LC-2"
+    },
+    {
+      "key": "m1-ecuacion",
+      "type": "single_choice",
+      "stem": "**7.** El doble de un número, aumentado en 7, es 31. ¿Cuál es el número?",
+      "options": [
+        {
+          "key": "a",
+          "label": "12",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "19"
+        },
+        {
+          "key": "c",
+          "label": "24"
+        },
+        {
+          "key": "d",
+          "label": "7"
+        }
+      ],
+      "explanation": "Se plantea 2x + 7 = 31 → 2x = 24 → x = **12**. Comprobación: 2 × 12 + 7 = 31.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-taxi",
+      "type": "single_choice",
+      "stem": "**8.** Un taxi cobra $4.500 por el banderazo más $900 por cada kilómetro. ¿Qué expresión da el costo C de un recorrido de x kilómetros?",
+      "options": [
+        {
+          "key": "a",
+          "label": "C = 4.500 + 900x",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "C = 900 + 4.500x"
+        },
+        {
+          "key": "c",
+          "label": "C = 5.400x"
+        },
+        {
+          "key": "d",
+          "label": "C = 4.500x − 900"
+        }
+      ],
+      "explanation": "El banderazo es fijo (4.500) y se suman 900 por cada kilómetro (900x).",
+      "difficulty": 3,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m3-pitagoras",
+      "type": "single_choice",
+      "stem": "**9.** Una escalera de 5 m se apoya en una pared vertical y su base está a 3 m de la pared. ¿A qué altura de la pared llega la escalera?",
+      "options": [
+        {
+          "key": "a",
+          "label": "4 m",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "2 m"
+        },
+        {
+          "key": "c",
+          "label": "8 m"
+        },
+        {
+          "key": "d",
+          "label": "√34 m"
+        }
+      ],
+      "explanation": "La escalera es la hipotenusa: altura² + 3² = 5² → altura² = 25 − 9 = 16 → altura = **4 m**.",
+      "difficulty": 3,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m4-moda",
+      "type": "single_choice",
+      "stem": "**10.** Observa la gráfica. ¿Cuál es la **moda** de las horas de sueño?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "Horas de sueño de 20 estudiantes",
+        "unit": "estudiantes",
+        "max": 10,
+        "step": 1,
+        "bars": [
+          {
+            "label": "6 h",
+            "value": 4
+          },
+          {
+            "label": "7 h",
+            "value": 6
+          },
+          {
+            "label": "8 h",
+            "value": 8
+          },
+          {
+            "label": "9 h",
+            "value": 2
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "8 horas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "7 horas."
+        },
+        {
+          "key": "c",
+          "label": "6 horas."
+        },
+        {
+          "key": "d",
+          "label": "9 horas."
+        }
+      ],
+      "explanation": "La moda es el dato que más se repite: 8 horas, con 8 estudiantes (la barra más alta).",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m5-monedas",
+      "type": "single_choice",
+      "stem": "**11.** Sofía lanza dos monedas y afirma: «La probabilidad de obtener dos caras es 1/3, porque hay tres resultados: dos caras, dos sellos o una de cada una». ¿Es correcto su razonamiento?",
+      "options": [
+        {
+          "key": "a",
+          "label": "No: hay cuatro resultados igual de probables (CC, CS, SC, SS), así que es 1/4.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Sí, porque hay tres resultados posibles."
+        },
+        {
+          "key": "c",
+          "label": "No, es 1/2 porque cada moneda tiene dos lados."
+        },
+        {
+          "key": "d",
+          "label": "Sí, porque las dos monedas son iguales."
+        }
+      ],
+      "explanation": "«Una de cada una» puede ocurrir de dos maneras (CS y SC), así que no es tan probable como «dos caras». De 4 casos igual de probables, solo 1 es CC: **1/4**.",
+      "difficulty": 4,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m6-porcentaje",
+      "type": "single_choice",
+      "stem": "**12.** Un producto sube 10 % y luego baja 10 %. Juan dice que quedó al mismo precio. ¿Tiene razón?",
+      "options": [
+        {
+          "key": "a",
+          "label": "No: si costaba $100, subió a $110 y bajó a $99.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Sí, porque 10 % − 10 % = 0."
+        },
+        {
+          "key": "c",
+          "label": "No, quedó más caro que al principio."
+        },
+        {
+          "key": "d",
+          "label": "Sí, porque los porcentajes siempre se cancelan."
+        }
+      ],
+      "explanation": "El segundo 10 % se calcula sobre un valor mayor (110), así que se resta más de lo que se sumó: 110 − 11 = 99.",
+      "difficulty": 4,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "c1-celula-vegetal",
+      "type": "single_choice",
+      "stem": "**13.** ¿Qué estructuras tienen las células vegetales y **no** las animales?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Pared celular y cloroplastos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Núcleo."
+        },
+        {
+          "key": "c",
+          "label": "Membrana celular."
+        },
+        {
+          "key": "d",
+          "label": "Mitocondrias."
+        }
+      ],
+      "explanation": "Núcleo, membrana y mitocondrias están en ambas. La pared celular y los cloroplastos son propios de las células vegetales.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-velocidad",
+      "type": "single_choice",
+      "stem": "**14.** Un carro recorre 120 km en 2 horas a velocidad constante. ¿Cuál es su velocidad?",
+      "options": [
+        {
+          "key": "a",
+          "label": "60 km/h",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "240 km/h"
+        },
+        {
+          "key": "c",
+          "label": "120 km/h"
+        },
+        {
+          "key": "d",
+          "label": "30 km/h"
+        }
+      ],
+      "explanation": "Velocidad = distancia ÷ tiempo = 120 km ÷ 2 h = **60 km/h**.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c3-reaccion",
+      "type": "single_choice",
+      "stem": "**15.** Al mezclar vinagre con bicarbonato de sodio se forman muchas burbujas. Esto indica que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "Ocurre una reacción química que produce un gas (dióxido de carbono).",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Solo hay un cambio de estado."
+        },
+        {
+          "key": "c",
+          "label": "El vinagre empieza a hervir."
+        },
+        {
+          "key": "d",
+          "label": "El bicarbonato se derrite."
+        }
+      ],
+      "explanation": "Las burbujas son un gas nuevo que no existía antes: señal de un **cambio químico**.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c4-resorte",
+      "type": "single_choice",
+      "stem": "**16.** Un estudiante midió cuánto se estira un resorte al colgarle distintas masas:\n\n| Masa | Estiramiento |\n|---|---|\n| 100 g | 2 cm |\n| 200 g | 4 cm |\n| 300 g | 6 cm |\n\nSi cuelga 250 g, ¿cuánto se espera que se estire?",
+      "options": [
+        {
+          "key": "a",
+          "label": "5 cm",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "2,5 cm"
+        },
+        {
+          "key": "c",
+          "label": "7 cm"
+        },
+        {
+          "key": "d",
+          "label": "10 cm"
+        }
+      ],
+      "explanation": "El estiramiento es proporcional a la masa: 2 cm por cada 100 g. Para 250 g: 2,5 × 2 = **5 cm**.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "c5-truchas",
+      "type": "single_choice",
+      "stem": "**17.** En una laguna de páramo se introducen truchas, que se alimentan de las ranas nativas. ¿Qué efecto es más probable?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Disminuye la población de ranas y se afectan los animales que dependen de ellas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Aumenta la población de ranas."
+        },
+        {
+          "key": "c",
+          "label": "No cambia nada en el ecosistema."
+        },
+        {
+          "key": "d",
+          "label": "Las truchas se vuelven herbívoras."
+        }
+      ],
+      "explanation": "Una especie introducida que depreda a las nativas reduce sus poblaciones y altera la cadena alimenticia.",
+      "difficulty": 3,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c6-variables",
+      "type": "single_choice",
+      "stem": "**18.** Para saber si la temperatura afecta la germinación del maíz, se ponen recipientes a 10 °C, 20 °C y 30 °C. ¿Qué debe mantenerse **igual** en todos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "El tipo y la cantidad de semillas, el agua y la luz.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La temperatura."
+        },
+        {
+          "key": "c",
+          "label": "Nada: todo puede cambiar."
+        },
+        {
+          "key": "d",
+          "label": "Solo el color del recipiente."
+        }
+      ],
+      "explanation": "La temperatura es la variable que se cambia a propósito. Todo lo demás debe ser igual para que la comparación sea justa.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "s1-tutela",
+      "type": "single_choice",
+      "stem": "**19.** ¿Qué mecanismo puede usar una persona para pedir a un juez la protección inmediata de sus derechos fundamentales?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La acción de tutela.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El referendo."
+        },
+        {
+          "key": "c",
+          "label": "La consulta popular."
+        },
+        {
+          "key": "d",
+          "label": "El cabildo abierto."
+        }
+      ],
+      "explanation": "La **tutela** (artículo 86 de la Constitución) protege derechos fundamentales de forma rápida. Los otros son mecanismos de participación ciudadana.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-ramas",
+      "type": "single_choice",
+      "stem": "**20.** ¿Qué rama del poder público hace las leyes en Colombia?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La rama legislativa (el Congreso).",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La rama ejecutiva."
+        },
+        {
+          "key": "c",
+          "label": "La rama judicial."
+        },
+        {
+          "key": "d",
+          "label": "Los organismos de control."
+        }
+      ],
+      "explanation": "El Congreso, formado por el Senado y la Cámara de Representantes, es la rama legislativa.",
+      "difficulty": 1,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s3-humedal",
+      "type": "single_choice",
+      "stem": "**21.** Se propone construir una vía que atraviesa un humedal. Los transportadores dicen que reduce los tiempos de viaje; los ambientalistas, que destruye el hábitat de muchas especies. ¿Qué pregunta ayuda a tener en cuenta **ambas** perspectivas?",
+      "options": [
+        {
+          "key": "a",
+          "label": "¿Existe un trazado alternativo que mejore la movilidad sin destruir el humedal?",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "¿Cuánto dinero ganarán los transportadores?"
+        },
+        {
+          "key": "c",
+          "label": "¿Qué grupo tiene más personas?"
+        },
+        {
+          "key": "d",
+          "label": "¿Por qué los ambientalistas no usan carro?"
+        }
+      ],
+      "explanation": "Es la única pregunta que busca atender a la vez la necesidad de movilidad y la protección del ecosistema.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s4-ciberacoso",
+      "type": "single_choice",
+      "stem": "**22.** Un compañero recibe mensajes ofensivos en el chat del curso. ¿Qué acción es más adecuada?",
+      "options": [
+        {
+          "key": "a",
+          "label": "No reenviar los mensajes, apoyar al compañero e informar a un docente o adulto de confianza.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Responder con más insultos."
+        },
+        {
+          "key": "c",
+          "label": "Salirse del grupo sin decir nada."
+        },
+        {
+          "key": "d",
+          "label": "Compartir los mensajes en otros grupos."
+        }
+      ],
+      "explanation": "Frenar la difusión, acompañar a la víctima y buscar ayuda de un adulto son las acciones que protegen sus derechos.",
+      "difficulty": 2,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s5-veda",
+      "type": "single_choice",
+      "stem": "**23.** Un municipio prohíbe la pesca en una ciénaga durante la temporada de reproducción de los peces. ¿Qué efecto a largo plazo busca?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Que los peces se reproduzcan y haya pesca suficiente en el futuro.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Que los pescadores se vayan del municipio para siempre."
+        },
+        {
+          "key": "c",
+          "label": "Que la ciénaga se seque."
+        },
+        {
+          "key": "d",
+          "label": "Que el precio del pescado suba para siempre."
+        }
+      ],
+      "explanation": "La **veda** sacrifica la pesca por un tiempo corto para que la población de peces se recupere y la pesca sea sostenible.",
+      "difficulty": 3,
+      "competency": "SC-3"
+    },
+    {
+      "key": "s6-noticia",
+      "type": "single_choice",
+      "stem": "**24.** Antes de compartir una noticia en redes sociales, ¿qué es lo más recomendable?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Verificar la fuente y si otros medios confiables la confirman.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Compartirla rápido para que muchos se enteren."
+        },
+        {
+          "key": "c",
+          "label": "Creerla si tiene muchos «me gusta»."
+        },
+        {
+          "key": "d",
+          "label": "Compartir solo el titular."
+        }
+      ],
+      "explanation": "Verificar evita difundir información falsa, que puede afectar a personas y comunidades.",
+      "difficulty": 2,
+      "competency": "SC-3"
+    }
+  ]
+}

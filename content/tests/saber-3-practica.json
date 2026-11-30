@@ -1,0 +1,528 @@
+{
+  "key": "saber-3-practica",
+  "type": "mock_exam",
+  "title": "Prueba de práctica tipo Saber 3.º",
+  "description": "20 preguntas de **Lenguaje** y **Matemáticas**, las áreas de Saber 3.º, con **40 minutos**. Algunas preguntas comparten un mismo texto o gráfica, como en la prueba.\n\n**Importante:** Esta prueba es de **práctica** y fue creada por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por área y las explicaciones de cada pregunta.",
+  "minGrade": 3,
+  "maxGrade": 3,
+  "timeLimitSeconds": 2400,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "l1-materiales",
+      "type": "single_choice",
+      "stem": "**Lee el texto y responde las preguntas 1 a 6.**\n\n> **La cometa de Mateo**\n>\n> Mateo y su abuela hicieron una cometa con papel de colores, palos de bambú y una cola de trapo. El domingo subieron a la loma del barrio, pero no había viento. Esperaron sentados sobre la hierba comiendo mango biche con sal. De pronto, las hojas de los árboles comenzaron a moverse.\n>\n> —¡Ahora! —gritó la abuela.\n>\n> Mateo corrió y la cometa subió tan alto que parecía un pájaro rojo y amarillo. Al bajar de la loma, Mateo dijo que ese había sido el mejor domingo del año.\n\n**1.** ¿Con qué materiales hicieron la cometa?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Papel de colores, palos de bambú y una cola de trapo.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Plástico, alambre y cuerda."
+        },
+        {
+          "key": "c",
+          "label": "Cartón, hojas de árbol y lana."
+        }
+      ],
+      "explanation": "El texto lo dice al comienzo: «papel de colores, palos de bambú y una cola de trapo».",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l2-esperar",
+      "type": "single_choice",
+      "stem": "**2.** ¿Por qué Mateo y su abuela tuvieron que esperar en la loma?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque no había viento.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque estaba lloviendo."
+        },
+        {
+          "key": "c",
+          "label": "Porque la cometa estaba rota."
+        }
+      ],
+      "explanation": "El texto dice que subieron a la loma «pero no había viento»; sin viento la cometa no puede volar.",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l3-senal",
+      "type": "single_choice",
+      "stem": "**3.** ¿Qué parte del texto muestra que llegó el viento?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Las hojas de los árboles comenzaron a moverse.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Comieron mango biche con sal."
+        },
+        {
+          "key": "c",
+          "label": "Mateo bajó de la loma."
+        }
+      ],
+      "explanation": "Las hojas se mueven cuando sopla el viento. Justo después la abuela grita «¡Ahora!».",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l4-orden",
+      "type": "single_choice",
+      "stem": "**4.** ¿Qué pasó **primero** en la historia?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Mateo y su abuela hicieron la cometa.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La cometa subió muy alto."
+        },
+        {
+          "key": "c",
+          "label": "Mateo dijo que fue el mejor domingo del año."
+        }
+      ],
+      "explanation": "Para volar la cometa primero había que hacerla. Lo demás pasa después, en la loma.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l5-comparacion",
+      "type": "single_choice",
+      "stem": "**5.** «La cometa subió tan alto que **parecía un pájaro rojo y amarillo**». Esto quiere decir que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "La cometa volaba alto y tenía esos colores.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La cometa se convirtió en un pájaro."
+        },
+        {
+          "key": "c",
+          "label": "Un pájaro rompió la cometa."
+        }
+      ],
+      "explanation": "Es una comparación: la cometa se veía como un pájaro porque volaba alto y era de colores. No se convirtió en un pájaro de verdad.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l6-sentimiento",
+      "type": "single_choice",
+      "stem": "**6.** ¿Cómo se sintió Mateo al final de la historia?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Feliz.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Aburrido."
+        },
+        {
+          "key": "c",
+          "label": "Asustado."
+        }
+      ],
+      "explanation": "Mateo dijo que ese «había sido el mejor domingo del año»: eso muestra que estaba feliz.",
+      "difficulty": 1,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l7-libros",
+      "type": "single_choice",
+      "stem": "**Lee el aviso y responde las preguntas 7 a 10.**\n\n> **BIBLIOTECA ESCOLAR «RINCÓN DE LETRAS»**\n>\n> Horario: lunes a viernes, de 7:00 a. m. a 12:00 m.\n>\n> Puedes llevar a casa **1 libro por 8 días**.\n>\n> Cuida los libros: no los rayes ni los mojes.\n>\n> ¡Te esperamos!\n\n**7.** ¿Cuántos libros puedes llevar a casa?",
+      "options": [
+        {
+          "key": "a",
+          "label": "1 libro.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "8 libros."
+        },
+        {
+          "key": "c",
+          "label": "12 libros."
+        }
+      ],
+      "explanation": "El aviso dice «1 libro por 8 días». El 8 indica los días, no la cantidad de libros.",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l8-proposito",
+      "type": "single_choice",
+      "stem": "**8.** ¿Para qué se escribió este aviso?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Para informar cómo usar la biblioteca.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Para contar un cuento."
+        },
+        {
+          "key": "c",
+          "label": "Para vender libros."
+        }
+      ],
+      "explanation": "El aviso da el horario y las reglas de préstamo: su propósito es **informar**.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l9-sabado",
+      "type": "single_choice",
+      "stem": "**9.** Sara quiere ir a la biblioteca un **sábado**. ¿Qué le pasará?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La encontrará cerrada, porque solo abre de lunes a viernes.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Podrá llevarse dos libros."
+        },
+        {
+          "key": "c",
+          "label": "La atenderán hasta las 12 de la noche."
+        }
+      ],
+      "explanation": "El horario es de lunes a viernes. El sábado no está incluido.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l10-recomendacion",
+      "type": "single_choice",
+      "stem": "**10.** «Cuida los libros: no los rayes ni los mojes». Esta oración es:",
+      "options": [
+        {
+          "key": "a",
+          "label": "Una recomendación.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Una pregunta."
+        },
+        {
+          "key": "c",
+          "label": "Un saludo."
+        }
+      ],
+      "explanation": "Le dice al lector qué debe hacer para cuidar los libros: es una recomendación.",
+      "difficulty": 1,
+      "competency": "LC-2"
+    },
+    {
+      "key": "m1-naranjas",
+      "type": "single_choice",
+      "stem": "**11.** En una tienda hay 3 canastas con 8 naranjas cada una. ¿Cuántas naranjas hay en total?",
+      "options": [
+        {
+          "key": "a",
+          "label": "24 naranjas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "11 naranjas."
+        },
+        {
+          "key": "c",
+          "label": "38 naranjas."
+        }
+      ],
+      "explanation": "Son 3 grupos de 8: 8 + 8 + 8 = 3 × 8 = **24**. Sumar 3 + 8 = 11 es un error común.",
+      "difficulty": 1,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-grafica-mas",
+      "type": "single_choice",
+      "stem": "**12.** Observa la gráfica. ¿Qué fruta eligieron **más** estudiantes?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "Fruta favorita del grado 3.º",
+        "unit": "estudiantes",
+        "max": 10,
+        "step": 1,
+        "bars": [
+          {
+            "label": "Mango",
+            "value": 9
+          },
+          {
+            "label": "Banano",
+            "value": 5
+          },
+          {
+            "label": "Fresa",
+            "value": 7
+          },
+          {
+            "label": "Piña",
+            "value": 3
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "Mango.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Fresa."
+        },
+        {
+          "key": "c",
+          "label": "Piña."
+        }
+      ],
+      "explanation": "La barra más alta es la del mango, con 9 estudiantes.",
+      "difficulty": 1,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m3-grafica-diferencia",
+      "type": "single_choice",
+      "stem": "**13.** Según la misma gráfica, ¿cuántos estudiantes **más** eligieron fresa que piña?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "Fruta favorita del grado 3.º",
+        "unit": "estudiantes",
+        "max": 10,
+        "step": 1,
+        "bars": [
+          {
+            "label": "Mango",
+            "value": 9
+          },
+          {
+            "label": "Banano",
+            "value": 5
+          },
+          {
+            "label": "Fresa",
+            "value": 7
+          },
+          {
+            "label": "Piña",
+            "value": 3
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "4 estudiantes más.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "10 estudiantes más."
+        },
+        {
+          "key": "c",
+          "label": "3 estudiantes más."
+        }
+      ],
+      "explanation": "Fresa tiene 7 y piña 3: 7 − 3 = **4**. Sumar (7 + 3 = 10) responde otra pregunta.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m4-vueltas",
+      "type": "single_choice",
+      "stem": "**14.** Luisa tenía $5.000 y compró un cuaderno de $3.200. ¿Cuánto dinero le quedó?",
+      "options": [
+        {
+          "key": "a",
+          "label": "$1.800",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "$2.200"
+        },
+        {
+          "key": "c",
+          "label": "$8.200"
+        }
+      ],
+      "explanation": "Se resta: 5.000 − 3.200 = **1.800**. Sumar daría 8.200, que es más de lo que tenía.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m5-valor-posicional",
+      "type": "single_choice",
+      "stem": "**15.** ¿Qué número es 400 + 30 + 6?",
+      "options": [
+        {
+          "key": "a",
+          "label": "436",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "463"
+        },
+        {
+          "key": "c",
+          "label": "4.306"
+        }
+      ],
+      "explanation": "4 centenas, 3 decenas y 6 unidades forman el **436**.",
+      "difficulty": 1,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m6-pares",
+      "type": "single_choice",
+      "stem": "**16.** Pedro dice: «Todos los números que terminan en 0 son pares». ¿Tiene razón?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Sí, porque 10, 20, 30… se pueden repartir en dos grupos iguales.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "No, porque 30 es impar."
+        },
+        {
+          "key": "c",
+          "label": "No, porque el 0 no es un número."
+        }
+      ],
+      "explanation": "Un número que termina en 0 es un número de decenas completas, y cada decena (10) se reparte en dos grupos de 5. Por eso siempre es par.",
+      "difficulty": 3,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m7-arepa",
+      "type": "single_choice",
+      "stem": "**17.** Juan partió una arepa en partes iguales y se comió la parte coloreada. ¿Qué parte de la arepa se comió?",
+      "widget": {
+        "kind": "fraction",
+        "shape": "circle",
+        "parts": 4,
+        "shaded": 1
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "1/4 (un cuarto).",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "1/3 (un tercio)."
+        },
+        {
+          "key": "c",
+          "label": "4/1"
+        }
+      ],
+      "explanation": "La arepa tiene **4 partes iguales** y Juan se comió **1**: un cuarto, 1/4.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m8-hora",
+      "type": "single_choice",
+      "stem": "**18.** Una clase empieza a las 8:00 a. m. y dura 45 minutos. ¿A qué hora termina?",
+      "options": [
+        {
+          "key": "a",
+          "label": "A las 8:45 a. m.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "A las 9:45 a. m."
+        },
+        {
+          "key": "c",
+          "label": "A las 8:15 a. m."
+        }
+      ],
+      "explanation": "Se suman 45 minutos a las 8:00 y se llega a las **8:45**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m9-cuadrado",
+      "type": "single_choice",
+      "stem": "**19.** ¿Qué figura tiene **4 lados iguales** y 4 esquinas iguales?",
+      "options": [
+        {
+          "key": "a",
+          "label": "El cuadrado.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El triángulo."
+        },
+        {
+          "key": "c",
+          "label": "El círculo."
+        }
+      ],
+      "explanation": "El triángulo tiene 3 lados y el círculo no tiene lados. El **cuadrado** tiene 4 lados iguales.",
+      "difficulty": 1,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m10-secuencia",
+      "type": "single_choice",
+      "stem": "**20.** Observa la secuencia: 5, 10, 15, 20, … ¿Qué número sigue y por qué?",
+      "options": [
+        {
+          "key": "a",
+          "label": "25, porque cada vez se suma 5.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "30, porque cada vez se suma 10."
+        },
+        {
+          "key": "c",
+          "label": "21, porque cada vez se suma 1."
+        }
+      ],
+      "explanation": "De un número al siguiente siempre se suman 5: 20 + 5 = **25**.",
+      "difficulty": 2,
+      "competency": "MAT-3"
+    }
+  ]
+}

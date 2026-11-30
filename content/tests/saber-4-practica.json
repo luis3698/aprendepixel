@@ -1,0 +1,532 @@
+{
+  "key": "saber-4-practica",
+  "type": "mock_exam",
+  "title": "Prueba de práctica de 4.º (Lenguaje, Matemáticas y Ciencias)",
+  "description": "18 preguntas de **Lenguaje**, **Matemáticas** y **Ciencias Naturales** con **40 minutos**. Saber no tiene prueba oficial de 4.º: esta práctica sirve de puente entre Saber 3.º y Saber 5.º.\n\n**Importante:** Esta prueba es de **práctica** y fue creada por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por área y las explicaciones de cada pregunta.",
+  "minGrade": 4,
+  "maxGrade": 4,
+  "timeLimitSeconds": 2400,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "l1-propuesta",
+      "type": "single_choice",
+      "stem": "**Lee el texto y responde las preguntas 1 a 6.**\n\n> **La minga del barrio**\n>\n> En el barrio Las Brisas, la quebrada estaba llena de basura. Doña Rosa propuso hacer una minga: cada familia llevaría guantes, bolsas y algo para compartir. Al principio solo llegaron cinco personas y algunos vecinos se burlaban: «Eso no sirve; la gente volverá a botar basura». Sin embargo, después de dos horas, más vecinos se unieron. Al final del día recogieron cuarenta bolsas y los niños pintaron un letrero: «Esta quebrada es de todos. ¡Cuidémosla!». Desde entonces, cada mes el barrio hace una minga.\n\n**1.** ¿Qué propuso doña Rosa?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Hacer una minga para limpiar la quebrada.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Cerrar la quebrada con un muro."
+        },
+        {
+          "key": "c",
+          "label": "Pagarle a una empresa para que limpiara."
+        },
+        {
+          "key": "d",
+          "label": "Mudarse a otro barrio."
+        }
+      ],
+      "explanation": "El texto dice que «doña Rosa propuso hacer una minga» porque la quebrada estaba llena de basura.",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "l2-burla",
+      "type": "single_choice",
+      "stem": "**2.** ¿Por qué algunos vecinos se burlaban?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque creían que la gente volvería a botar basura.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque no les gustaba doña Rosa."
+        },
+        {
+          "key": "c",
+          "label": "Porque la quebrada quedaba muy lejos."
+        },
+        {
+          "key": "d",
+          "label": "Porque no había bolsas."
+        }
+      ],
+      "explanation": "Lo dicen ellos mismos: «Eso no sirve; la gente volverá a botar basura».",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l3-minga",
+      "type": "single_choice",
+      "stem": "**3.** Por lo que se cuenta en el texto, una **minga** es:",
+      "options": [
+        {
+          "key": "a",
+          "label": "Un trabajo colectivo en el que la comunidad se une por un bien común.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Un tipo de basura."
+        },
+        {
+          "key": "c",
+          "label": "Una fiesta de cumpleaños."
+        },
+        {
+          "key": "d",
+          "label": "Un letrero pintado."
+        }
+      ],
+      "explanation": "Las pistas del texto (cada familia lleva guantes y bolsas, trabajan juntos y recogen basura) muestran que es un **trabajo en comunidad**.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "l4-ensenanza",
+      "type": "single_choice",
+      "stem": "**4.** ¿Cuál es la enseñanza principal del texto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Cuando una comunidad trabaja unida puede cambiar las cosas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Es mejor no ayudar si pocos ayudan."
+        },
+        {
+          "key": "c",
+          "label": "Las quebradas no se pueden limpiar."
+        },
+        {
+          "key": "d",
+          "label": "Solo los adultos pueden cuidar el ambiente."
+        }
+      ],
+      "explanation": "Aunque al comienzo eran pocos, el barrio unido logró limpiar la quebrada y mantener la costumbre.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l5-letrero",
+      "type": "single_choice",
+      "stem": "**5.** El letrero «Esta quebrada es de todos. ¡Cuidémosla!» busca:",
+      "options": [
+        {
+          "key": "a",
+          "label": "Invitar a todos a cuidar la quebrada.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Prohibir la entrada a la quebrada."
+        },
+        {
+          "key": "c",
+          "label": "Vender la quebrada."
+        },
+        {
+          "key": "d",
+          "label": "Contar cuántas bolsas se recogieron."
+        }
+      ],
+      "explanation": "El verbo «cuidémosla» es una invitación dirigida a todos.",
+      "difficulty": 2,
+      "competency": "LC-3"
+    },
+    {
+      "key": "l6-frecuencia",
+      "type": "single_choice",
+      "stem": "**6.** Desde entonces, ¿cada cuánto hace el barrio una minga?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Cada mes.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Cada día."
+        },
+        {
+          "key": "c",
+          "label": "Cada año."
+        },
+        {
+          "key": "d",
+          "label": "Nunca más."
+        }
+      ],
+      "explanation": "La última oración dice: «Desde entonces, cada mes el barrio hace una minga».",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "m1-bus",
+      "type": "single_choice",
+      "stem": "**7.** Un bus lleva 36 pasajeros. En una parada se bajan 9 y suben 14. ¿Cuántos pasajeros lleva ahora?",
+      "options": [
+        {
+          "key": "a",
+          "label": "41",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "31"
+        },
+        {
+          "key": "c",
+          "label": "59"
+        },
+        {
+          "key": "d",
+          "label": "13"
+        }
+      ],
+      "explanation": "Primero se restan los que bajan: 36 − 9 = 27. Luego se suman los que suben: 27 + 14 = **41**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-bocadillos",
+      "type": "single_choice",
+      "stem": "**8.** Se reparten 72 bocadillos en 8 bolsas con la misma cantidad. ¿Cuántos bocadillos van en cada bolsa?",
+      "options": [
+        {
+          "key": "a",
+          "label": "9",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "8"
+        },
+        {
+          "key": "c",
+          "label": "64"
+        },
+        {
+          "key": "d",
+          "label": "80"
+        }
+      ],
+      "explanation": "Repartir en partes iguales es dividir: 72 ÷ 8 = **9**, porque 8 × 9 = 72.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m3-recta",
+      "type": "single_choice",
+      "stem": "**9.** La recta de 0 a 1 está dividida en partes iguales. ¿Qué fracción señala el punto?",
+      "widget": {
+        "kind": "number_line",
+        "min": 0,
+        "max": 1,
+        "step": 0.25,
+        "labelEvery": 4,
+        "fractions": true,
+        "point": 0.75
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "3/4",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "1/3"
+        },
+        {
+          "key": "c",
+          "label": "3/5"
+        },
+        {
+          "key": "d",
+          "label": "4/3"
+        }
+      ],
+      "explanation": "Entre 0 y 1 hay **4 partes iguales** (cuartos) y el punto está en la tercera marca: **3/4**.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m4-perimetro",
+      "type": "single_choice",
+      "stem": "**10.** Un jardín rectangular mide 6 m de largo y 4 m de ancho. ¿Cuántos metros de cerca se necesitan para rodearlo?",
+      "options": [
+        {
+          "key": "a",
+          "label": "20 m",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "24 m"
+        },
+        {
+          "key": "c",
+          "label": "10 m"
+        },
+        {
+          "key": "d",
+          "label": "14 m"
+        }
+      ],
+      "explanation": "Rodear el jardín es calcular su **perímetro**: 6 + 4 + 6 + 4 = 20 m. 24 sería el área (6 × 4), que mide otra cosa.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m5-equivalentes",
+      "type": "single_choice",
+      "stem": "**11.** Ana dice que 2/4 de una pizza es lo mismo que 1/2 de la misma pizza. ¿Tiene razón?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Sí, porque 2/4 y 1/2 representan la misma parte del entero.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "No, porque 4 es mayor que 2."
+        },
+        {
+          "key": "c",
+          "label": "No, porque 2/4 tiene más partes y por eso es más pizza."
+        },
+        {
+          "key": "d",
+          "label": "Sí, porque las dos fracciones tienen el número 2."
+        }
+      ],
+      "explanation": "Si la pizza se parte en 4 y se toman 2, se tiene la mitad. 2/4 y 1/2 son **fracciones equivalentes**.",
+      "difficulty": 3,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m6-agua",
+      "type": "single_choice",
+      "stem": "**12.** Observa la gráfica. ¿En qué semana ahorraron **menos** agua?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "Litros de agua ahorrados en el colegio",
+        "unit": "litros",
+        "max": 50,
+        "step": 5,
+        "bars": [
+          {
+            "label": "Semana 1",
+            "value": 20
+          },
+          {
+            "label": "Semana 2",
+            "value": 35
+          },
+          {
+            "label": "Semana 3",
+            "value": 25
+          },
+          {
+            "label": "Semana 4",
+            "value": 40
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "En la semana 1.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "En la semana 2."
+        },
+        {
+          "key": "c",
+          "label": "En la semana 3."
+        },
+        {
+          "key": "d",
+          "label": "En la semana 4."
+        }
+      ],
+      "explanation": "La barra más baja es la de la semana 1, con 20 litros.",
+      "difficulty": 1,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "c1-fotosintesis",
+      "type": "single_choice",
+      "stem": "**13.** ¿Qué necesitan las plantas para fabricar su propio alimento?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Luz solar, agua y dióxido de carbono del aire.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Solo tierra."
+        },
+        {
+          "key": "c",
+          "label": "Solo agua con azúcar."
+        },
+        {
+          "key": "d",
+          "label": "Oscuridad y frío."
+        }
+      ],
+      "explanation": "En la **fotosíntesis** la planta usa la luz del Sol, el agua y el dióxido de carbono para producir su alimento.",
+      "difficulty": 2,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-hielo",
+      "type": "single_choice",
+      "stem": "**14.** Un vaso con hielo se deja al sol y el hielo se vuelve agua. Esto ocurre porque:",
+      "options": [
+        {
+          "key": "a",
+          "label": "El calor hace que el agua pase de sólido a líquido.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El vaso produce agua."
+        },
+        {
+          "key": "c",
+          "label": "El frío del vaso derrite el hielo."
+        },
+        {
+          "key": "d",
+          "label": "El hielo se convierte en aire."
+        }
+      ],
+      "explanation": "Al recibir calor, el hielo (agua sólida) se **funde** y pasa a estado líquido.",
+      "difficulty": 1,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c3-semillas",
+      "type": "single_choice",
+      "stem": "**15.** Camila quiere saber si las semillas de fríjol germinan mejor con luz o en la oscuridad. ¿Cuál experimento le sirve?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Poner semillas iguales con la misma cantidad de agua: unas con luz y otras a oscuras.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Poner unas semillas con luz y agua, y otras a oscuras sin agua."
+        },
+        {
+          "key": "c",
+          "label": "Poner todas las semillas a la luz."
+        },
+        {
+          "key": "d",
+          "label": "Regar solo las semillas que están a oscuras."
+        }
+      ],
+      "explanation": "Para comparar, **solo debe cambiar la luz**. Si también cambia el agua, no se sabría cuál de las dos causó la diferencia.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "c4-vertebrado",
+      "type": "single_choice",
+      "stem": "**16.** ¿Cuál de estos animales es **vertebrado** (tiene columna vertebral)?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La iguana.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La lombriz."
+        },
+        {
+          "key": "c",
+          "label": "La mariposa."
+        },
+        {
+          "key": "d",
+          "label": "El caracol."
+        }
+      ],
+      "explanation": "La iguana es un reptil y tiene esqueleto interno con columna. Los otros tres son invertebrados.",
+      "difficulty": 1,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c5-cadena",
+      "type": "single_choice",
+      "stem": "**17.** En una cadena alimenticia: pasto → conejo → zorro. Si desaparecen los conejos, ¿qué les pasa primero a los zorros?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Tendrán menos alimento.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Empezarán a comer pasto."
+        },
+        {
+          "key": "c",
+          "label": "Aumentarán en número."
+        },
+        {
+          "key": "d",
+          "label": "No les pasará nada."
+        }
+      ],
+      "explanation": "Los zorros se alimentan de conejos: si estos desaparecen, los zorros se quedan sin una fuente de alimento.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c6-planta",
+      "type": "single_choice",
+      "stem": "**18.** Un grupo midió una planta durante 15 días:\n\n| Día | Altura |\n|---|---|\n| 1 | 2 cm |\n| 5 | 4 cm |\n| 10 | 7 cm |\n| 15 | 9 cm |\n\n¿Qué conclusión se puede sacar?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La planta creció con el paso de los días.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La planta se encogió."
+        },
+        {
+          "key": "c",
+          "label": "La planta creció 10 cm cada día."
+        },
+        {
+          "key": "d",
+          "label": "La planta dejó de crecer el día 5."
+        }
+      ],
+      "explanation": "La altura aumenta en cada medición: de 2 cm a 9 cm en 15 días.",
+      "difficulty": 2,
+      "competency": "CN-3"
+    }
+  ]
+}

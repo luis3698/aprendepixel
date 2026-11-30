@@ -1,11 +1,28 @@
 <script setup lang="ts">
-useSeoMeta({ title: 'Simulacros', description: 'Simulacros de práctica tipo Saber 11 con resultados por área y competencia.' })
+useSeoMeta({ title: 'Simulacros', description: 'Pruebas de práctica tipo Saber 3.º, 5.º, 9.º y 11, con tiempo límite y resultados por área.' })
 
-type List = {
-  tests: { key: string; title: string; minGrade: number | null; maxGrade: number | null; timeLimitSeconds: number | null; questionCount: number; last: { pct: number; submittedAt: string | null } | null }[]
+type Test = {
+  key: string
+  title: string
+  minGrade: number | null
+  maxGrade: number | null
+  timeLimitSeconds: number | null
+  questionCount: number
+  recommended: boolean
+  last: { pct: number; submittedAt: string | null } | null
 }
 const { user } = useAuth()
-const { data, error, refresh } = await useFetch<List>('/api/tests', { query: { type: 'mock_exam' } })
+const { data, error, refresh } = await useFetch<{ grade: number | null; tests: Test[] }>('/api/tests', { query: { type: 'mock_exam' } })
+
+/** Primaria y básica (3.º a 9.º) por un lado; media (Saber 11) por otro. */
+const groups = computed(() => {
+  const tests = data.value?.tests ?? []
+  return [
+    { id: 'basica', title: 'Primaria y secundaria básica', intro: 'Práctica para los grados que presentan Saber 3.º, 5.º y 9.º (y un puente para 4.º).', tests: tests.filter((t) => (t.maxGrade ?? 11) <= 9) },
+    { id: 'media', title: 'Saber 11', intro: 'Las cinco pruebas de Saber 11: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés.', tests: tests.filter((t) => (t.maxGrade ?? 11) > 9) },
+  ].filter((g) => g.tests.length)
+})
+const gradeText = (t: Test) => (!t.minGrade ? '' : t.maxGrade && t.maxGrade !== t.minGrade ? `${t.minGrade}.º y ${t.maxGrade}.º` : `${t.minGrade}.º`)
 </script>
 
 <template>
@@ -14,25 +31,36 @@ const { data, error, refresh } = await useFetch<List>('/api/tests', { query: { t
       <h1 class="pixel-title text-lg">Simulacros</h1>
       <CursosNav />
       <p class="mt-2 max-w-prose text-muted">
-        Practica con preguntas en el estilo de las cinco pruebas de Saber 11, con tiempo límite y resultados por área y competencia.
+        Pruebas de práctica con tiempo límite, en el estilo de las pruebas Saber, con resultados por área y competencia y la explicación de cada pregunta.
       </p>
       <UiAlert tone="info">
-        Son simulacros de práctica creados por AprendePixel: no usan preguntas ni la escala del ICFES y no predicen tu resultado oficial.
+        Son pruebas de práctica creadas por AprendePixel: no usan preguntas ni la escala del ICFES y no predicen tu resultado oficial.
       </UiAlert>
     </header>
 
     <UiAlert v-if="error" tone="error">No pudimos cargar los simulacros. <button class="underline" @click="() => refresh()">Reintentar</button></UiAlert>
 
-    <ul v-else class="grid gap-4 md:grid-cols-2">
-      <li v-for="t in data?.tests" :key="t.key" class="pixel-frame relative flex flex-col gap-3 p-5">
-        <p class="text-xs font-bold text-accent">Recomendado para {{ t.minGrade }}.º y {{ t.maxGrade }}.º</p>
-        <h2 class="text-xl font-bold">
-          <NuxtLink :to="user ? `/simulacros/${t.key}` : { path: '/acceso', query: { volver: `/simulacros/${t.key}` } }" class="after:absolute after:inset-0 hover:text-accent">{{ t.title }}</NuxtLink>
-        </h2>
-        <p class="text-sm text-muted">{{ t.questionCount }} preguntas · {{ t.timeLimitSeconds ? `${Math.round(t.timeLimitSeconds / 60)} minutos` : 'sin límite' }}</p>
-        <p v-if="t.last" class="text-sm">Tu último resultado: <strong>{{ t.last.pct }}%</strong></p>
-        <p v-if="!user" class="text-xs text-muted">Ingresa para presentarlo.</p>
-      </li>
-    </ul>
+    <template v-else>
+    <section v-for="g in groups" :key="g.id" class="flex flex-col gap-3" :aria-labelledby="`grupo-${g.id}`">
+      <div>
+        <h2 :id="`grupo-${g.id}`" class="text-lg font-bold">{{ g.title }}</h2>
+        <p class="text-sm text-muted">{{ g.intro }}</p>
+      </div>
+      <ul class="grid gap-4 md:grid-cols-2">
+        <li v-for="t in g.tests" :key="t.key" class="pixel-frame relative flex flex-col gap-3 p-5" :class="t.recommended && 'border-accent'">
+          <p class="flex flex-wrap items-center gap-2 text-xs font-bold text-accent">
+            <span>Para {{ gradeText(t) }} grado</span>
+            <span v-if="t.recommended" class="rounded bg-accent px-2 py-0.5 text-accent-ink">Recomendada para ti</span>
+          </p>
+          <h3 class="text-xl font-bold">
+            <NuxtLink :to="user ? `/simulacros/${t.key}` : { path: '/acceso', query: { volver: `/simulacros/${t.key}` } }" class="after:absolute after:inset-0 hover:text-accent">{{ t.title }}</NuxtLink>
+          </h3>
+          <p class="text-sm text-muted">{{ t.questionCount }} preguntas · {{ t.timeLimitSeconds ? `${Math.round(t.timeLimitSeconds / 60)} minutos` : 'sin límite' }}</p>
+          <p v-if="t.last" class="text-sm">Tu último resultado: <strong>{{ t.last.pct }}%</strong></p>
+          <p v-if="!user" class="text-xs text-muted">Ingresa para presentarla.</p>
+        </li>
+      </ul>
+    </section>
+    </template>
   </div>
 </template>
