@@ -1,0 +1,437 @@
+{
+  "slug": "lectura-poesia-6-8",
+  "title": "Poesía y lenguaje figurado",
+  "summary": "Lee poemas originales y descubre versos, estrofas, rima, comparaciones y metáforas.",
+  "description": "Un curso para **6.º a 8.º** con poemas escritos para AprendePixel sobre paisajes colombianos. Aprenderás la estructura del poema y a interpretar el lenguaje figurado.",
+  "area": "lectura",
+  "grades": [
+    6,
+    7,
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 50,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "LC-1",
+    "LC-2",
+    "LC-3"
+  ],
+  "objectives": [
+    "Reconocer versos, estrofas y rima.",
+    "Identificar comparaciones, metáforas y personificaciones.",
+    "Interpretar el sentido de un poema."
+  ],
+  "glossary": [
+    {
+      "term": "verso",
+      "definition": "Cada **línea** de un poema."
+    },
+    {
+      "term": "estrofa",
+      "definition": "Grupo de versos separado por un espacio."
+    },
+    {
+      "term": "metáfora",
+      "definition": "Decir que algo **es** otra cosa para expresar una idea: «el río es una serpiente de plata»."
+    },
+    {
+      "term": "comparación",
+      "definition": "Relacionar dos cosas con **como**: «blanco como la nieve»."
+    }
+  ],
+  "modules": [
+    {
+      "key": "estructura",
+      "title": "La forma del poema",
+      "lessons": [
+        {
+          "key": "versos-estrofas",
+          "title": "Versos y estrofas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-versos",
+              "type": "numeric",
+              "stem": "¿Cuántos versos tiene el poema completo?",
+              "value": 6,
+              "tolerance": 0,
+              "explanation": "Hay 4 versos en la primera estrofa y 2 en la segunda.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "unit": "versos"
+            },
+            {
+              "key": "p1-estrofas",
+              "type": "numeric",
+              "stem": "¿Cuántas estrofas tiene el poema?",
+              "value": 2,
+              "tolerance": 0,
+              "explanation": "Los versos están separados en **2** grupos.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "unit": "estrofas"
+            }
+          ]
+        },
+        {
+          "key": "rima",
+          "title": "La rima",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-rima",
+              "type": "single_choice",
+              "stem": "¿Qué palabra rima con «paciente» en el poema?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "gente",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "lana"
+                },
+                {
+                  "key": "c",
+                  "label": "brisa"
+                }
+              ],
+              "explanation": "pac**iente** / g**ente**: rima en *-ente*.",
+              "difficulty": 2,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p2-tipo",
+              "type": "single_choice",
+              "stem": "«casa» y «alma» comparten las vocales a-a. ¿Qué rima tienen?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Asonante.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Consonante."
+                },
+                {
+                  "key": "c",
+                  "label": "No riman."
+                }
+              ],
+              "explanation": "Solo coinciden las **vocales**: asonante.",
+              "difficulty": 3,
+              "competency": "LC-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La forma del poema",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-libre",
+            "type": "true_false",
+            "stem": "Un poema sin rima no puede ser poesía.",
+            "answer": false,
+            "explanation": "El **verso libre** no tiene rima y es poesía.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q1-verso",
+            "type": "single_choice",
+            "stem": "¿Qué es un verso?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cada línea de un poema.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Un grupo de estrofas."
+              },
+              {
+                "key": "c",
+                "label": "El título del poema."
+              }
+            ],
+            "explanation": "El verso es la **línea** del poema.",
+            "difficulty": 1,
+            "competency": "LC-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "figurado",
+      "title": "El lenguaje figurado",
+      "lessons": [
+        {
+          "key": "figuras",
+          "title": "Comparación, metáfora y personificación",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p3-figura",
+              "type": "single_choice",
+              "stem": "«Despierta el frailejón con su abrigo de lana». ¿Qué figura es?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Personificación.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Comparación."
+                },
+                {
+                  "key": "c",
+                  "label": "Rima asonante."
+                }
+              ],
+              "explanation": "El frailejón «despierta» y tiene «abrigo»: actúa como persona.",
+              "difficulty": 3,
+              "competency": "LC-2"
+            },
+            {
+              "key": "p3-metafora",
+              "type": "single_choice",
+              "stem": "¿Cuál es una **metáfora**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tus ojos son dos luceros.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Corre como el viento."
+                },
+                {
+                  "key": "c",
+                  "label": "La puerta se abrió."
+                }
+              ],
+              "explanation": "Dice que los ojos **son** luceros, sin «como».",
+              "difficulty": 3,
+              "competency": "LC-2"
+            }
+          ]
+        },
+        {
+          "key": "interpretar",
+          "title": "Interpretar un poema",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-idea",
+              "type": "single_choice",
+              "stem": "¿Qué idea transmite el poema «Mañana en el páramo»?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El páramo protege el agua que usan las personas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los páramos son lugares calientes."
+                },
+                {
+                  "key": "c",
+                  "label": "La niebla es peligrosa."
+                }
+              ],
+              "explanation": "«Guardián del agua… cuida lo que bebe la gente».",
+              "difficulty": 3,
+              "competency": "LC-3"
+            },
+            {
+              "key": "p4-apoyo",
+              "type": "single_choice",
+              "stem": "¿Qué expresión del poema apoya la idea de **protección**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Guardián del agua.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Abrigo de lana."
+                },
+                {
+                  "key": "c",
+                  "label": "Sin prisa."
+                }
+              ],
+              "explanation": "Un guardián **protege**.",
+              "difficulty": 3,
+              "competency": "LC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El lenguaje figurado",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-comparacion",
+            "type": "single_choice",
+            "stem": "¿Cuál es una comparación?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Tu voz es suave como la seda.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Tu voz es seda."
+              },
+              {
+                "key": "c",
+                "label": "La seda es suave."
+              }
+            ],
+            "explanation": "Usa **como** para relacionar dos cosas.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q2-sentido",
+            "type": "single_choice",
+            "stem": "«El agua baja cantando hacia el valle». ¿Qué sugiere «cantando»?",
+            "options": [
+              {
+                "key": "a",
+                "label": "El sonido alegre del agua al correr.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Que el agua tiene boca."
+              },
+              {
+                "key": "c",
+                "label": "Que hay un concierto en el valle."
+              }
+            ],
+            "explanation": "Es una imagen para **sentir** el sonido del agua.",
+            "difficulty": 3,
+            "competency": "LC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Poesía y lenguaje figurado",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-estrofa",
+        "type": "single_choice",
+        "stem": "¿Qué es una estrofa?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un grupo de versos.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Una palabra que rima."
+          },
+          {
+            "key": "c",
+            "label": "Una línea del poema."
+          }
+        ],
+        "explanation": "La estrofa agrupa versos.",
+        "difficulty": 1,
+        "competency": "LC-1"
+      },
+      {
+        "key": "f-figura",
+        "type": "single_choice",
+        "stem": "«La luna nos miraba desde el cielo». ¿Qué figura literaria es?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Personificación.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Comparación."
+          },
+          {
+            "key": "c",
+            "label": "Verso libre."
+          }
+        ],
+        "explanation": "La luna «mira» como una persona.",
+        "difficulty": 3,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-rima",
+        "type": "single_choice",
+        "stem": "¿Qué par de palabras tiene rima consonante?",
+        "options": [
+          {
+            "key": "a",
+            "label": "canción / corazón",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "mesa / cama"
+          },
+          {
+            "key": "c",
+            "label": "sol / río"
+          }
+        ],
+        "explanation": "Coinciden vocales y consonantes: *-ón*.",
+        "difficulty": 2,
+        "competency": "LC-1"
+      },
+      {
+        "key": "f-interpretar",
+        "type": "single_choice",
+        "stem": "¿Cómo se debe sostener una interpretación de un poema?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Con palabras o versos del mismo poema.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Con lo que uno quiera, sin relación con el texto."
+          },
+          {
+            "key": "c",
+            "label": "Contando las letras."
+          }
+        ],
+        "explanation": "Toda interpretación se apoya en el **texto**.",
+        "difficulty": 3,
+        "competency": "LC-3"
+      }
+    ]
+  }
+}

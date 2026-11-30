@@ -1,0 +1,428 @@
+{
+  "slug": "lectura-fabulas-4-5",
+  "title": "Fábulas y moralejas",
+  "summary": "Lee fábulas originales, reconoce sus partes y descubre la enseñanza que deja cada una.",
+  "description": "Un curso para **4.º y 5.º** con fábulas creadas para AprendePixel, protagonizadas por animales de Colombia. Aprenderás a reconocer los personajes y sus rasgos, el conflicto y la moraleja, y a opinar sobre ella.",
+  "area": "lectura",
+  "grades": [
+    4,
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 50,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "LC-1",
+    "LC-2",
+    "LC-3"
+  ],
+  "objectives": [
+    "Reconocer las características de una fábula.",
+    "Identificar los rasgos de los personajes.",
+    "Explicar la moraleja y relacionarla con situaciones reales."
+  ],
+  "glossary": [
+    {
+      "term": "fábula",
+      "definition": "Relato corto, casi siempre con **animales** que hablan, que deja una **enseñanza**."
+    },
+    {
+      "term": "moraleja",
+      "definition": "Enseñanza que deja una fábula."
+    },
+    {
+      "term": "personificación",
+      "definition": "Dar cualidades humanas (hablar, pensar) a animales u objetos."
+    }
+  ],
+  "modules": [
+    {
+      "key": "que-es-fabula",
+      "title": "¿Qué es una fábula?",
+      "lessons": [
+        {
+          "key": "la-fabula",
+          "title": "La guacamaya presumida",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-por-que",
+              "type": "single_choice",
+              "stem": "¿Por qué la guacamaya no ayudó a construir el nido?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque no quería dañar sus plumas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque estaba enferma."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque no sabía volar."
+                }
+              ],
+              "explanation": "Ella dijo: «Podría dañar mis plumas».",
+              "difficulty": 2,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p1-personif",
+              "type": "single_choice",
+              "stem": "¿Qué rasgo de las fábulas aparece cuando la guacamaya **dice** algo?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La personificación: un animal que habla como persona.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La rima."
+                },
+                {
+                  "key": "c",
+                  "label": "Una noticia."
+                }
+              ],
+              "explanation": "Los animales que hablan y piensan muestran la **personificación**.",
+              "difficulty": 2,
+              "competency": "LC-2"
+            }
+          ]
+        },
+        {
+          "key": "rasgos",
+          "title": "Rasgos de los personajes",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-carpinteros",
+              "type": "single_choice",
+              "stem": "¿Qué palabra describe mejor a los carpinteros?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Generosos.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Presumidos."
+                },
+                {
+                  "key": "c",
+                  "label": "Perezosos."
+                }
+              ],
+              "explanation": "Invitaron a la guacamaya a su nido aunque ella no ayudó: son **generosos**.",
+              "difficulty": 2,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p2-deducir",
+              "type": "true_false",
+              "stem": "En las fábulas, los rasgos de los personajes muchas veces se deducen de lo que hacen.",
+              "answer": true,
+              "explanation": "Lo que hace y dice un personaje revela cómo es.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: ¿Qué es una fábula?",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-final",
+            "type": "single_choice",
+            "stem": "¿Qué cambio vive la guacamaya al final?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Siente vergüenza y entiende su error.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Se vuelve más presumida."
+              },
+              {
+                "key": "c",
+                "label": "Se va a otro bosque."
+              }
+            ],
+            "explanation": "El texto dice que, «avergonzada, entendió» la enseñanza.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q1-tipo",
+            "type": "single_choice",
+            "stem": "¿Qué parte de una fábula es «la belleza no sirve de mucho si no se acompaña de un buen corazón»?",
+            "options": [
+              {
+                "key": "a",
+                "label": "La moraleja.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El título."
+              },
+              {
+                "key": "c",
+                "label": "La descripción del lugar."
+              }
+            ],
+            "explanation": "Es la **enseñanza** final: la moraleja.",
+            "difficulty": 1,
+            "competency": "LC-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "moraleja",
+      "title": "La moraleja",
+      "lessons": [
+        {
+          "key": "encontrar-moraleja",
+          "title": "Encontrar la moraleja",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-moraleja",
+              "type": "single_choice",
+              "stem": "¿Cuál es la moraleja de «La tortuga y el chigüiro»?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La constancia vale más que la rapidez.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los chigüiros comen mucha hierba."
+                },
+                {
+                  "key": "c",
+                  "label": "Es mejor dormir de día."
+                }
+              ],
+              "explanation": "La tortuga gana por **no detenerse**: la enseñanza es sobre la constancia.",
+              "difficulty": 3,
+              "competency": "LC-3"
+            },
+            {
+              "key": "p3-por-que",
+              "type": "single_choice",
+              "stem": "¿Por qué perdió el chigüiro?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque se distrajo y se quedó dormido.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque era más lento."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque la tortuga lo engañó."
+                }
+              ],
+              "explanation": "El texto dice que «se distrajo comiendo hierba y se quedó dormido».",
+              "difficulty": 2,
+              "competency": "LC-1"
+            }
+          ]
+        },
+        {
+          "key": "opinar",
+          "title": "Opinar sobre la moraleja",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-opinion",
+              "type": "single_choice",
+              "stem": "¿Cuál de estas es una opinión **bien sustentada**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Estoy de acuerdo porque, cuando practico fútbol cada semana, mejoro más que si juego una vez al mes.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Me gustó."
+                },
+                {
+                  "key": "c",
+                  "label": "La fábula es larga."
+                }
+              ],
+              "explanation": "Dice si está de acuerdo, **por qué** y da un **ejemplo**.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            },
+            {
+              "key": "p4-situacion",
+              "type": "true_false",
+              "stem": "La moraleja de una fábula puede servir en situaciones de la vida real.",
+              "answer": true,
+              "explanation": "Las moralejas son enseñanzas generales para cualquier persona.",
+              "difficulty": 1,
+              "competency": "LC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La moraleja",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-aplicar",
+            "type": "single_choice",
+            "stem": "Lucía deja la tarea para el último momento y se apura. ¿Qué fábula del curso le daría un buen consejo?",
+            "options": [
+              {
+                "key": "a",
+                "label": "La tortuga y el chigüiro.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La guacamaya presumida."
+              },
+              {
+                "key": "c",
+                "label": "Ninguna: las fábulas no dan consejos."
+              }
+            ],
+            "explanation": "La enseñanza sobre la **constancia** se aplica a hacer las cosas poco a poco.",
+            "difficulty": 3,
+            "competency": "LC-3"
+          },
+          {
+            "key": "q2-general",
+            "type": "single_choice",
+            "stem": "¿Cómo debe ser una buena moraleja?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una enseñanza que sirva para cualquier persona.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Un resumen de todo lo que pasó."
+              },
+              {
+                "key": "c",
+                "label": "El nombre del animal protagonista."
+              }
+            ],
+            "explanation": "La moraleja es **general**, no un resumen.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Fábulas y moralejas",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-fabula",
+        "type": "single_choice",
+        "stem": "¿Qué texto es una fábula?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un relato corto en el que una hormiga y un grillo conversan y que deja una enseñanza.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Una noticia sobre el clima."
+          },
+          {
+            "key": "c",
+            "label": "Una receta de arepas."
+          }
+        ],
+        "explanation": "Animales que hablan + enseñanza = **fábula**.",
+        "difficulty": 2,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-rasgo",
+        "type": "single_choice",
+        "stem": "Un zorro le dice a todos que es el más listo, pero cae en su propia trampa. ¿Cómo es el zorro?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Arrogante.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Humilde."
+          },
+          {
+            "key": "c",
+            "label": "Generoso."
+          }
+        ],
+        "explanation": "Presumir de ser «el más listo» muestra arrogancia.",
+        "difficulty": 2,
+        "competency": "LC-1"
+      },
+      {
+        "key": "f-moraleja",
+        "type": "single_choice",
+        "stem": "Una ardilla guarda semillas en verano y en invierno tiene comida; su vecina, que no guardó, pasa hambre. ¿Cuál es la moraleja?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Es sabio prepararse para el futuro.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El invierno es frío."
+          },
+          {
+            "key": "c",
+            "label": "Las ardillas comen semillas."
+          }
+        ],
+        "explanation": "La enseñanza general: **prevenir y prepararse**.",
+        "difficulty": 3,
+        "competency": "LC-3"
+      },
+      {
+        "key": "f-personif",
+        "type": "true_false",
+        "stem": "Cuando un animal habla y piensa como persona, hablamos de personificación.",
+        "answer": true,
+        "explanation": "Eso es la **personificación**.",
+        "difficulty": 1,
+        "competency": "LC-2"
+      }
+    ]
+  }
+}

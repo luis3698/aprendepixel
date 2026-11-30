@@ -1,0 +1,427 @@
+{
+  "slug": "lectura-noticias-4-5",
+  "title": "Noticias y textos informativos",
+  "summary": "Reconoce las partes de una noticia, responde las preguntas clave y distingue hechos de opiniones.",
+  "description": "Un curso para **4.º y 5.º** con noticias escolares inventadas para aprender: título, entrada y cuerpo; las preguntas qué, quién, cuándo, dónde, cómo y por qué; y la diferencia entre hechos y opiniones.",
+  "area": "lectura",
+  "grades": [
+    4,
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 50,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "LC-1",
+    "LC-2",
+    "LC-3"
+  ],
+  "objectives": [
+    "Identificar las partes de una noticia.",
+    "Responder las preguntas clave de un texto informativo.",
+    "Distinguir hechos de opiniones."
+  ],
+  "glossary": [
+    {
+      "term": "noticia",
+      "definition": "Texto que **informa** sobre un hecho reciente y real."
+    },
+    {
+      "term": "titular",
+      "definition": "Título de una noticia: resume lo más importante."
+    },
+    {
+      "term": "hecho",
+      "definition": "Algo que **se puede comprobar**."
+    },
+    {
+      "term": "opinión",
+      "definition": "Lo que alguien **piensa o siente** sobre algo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "la-noticia",
+      "title": "La noticia",
+      "lessons": [
+        {
+          "key": "partes-noticia",
+          "title": "Partes de la noticia",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-titular",
+              "type": "single_choice",
+              "stem": "¿Cuál es el titular de la noticia?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Estudiantes de Tunja siembran 200 árboles.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La jornada ambiental reunió a 80 niños y niñas."
+                },
+                {
+                  "key": "c",
+                  "label": "Los árboles ayudarán a proteger el agua."
+                }
+              ],
+              "explanation": "El **titular** es el título de la noticia.",
+              "difficulty": 1,
+              "competency": "LC-2"
+            },
+            {
+              "key": "p1-cuantos",
+              "type": "numeric",
+              "stem": "¿Cuántos estudiantes participaron?",
+              "value": 80,
+              "tolerance": 0,
+              "explanation": "La entrada y el cuerpo dicen **80** estudiantes.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "unit": "estudiantes"
+            }
+          ]
+        },
+        {
+          "key": "preguntas-clave",
+          "title": "Las preguntas clave",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-por-que",
+              "type": "single_choice",
+              "stem": "Según la noticia, ¿por qué se sembraron los árboles?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para proteger el agua de la quebrada.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Para decorar el colegio."
+                },
+                {
+                  "key": "c",
+                  "label": "Para venderlos."
+                }
+              ],
+              "explanation": "El texto dice que los árboles «ayudarán a proteger el agua».",
+              "difficulty": 2,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p2-preguntas",
+              "type": "matching",
+              "stem": "Relaciona cada pregunta con su respuesta en la noticia.",
+              "pairs": [
+                {
+                  "key": "a",
+                  "left": "¿Cuándo?",
+                  "right": "El sábado 5 de octubre"
+                },
+                {
+                  "key": "b",
+                  "left": "¿Dónde?",
+                  "right": "En Tunja"
+                },
+                {
+                  "key": "c",
+                  "left": "¿Quién?",
+                  "right": "80 estudiantes"
+                }
+              ],
+              "explanation": "Cada pregunta clave tiene su respuesta en el texto.",
+              "difficulty": 2,
+              "competency": "LC-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La noticia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-entrada",
+            "type": "single_choice",
+            "stem": "¿Para qué sirve la entrada de una noticia?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Para ampliar lo que dice el titular.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Para despedirse del lector."
+              },
+              {
+                "key": "c",
+                "label": "Para dar la opinión del periodista."
+              }
+            ],
+            "explanation": "La entrada **amplía** el titular con datos clave.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q1-orden",
+            "type": "true_false",
+            "stem": "En una noticia, lo más importante suele ir al principio.",
+            "answer": true,
+            "explanation": "Titular y entrada concentran lo esencial.",
+            "difficulty": 2,
+            "competency": "LC-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "hechos-opiniones",
+      "title": "Hechos y opiniones",
+      "lessons": [
+        {
+          "key": "hecho-opinion",
+          "title": "Hecho u opinión",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-opinion",
+              "type": "single_choice",
+              "stem": "¿Cuál es una **opinión**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La jornada fue divertidísima.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Participaron 80 estudiantes."
+                },
+                {
+                  "key": "c",
+                  "label": "La quebrada se llama La Vega."
+                }
+              ],
+              "explanation": "«Divertidísima» expresa lo que alguien siente: es opinión.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            },
+            {
+              "key": "p3-hecho",
+              "type": "single_choice",
+              "stem": "¿Cuál es un **hecho**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La alcaldía apoyó la actividad.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los árboles nativos son los más lindos."
+                },
+                {
+                  "key": "c",
+                  "label": "Creo que deberían sembrar más."
+                }
+              ],
+              "explanation": "El apoyo de la alcaldía se puede **comprobar**.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            }
+          ]
+        },
+        {
+          "key": "fuentes",
+          "title": "¿De dónde viene la información?",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-fuente",
+              "type": "single_choice",
+              "stem": "En la cita de la lección, ¿cuál es la fuente?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El coordinador del grupo ecológico.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los árboles."
+                },
+                {
+                  "key": "c",
+                  "label": "La quebrada."
+                }
+              ],
+              "explanation": "La cita dice quién habló: **el coordinador**.",
+              "difficulty": 2,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p4-anonimo",
+              "type": "true_false",
+              "stem": "Un mensaje anónimo en redes siempre es confiable.",
+              "answer": false,
+              "explanation": "Sin fuente conocida hay que **verificar** antes de creer.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Hechos y opiniones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-opiniones",
+            "type": "multi_choice",
+            "stem": "Elige **todas** las opiniones.",
+            "options": [
+              {
+                "key": "a",
+                "label": "La feria fue aburrida.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Me parece que el salón es pequeño.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La feria empezó a las 8 a. m."
+              },
+              {
+                "key": "d",
+                "label": "Asistieron 300 personas."
+              }
+            ],
+            "explanation": "Las opiniones expresan lo que alguien **piensa o siente**.",
+            "difficulty": 3,
+            "competency": "LC-3"
+          },
+          {
+            "key": "q2-confiable",
+            "type": "single_choice",
+            "stem": "¿Qué información es más confiable sobre un cierre de vías?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un comunicado de la alcaldía publicado en su página oficial.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Un audio reenviado sin saber quién lo grabó."
+              },
+              {
+                "key": "c",
+                "label": "Un comentario anónimo."
+              }
+            ],
+            "explanation": "La fuente **oficial e identificada** es la más confiable.",
+            "difficulty": 3,
+            "competency": "LC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Noticias y textos informativos",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-partes",
+        "type": "single_choice",
+        "stem": "¿Qué parte de la noticia resume lo más importante en pocas palabras?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El titular.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El cuerpo."
+          },
+          {
+            "key": "c",
+            "label": "La última frase."
+          }
+        ],
+        "explanation": "El **titular** resume lo esencial.",
+        "difficulty": 1,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-cuando",
+        "type": "single_choice",
+        "stem": "«El viernes, en Pasto, la banda escolar ganó el concurso departamental». ¿Cuándo ocurrió?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El viernes.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "En Pasto."
+          },
+          {
+            "key": "c",
+            "label": "La banda escolar."
+          }
+        ],
+        "explanation": "**¿Cuándo?** → el viernes.",
+        "difficulty": 2,
+        "competency": "LC-1"
+      },
+      {
+        "key": "f-opinion",
+        "type": "single_choice",
+        "stem": "¿Cuál es una opinión?",
+        "options": [
+          {
+            "key": "a",
+            "label": "La banda tocó mejor que nadie.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La banda tiene 25 integrantes."
+          },
+          {
+            "key": "c",
+            "label": "El concurso fue en Pasto."
+          }
+        ],
+        "explanation": "«Mejor que nadie» es una valoración: **opinión**.",
+        "difficulty": 2,
+        "competency": "LC-3"
+      },
+      {
+        "key": "f-fuente",
+        "type": "true_false",
+        "stem": "Antes de compartir una noticia conviene saber cuál es su fuente.",
+        "answer": true,
+        "explanation": "Conocer la fuente ayuda a decidir si es confiable.",
+        "difficulty": 2,
+        "competency": "LC-3"
+      }
+    ]
+  }
+}

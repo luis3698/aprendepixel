@@ -1,0 +1,452 @@
+{
+  "slug": "lectura-argumentos-6-8",
+  "title": "Opiniones y argumentos",
+  "summary": "Identifica la tesis de un texto, los argumentos que la apoyan y evalúa si son sólidos.",
+  "description": "Un curso para **6.º a 8.º** sobre textos argumentativos breves: tesis, argumentos, conectores y contraargumentos, con temas cercanos como el uso del agua o la jornada escolar.",
+  "area": "lectura",
+  "grades": [
+    6,
+    7,
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 55,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "LC-1",
+    "LC-2",
+    "LC-3"
+  ],
+  "objectives": [
+    "Identificar la tesis de un texto argumentativo.",
+    "Reconocer argumentos y conectores.",
+    "Evaluar la solidez de un argumento."
+  ],
+  "glossary": [
+    {
+      "term": "tesis",
+      "definition": "Idea principal que el autor **defiende** en un texto argumentativo."
+    },
+    {
+      "term": "argumento",
+      "definition": "Razón que **apoya** la tesis."
+    },
+    {
+      "term": "contraargumento",
+      "definition": "Razón que se **opone** a la tesis."
+    },
+    {
+      "term": "conector",
+      "definition": "Palabra que **une** ideas y muestra su relación: porque, sin embargo, por lo tanto."
+    }
+  ],
+  "modules": [
+    {
+      "key": "tesis-argumentos",
+      "title": "Tesis y argumentos",
+      "lessons": [
+        {
+          "key": "la-tesis",
+          "title": "La tesis",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-tesis",
+              "type": "single_choice",
+              "stem": "¿Cuál es la tesis del texto?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los colegios deberían recoger el agua lluvia.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En muchos municipios hay temporadas secas."
+                },
+                {
+                  "key": "c",
+                  "label": "Las canaletas son baratas."
+                }
+              ],
+              "explanation": "Es la idea que el autor **defiende**; lo demás la apoya.",
+              "difficulty": 2,
+              "competency": "LC-2"
+            },
+            {
+              "key": "p1-discutible",
+              "type": "true_false",
+              "stem": "Una tesis es una afirmación con la que alguien podría no estar de acuerdo.",
+              "answer": true,
+              "explanation": "Por eso necesita argumentos.",
+              "difficulty": 2,
+              "competency": "LC-3"
+            }
+          ]
+        },
+        {
+          "key": "argumentos",
+          "title": "Los argumentos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p2-args",
+              "type": "multi_choice",
+              "stem": "Elige los argumentos que usa el texto del agua lluvia.",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Recoger la lluvia es barato.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Falta agua en temporadas secas.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El agua lluvia es dulce."
+                },
+                {
+                  "key": "d",
+                  "label": "Los tanques son de colores."
+                }
+              ],
+              "explanation": "El texto menciona la necesidad, el costo y el aprendizaje.",
+              "difficulty": 2,
+              "competency": "LC-1"
+            },
+            {
+              "key": "p2-conector",
+              "type": "single_choice",
+              "stem": "En «Además, recoger la lluvia es barato», ¿qué indica **además**?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que se agrega otro argumento.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que viene una conclusión opuesta."
+                },
+                {
+                  "key": "c",
+                  "label": "Que termina el texto."
+                }
+              ],
+              "explanation": "**Además** suma una razón más.",
+              "difficulty": 2,
+              "competency": "LC-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Tesis y argumentos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-identificar",
+            "type": "single_choice",
+            "stem": "«Debería haber más ciclorrutas en la ciudad, porque reducen el ruido y la contaminación.» ¿Cuál es el argumento?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Reducen el ruido y la contaminación.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Debería haber más ciclorrutas."
+              },
+              {
+                "key": "c",
+                "label": "La ciudad."
+              }
+            ],
+            "explanation": "Después de **porque** viene la razón que apoya la tesis.",
+            "difficulty": 3,
+            "competency": "LC-2"
+          },
+          {
+            "key": "q1-solido",
+            "type": "single_choice",
+            "stem": "¿Qué argumento es más sólido para defender un descanso más largo?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Estudios muestran que una pausa activa mejora la concentración.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Porque sí."
+              },
+              {
+                "key": "c",
+                "label": "Porque a mí me gusta jugar."
+              }
+            ],
+            "explanation": "Se apoya en **evidencia** y se relaciona con la tesis.",
+            "difficulty": 3,
+            "competency": "LC-3"
+          }
+        ]
+      }
+    },
+    {
+      "key": "evaluar",
+      "title": "Evaluar argumentos",
+      "lessons": [
+        {
+          "key": "contraargumentos",
+          "title": "Contraargumentos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p3-contra",
+              "type": "single_choice",
+              "stem": "En el fragmento, ¿cuál es el contraargumento?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los tanques pueden criar zancudos.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Hay que limpiar cada mes."
+                },
+                {
+                  "key": "c",
+                  "label": "El riesgo desaparece."
+                }
+              ],
+              "explanation": "Es la objeción que se opone a la tesis.",
+              "difficulty": 3,
+              "competency": "LC-2"
+            },
+            {
+              "key": "p3-conector",
+              "type": "single_choice",
+              "stem": "¿Qué conector introduce la respuesta al contraargumento?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sin embargo.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Además."
+                },
+                {
+                  "key": "c",
+                  "label": "Por ejemplo."
+                }
+              ],
+              "explanation": "**Sin embargo** marca oposición.",
+              "difficulty": 2,
+              "competency": "LC-2"
+            }
+          ]
+        },
+        {
+          "key": "falacias",
+          "title": "Argumentos débiles",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-falacia",
+              "type": "single_choice",
+              "stem": "«No apoyes su propuesta de reciclaje: ni siquiera es buena en matemáticas.» ¿Qué error comete?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ataca a la persona en vez de su idea.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Usa demasiados datos."
+                },
+                {
+                  "key": "c",
+                  "label": "Generaliza a partir de un estudio."
+                }
+              ],
+              "explanation": "La nota en matemáticas no tiene que ver con el reciclaje.",
+              "difficulty": 3,
+              "competency": "LC-3"
+            },
+            {
+              "key": "p4-generalizar",
+              "type": "single_choice",
+              "stem": "«Dos compañeros no hicieron la tarea; los jóvenes de hoy son irresponsables.» ¿Qué falacia es?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Generalizar con pocos casos.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Atacar a la persona."
+                },
+                {
+                  "key": "c",
+                  "label": "Ninguna: es un buen argumento."
+                }
+              ],
+              "explanation": "Dos casos no permiten hablar de todos los jóvenes.",
+              "difficulty": 3,
+              "competency": "LC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Evaluar argumentos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-fortalece",
+            "type": "single_choice",
+            "stem": "¿Por qué responder a un contraargumento fortalece un texto?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Porque muestra que el autor consideró las objeciones.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Porque lo hace más largo."
+              },
+              {
+                "key": "c",
+                "label": "Porque cambia la tesis."
+              }
+            ],
+            "explanation": "Anticipar objeciones da **solidez**.",
+            "difficulty": 3,
+            "competency": "LC-3"
+          },
+          {
+            "key": "q2-mayoria",
+            "type": "true_false",
+            "stem": "«Todos lo hacen» es una buena razón para demostrar que algo está bien.",
+            "answer": false,
+            "explanation": "Es la falacia de seguir a la mayoría.",
+            "difficulty": 2,
+            "competency": "LC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Opiniones y argumentos",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-tesis",
+        "type": "single_choice",
+        "stem": "«El colegio debería tener huerta, porque enseña ciencias y da alimentos.» ¿Cuál es la tesis?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El colegio debería tener huerta.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Enseña ciencias."
+          },
+          {
+            "key": "c",
+            "label": "Da alimentos."
+          }
+        ],
+        "explanation": "Es lo que se defiende; lo demás son argumentos.",
+        "difficulty": 2,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-tipo-conector",
+        "type": "single_choice",
+        "stem": "¿Qué conector muestra **oposición**?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Aunque.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Además."
+          },
+          {
+            "key": "c",
+            "label": "Por lo tanto."
+          }
+        ],
+        "explanation": "**Aunque** introduce una idea opuesta.",
+        "difficulty": 2,
+        "competency": "LC-2"
+      },
+      {
+        "key": "f-solidez",
+        "type": "single_choice",
+        "stem": "¿Qué hace más sólido un argumento?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Apoyarse en datos o ejemplos verificables.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Repetirlo varias veces."
+          },
+          {
+            "key": "c",
+            "label": "Decirlo en mayúsculas."
+          }
+        ],
+        "explanation": "La **evidencia** sostiene un argumento.",
+        "difficulty": 3,
+        "competency": "LC-3"
+      },
+      {
+        "key": "f-falacia",
+        "type": "single_choice",
+        "stem": "«Esa idea no sirve porque la propuso alguien de otro colegio.» ¿Qué tiene de malo?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Juzga la idea por quién la dijo, no por sus razones.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Nada, es correcto."
+          },
+          {
+            "key": "c",
+            "label": "Que usa un dato falso."
+          }
+        ],
+        "explanation": "Es un ataque a la persona.",
+        "difficulty": 3,
+        "competency": "LC-3"
+      }
+    ]
+  }
+}
