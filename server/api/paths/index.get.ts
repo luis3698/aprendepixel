@@ -1,11 +1,16 @@
-import { asc, eq } from 'drizzle-orm'
+import { and, asc, eq } from 'drizzle-orm'
 import { learningPathCourses, learningPaths } from '../../database/schema'
 
 /** GET /api/paths — rutas de aprendizaje publicadas con progreso del estudiante (si hay sesión). */
 export default defineEventHandler(async (event) => {
   const db = useDb()
   const user = await getSessionUser(event)
-  const paths = await db.select().from(learningPaths).where(eq(learningPaths.status, 'published')).orderBy(asc(learningPaths.sortOrder))
+  const viewer = await viewerFor(event)
+  const paths = await db
+    .select()
+    .from(learningPaths)
+    .where(and(eq(learningPaths.status, 'published'), visibleTo('path_id', learningPaths.id, viewer)))
+    .orderBy(asc(learningPaths.sortOrder))
   const links = await db.select().from(learningPathCourses).orderBy(asc(learningPathCourses.position))
   const progress = await courseProgressMap(user?.id ?? null, [...new Set(links.map((l) => l.courseId))])
 

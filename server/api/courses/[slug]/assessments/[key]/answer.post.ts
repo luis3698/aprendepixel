@@ -10,7 +10,7 @@ import { assessmentAttempts, attemptAnswers } from '../../../../../database/sche
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
   const body = await readValidated(event, z.object({ questionId: z.string().length(26), response: z.unknown() }))
-  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '')
+  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '', event)
   const a = await getAssessmentByKey(course.id, getRouterParam(event, 'key') ?? '')
   if (a.type !== 'practice') throw createError({ statusCode: 400, statusMessage: 'Esta evaluación se entrega completa al final.' })
 

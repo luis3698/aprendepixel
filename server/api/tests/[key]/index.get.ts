@@ -1,7 +1,7 @@
 /** GET /api/tests/:key — información de la prueba y sus preguntas (sin respuestas). Requiere cuenta activa. */
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
-  const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '')
+  const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '', event)
   const last = await lastSubmittedAttempt(user.id, t.id)
   return {
     key: t.key,

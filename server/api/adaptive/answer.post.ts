@@ -9,7 +9,7 @@ import { adaptiveAnswers, adaptiveSkills } from '../../database/schema'
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
   const body = await readValidated(event, z.object({ questionId: z.string().length(26), response: z.unknown() }))
-  const q = await adaptiveQuestionArea(body.questionId)
+  const q = await adaptiveQuestionArea(body.questionId, await viewerFor(event))
   if (!q) throw createError({ statusCode: 404, statusMessage: 'Esta pregunta no está en la práctica adaptativa.' })
 
   const key = (await loadAnswerKeys([q.id])).get(q.id)!

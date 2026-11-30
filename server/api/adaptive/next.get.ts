@@ -15,12 +15,12 @@ export default defineEventHandler(async (event) => {
 
   let area = areas.find((a) => a.code === query.area)
   if (query.area === 'mezcla') {
-    const usable = new Set(await areaIdsWithQuestions(areas.map((a) => a.id), grade))
+    const usable = new Set(await areaIdsWithQuestions(areas.map((a) => a.id), grade, await viewerFor(event)))
     area = areas.filter((a) => usable.has(a.id)).sort((x, y) => x.rating - y.rating || x.answered - y.answered)[0]
   }
   if (!area) throw createError({ statusCode: 404, statusMessage: 'No encontramos esa área.' })
 
-  const bank = await adaptiveBank(area.id, grade)
+  const bank = await adaptiveBank(area.id, grade, await viewerFor(event))
   const seen = await seenQuestions(user.id, area.id)
   let candidates = bank.filter((q) => !skip.has(q.publicId) && !seen.recent.has(q.id))
   if (!candidates.length) candidates = bank.filter((q) => !skip.has(q.publicId))

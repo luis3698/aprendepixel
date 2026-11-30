@@ -17,7 +17,7 @@ export default defineEventHandler(async (event) => {
   const f = parsed.data
   const db = useDb()
 
-  const conditions = [eq(courses.status, 'published')]
+  const conditions = [eq(courses.status, 'published'), visibleTo('course_id', courses.id, await viewerFor(event))]
   if (f.area) conditions.push(eq(subjectAreas.code, f.area))
   if (f.difficulty) conditions.push(eq(courses.difficulty, f.difficulty))
   if (f.maxMinutes) conditions.push(lte(courses.estimatedMinutes, f.maxMinutes))

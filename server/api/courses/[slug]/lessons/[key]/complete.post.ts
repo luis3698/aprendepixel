@@ -7,7 +7,7 @@ import { assessmentAttempts, assessments, attemptAnswers, lessonProgress, lesson
  */
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
-  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '')
+  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '', event)
   const key = getRouterParam(event, 'key') ?? ''
   const db = useDb()
 

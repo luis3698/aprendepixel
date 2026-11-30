@@ -5,10 +5,11 @@ import { courseGrades, courses, grades, learningPathCourses, learningPaths, subj
 export default defineEventHandler(async (event) => {
   const db = useDb()
   const user = await getSessionUser(event)
+  const viewer = await viewerFor(event)
   const [path] = await db
     .select()
     .from(learningPaths)
-    .where(and(eq(learningPaths.slug, getRouterParam(event, 'slug') ?? ''), eq(learningPaths.status, 'published')))
+    .where(and(eq(learningPaths.slug, getRouterParam(event, 'slug') ?? ''), eq(learningPaths.status, 'published'), visibleTo('path_id', learningPaths.id, viewer)))
   if (!path) throw createError({ statusCode: 404, statusMessage: 'Ruta no encontrada.' })
 
   const rows = await db
@@ -26,7 +27,7 @@ export default defineEventHandler(async (event) => {
     .from(learningPathCourses)
     .innerJoin(courses, eq(courses.id, learningPathCourses.courseId))
     .innerJoin(subjectAreas, eq(subjectAreas.id, courses.areaId))
-    .where(and(eq(learningPathCourses.pathId, path.id), eq(courses.status, 'published')))
+    .where(and(eq(learningPathCourses.pathId, path.id), eq(courses.status, 'published'), visibleTo('course_id', courses.id, viewer)))
     .orderBy(asc(learningPathCourses.position))
   const ids = rows.map((r) => r.id)
   const [gradeRows, progress] = await Promise.all([

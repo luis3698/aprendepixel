@@ -1,3 +1,4 @@
+import type { H3Event } from 'h3'
 import { and, desc, eq, inArray, isNull } from 'drizzle-orm'
 import type { AnswerResult, CourseOption } from '../../shared/utils/tests'
 import {
@@ -14,11 +15,21 @@ import {
 } from '../database/schema'
 
 /** Pruebas independientes: diagnósticos y simulacros (assessments sin curso). */
-export async function getStandaloneTest(key: string) {
+/** Prueba publicada y visible para quien hace la petición (las creadas en /admin pueden ser solo para un colegio o grado). */
+export async function getStandaloneTest(key: string, event: H3Event) {
+  const viewer = await viewerFor(event)
   const [t] = await useDb()
     .select()
     .from(assessments)
-    .where(and(eq(assessments.key, key), isNull(assessments.courseId), inArray(assessments.type, ['diagnostic', 'mock_exam'])))
+    .where(
+      and(
+        eq(assessments.key, key),
+        isNull(assessments.courseId),
+        inArray(assessments.type, ['diagnostic', 'mock_exam']),
+        viewer.privileged ? undefined : eq(assessments.isPublished, true),
+        visibleTo('assessment_id', assessments.id, viewer),
+      ),
+    )
   if (!t) throw createError({ statusCode: 404, statusMessage: 'Prueba no encontrada.' })
   return t
 }
@@ -48,14 +59,14 @@ export async function userGrade(userId: number) {
   return p?.n ?? null
 }
 
-/** Cursos publicados (para recomendar) con sus grados. */
-export async function courseOptions(): Promise<CourseOption[]> {
+/** Cursos publicados (para recomendar) con sus grados; solo los visibles para la persona. */
+export async function courseOptions(viewer?: Viewer): Promise<CourseOption[]> {
   const db = useDb()
   const rows = await db
     .select({ id: courses.id, slug: courses.slug, title: courses.title, areaCode: subjectAreas.code })
     .from(courses)
     .innerJoin(subjectAreas, eq(subjectAreas.id, courses.areaId))
-    .where(eq(courses.status, 'published'))
+    .where(and(eq(courses.status, 'published'), viewer ? visibleTo('course_id', courses.id, viewer) : undefined))
   const g = rows.length ? await db.select({ courseId: courseGrades.courseId, n: grades.number }).from(courseGrades).innerJoin(grades, eq(grades.id, courseGrades.gradeId)).where(inArray(courseGrades.courseId, rows.map((r) => r.id))) : []
   return rows.map(({ id, ...r }) => ({ ...r, grades: g.filter((x) => x.courseId === id).map((x) => x.n) }))
 }
@@ -84,7 +95,7 @@ export async function summarizeAttempt(attemptId: number, type: 'diagnostic' | '
     elapsedSeconds: elapsed,
     byArea,
     byCompetency: type === 'mock_exam' ? breakdownByCompetency(results) : [],
-    recommendations: type === 'diagnostic' ? recommendCourses(byArea, await courseOptions(), await userGrade(userId)) : [],
+    recommendations: type === 'diagnostic' ? recommendCourses(byArea, await courseOptions(await viewerForUser(userId)), await userGrade(userId)) : [],
   }
 }
 

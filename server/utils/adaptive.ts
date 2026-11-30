@@ -16,8 +16,14 @@ function bankQuery() {
 }
 
 /** Preguntas candidatas de un área para el grado del estudiante (±1 grado; si no hay, hasta su grado + 1). */
-export async function adaptiveBank(areaId: number, grade: number | null) {
-  const base = and(eq(questions.status, 'published'), eq(assessments.type, 'practice'), eq(courses.status, 'published'), eq(courses.areaId, areaId))
+export async function adaptiveBank(areaId: number, grade: number | null, viewer?: Viewer) {
+  const base = and(
+    eq(questions.status, 'published'),
+    eq(assessments.type, 'practice'),
+    eq(courses.status, 'published'),
+    eq(courses.areaId, areaId),
+    viewer ? visibleTo('course_id', courses.id, viewer) : undefined,
+  )
   if (grade === null) return bankQuery().where(base)
   const inGrades = (min: number, max: number) =>
     sql`EXISTS (SELECT 1 FROM ${courseGrades} cg JOIN ${grades} g ON g.id = cg.grade_id WHERE cg.course_id = ${courses.id} AND g.number BETWEEN ${min} AND ${max})`
@@ -63,16 +69,24 @@ export async function adaptiveAreas(userId: number) {
 }
 
 /** Área de una pregunta de práctica válida para el banco (null si no es elegible). */
-export async function adaptiveQuestionArea(questionPublicId: string) {
+export async function adaptiveQuestionArea(questionPublicId: string, viewer?: Viewer) {
   const [row] = await bankQuery()
-    .where(and(eq(questions.publicId, questionPublicId), eq(questions.status, 'published'), eq(assessments.type, 'practice'), eq(courses.status, 'published')))
+    .where(
+      and(
+        eq(questions.publicId, questionPublicId),
+        eq(questions.status, 'published'),
+        eq(assessments.type, 'practice'),
+        eq(courses.status, 'published'),
+        viewer ? visibleTo('course_id', courses.id, viewer) : undefined,
+      ),
+    )
     .limit(1)
   return row ?? null
 }
 
-export async function areaIdsWithQuestions(ids: number[], grade: number | null) {
+export async function areaIdsWithQuestions(ids: number[], grade: number | null, viewer?: Viewer) {
   const out: number[] = []
-  for (const id of ids) if ((await adaptiveBank(id, grade)).length) out.push(id)
+  for (const id of ids) if ((await adaptiveBank(id, grade, viewer)).length) out.push(id)
   return out
 }
 

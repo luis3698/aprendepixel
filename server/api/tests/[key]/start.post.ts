@@ -8,7 +8,7 @@ import { assessmentAttempts } from '../../../database/schema'
  */
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
-  const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '')
+  const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '', event)
   const db = useDb()
   const now = new Date()
   const limitMs = (t.timeLimitSeconds ?? 0) * 1000

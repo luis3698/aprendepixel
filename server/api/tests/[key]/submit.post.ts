@@ -13,7 +13,7 @@ const GRACE_MS = 30_000
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
   const body = await readValidated(event, z.object({ attemptId: z.string().length(26), answers: z.record(z.string().length(26), z.unknown()) }))
-  const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '')
+  const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '', event)
   const db = useDb()
 
   const [attempt] = await db

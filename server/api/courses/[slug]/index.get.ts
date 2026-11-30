@@ -19,7 +19,7 @@ import {
 
 /** GET /api/courses/:slug — detalle del curso con módulos, lecciones y progreso del estudiante. */
 export default defineEventHandler(async (event) => {
-  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '')
+  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '', event)
   const db = useDb()
   const user = await getSessionUser(event)
 

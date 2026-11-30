@@ -11,7 +11,11 @@ export default defineEventHandler(async (event) => {
   )
   if (data.dueDate && data.dueDate < colombiaDate()) throw createError({ statusCode: 400, statusMessage: 'La fecha límite no puede estar en el pasado.' })
   const db = useDb()
-  const [course] = await db.select({ id: courses.id }).from(courses).where(and(eq(courses.slug, data.courseSlug), eq(courses.status, 'published')))
+  // El docente solo puede asignar cursos que puede ver (los personalizados son de un colegio o grado).
+  const [course] = await db
+    .select({ id: courses.id })
+    .from(courses)
+    .where(and(eq(courses.slug, data.courseSlug), eq(courses.status, 'published'), visibleTo('course_id', courses.id, await viewerFor(event))))
   if (!course) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado.' })
   await db
     .insert(classGroupAssignments)

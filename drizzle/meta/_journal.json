@@ -141,6 +141,13 @@
       "when": 1796003406375,
       "tag": "0019_credentials_valid_since",
       "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "5",
+      "when": 1796003802483,
+      "tag": "0020_admin_content",
+      "breakpoints": true
     }
   ]
 }

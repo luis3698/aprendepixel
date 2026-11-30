@@ -47,6 +47,8 @@ export const assessments = mysqlTable(
     /** Rango de grados recomendado (pruebas independientes: diagnóstico y simulacros). */
     minGrade: tinyint('min_grade', { unsigned: true }),
     maxGrade: tinyint('max_grade', { unsigned: true }),
+    /** Pruebas independientes: visibles para estudiantes solo si están publicadas (las creadas en /admin empiezan sin publicar). */
+    isPublished: boolean('is_published').notNull().default(true),
     /** Clave solo para pruebas sin curso; permite exigir unicidad (MySQL admite varios NULL en un UNIQUE). */
     standaloneKey: varchar('standalone_key', { length: 60 }).generatedAlwaysAs(sql`(CASE WHEN course_id IS NULL THEN \`key\` END)`, { mode: 'virtual' }),
     ...timestamps,

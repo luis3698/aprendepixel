@@ -92,6 +92,17 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - **Panel de acudiente**: el estudiante genera un código personal de un solo uso (vence en 48 h); el acudiente ve su progreso, racha y diagnóstico, y puede ajustar su visibilidad en los puntajes (queda registrado como consentimiento).
 - El estudiante controla todo: puede salir de un grupo o desvincular a un acudiente cuando quiera.
 
+### Sitio de administración (`/admin`)
+
+Un segundo sitio, con diseño sencillo y su propio ingreso (solo cuentas con rol de administrador):
+
+- **Tablero** con totales (estudiantes, activos en 7 y 30 días, lecciones, cursos completados, pruebas) y desgloses por **departamento, municipio, colegio, grado y curso**, con filtros en cascada.
+- **Estudiantes**: listado con ubicación, avance, puntos y última actividad; búsqueda y orden.
+- **Usuarios y roles**: dar o quitar roles (docente, editor, administrador…) y suspender cuentas (también en Firebase).
+- **Contenido**: crear y editar cursos (módulos, lecciones en Markdown, preguntas de los 7 tipos, retos y evaluación final), pruebas y rutas; revisión y publicación con el flujo editorial; editor JSON avanzado.
+- **Contenido personalizado**: cualquier curso, ruta o prueba se puede limitar a ciertos colegios y/o grados.
+- **Solicitudes de colegios**: registrar lo que pide un colegio, crear el contenido, vincularlo (queda limitado a ese colegio y grados) y seguir su estado.
+
 ### App instalable y sin conexión
 - Se puede **instalar** en el celular o el computador (manifiesto e íconos propios).
 - **Descargar un curso** para estudiarlo sin internet: lecciones, prácticas y glosario.

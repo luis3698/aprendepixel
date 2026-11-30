@@ -14,7 +14,15 @@ export default defineEventHandler(async (event) => {
   const [test] = await db
     .select({ id: assessments.id })
     .from(assessments)
-    .where(and(eq(assessments.key, data.testKey), isNull(assessments.courseId), inArray(assessments.type, ['diagnostic', 'mock_exam'])))
+    .where(
+      and(
+        eq(assessments.key, data.testKey),
+        isNull(assessments.courseId),
+        inArray(assessments.type, ['diagnostic', 'mock_exam']),
+        eq(assessments.isPublished, true),
+        visibleTo('assessment_id', assessments.id, await viewerFor(event)),
+      ),
+    )
   if (!test) throw createError({ statusCode: 404, statusMessage: 'Prueba no encontrada.' })
   await db
     .insert(classGroupTestAssignments)

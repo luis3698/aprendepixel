@@ -153,6 +153,13 @@ html.admin-html body {
 .adm-btn:hover {
   background: #1e40af;
 }
+.adm a.adm-btn {
+  color: #fff;
+  text-decoration: none;
+}
+.adm a.adm-btn-ghost {
+  color: #1f2933;
+}
 .adm-btn:disabled {
   opacity: 0.55;
   cursor: not-allowed;

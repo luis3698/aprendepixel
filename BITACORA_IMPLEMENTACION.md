@@ -27,6 +27,15 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - Eliminar cuenta: contraseña reciente (token de menos de 5 min) → se borra en Firebase y luego todo lo local.
 - Desarrollo con el emulador (`npm run firebase:emulador`, proyecto `demo-aprendepixel`). Probado: registro, verificación, ingreso, contraseña incorrecta, restablecimiento y eliminación.
 
+## Sitio de administración `/admin` (solicitud del usuario, 2026-11-30)
+- Diseño propio sencillo (`layouts/admin.vue`, clases `adm-*`), ingreso con Firebase y rol `admin` (`middleware/admin.ts`). Cuenta de prueba: `demo.admin@example.com` (emulador); en producción `npm run admin:crear -- correo`.
+- Tablero (`/api/admin/stats`): totales y desgloses por departamento, municipio, colegio, grado y curso con filtros en cascada; estudiantes (`/api/admin/students`); usuarios y roles (`/api/admin/users`, suspender también deshabilita en Firebase; nadie puede quitarse su propio rol de admin).
+- Contenido: el panel edita el MISMO formato JSON de content/ (exportado de la BD por `server/content/exporter.ts`), lo valida con los mismos esquemas y lo importa con `server/content/importer.ts` (compartido con el script). Lo guardado queda en `admin_content` (migración 0020) y el script de archivos ya no lo sobrescribe. Cursos nuevos en borrador (flujo de revisión); pruebas nuevas sin publicar (`assessments.is_published`); rutas nuevas en borrador.
+- Contenido personalizado: `content_audiences` (curso, ruta o prueba → colegio y/o grado). Sin filas lo ven todos; con filas solo quienes coinciden (editores y admin ven todo; docentes coinciden con cualquier grado de su colegio). Se aplica en catálogo, detalle, lecciones, evaluaciones, rutas, pruebas, recomendaciones, práctica adaptativa y asignaciones de docentes (`server/utils/audience.ts`).
+- Solicitudes de colegios (`school_content_requests`): colegio, tipo, grados, descripción y cargo (sin datos personales); al vincular el contenido se limita al colegio y grados pedidos.
+- Mensajes de validación de Zod en español (`server/plugins/zod-es.ts`).
+- Probado: tablero y filtros, permisos (403/401), roles y suspensión, crear/editar curso desde el formulario, validación, público por colegio y grado (un estudiante de otro colegio no lo ve; uno del colegio y grado sí), solicitudes y vinculación.
+
 ## Fase 7 — Accesibilidad ampliada y app sin conexión
 - Preferencias (`usePreferences`, `PATCH /api/profile/preferences`, columnas ya existentes en `profiles`): tamaño de texto (escala `--text-scale` en `<html>`), `data-contrast="high"` (tokens redefinidos en `main.css`), `data-motion="reduce"`. Script en `<head>` aplica lo guardado en localStorage antes de pintar. Menú `AccessibilityMenu` ("Aa").
 - `ReadAloud`: Web Speech API, por frases, sin autoplay; inglés en en-US. Botón en lecciones; en preguntas si `ttsEnabled`.

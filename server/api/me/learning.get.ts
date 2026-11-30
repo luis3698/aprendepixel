@@ -22,7 +22,7 @@ export default defineEventHandler(async (event) => {
     })
     .from(enrollments)
     .innerJoin(courses, eq(courses.id, enrollments.courseId))
-    .where(and(eq(enrollments.userId, user.id), eq(courses.status, 'published')))
+    .where(and(eq(enrollments.userId, user.id), eq(courses.status, 'published'), visibleTo('course_id', courses.id, await viewerFor(event))))
     .orderBy(desc(enrollments.lastActivityAt))
 
   const list = rows.map((r) => {

@@ -20,7 +20,14 @@ export default defineEventHandler(async (event) => {
       questionCount: sql<number>`(SELECT COUNT(*) FROM ${assessmentQuestions} WHERE ${assessmentQuestions.assessmentId} = ${assessments.id})`,
     })
     .from(assessments)
-    .where(and(isNull(assessments.courseId), eq(assessments.type, type)))
+    .where(
+      and(
+        isNull(assessments.courseId),
+        eq(assessments.type, type),
+        eq(assessments.isPublished, true),
+        visibleTo('assessment_id', assessments.id, await viewerFor(event)),
+      ),
+    )
     .orderBy(asc(assessments.minGrade), asc(assessments.key))
 
   const last = new Map<number, { pct: number; submittedAt: Date | null }>()

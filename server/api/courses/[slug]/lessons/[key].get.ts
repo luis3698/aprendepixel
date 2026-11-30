@@ -4,7 +4,7 @@ import { assessments, glossaryTerms, lessonProgress, lessons, modules } from '..
 /** GET /api/courses/:slug/lessons/:key — contenido de la lección + práctica (sin respuestas). Requiere cuenta activa. */
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
-  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '')
+  const course = await getPublishedCourse(getRouterParam(event, 'slug') ?? '', event)
   const key = getRouterParam(event, 'key') ?? ''
   const db = useDb()
 

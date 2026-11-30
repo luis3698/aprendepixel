@@ -1,3 +1,4 @@
+import type { H3Event } from 'h3'
 import { and, asc, eq, inArray, sql } from 'drizzle-orm'
 import {
   assessmentAttempts,
@@ -18,11 +19,13 @@ import type { Widget } from '../../shared/utils/widgets'
 
 export const SCORING_VERSION = '2026.1'
 
-export async function getPublishedCourse(slug: string) {
+/** Curso publicado y visible para quien hace la petición (contenido personalizado por colegio o grado). */
+export async function getPublishedCourse(slug: string, event: H3Event) {
+  const viewer = await viewerFor(event)
   const [c] = await useDb()
     .select()
     .from(courses)
-    .where(and(eq(courses.slug, slug), eq(courses.status, 'published')))
+    .where(and(eq(courses.slug, slug), eq(courses.status, 'published'), visibleTo('course_id', courses.id, viewer)))
     .limit(1)
   if (!c) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado.' })
   return c

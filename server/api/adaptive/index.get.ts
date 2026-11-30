@@ -3,7 +3,7 @@ export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
   const grade = await userGrade(user.id)
   const areas = await adaptiveAreas(user.id)
-  const withQuestions = new Set(await areaIdsWithQuestions(areas.map((a) => a.id), grade))
+  const withQuestions = new Set(await areaIdsWithQuestions(areas.map((a) => a.id), grade, await viewerFor(event)))
   const forKids = grade !== null && grade <= 5
   return {
     grade,
