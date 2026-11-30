@@ -109,6 +109,11 @@ async function savePrivacy() {
 
     <CuentaAvatarGallery />
 
+    <nav v-if="user?.roles.includes('student')" class="pixel-frame flex flex-wrap gap-3 p-5" aria-label="Mis herramientas de estudio">
+      <NuxtLink to="/apuntes" class="btn btn-secondary">📝 Mi cuaderno de apuntes</NuxtLink>
+      <NuxtLink to="/plan" class="btn btn-secondary">📅 Mi plan de estudio</NuxtLink>
+    </nav>
+
     <CuentaMyCertificates v-if="user?.roles.includes('student')" />
 
     <section class="pixel-frame p-6">

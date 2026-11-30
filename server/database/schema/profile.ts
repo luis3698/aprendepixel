@@ -111,6 +111,8 @@ export const profiles = mysqlTable(
     highContrast: boolean('high_contrast').notNull().default(false),
     reducedMotion: boolean('reduced_motion').notNull().default(false),
     ttsEnabled: boolean('tts_enabled').notNull().default(false),
+    /** Tema de colores: oscuro (por defecto), claro o según el sistema. */
+    theme: mysqlEnum('theme', ['dark', 'light', 'system']).notNull().default('dark'),
     onboardingCompletedAt: datetime('onboarding_completed_at', { mode: 'date', fsp: 3 }),
     ...timestamps,
   },
