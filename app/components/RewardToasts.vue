@@ -9,7 +9,7 @@ const { toasts, dismiss } = useRewards()
       <div
         v-for="t in toasts"
         :key="t.id"
-        class="pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded border-2 bg-surface p-3 shadow-[4px_4px_0_0_#050906]"
+        class="pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded border-2 bg-surface p-3 shadow-[4px_4px_0_0_var(--shadow-ink)]"
         :class="t.kind === 'badge' ? 'border-warning' : 'border-accent'"
       >
         <span :class="t.kind === 'badge' ? 'text-warning' : 'text-accent'"><AppIcon :name="t.kind === 'badge' ? 'trophy' : 'star'" /></span>

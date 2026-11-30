@@ -21,6 +21,7 @@ export default defineEventHandler(async (event) => {
       highContrast: profiles.highContrast,
       reducedMotion: profiles.reducedMotion,
       ttsEnabled: profiles.ttsEnabled,
+      theme: profiles.theme,
       onboardingCompletedAt: profiles.onboardingCompletedAt,
     })
     .from(profiles)

@@ -4,9 +4,10 @@
  * - Sin sesión: solo en este navegador (localStorage, como comodidad; puede no estar disponible).
  * Se aplican como atributos en <html> para que el CSS las use en toda la app.
  */
-export type Preferences = { textSize: number; highContrast: boolean; reducedMotion: boolean; ttsEnabled: boolean }
+export type Theme = 'dark' | 'light' | 'system'
+export type Preferences = { textSize: number; highContrast: boolean; reducedMotion: boolean; ttsEnabled: boolean; theme: Theme }
 
-const DEFAULTS: Preferences = { textSize: 100, highContrast: false, reducedMotion: false, ttsEnabled: false }
+const DEFAULTS: Preferences = { textSize: 100, highContrast: false, reducedMotion: false, ttsEnabled: false, theme: 'dark' }
 const STORAGE_KEY = 'ap-preferencias'
 export const TEXT_SIZES = [90, 100, 115, 130, 150] as const
 
@@ -31,6 +32,16 @@ export function applyPreferences(p: Preferences) {
   html.style.setProperty('--text-scale', String(p.textSize / 100))
   html.dataset.contrast = p.highContrast ? 'high' : 'normal'
   html.dataset.motion = p.reducedMotion ? 'reduce' : 'normal'
+  // Tema: «Automático» sigue al sistema operativo (y cambia si el sistema cambia).
+  const light = p.theme === 'light' || (p.theme === 'system' && window.matchMedia?.('(prefers-color-scheme: light)').matches)
+  html.dataset.theme = light ? 'light' : 'dark'
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#f4f8f5' : '#0b120e')
+}
+if (import.meta.client) {
+  window.matchMedia?.('(prefers-color-scheme: light)').addEventListener?.('change', () => {
+    const p = useState<Preferences>('preferences').value
+    if (p?.theme === 'system') applyPreferences(p)
+  })
 }
 
 export function usePreferences() {
@@ -41,7 +52,7 @@ export function usePreferences() {
   function load() {
     const p = user.value?.profile
     prefs.value = p
-      ? { textSize: p.textSize, highContrast: p.highContrast, reducedMotion: p.reducedMotion, ttsEnabled: p.ttsEnabled }
+      ? { textSize: p.textSize, highContrast: p.highContrast, reducedMotion: p.reducedMotion, ttsEnabled: p.ttsEnabled, theme: p.theme ?? 'dark' }
       : { ...DEFAULTS, ...readLocal() }
     applyPreferences(prefs.value)
     writeLocal(prefs.value)

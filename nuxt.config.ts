@@ -69,7 +69,7 @@ export default defineNuxtConfig({
       // Aplica las preferencias guardadas antes de pintar (evita un destello sin alto contraste o con texto pequeño).
       script: [
         {
-          innerHTML: `try{var p=JSON.parse(localStorage.getItem('ap-preferencias')||'{}'),h=document.documentElement;if(p.textSize)h.style.setProperty('--text-scale',p.textSize/100);if(p.highContrast)h.dataset.contrast='high';if(p.reducedMotion)h.dataset.motion='reduce'}catch(e){}`,
+          innerHTML: `try{var p=JSON.parse(localStorage.getItem('ap-preferencias')||'{}'),h=document.documentElement;if(p.textSize)h.style.setProperty('--text-scale',p.textSize/100);if(p.highContrast)h.dataset.contrast='high';if(p.reducedMotion)h.dataset.motion='reduce';var l=p.theme==='light'||(p.theme==='system'&&matchMedia('(prefers-color-scheme: light)').matches);h.dataset.theme=l?'light':'dark'}catch(e){}`,
           tagPosition: 'head',
         },
       ],

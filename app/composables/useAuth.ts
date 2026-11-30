@@ -20,6 +20,7 @@ export type Me = {
     highContrast: boolean
     reducedMotion: boolean
     ttsEnabled: boolean
+    theme: 'dark' | 'light' | 'system'
     onboardingDone: boolean
   } | null
 }

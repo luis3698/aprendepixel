@@ -113,7 +113,7 @@ const stateLabel = { done: 'completado', progress: 'en progreso', new: 'sin empe
   background:
     linear-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px) 0 0 / 12px 12px,
     linear-gradient(90deg, rgb(255 255 255 / 0.04) 1px, transparent 1px) 0 0 / 12px 12px,
-    linear-gradient(to bottom, #0f1d16, #142a1f);
+    linear-gradient(to bottom, var(--world-top), var(--world-bottom));
 }
 .world-hills {
   background: var(--world);

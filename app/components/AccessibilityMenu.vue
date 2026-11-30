@@ -71,6 +71,23 @@ const ttsSupported = computed(() => import.meta.client && 'speechSynthesis' in w
         </div>
       </div>
 
+      <fieldset class="flex flex-col gap-2">
+        <legend class="mb-1 text-sm font-bold">Tema de colores</legend>
+        <div class="flex gap-2">
+          <button
+            v-for="t in ([['dark', '🌙 Oscuro'], ['light', '☀️ Claro'], ['system', '⚙️ Auto']] as const)"
+            :key="t[0]"
+            type="button"
+            class="btn !min-h-10 flex-1 !px-2 text-xs"
+            :class="prefs.theme === t[0] ? 'btn-primary' : 'btn-secondary'"
+            :aria-pressed="prefs.theme === t[0]"
+            @click="update({ theme: t[0] })"
+          >
+            {{ t[1] }}
+          </button>
+        </div>
+      </fieldset>
+
       <label class="flex cursor-pointer items-center justify-between gap-3">
         <span class="text-sm"><strong>Alto contraste</strong><span class="block text-xs text-muted">Negro y blanco puros, bordes marcados.</span></span>
         <input type="checkbox" role="switch" class="size-5 accent-[var(--color-accent)]" :checked="prefs.highContrast" @change="update({ highContrast: ($event.target as HTMLInputElement).checked })">
