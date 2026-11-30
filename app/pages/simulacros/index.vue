@@ -14,12 +14,23 @@ type Test = {
 const { user } = useAuth()
 const { data, error, refresh } = await useFetch<{ grade: number | null; tests: Test[] }>('/api/tests', { query: { type: 'mock_exam' } })
 
-/** Primaria y básica (3.º a 9.º) por un lado; media (Saber 11) por otro. */
+/** Primaria y básica (3.º a 9.º), Saber 11 completo y Saber 11 por área (claves «saber11-…»). */
 const groups = computed(() => {
   const tests = data.value?.tests ?? []
   return [
     { id: 'basica', title: 'Primaria y secundaria básica', intro: 'Práctica para los grados que presentan Saber 3.º, 5.º y 9.º (y un puente para 4.º).', tests: tests.filter((t) => (t.maxGrade ?? 11) <= 9) },
-    { id: 'media', title: 'Saber 11', intro: 'Las cinco pruebas de Saber 11: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés.', tests: tests.filter((t) => (t.maxGrade ?? 11) > 9) },
+    {
+      id: 'media',
+      title: 'Saber 11 · Simulacros completos',
+      intro: 'Las cinco pruebas de Saber 11 en un solo simulacro: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés.',
+      tests: tests.filter((t) => (t.maxGrade ?? 11) > 9 && !t.key.startsWith('saber11-')),
+    },
+    {
+      id: 'areas',
+      title: 'Saber 11 · Simulacros por área',
+      intro: 'Pruebas cortas de una sola área (20 minutos) para reforzar donde más lo necesitas.',
+      tests: tests.filter((t) => t.key.startsWith('saber11-')),
+    },
   ].filter((g) => g.tests.length)
 })
 const gradeText = (t: Test) => (!t.minGrade ? '' : t.maxGrade && t.maxGrade !== t.minGrade ? `${t.minGrade}.º y ${t.maxGrade}.º` : `${t.minGrade}.º`)

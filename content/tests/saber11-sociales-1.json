@@ -1,0 +1,228 @@
+{
+  "key": "saber11-sociales-1",
+  "type": "mock_exam",
+  "title": "Simulacro por área: Sociales y Ciudadanas · N.º 1",
+  "description": "8 preguntas de **Sociales y Ciudadanas** con **20 minutos**: Constitución, participación, economía y perspectivas.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 1200,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "s1-procuraduria",
+      "type": "single_choice",
+      "stem": "**1.** ¿Qué entidad vigila la conducta de los servidores públicos y puede sancionarlos disciplinariamente?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La Procuraduría General de la Nación.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La Registraduría Nacional."
+        },
+        {
+          "key": "c",
+          "label": "El Congreso de la República."
+        },
+        {
+          "key": "d",
+          "label": "El Banco de la República."
+        }
+      ],
+      "explanation": "La Procuraduría es un organismo de control encargado de la vigilancia disciplinaria.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s2-revocatoria",
+      "type": "single_choice",
+      "stem": "**2.** Los ciudadanos de un municipio están inconformes porque el alcalde incumplió su programa de gobierno. ¿Qué mecanismo de participación pueden usar?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La revocatoria del mandato.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La acción de tutela."
+        },
+        {
+          "key": "c",
+          "label": "El habeas corpus."
+        },
+        {
+          "key": "d",
+          "label": "La acción de cumplimiento."
+        }
+      ],
+      "explanation": "La revocatoria permite dar por terminado el mandato de alcaldes y gobernadores elegidos por voto popular.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s3-camaras",
+      "type": "single_choice",
+      "stem": "**3.** Un colegio quiere instalar cámaras dentro de los baños para evitar el vandalismo. ¿Qué derecho entra en tensión con esta medida?",
+      "options": [
+        {
+          "key": "a",
+          "label": "El derecho a la intimidad.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El derecho al voto."
+        },
+        {
+          "key": "c",
+          "label": "La libertad de culto."
+        },
+        {
+          "key": "d",
+          "label": "El derecho a la propiedad."
+        }
+      ],
+      "explanation": "Un baño es un espacio íntimo; vigilarlo afecta gravemente la intimidad de los estudiantes.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s4-tasas",
+      "type": "single_choice",
+      "stem": "**4.** Si el Banco de la República sube las tasas de interés, ¿qué efecto se espera?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Los créditos se encarecen, tiende a bajar el consumo y eso ayuda a controlar la inflación.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Los créditos se abaratan."
+        },
+        {
+          "key": "c",
+          "label": "Los precios suben de inmediato."
+        },
+        {
+          "key": "d",
+          "label": "Desaparece el desempleo."
+        }
+      ],
+      "explanation": "Pedir prestado sale más caro; con menos gasto, los precios suben más despacio.",
+      "difficulty": 4,
+      "competency": "SC-3"
+    },
+    {
+      "key": "s5-playa",
+      "type": "single_choice",
+      "stem": "**5.** Un hotel quiere cerrar el acceso a una playa que los pescadores usan para trabajar. ¿Qué argumento constitucional favorece a los pescadores?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Las playas son bienes de uso público y no pueden apropiarse para uso privado.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Los hoteles generan más dinero."
+        },
+        {
+          "key": "c",
+          "label": "Los pescadores son menos personas."
+        },
+        {
+          "key": "d",
+          "label": "El turismo es más moderno que la pesca."
+        }
+      ],
+      "explanation": "Según la Constitución, los bienes de uso público son inalienables: nadie puede apropiarse de ellos.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "s6-andina",
+      "type": "single_choice",
+      "stem": "**6.** ¿En qué región natural de Colombia vive la mayor parte de la población?",
+      "options": [
+        {
+          "key": "a",
+          "label": "En la región Andina.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "En la Orinoquía."
+        },
+        {
+          "key": "c",
+          "label": "En la Amazonía."
+        },
+        {
+          "key": "d",
+          "label": "En la región Insular."
+        }
+      ],
+      "explanation": "La mayoría de las ciudades grandes (Bogotá, Medellín, Cali, entre otras) están en la región Andina.",
+      "difficulty": 1,
+      "competency": "SC-1"
+    },
+    {
+      "key": "s7-desplazamiento",
+      "type": "single_choice",
+      "stem": "**7.** El desplazamiento forzado en Colombia se explica mejor como un fenómeno:",
+      "options": [
+        {
+          "key": "a",
+          "label": "con varias causas, como el conflicto armado, la disputa por la tierra y las economías ilegales.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "causado solo por el clima."
+        },
+        {
+          "key": "c",
+          "label": "de migración voluntaria."
+        },
+        {
+          "key": "d",
+          "label": "causado solo por la falta de carreteras."
+        }
+      ],
+      "explanation": "Los fenómenos sociales complejos suelen tener **múltiples causas** relacionadas entre sí.",
+      "difficulty": 3,
+      "competency": "SC-3"
+    },
+    {
+      "key": "s8-ley",
+      "type": "single_choice",
+      "stem": "**8.** Una publicación anónima en redes asegura que una nueva ley «prohíbe salir de noche». ¿Qué debería hacer primero un ciudadano?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Consultar el texto de la ley en una fuente oficial.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Compartirla para avisar a todos."
+        },
+        {
+          "key": "c",
+          "label": "Creerla si tiene muchos comentarios."
+        },
+        {
+          "key": "d",
+          "label": "Preguntar en el mismo grupo."
+        }
+      ],
+      "explanation": "Verificar en fuentes oficiales evita difundir información falsa.",
+      "difficulty": 2,
+      "competency": "SC-2"
+    }
+  ]
+}

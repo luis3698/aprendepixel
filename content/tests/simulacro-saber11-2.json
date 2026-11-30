@@ -1,0 +1,712 @@
+{
+  "key": "simulacro-saber11-2",
+  "type": "mock_exam",
+  "title": "Simulacro tipo Saber 11 · N.º 2",
+  "description": "25 preguntas de práctica (5 por cada prueba: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés) con **45 minutos**.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 2700,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "lc1-propuesta",
+      "type": "single_choice",
+      "stem": "**Responda las preguntas 1 a 5 de acuerdo con el siguiente texto.**\n\n> En la economía lineal, los productos se fabrican, se usan y se desechan. La economía circular propone otra lógica: diseñar desde el inicio para reparar, reutilizar y reciclar, de modo que los materiales permanezcan el mayor tiempo posible en uso. Sus defensores sostienen que así se reducen los residuos y la extracción de recursos. Sus críticos advierten que el reciclaje también consume energía y que, sin cambios en los hábitos de consumo, la circularidad puede convertirse en una excusa para comprar más con la conciencia tranquila. Quizá el mayor aporte de la propuesta no sea técnico sino cultural: recordarnos que la basura no desaparece cuando la sacamos de casa.\n\n**1.** Según el texto, la economía circular propone:",
+      "options": [
+        {
+          "key": "a",
+          "label": "diseñar los productos para que puedan repararse, reutilizarse y reciclarse.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "fabricar más productos desechables."
+        },
+        {
+          "key": "c",
+          "label": "eliminar el reciclaje."
+        },
+        {
+          "key": "d",
+          "label": "aumentar la extracción de recursos."
+        }
+      ],
+      "explanation": "El texto dice que propone «diseñar desde el inicio para reparar, reutilizar y reciclar».",
+      "difficulty": 2,
+      "competency": "LC-1"
+    },
+    {
+      "key": "lc2-criticos",
+      "type": "single_choice",
+      "stem": "**2.** En el texto, la expresión «Sus críticos advierten» cumple la función de:",
+      "options": [
+        {
+          "key": "a",
+          "label": "introducir una objeción a la propuesta.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "presentar un ejemplo de economía lineal."
+        },
+        {
+          "key": "c",
+          "label": "resumir la tesis del autor."
+        },
+        {
+          "key": "d",
+          "label": "definir qué es la economía circular."
+        }
+      ],
+      "explanation": "Después de los argumentos de los defensores, el autor presenta las **objeciones** de los críticos.",
+      "difficulty": 3,
+      "competency": "LC-2"
+    },
+    {
+      "key": "lc3-conciencia",
+      "type": "single_choice",
+      "stem": "**3.** La expresión «comprar más con la conciencia tranquila» sugiere que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "el reciclaje podría usarse para justificar un consumo excesivo.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "comprar productos reciclados siempre es negativo."
+        },
+        {
+          "key": "c",
+          "label": "el reciclaje elimina todos los problemas ambientales."
+        },
+        {
+          "key": "d",
+          "label": "los consumidores nunca reciclan."
+        }
+      ],
+      "explanation": "La crítica es que, si se cree que todo se recicla, la gente puede sentirse autorizada a consumir más.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    },
+    {
+      "key": "lc4-postura",
+      "type": "single_choice",
+      "stem": "**4.** ¿Cuál es la postura del autor frente a la economía circular?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La valora, sobre todo por su aporte cultural, sin ignorar las críticas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La rechaza por completo."
+        },
+        {
+          "key": "c",
+          "label": "Cree que el reciclaje resuelve todos los problemas."
+        },
+        {
+          "key": "d",
+          "label": "Defiende la economía lineal."
+        }
+      ],
+      "explanation": "Presenta defensores y críticos, y concluye que su mayor aporte es cultural: una valoración matizada.",
+      "difficulty": 4,
+      "competency": "LC-3"
+    },
+    {
+      "key": "lc5-opinion",
+      "type": "single_choice",
+      "stem": "**5.** ¿Cuál de estos enunciados del texto expresa una **opinión** del autor?",
+      "options": [
+        {
+          "key": "a",
+          "label": "«Quizá el mayor aporte de la propuesta no sea técnico sino cultural».",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "«En la economía lineal, los productos se fabrican, se usan y se desechan»."
+        },
+        {
+          "key": "c",
+          "label": "«Sus defensores sostienen que así se reducen los residuos»."
+        },
+        {
+          "key": "d",
+          "label": "«Sus críticos advierten que el reciclaje también consume energía»."
+        }
+      ],
+      "explanation": "El «quizá» y la valoración («el mayor aporte») muestran una opinión. Los demás describen o atribuyen ideas a otros.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    },
+    {
+      "key": "m1-planes",
+      "type": "single_choice",
+      "stem": "**6.** El plan A de datos cuesta $30.000 al mes (ilimitado). El plan B cuesta $10.000 más $2.000 por cada GB usado. ¿Para qué consumo mensual es más barato el plan A?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Para más de 10 GB.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Para más de 5 GB."
+        },
+        {
+          "key": "c",
+          "label": "Para más de 15 GB."
+        },
+        {
+          "key": "d",
+          "label": "Para más de 20 GB."
+        }
+      ],
+      "explanation": "El plan B cuesta 10.000 + 2.000x. Es más caro que el A cuando 10.000 + 2.000x > 30.000, es decir, x > 10 GB.",
+      "difficulty": 3,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m2-tanque",
+      "type": "single_choice",
+      "stem": "**7.** Un tanque de 1.200 L ya tiene 200 L y se llena a razón de 40 L por minuto. ¿Cuántos minutos faltan para llenarlo?",
+      "options": [
+        {
+          "key": "a",
+          "label": "25",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "30"
+        },
+        {
+          "key": "c",
+          "label": "35"
+        },
+        {
+          "key": "d",
+          "label": "20"
+        }
+      ],
+      "explanation": "Faltan 1.200 − 200 = 1.000 L; 1.000 ÷ 40 = **25 minutos**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m3-mediana",
+      "type": "single_choice",
+      "stem": "**8.** En una empresa el salario medio (promedio) es alto porque el gerente gana mucho más que los demás. Un empleado dice que la **mediana** representa mejor los salarios. ¿Por qué tiene razón?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque la mediana se ve poco afectada por valores extremos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque la mediana siempre es mayor que la media."
+        },
+        {
+          "key": "c",
+          "label": "Porque la media no se puede calcular."
+        },
+        {
+          "key": "d",
+          "label": "Porque la mediana es el valor más frecuente."
+        }
+      ],
+      "explanation": "Un solo valor muy alto sube el promedio, pero casi no mueve el valor central de los datos ordenados.",
+      "difficulty": 4,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m4-deportes",
+      "type": "single_choice",
+      "stem": "**9.** En un curso de 40 estudiantes, 24 juegan fútbol, 15 juegan baloncesto y 6 juegan ambos. ¿Cuántos no juegan ninguno de los dos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "7",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "1"
+        },
+        {
+          "key": "c",
+          "label": "13"
+        },
+        {
+          "key": "d",
+          "label": "6"
+        }
+      ],
+      "explanation": "Juegan al menos uno: 24 + 15 − 6 = 33 (los 6 se contaron dos veces). No juegan: 40 − 33 = **7**.",
+      "difficulty": 3,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m5-aumento",
+      "type": "single_choice",
+      "stem": "**10.** Según la gráfica, ¿entre qué par de meses consecutivos hubo el **mayor aumento porcentual** de las ventas?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "Ventas de una tienda (millones de pesos)",
+        "unit": "millones",
+        "max": 10,
+        "step": 1,
+        "bars": [
+          {
+            "label": "Enero",
+            "value": 4
+          },
+          {
+            "label": "Febrero",
+            "value": 6
+          },
+          {
+            "label": "Marzo",
+            "value": 5
+          },
+          {
+            "label": "Abril",
+            "value": 9
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "Entre marzo y abril.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Entre enero y febrero."
+        },
+        {
+          "key": "c",
+          "label": "Entre febrero y marzo."
+        },
+        {
+          "key": "d",
+          "label": "No hubo aumentos."
+        }
+      ],
+      "explanation": "Enero→febrero: de 4 a 6, +50 %. Marzo→abril: de 5 a 9, +80 %. Febrero→marzo fue una disminución.",
+      "difficulty": 4,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "sc1-estado-social",
+      "type": "single_choice",
+      "stem": "**11.** La Constitución de 1991 define a Colombia como un Estado social de derecho. Esto significa que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "el Estado está sometido a la ley y debe garantizar derechos y condiciones de vida digna.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "el presidente está por encima de la ley."
+        },
+        {
+          "key": "c",
+          "label": "el Estado solo protege el derecho a la propiedad."
+        },
+        {
+          "key": "d",
+          "label": "las leyes las hace la Corte Constitucional."
+        }
+      ],
+      "explanation": "«De derecho»: todos, incluido el Estado, se someten a la ley. «Social»: el Estado debe procurar condiciones de vida digna.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "sc2-mineria",
+      "type": "single_choice",
+      "stem": "**12.** En un municipio se discute un proyecto minero. ¿Cuál afirmación corresponde a la perspectiva de los **campesinos** de la zona?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La minería puede afectar las fuentes de agua de las que dependen sus cultivos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La minería genera regalías para el país."
+        },
+        {
+          "key": "c",
+          "label": "La inversión extranjera crea empleo."
+        },
+        {
+          "key": "d",
+          "label": "El subsuelo es propiedad del Estado."
+        }
+      ],
+      "explanation": "Es el único argumento basado en los intereses directos de quienes viven de la tierra y del agua.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "sc3-rios-voladores",
+      "type": "single_choice",
+      "stem": "**13.** La deforestación de la Amazonía puede afectar las lluvias en la región Andina porque:",
+      "options": [
+        {
+          "key": "a",
+          "label": "la selva libera humedad que viaja en el aire hacia otras regiones.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "los árboles bloquean el sol de los Andes."
+        },
+        {
+          "key": "c",
+          "label": "la deforestación aumenta las lluvias en todo el país."
+        },
+        {
+          "key": "d",
+          "label": "no hay relación entre las regiones."
+        }
+      ],
+      "explanation": "Los árboles transpiran grandes cantidades de agua que forman «ríos voladores»: menos selva, menos humedad que llega a otras regiones.",
+      "difficulty": 4,
+      "competency": "SC-3"
+    },
+    {
+      "key": "sc4-frente-nacional",
+      "type": "single_choice",
+      "stem": "**14.** El Frente Nacional (1958-1974) fue:",
+      "options": [
+        {
+          "key": "a",
+          "label": "un acuerdo para que liberales y conservadores alternaran la presidencia y se repartieran los cargos públicos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "una guerra entre Colombia y Perú."
+        },
+        {
+          "key": "c",
+          "label": "el proceso de separación de Panamá."
+        },
+        {
+          "key": "d",
+          "label": "la asamblea que redactó la Constitución de 1991."
+        }
+      ],
+      "explanation": "Fue el pacto bipartidista que siguió al periodo de La Violencia; excluyó a otras fuerzas políticas.",
+      "difficulty": 2,
+      "competency": "SC-1"
+    },
+    {
+      "key": "sc5-fuente",
+      "type": "single_choice",
+      "stem": "**15.** Un estudiante investiga los hechos del 9 de abril de 1948 (El Bogotazo). ¿Cuál es una fuente **primaria**?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Un periódico publicado el 10 de abril de 1948.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Un libro escolar publicado en 2020."
+        },
+        {
+          "key": "c",
+          "label": "Una película reciente sobre esos hechos."
+        },
+        {
+          "key": "d",
+          "label": "Un resumen en una página web."
+        }
+      ],
+      "explanation": "Una fuente primaria se produjo en el momento de los hechos. Las demás son interpretaciones posteriores.",
+      "difficulty": 3,
+      "competency": "SC-2"
+    },
+    {
+      "key": "cn1-genetica",
+      "type": "single_choice",
+      "stem": "**16.** En una planta, el color morado (A) es dominante sobre el blanco (a). Si se cruzan dos plantas Aa, ¿qué proporción de colores se espera en la descendencia?",
+      "options": [
+        {
+          "key": "a",
+          "label": "3 moradas : 1 blanca.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "1 morada : 1 blanca."
+        },
+        {
+          "key": "c",
+          "label": "Todas moradas."
+        },
+        {
+          "key": "d",
+          "label": "1 morada : 2 blancas : 1 morada."
+        }
+      ],
+      "explanation": "Aa × Aa da AA, Aa, Aa, aa. Tres tienen al menos un A (moradas) y una es aa (blanca). 1:2:1 es la proporción de **genotipos**, no de colores.",
+      "difficulty": 3,
+      "competency": "CN-1"
+    },
+    {
+      "key": "cn2-flotar",
+      "type": "single_choice",
+      "stem": "**17.** ¿Por qué un astronauta parece flotar dentro de la Estación Espacial Internacional?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque él y la estación caen libremente alrededor de la Tierra al mismo tiempo.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque allí no hay gravedad."
+        },
+        {
+          "key": "c",
+          "label": "Porque su traje es más liviano que el aire."
+        },
+        {
+          "key": "d",
+          "label": "Porque la estación lo empuja hacia arriba."
+        }
+      ],
+      "explanation": "A esa altura la gravedad sigue siendo casi 90 % de la de la superficie. Ambos caen juntos (en órbita), por eso el astronauta no siente su peso.",
+      "difficulty": 4,
+      "competency": "CN-2"
+    },
+    {
+      "key": "cn3-elodea",
+      "type": "single_choice",
+      "stem": "**18.** Se contó cuántas burbujas de oxígeno libera una planta acuática a distintas distancias de una lámpara:\n\n| Distancia | Burbujas por minuto |\n|---|---|\n| 10 cm | 40 |\n| 20 cm | 22 |\n| 40 cm | 9 |\n\n¿Qué conclusión es válida?",
+      "options": [
+        {
+          "key": "a",
+          "label": "A mayor intensidad de luz, mayor es la tasa de fotosíntesis.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La distancia a la lámpara no afecta la fotosíntesis."
+        },
+        {
+          "key": "c",
+          "label": "La planta deja de respirar lejos de la luz."
+        },
+        {
+          "key": "d",
+          "label": "Las burbujas son vapor que produce la lámpara."
+        }
+      ],
+      "explanation": "Más cerca de la lámpara hay más luz y la planta libera más oxígeno, un producto de la fotosíntesis.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "cn4-ph",
+      "type": "single_choice",
+      "stem": "**19.** El jugo de limón tiene pH 2 y el agua jabonosa tiene pH 10. Esto indica que:",
+      "options": [
+        {
+          "key": "a",
+          "label": "el limón es ácido y el agua jabonosa es básica.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "los dos son neutros."
+        },
+        {
+          "key": "c",
+          "label": "el limón es básico."
+        },
+        {
+          "key": "d",
+          "label": "el agua jabonosa es ácida."
+        }
+      ],
+      "explanation": "pH menor que 7 es ácido; mayor que 7 es básico.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "cn5-energia",
+      "type": "single_choice",
+      "stem": "**20.** ¿Qué ocurre con la energía al pasar de un nivel trófico al siguiente en una cadena alimenticia?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Gran parte se pierde como calor y solo una pequeña fracción pasa al siguiente nivel.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Aumenta en cada nivel."
+        },
+        {
+          "key": "c",
+          "label": "Se conserva completa."
+        },
+        {
+          "key": "d",
+          "label": "Se convierte totalmente en materia."
+        }
+      ],
+      "explanation": "Los organismos usan la mayor parte de la energía para vivir y la liberan como calor; en promedio pasa cerca del 10 %.",
+      "difficulty": 3,
+      "competency": "CN-1"
+    },
+    {
+      "key": "in1-why",
+      "type": "single_choice",
+      "stem": "**Read the notice and answer questions 21 and 22.**\n\n> **NOTICE — CITY LIBRARY**\n>\n> From Monday, the library will open at 9 a.m. instead of 8 a.m. because of repairs in the main hall. Students can still borrow books online and pick them up at the side entrance. We apologize for any inconvenience.\n\n**21.** Why will the library open later?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Because there are repairs in the main hall.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Because students borrow books online."
+        },
+        {
+          "key": "c",
+          "label": "Because the side entrance is closed."
+        },
+        {
+          "key": "d",
+          "label": "Because it is Monday."
+        }
+      ],
+      "explanation": "The notice says: «because of repairs in the main hall».",
+      "difficulty": 2,
+      "competency": "ING-1"
+    },
+    {
+      "key": "in2-where",
+      "type": "single_choice",
+      "stem": "**22.** Where can students pick up the books they borrow online?",
+      "options": [
+        {
+          "key": "a",
+          "label": "At the side entrance.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "In the main hall."
+        },
+        {
+          "key": "c",
+          "label": "Online."
+        },
+        {
+          "key": "d",
+          "label": "At 8 a.m."
+        }
+      ],
+      "explanation": "«…pick them up at the side entrance».",
+      "difficulty": 2,
+      "competency": "ING-1"
+    },
+    {
+      "key": "in3-goes",
+      "type": "single_choice",
+      "stem": "**23.** Complete: «She ___ to school by bus every day.»",
+      "options": [
+        {
+          "key": "a",
+          "label": "goes",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "go"
+        },
+        {
+          "key": "c",
+          "label": "going"
+        },
+        {
+          "key": "d",
+          "label": "gone"
+        }
+      ],
+      "explanation": "Present simple, third person singular (she): **goes**.",
+      "difficulty": 1,
+      "competency": "ING-2"
+    },
+    {
+      "key": "in4-coffee",
+      "type": "single_choice",
+      "stem": "**24.** A: «Would you like some coffee?» B: «___»",
+      "options": [
+        {
+          "key": "a",
+          "label": "No, thanks. I'm fine.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Yes, I'm twenty years old."
+        },
+        {
+          "key": "c",
+          "label": "I like it yesterday."
+        },
+        {
+          "key": "d",
+          "label": "At the library."
+        }
+      ],
+      "explanation": "It is an offer; the natural answer accepts or politely refuses it.",
+      "difficulty": 2,
+      "competency": "ING-3"
+    },
+    {
+      "key": "in5-if",
+      "type": "single_choice",
+      "stem": "**25.** Complete: «If it rains tomorrow, we ___ the match.»",
+      "options": [
+        {
+          "key": "a",
+          "label": "will cancel",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "cancelled"
+        },
+        {
+          "key": "c",
+          "label": "cancel would"
+        },
+        {
+          "key": "d",
+          "label": "are cancel"
+        }
+      ],
+      "explanation": "First conditional: if + present simple, **will** + verb.",
+      "difficulty": 3,
+      "competency": "ING-2"
+    }
+  ]
+}

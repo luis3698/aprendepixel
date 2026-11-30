@@ -76,7 +76,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 - **Rutas de aprendizaje**: secuencias de cursos hacia una meta, con progreso global.
 - **Mapa de mundos**: cada área es un mundo pixel art con estaciones por banda de grados.
 - **Diagnóstico inicial** por banda de grados (10 preguntas, 2 por área) con resultados por área y cursos recomendados adecuados a la edad.
-- **Simulacros tipo Saber 3.º, 5.º, 9.º y 11** (y una práctica puente para 4.º) con tiempo límite controlado por el servidor, preguntas con textos y tablas de contexto, y resultados por área y competencia (orientativos, sin la escala del ICFES).
+- **Simulacros tipo Saber 3.º, 5.º, 9.º y 11** (y una práctica puente para 4.º), simulacros completos y por área de Saber 11, con tiempo límite controlado por el servidor, preguntas con textos y tablas de contexto, y resultados por área y competencia (orientativos, sin la escala del ICFES).
 
 ### Motivación y comunidad
 - **Puntos** por aprendizaje verificable, con reglas publicadas y sin repeticiones.

@@ -1,0 +1,228 @@
+{
+  "key": "saber11-lectura-1",
+  "type": "mock_exam",
+  "title": "Simulacro por área: Lectura Crítica · N.º 1",
+  "description": "8 preguntas de **Lectura Crítica** con **20 minutos**: un texto argumentativo y un poema.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 1200,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "lc1-calculadora",
+      "type": "single_choice",
+      "stem": "**Responda las preguntas 1 a 5 de acuerdo con el siguiente texto.**\n\n> Algunos docentes temen que las herramientas que generan textos automáticamente acaben con la escritura escolar. Sin embargo, la calculadora no acabó con las matemáticas: cambió lo que vale la pena enseñar. Si una máquina puede producir un resumen correcto, el reto educativo ya no es pedir resúmenes, sino formar lectores capaces de juzgar si ese resumen es fiel, sesgado o incompleto. Escribir seguirá siendo indispensable, no porque produzca textos, sino porque obliga a pensar con orden.\n\n**1.** Según el texto, ¿qué hizo la calculadora?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Cambió lo que vale la pena enseñar en matemáticas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Acabó con las matemáticas."
+        },
+        {
+          "key": "c",
+          "label": "Hizo innecesaria la escritura."
+        },
+        {
+          "key": "d",
+          "label": "Produjo resúmenes correctos."
+        }
+      ],
+      "explanation": "El texto dice: «la calculadora no acabó con las matemáticas: cambió lo que vale la pena enseñar».",
+      "difficulty": 2,
+      "competency": "LC-1"
+    },
+    {
+      "key": "lc2-comparacion",
+      "type": "single_choice",
+      "stem": "**2.** La comparación con la calculadora sirve para:",
+      "options": [
+        {
+          "key": "a",
+          "label": "apoyar la idea de que una herramienta transforma la enseñanza sin eliminarla.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "demostrar que esas herramientas son calculadoras."
+        },
+        {
+          "key": "c",
+          "label": "criticar a los docentes de matemáticas."
+        },
+        {
+          "key": "d",
+          "label": "explicar cómo funcionan esas herramientas."
+        }
+      ],
+      "explanation": "Es una analogía: lo que pasó con la calculadora ayuda a imaginar lo que puede pasar con la escritura.",
+      "difficulty": 3,
+      "competency": "LC-2"
+    },
+    {
+      "key": "lc3-sin-embargo",
+      "type": "single_choice",
+      "stem": "**3.** En el texto, «Sin embargo» introduce:",
+      "options": [
+        {
+          "key": "a",
+          "label": "una idea que se opone al temor mencionado antes.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "un ejemplo que confirma ese temor."
+        },
+        {
+          "key": "c",
+          "label": "una conclusión numérica."
+        },
+        {
+          "key": "d",
+          "label": "una definición."
+        }
+      ],
+      "explanation": "«Sin embargo» es un conector de contraste: después del temor viene el argumento contrario.",
+      "difficulty": 2,
+      "competency": "LC-2"
+    },
+    {
+      "key": "lc4-escribir",
+      "type": "single_choice",
+      "stem": "**4.** Según el autor, ¿por qué escribir seguirá siendo indispensable?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque obliga a pensar con orden.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque las máquinas no pueden escribir."
+        },
+        {
+          "key": "c",
+          "label": "Porque produce textos más largos."
+        },
+        {
+          "key": "d",
+          "label": "Porque los docentes lo exigen."
+        }
+      ],
+      "explanation": "Última oración: «no porque produzca textos, sino porque obliga a pensar con orden».",
+      "difficulty": 2,
+      "competency": "LC-1"
+    },
+    {
+      "key": "lc5-supuesto",
+      "type": "single_choice",
+      "stem": "**5.** ¿Qué supuesto está detrás del argumento del autor?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Que esas herramientas afectarán la escritura de forma parecida a como la calculadora afectó a las matemáticas.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Que las calculadoras escriben resúmenes."
+        },
+        {
+          "key": "c",
+          "label": "Que los docentes no saben matemáticas."
+        },
+        {
+          "key": "d",
+          "label": "Que la escritura ya no se enseña."
+        }
+      ],
+      "explanation": "Toda analogía supone que los dos casos son parecidos; si no lo fueran, el argumento se debilitaría.",
+      "difficulty": 4,
+      "competency": "LC-3"
+    },
+    {
+      "key": "lc6-abuelo",
+      "type": "single_choice",
+      "stem": "**Responda las preguntas 6 a 8 de acuerdo con el siguiente poema.**\n\n> Mi abuelo sembraba el maíz  \n> mirando el color de la luna;  \n> yo miro la pantalla del clima  \n> y me pregunto cuál de los dos  \n> sabe más del cielo.\n\n**6.** En el poema, ¿cómo decidía el abuelo cuándo sembrar?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Observando el color de la luna.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Consultando la pantalla del clima."
+        },
+        {
+          "key": "c",
+          "label": "Preguntándole al nieto."
+        },
+        {
+          "key": "d",
+          "label": "Mirando el maíz."
+        }
+      ],
+      "explanation": "Versos 1 y 2: «sembraba el maíz / mirando el color de la luna».",
+      "difficulty": 1,
+      "competency": "LC-1"
+    },
+    {
+      "key": "lc7-contraste",
+      "type": "single_choice",
+      "stem": "**7.** ¿Qué contraste plantea el poema?",
+      "options": [
+        {
+          "key": "a",
+          "label": "El saber tradicional frente al conocimiento tecnológico.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La ciudad frente al mar."
+        },
+        {
+          "key": "c",
+          "label": "La riqueza frente a la pobreza."
+        },
+        {
+          "key": "d",
+          "label": "El día frente a la noche."
+        }
+      ],
+      "explanation": "El abuelo (la luna) y el nieto (la pantalla del clima) representan dos formas de conocer el cielo.",
+      "difficulty": 3,
+      "competency": "LC-2"
+    },
+    {
+      "key": "lc8-pregunta",
+      "type": "single_choice",
+      "stem": "**8.** La pregunta final del poema sugiere que el hablante:",
+      "options": [
+        {
+          "key": "a",
+          "label": "duda de que el conocimiento tecnológico sea superior al tradicional.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "está seguro de que la pantalla siempre acierta."
+        },
+        {
+          "key": "c",
+          "label": "desprecia a su abuelo."
+        },
+        {
+          "key": "d",
+          "label": "no sabe sembrar maíz."
+        }
+      ],
+      "explanation": "Si se pregunta «cuál de los dos sabe más», no da por hecho que la tecnología gane.",
+      "difficulty": 3,
+      "competency": "LC-3"
+    }
+  ]
+}
