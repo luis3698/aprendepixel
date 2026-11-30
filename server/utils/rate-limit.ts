@@ -22,17 +22,21 @@ const LIMITS: Record<Action, { max: number; windowMin: number; blockMin: number 
 /**
  * IP del cliente (para los límites de intentos).
  * - Sin proxy de confianza: la IP de la conexión (los encabezados se ignoran porque cualquiera puede falsificarlos).
- * - Con proxy de confianza (NUXT_TRUST_PROXY=true):
- *   · Túnel de Cloudflare: si la conexión viene del propio equipo (donde corre cloudflared), se usa CF-Connecting-IP,
- *     que Cloudflare llena con la IP real del visitante y no se puede falsificar a través del túnel.
- *   · Otros proxies: la ÚLTIMA IP de X-Forwarded-For, que es la que agrega el proxy (las primeras las puede inventar el visitante).
+ * - Túnel de Cloudflare (NUXT_TRUST_CLOUDFLARE=true, solo lo activa `npm run tunel`): si la conexión viene del
+ *   propio equipo, donde corre cloudflared, se usa CF-Connecting-IP, que Cloudflare llena con la IP real del visitante.
+ * - Proxy propio (NUXT_TRUST_PROXY=true, p. ej. Nginx delante de la app): la ÚLTIMA IP de X-Forwarded-For,
+ *   que es la que agrega ese proxy (las primeras las puede inventar el visitante). Úsalo solo con un único proxy.
  */
 export function clientIp(event: H3Event) {
   const direct = getRequestIP(event)
-  if (!useRuntimeConfig(event).trustProxy) return direct
-  const loopback = !direct || direct === '127.0.0.1' || direct === '::1' || direct === '::ffff:127.0.0.1'
-  const cf = getHeader(event, 'cf-connecting-ip')?.trim()
-  if (loopback && cf && /^[0-9a-fA-F:.]{3,45}$/.test(cf)) return cf
+  const config = useRuntimeConfig(event)
+  if (config.trustCloudflare) {
+    const loopback = direct === '127.0.0.1' || direct === '::1' || direct === '::ffff:127.0.0.1'
+    const cf = getHeader(event, 'cf-connecting-ip')?.trim()
+    if (loopback && cf && /^[0-9a-fA-F:.]{3,45}$/.test(cf)) return cf
+    return direct
+  }
+  if (!config.trustProxy) return direct
   const xff = getHeader(event, 'x-forwarded-for')
   const last = xff?.split(',').map((s) => s.trim()).filter(Boolean).at(-1)
   return last ?? direct

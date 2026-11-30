@@ -87,7 +87,7 @@ console.log('⏳ Iniciando AprendePixel en modo producción…')
 const server = spawn(process.execPath, ['scripts/serve-prod.mjs'], {
   stdio: 'inherit',
   // Solo escucha en este equipo: desde la red local nadie puede saltarse el túnel (ni inventar la IP del visitante).
-  env: { ...process.env, PORT, HOST: '127.0.0.1', NITRO_HOST: '127.0.0.1', NUXT_PUBLIC_SITE_URL: publicUrl, NUXT_TRUST_PROXY: 'true' },
+  env: { ...process.env, PORT, HOST: '127.0.0.1', NITRO_HOST: '127.0.0.1', NUXT_PUBLIC_SITE_URL: publicUrl, NUXT_TRUST_PROXY: 'false', NUXT_TRUST_CLOUDFLARE: 'true' },
 })
 
 const line = '═'.repeat(publicUrl.length + 4)

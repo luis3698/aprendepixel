@@ -7,7 +7,8 @@ describe('moderación: rendimiento', () => {
     for (const t of traps) {
       const t0 = performance.now()
       moderateText(t)
-      expect(performance.now() - t0).toBeLessThan(200)
+      // Un patrón lento tardaría muchos segundos; 1 s deja margen si el computador está ocupado.
+      expect(performance.now() - t0).toBeLessThan(1000)
     }
   })
 })

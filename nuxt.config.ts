@@ -91,6 +91,8 @@ export default defineNuxtConfig({
     databaseUrl: '',
     /** Confiar en X-Forwarded-For solo si la app está detrás de un proxy propio (NUXT_TRUST_PROXY=true). */
     trustProxy: false,
+    /** Solo para `npm run tunel`: confiar en la IP que entrega el túnel de Cloudflare (CF-Connecting-IP). */
+    trustCloudflare: false,
     /**
      * Firebase Admin (servidor). Con el emulador basta el projectId; en producción se usa la
      * cuenta de servicio en JSON (NUXT_FIREBASE_SERVICE_ACCOUNT). Nunca se envía al navegador.
