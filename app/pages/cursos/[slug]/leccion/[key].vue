@@ -26,6 +26,12 @@ const key = computed(() => route.params.key as string)
 const { data: lesson, error, refresh } = await useFetch<Lesson>(() => `/api/courses/${slug.value}/lessons/${key.value}`)
 if (error.value?.statusCode === 404) throw createError({ statusCode: 404, statusMessage: 'Lección no encontrada', fatal: true })
 useSeoMeta({ title: () => lesson.value?.title ?? 'Lección' })
+// El chat educativo responde sobre esta lección (texto sin HTML, recortado).
+provideChatContext(() =>
+  lesson.value
+    ? { kind: 'lesson', title: lesson.value.title, course: lesson.value.course.title, text: lesson.value.contentHtml.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').slice(0, 6000) }
+    : null,
+)
 
 const { show: showRewards } = useRewards()
 const { enqueue } = useOffline()

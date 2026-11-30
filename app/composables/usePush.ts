@@ -54,7 +54,7 @@ export function usePush() {
         await deleteToken(getMessaging(useFirebaseApp())).catch(() => {})
       }
       safeSet(TOKEN_KEY, null)
-      state.value = Notification.permission === 'denied' ? 'denied' : 'default'
+      state.value = typeof Notification !== 'undefined' && Notification.permission === 'denied' ? 'denied' : 'default'
     } finally {
       busy.value = false
     }

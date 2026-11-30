@@ -42,6 +42,8 @@ export function useAuth() {
     // Intentar enviar lo pendiente antes de salir; lo que no se pueda enviar se pierde (no puede quedar a nombre de otra persona).
     await offline.flush()
     if (offline.pending.value && !confirm(`Tienes ${offline.pending.value} respuestas sin enviar porque no hay conexión. Si cierras sesión se perderán. ¿Cerrar sesión de todos modos?`)) return
+    // Este navegador deja de recibir notificaciones de la cuenta (equipos compartidos).
+    await usePush().disable().catch(() => {})
     // Cierre seguro: solo se da por cerrada la sesión si el servidor la revocó.
     // Sin conexión, la cookie seguiría siendo válida en el servidor: en un equipo compartido otra persona podría entrar.
     try {

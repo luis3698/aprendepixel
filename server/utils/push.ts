@@ -1,7 +1,7 @@
-import { inArray } from 'drizzle-orm'
+import { and, eq, inArray } from 'drizzle-orm'
 import { getMessaging } from 'firebase-admin/messaging'
 import { z } from 'zod'
-import { pushTokens } from '../database/schema'
+import { pushTokens, users } from '../database/schema'
 
 /**
  * Notificaciones push con Firebase Cloud Messaging (FCM).
@@ -30,7 +30,12 @@ export async function sendPush(userIds: number[], msg: PushMessage): Promise<{ d
   const db = useDb()
   const tokens: string[] = []
   for (let i = 0; i < userIds.length; i += 1000) {
-    const part = await db.select({ token: pushTokens.token }).from(pushTokens).where(inArray(pushTokens.userId, userIds.slice(i, i + 1000)))
+    // Solo cuentas activas: una cuenta suspendida o pendiente no recibe avisos.
+    const part = await db
+      .select({ token: pushTokens.token })
+      .from(pushTokens)
+      .innerJoin(users, eq(users.id, pushTokens.userId))
+      .where(and(inArray(pushTokens.userId, userIds.slice(i, i + 1000)), eq(users.status, 'active')))
     tokens.push(...part.map((t) => t.token))
   }
   if (!tokens.length) return { devices: 0, delivered: 0, failed: 0, skipped: false }

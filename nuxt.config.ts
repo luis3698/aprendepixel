@@ -114,6 +114,8 @@ export default defineNuxtConfig({
         appId: '',
         /** Clave pública para notificaciones push web (Cloud Messaging → Certificados push web). */
         vapidKey: '',
+        /** Modelo de Gemini para el chat educativo (Firebase AI Logic). */
+        aiModel: 'gemini-2.5-flash',
         /** URL del emulador de Authentication (vacío en producción). */
         authEmulatorUrl: '',
       },

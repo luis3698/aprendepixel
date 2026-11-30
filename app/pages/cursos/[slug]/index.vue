@@ -42,6 +42,7 @@ watch(
 if (error.value?.statusCode === 404) throw createError({ statusCode: 404, statusMessage: 'Curso no encontrado', fatal: true })
 
 useSeoMeta({ title: () => course.value?.title ?? 'Curso', description: () => course.value?.summary })
+provideChatContext(() => (course.value ? { kind: 'course', title: course.value.title, text: `${course.value.summary} ${course.value.descriptionHtml.replace(/<[^>]+>/g, ' ')}`.slice(0, 3000) } : null))
 
 const firstLesson = computed(() => course.value?.modules[0]?.lessons[0]?.key)
 const cta = computed(() => {

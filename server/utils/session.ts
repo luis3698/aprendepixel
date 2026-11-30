@@ -1,6 +1,6 @@
 import type { H3Event } from 'h3'
 import { and, eq, gt, isNull, lt, or } from 'drizzle-orm'
-import { dailyActiveUsers, profiles, sessions, users } from '../database/schema'
+import { dailyActiveUsers, profiles, pushTokens, sessions, users } from '../database/schema'
 
 export const SESSION_COOKIE = 'ap_session'
 const SESSION_DAYS = 30
@@ -88,6 +88,8 @@ export async function revokeAllSessions(userId: number) {
     .update(sessions)
     .set({ revokedAt: new Date() })
     .where(and(eq(sessions.userId, userId), isNull(sessions.revokedAt)))
+  // Sin sesiones abiertas, sus dispositivos tampoco reciben notificaciones (se registran de nuevo al entrar y activarlas).
+  await useDb().delete(pushTokens).where(eq(pushTokens.userId, userId))
 }
 
 /** Perfil mínimo para la interfaz (nunca incluye el hash ni datos de otros). */
