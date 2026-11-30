@@ -2,29 +2,53 @@
 definePageMeta({ middleware: 'auth', allowPending: true, allowNoOnboarding: true })
 useSeoMeta({ title: 'Verifica tu correo' })
 
-const route = useRoute()
-const { user, refresh, logout, homeFor } = useAuth()
-const invalid = computed(() => route.query.estado === 'invalido')
+const { user, refresh, startSession, logout, homeFor } = useAuth()
 const sending = ref(false)
 const message = ref<{ tone: 'success' | 'error'; text: string } | null>(null)
+
+/** Usuario de Firebase de este navegador (null si ingresó en otro dispositivo o cerró Firebase). */
+async function firebaseUser() {
+  const auth = useFirebaseAuth()
+  await auth.authStateReady()
+  return auth.currentUser
+}
 
 async function resend() {
   sending.value = true
   message.value = null
   try {
-    await $fetch('/api/auth/resend-verification', { method: 'POST' })
+    const u = await firebaseUser()
+    if (!u) {
+      message.value = { tone: 'error', text: 'Para reenviar el enlace, cierra sesión e ingresa de nuevo con tu contraseña.' }
+      return
+    }
+    const { sendEmailVerification } = await import('firebase/auth')
+    await sendEmailVerification(u, actionCodeSettings())
     message.value = { tone: 'success', text: 'Te enviamos un nuevo enlace. Revisa también la carpeta de spam.' }
   } catch (e) {
-    message.value = { tone: 'error', text: apiError(e).message }
+    message.value = { tone: 'error', text: firebaseErrorMessage(e) }
   } finally {
     sending.value = false
   }
 }
 
 async function checkAgain() {
-  const me = await refresh()
-  if (me?.status === 'active') await navigateTo(homeFor(me))
-  else message.value = { tone: 'error', text: 'Aún no vemos la verificación. Abre el enlace del correo.' }
+  message.value = null
+  try {
+    const u = await firebaseUser()
+    let me = user.value
+    if (u) {
+      // Firebase guarda la verificación en la cuenta: se recarga y se renueva el token para avisarle al servidor.
+      await u.reload()
+      me = await startSession(await u.getIdToken(true))
+    } else {
+      me = await refresh()
+    }
+    if (me?.status === 'active') await navigateTo(homeFor(me))
+    else message.value = { tone: 'error', text: 'Aún no vemos la verificación. Abre el enlace del correo.' }
+  } catch (e) {
+    message.value = { tone: 'error', text: firebaseErrorMessage(e) }
+  }
 }
 </script>
 
@@ -36,13 +60,10 @@ async function checkAgain() {
       <NuxtLink :to="homeFor(user)" class="btn btn-primary">Continuar</NuxtLink>
     </template>
     <template v-else>
-      <h1 class="text-2xl font-bold">{{ invalid ? 'El enlace no es válido' : 'Revisa tu correo' }}</h1>
+      <h1 class="text-2xl font-bold">Revisa tu correo</h1>
       <p class="text-muted">
-        <template v-if="invalid">El enlace ya se usó o venció. Pide uno nuevo con el botón de abajo.</template>
-        <template v-else>
-          Enviamos un enlace de confirmación a <strong class="break-all text-text">{{ user?.email }}</strong>.
-          Ábrelo para activar tu cuenta. El enlace vence en 24 horas.
-        </template>
+        Enviamos un enlace de confirmación a <strong class="break-all text-text">{{ user?.email }}</strong>.
+        Ábrelo para activar tu cuenta y luego pulsa «Ya lo verifiqué».
       </p>
       <UiAlert v-if="message" :tone="message.tone">{{ message.text }}</UiAlert>
       <div class="flex flex-wrap justify-center gap-3">

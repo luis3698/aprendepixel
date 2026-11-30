@@ -50,6 +50,8 @@ export function useAuth() {
       alert('Necesitas conexión a internet para cerrar sesión de forma segura. Inténtalo de nuevo cuando vuelva la señal.')
       return
     }
+    // También se cierra la sesión de Firebase en este navegador.
+    await import('firebase/auth').then(({ signOut }) => signOut(useFirebaseAuth())).catch(() => {})
     await offline.clearUserData()
     user.value = null
     await navigateTo('/')
@@ -63,6 +65,15 @@ export function useAuth() {
       .catch(() => {})
   }
 
+  /**
+   * Abre la sesión de AprendePixel a partir del usuario de Firebase que acaba de ingresar.
+   * `register` solo al crear la cuenta; `revokeOthers` tras cambiar la contraseña.
+   */
+  async function startSession(idToken: string, extra: { register?: { alias: string; accountType: string; acceptTerms: boolean }; revokeOthers?: boolean } = {}) {
+    await $fetch('/api/auth/session', { method: 'POST', body: { idToken, ...extra } })
+    return refresh()
+  }
+
   /** Destino correcto según el estado de la cuenta. */
   function homeFor(me: Me | null) {
     if (!me) return '/acceso'
@@ -73,7 +84,7 @@ export function useAuth() {
     return '/perfil'
   }
 
-  return { user, loaded, refresh, logout, homeFor, syncServiceWorkerUser, isLoggedIn: computed(() => !!user.value) }
+  return { user, loaded, refresh, startSession, logout, homeFor, syncServiceWorkerUser, isLoggedIn: computed(() => !!user.value) }
 }
 
 /** Extrae un mensaje legible y el campo con error de una respuesta de la API. */

@@ -93,10 +93,24 @@ export default defineNuxtConfig({
     smtpPort: 465,
     smtpUser: '',
     smtpPass: '',
+    /**
+     * Firebase Admin (servidor). Con el emulador basta el projectId; en producción se usa la
+     * cuenta de servicio en JSON (NUXT_FIREBASE_SERVICE_ACCOUNT). Nunca se envía al navegador.
+     */
+    firebaseServiceAccount: '',
+    firebaseAuthEmulatorHost: '',
     public: {
       appName: 'AprendePixel',
       siteUrl: 'http://localhost:3000',
       demoMode: true,
+      /** Configuración web de Firebase (es pública por diseño: identifica el proyecto, no da acceso). */
+      firebase: {
+        apiKey: 'demo-api-key',
+        authDomain: 'demo-aprendepixel.firebaseapp.com',
+        projectId: 'demo-aprendepixel',
+        /** URL del emulador de Authentication (vacío en producción). */
+        authEmulatorUrl: '',
+      },
     },
   },
 

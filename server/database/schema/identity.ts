@@ -16,8 +16,8 @@ import { fk, id, timestamps } from './_columns'
 /**
  * Dominio: identidad y seguridad.
  * Regla de oro: nunca se guardan contraseñas ni tokens en claro.
- * - Contraseñas: hash argon2id.
- * - Tokens (sesión, verificación, recuperación): solo SHA-256 del token.
+ * - Contraseñas, verificación de correo y recuperación: las maneja Firebase Authentication (aquí solo el uid).
+ * - Tokens de sesión propios: solo el SHA-256 del token.
  */
 
 const dt = (name: string) => datetime(name, { mode: 'date', fsp: 3 })
@@ -28,8 +28,9 @@ export const users = mysqlTable(
     id: id(),
     publicId: char('public_id', { length: 26 }).notNull(),
     email: varchar('email', { length: 254 }).notNull(),
+    /** Identificador de la cuenta en Firebase Authentication (las contraseñas viven en Firebase, nunca aquí). */
+    firebaseUid: varchar('firebase_uid', { length: 128 }).notNull(),
     emailVerifiedAt: dt('email_verified_at'),
-    passwordHash: varchar('password_hash', { length: 255 }).notNull(),
     status: mysqlEnum('status', ['pending', 'active', 'suspended', 'deleted']).notNull().default('pending'),
     lastLoginAt: dt('last_login_at'),
     deletedAt: dt('deleted_at'),
@@ -38,6 +39,7 @@ export const users = mysqlTable(
   (t) => [
     uniqueIndex('uq_users_public_id').on(t.publicId),
     uniqueIndex('uq_users_email').on(t.email),
+    uniqueIndex('uq_users_firebase_uid').on(t.firebaseUid),
     index('idx_users_status').on(t.status),
   ],
 )
@@ -76,38 +78,6 @@ export const sessions = mysqlTable(
     ...timestamps,
   },
   (t) => [uniqueIndex('uq_sessions_token_hash').on(t.tokenHash), index('idx_sessions_user_expires').on(t.userId, t.expiresAt)],
-)
-
-/** Tokens de un solo uso: verificación de correo y recuperación de contraseña. */
-const oneTimeToken = (name: string) =>
-  mysqlTable(
-    name,
-    {
-      id: id(),
-      userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
-      tokenHash: char('token_hash', { length: 64 }).notNull(),
-      expiresAt: dt('expires_at').notNull(),
-      usedAt: dt('used_at'),
-      ...timestamps,
-    },
-    (t) => [uniqueIndex(`uq_${name}_token_hash`).on(t.tokenHash), index(`idx_${name}_user`).on(t.userId)],
-  )
-
-export const emailVerificationTokens = oneTimeToken('email_verification_tokens')
-export const passwordResetTokens = oneTimeToken('password_reset_tokens')
-
-export const emailChangeRequests = mysqlTable(
-  'email_change_requests',
-  {
-    id: id(),
-    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
-    newEmail: varchar('new_email', { length: 254 }).notNull(),
-    tokenHash: char('token_hash', { length: 64 }).notNull(),
-    expiresAt: dt('expires_at').notNull(),
-    usedAt: dt('used_at'),
-    ...timestamps,
-  },
-  (t) => [uniqueIndex('uq_email_change_requests_token_hash').on(t.tokenHash), index('idx_email_change_requests_user').on(t.userId)],
 )
 
 /** Límite de intentos (login, registro, recuperación) por clave anónima (hash de IP o correo). */

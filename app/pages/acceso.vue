@@ -1,6 +1,11 @@
 <script setup lang="ts">
+import { createUserWithEmailAndPassword, sendEmailVerification, signInWithEmailAndPassword } from 'firebase/auth'
 import { ACCOUNT_TYPES } from '#shared/utils/validation'
 
+/**
+ * Ingreso y registro con Firebase Authentication: Firebase valida la contraseña y envía los correos;
+ * luego el servidor abre la sesión de AprendePixel (POST /api/auth/session).
+ */
 definePageMeta({ middleware: 'guest' })
 useSeoMeta({ title: 'Ingresar' })
 
@@ -19,7 +24,9 @@ const form = reactive({
   accountType: 'student' as 'student' | 'teacher' | 'guardian',
   acceptTerms: false,
 })
-const { refresh, homeFor } = useAuth()
+const { startSession, homeFor } = useAuth()
+/** La cuenta existe en Firebase pero falta el perfil (registro interrumpido): se completa sin crearla de nuevo. */
+const completing = ref(false)
 const route = useRoute()
 /** El correo se pasa a /recuperar en memoria, nunca en la URL (privacidad). */
 const prefillEmail = useState<string>('prefill-email', () => '')
@@ -78,12 +85,22 @@ async function submitLogin() {
   }
   loading.value = true
   try {
-    await $fetch('/api/auth/login', { method: 'POST', body: { email: form.email, password: form.password } })
-    const me = await refresh()
-    const back = typeof route.query.volver === 'string' && /^\/(?![/\\])/.test(route.query.volver) ? route.query.volver : null
-    await navigateTo(me?.status === 'active' && me.profile?.onboardingDone && back ? back : homeFor(me))
+    const cred = await signInWithEmailAndPassword(useFirebaseAuth(), form.email, form.password)
+    try {
+      const me = await startSession(await cred.user.getIdToken())
+      const back = typeof route.query.volver === 'string' && /^\/(?![/\\])/.test(route.query.volver) ? route.query.volver : null
+      await navigateTo(me?.status === 'active' && me.profile?.onboardingDone && back ? back : homeFor(me))
+    } catch (e) {
+      if ((e as { data?: { data?: { code?: string } } })?.data?.data?.code === 'registro_incompleto') {
+        completing.value = true
+        await goTo('register')
+        formError.value = 'Tu cuenta quedó a medias: completa tu perfil para terminar el registro.'
+        return
+      }
+      throw e
+    }
   } catch (e) {
-    formError.value = apiError(e).message
+    formError.value = firebaseErrorMessage(e)
   } finally {
     loading.value = false
   }
@@ -91,29 +108,56 @@ async function submitLogin() {
 
 async function submitRegister() {
   resetErrors()
-  if (form.password !== form.passwordConfirm) errors.passwordConfirm = 'Las contraseñas no coinciden.'
-  const ok = validate(registerSchema, form)
-  if (!ok || errors.passwordConfirm) {
-    formError.value = 'Revisa los campos marcados.'
-    return
+  const profile = { alias: form.alias, accountType: form.accountType, acceptTerms: form.acceptTerms }
+  if (completing.value) {
+    // La cuenta de Firebase ya existe y la persona acaba de ingresar: solo falta el perfil.
+    if (!validate(registerProfileSchema, profile)) {
+      formError.value = 'Revisa los campos marcados.'
+      return
+    }
+  } else {
+    if (form.password !== form.passwordConfirm) errors.passwordConfirm = 'Las contraseñas no coinciden.'
+    const ok = validate(registerSchema, form)
+    if (!ok || errors.passwordConfirm) {
+      formError.value = 'Revisa los campos marcados.'
+      return
+    }
   }
   loading.value = true
   try {
-    await $fetch('/api/auth/register', {
-      method: 'POST',
-      body: {
-        email: form.email,
-        emailConfirm: form.emailConfirm,
-        password: form.password,
-        alias: form.alias,
-        accountType: form.accountType,
-        acceptTerms: form.acceptTerms,
-      },
-    })
-    await refresh()
+    const { available } = await $fetch('/api/auth/check-alias', { method: 'POST', body: { alias: form.alias } })
+    if (!available) {
+      errors.alias = 'Ese alias ya está en uso. Prueba con otro.'
+      formError.value = errors.alias
+      return
+    }
+    const auth = useFirebaseAuth()
+    let fbUser = completing.value ? auth.currentUser : null
+    const created = !fbUser
+    if (!fbUser) {
+      try {
+        fbUser = (await createUserWithEmailAndPassword(auth, form.email, form.password)).user
+      } catch (e) {
+        if ((e as { code?: string })?.code === 'auth/email-already-in-use') {
+          await goTo('login')
+          formError.value = 'Ya existe una cuenta con ese correo. Escribe tu contraseña para ingresar.'
+          return
+        }
+        throw e
+      }
+      await sendEmailVerification(fbUser, actionCodeSettings()).catch(() => {})
+    }
+    try {
+      await startSession(await fbUser.getIdToken(), { register: profile })
+    } catch (e) {
+      // Si el servidor rechaza el perfil, se deshace la cuenta recién creada para poder reintentar.
+      if (created) await fbUser.delete().catch(() => {})
+      throw e
+    }
     await navigateTo('/verificar-correo')
   } catch (e) {
-    const { message, field } = apiError(e)
+    const { field } = apiError(e)
+    const message = (e as { code?: string })?.code ? firebaseErrorMessage(e) : apiError(e).message
     if (field) errors[field] = message
     formError.value = message
   } finally {
@@ -122,6 +166,7 @@ async function submitRegister() {
 }
 
 function changeEmail() {
+  completing.value = false
   form.password = ''
   form.passwordConfirm = ''
   form.emailConfirm = ''
@@ -164,7 +209,8 @@ function changeEmail() {
       <!-- Paso 2b: registro -->
       <form v-else class="flex flex-col gap-5" novalidate @submit.prevent="submitRegister">
         <p class="text-sm text-muted">
-          No encontramos una cuenta con <strong class="break-all text-text">{{ form.email }}</strong>.
+          <template v-if="completing">Completa el perfil de <strong class="break-all text-text">{{ form.email }}</strong>.</template>
+          <template v-else>No encontramos una cuenta con <strong class="break-all text-text">{{ form.email }}</strong>.</template>
           <button type="button" class="ml-1 underline hover:text-text" @click="changeEmail">Cambiar correo</button>
         </p>
         <fieldset class="flex flex-col gap-2">
@@ -180,6 +226,7 @@ function changeEmail() {
           </label>
         </fieldset>
         <UiField
+          v-if="!completing"
           v-model="form.emailConfirm"
           label="Escribe de nuevo tu correo"
           hint="Así evitamos errores de digitación."
@@ -196,6 +243,7 @@ function changeEmail() {
           :error="errors.alias"
         />
         <UiField
+          v-if="!completing"
           v-model="form.password"
           label="Contraseña"
           hint="Mínimo 8 caracteres, con letras y al menos un número."
@@ -203,7 +251,7 @@ function changeEmail() {
           autocomplete="new-password"
           :error="errors.password"
         />
-        <UiField v-model="form.passwordConfirm" label="Repite la contraseña" type="password" autocomplete="new-password" :error="errors.passwordConfirm" />
+        <UiField v-if="!completing" v-model="form.passwordConfirm" label="Repite la contraseña" type="password" autocomplete="new-password" :error="errors.passwordConfirm" />
         <div class="flex flex-col gap-1">
           <label class="flex items-start gap-3">
             <input v-model="form.acceptTerms" type="checkbox" class="mt-1 size-5 accent-[var(--color-accent)]" :aria-invalid="!!errors.acceptTerms">

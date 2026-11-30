@@ -16,10 +16,15 @@ async function submit() {
   }
   loading.value = true
   try {
-    await $fetch('/api/auth/forgot-password', { method: 'POST', body: { email: parsed.data } })
+    // Firebase envía el correo con el enlace para crear una contraseña nueva.
+    const { sendPasswordResetEmail } = await import('firebase/auth')
+    await sendPasswordResetEmail(useFirebaseAuth(), parsed.data, actionCodeSettings()).catch((e) => {
+      // Mensaje neutro: no se revela si el correo tiene cuenta.
+      if ((e as { code?: string })?.code !== 'auth/user-not-found') throw e
+    })
     sent.value = true
   } catch (e) {
-    error.value = apiError(e).message
+    error.value = firebaseErrorMessage(e)
   } finally {
     loading.value = false
   }
@@ -32,7 +37,7 @@ async function submit() {
     <div class="pixel-frame flex flex-col gap-5 p-6">
       <template v-if="sent">
         <UiAlert tone="success">
-          Si existe una cuenta con ese correo, te enviamos un enlace para crear una nueva contraseña. Vence en 1 hora.
+          Si existe una cuenta con ese correo, te enviamos un enlace para crear una nueva contraseña. Revisa también la carpeta de spam.
         </UiAlert>
         <NuxtLink to="/acceso" class="btn btn-secondary">Volver a ingresar</NuxtLink>
       </template>

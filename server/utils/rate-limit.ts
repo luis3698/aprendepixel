@@ -6,8 +6,10 @@ type Action = (typeof authRateLimits.action.enumValues)[number]
 
 const LIMITS: Record<Action, { max: number; windowMin: number; blockMin: number }> = {
   check_email: { max: 30, windowMin: 15, blockMin: 15 },
-  login: { max: 8, windowMin: 15, blockMin: 15 },
+  // Las contraseñas las valida Firebase (que tiene su propio bloqueo); aquí se limita abrir sesiones por IP.
+  login: { max: 20, windowMin: 15, blockMin: 15 },
   register: { max: 5, windowMin: 60, blockMin: 60 },
+  // Sin uso desde que Firebase maneja recuperación y verificación (se conservan por compatibilidad del ENUM).
   password_reset: { max: 5, windowMin: 60, blockMin: 60 },
   verify_resend: { max: 4, windowMin: 60, blockMin: 60 },
   // Códigos de grupo y de acudiente: evita adivinarlos por fuerza bruta.

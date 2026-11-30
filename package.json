@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "nuxt dev",
+    "firebase:emulador": "firebase emulators:start --only auth --project demo-aprendepixel --import=./.firebase-emulador --export-on-exit=./.firebase-emulador",
     "build": "nuxt build",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
@@ -21,13 +22,16 @@
     "gamification:sync": "tsx server/database/seeds/sync-gamification.ts",
     "db:seed:demo": "tsx server/database/seeds/demo-students.ts",
     "user:role": "tsx server/database/seeds/grant-role.ts",
+    "admin:crear": "tsx server/database/seeds/create-admin.ts",
+    "usuarios:prueba": "tsx server/database/seeds/test-accounts.ts",
     "review:backfill": "tsx server/database/seeds/backfill-review.ts",
     "icons": "node scripts/generate-icons.mjs",
     "serve:prod": "node scripts/serve-prod.mjs"
   },
   "dependencies": {
-    "@node-rs/argon2": "^2.2.2",
     "drizzle-orm": "^0.45.4",
+    "firebase": "^13.4.0",
+    "firebase-admin": "^14.5.1",
     "markdown-it": "^15.0.3",
     "mysql2": "^3.24.6",
     "nodemailer": "^10.6.1",
@@ -44,6 +48,7 @@
     "@vite-pwa/nuxt": "^2.0.5",
     "dotenv": "^18.0.10",
     "drizzle-kit": "^0.31.11",
+    "firebase-tools": "^15.37.0",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",

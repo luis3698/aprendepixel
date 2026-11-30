@@ -65,3 +65,7 @@ ehthumbs.db
 # ─── Documentos de trabajo internos (no se publican) ──────────
 requerimientos-plataforma-educativa.md
 *.local.md
+
+# Datos locales del emulador de Firebase (cuentas de prueba)
+.firebase-emulador/
+firebase-debug.log

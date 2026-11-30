@@ -1,7 +1,7 @@
 /**
  * Estudiantes DEMO para probar el ranking (solo desarrollo). Uso: npm run db:seed:demo
  * - Alias con prefijo "Demo_" y correos @example.com: no son personas reales.
- * - No pueden iniciar sesión (hash inválido a propósito).
+ * - No pueden iniciar sesión: su uid no existe en Firebase (marcador «demo-sin-acceso-…»).
  * - Sus puntos NO se escriben a mano: se simulan lecciones y retos, y el motor calcula todo.
  * Idempotente y determinista (mismo resultado en cada ejecución).
  */
@@ -70,7 +70,7 @@ async function main() {
     if (!u) {
       const [res] = await db
         .insert(s.users)
-        .values({ publicId: ulid(), email, passwordHash: '!demo-sin-acceso', status: 'active', emailVerifiedAt: new Date() })
+        .values({ publicId: ulid(), email, firebaseUid: `demo-sin-acceso-${i + 1}`, status: 'active', emailVerifiedAt: new Date() })
         .$returningId()
       u = { id: res!.id }
       await db.insert(s.userRoles).values({ userId: u.id, roleId: student!.id })

@@ -19,6 +19,14 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - [x] 11. Más simulacros Saber 11: «Simulacro tipo Saber 11 · N.º 2» (25 preguntas, 45 min) y 5 simulacros por área (`saber11-<área>-1`: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés; 8 preguntas, 20 min). 65 preguntas originales. `/simulacros` muestra tres grupos: básica, Saber 11 completos y Saber 11 por área (claves que empiezan por `saber11-`).
 - [ ] 12. Completar el catálogo (~40 cursos, 15 bandas vacías)
 
+## Acceso con Firebase (solicitud del usuario, 2026-11-30)
+- Se empezó de cero: se borraron las cuentas locales anteriores (decisión del usuario).
+- Firebase valida contraseñas y envía los correos; `POST /api/auth/session` verifica el ID token (firebase-admin), crea o enlaza la cuenta local por `users.firebase_uid` (migraciones 0017–0018: sin `password_hash` ni tablas de tokens) y abre la sesión propia. Sincroniza correo y verificación en cada ingreso.
+- Registro: alias revisado antes (`/api/auth/check-alias`); si el servidor rechaza el perfil, se borra la cuenta recién creada en Firebase. Cuenta a medias → se completa el perfil al ingresar.
+- Página `/accion` para los enlaces de Firebase: verificar correo, restablecer contraseña (cierra las demás sesiones) y cambiar correo.
+- Eliminar cuenta: contraseña reciente (token de menos de 5 min) → se borra en Firebase y luego todo lo local.
+- Desarrollo con el emulador (`npm run firebase:emulador`, proyecto `demo-aprendepixel`). Probado: registro, verificación, ingreso, contraseña incorrecta, restablecimiento y eliminación.
+
 ## Fase 7 — Accesibilidad ampliada y app sin conexión
 - Preferencias (`usePreferences`, `PATCH /api/profile/preferences`, columnas ya existentes en `profiles`): tamaño de texto (escala `--text-scale` en `<html>`), `data-contrast="high"` (tokens redefinidos en `main.css`), `data-motion="reduce"`. Script en `<head>` aplica lo guardado en localStorage antes de pintar. Menú `AccessibilityMenu` ("Aa").
 - `ReadAloud`: Web Speech API, por frases, sin autoplay; inglés en en-US. Botón en lecciones; en preguntas si `ttsEnabled`.
@@ -77,7 +85,7 @@ Los cursos nuevos tienen 2 módulos × 2 lecciones, práctica en cada lección, 
 ## Stack
 - Nuxt 4.7 + Vue 3 + TypeScript; Tailwind CSS 4; Zod (validación compartida en `shared/utils`); markdown-it (html deshabilitado).
 - MySQL 8.4 (Docker) + Drizzle ORM 0.45 / drizzle-kit 0.31; tsx para scripts; Vitest.
-- Auth propia: argon2id, sesiones en BD (cookie HttpOnly `ap_session`), Nodemailer (Gmail SMTP).
+- Auth: Firebase Authentication (contraseñas, verificación, recuperación, cambio de correo, borrado) + sesión propia en BD (cookie HttpOnly `ap_session`). Nodemailer (Gmail SMTP) para los demás correos.
 
 ## Comandos
 ```
@@ -89,11 +97,13 @@ npm run db:seed             # catálogos (idempotente)
 npm run db:seed:schools     # 17.871 colegios MEN 2025
 npm run db:seed:content     # cursos de content/ (solo los modificados; "-- --force" reimporta todo)
 npm run content:check       # verifica que cada clave de respuesta acepte la correcta y rechace una incorrecta
+npm run firebase:emulador   # emulador de Firebase Auth (otra terminal); panel http://127.0.0.1:4000
+npm run usuarios:prueba     # cuentas de prueba en el emulador (incluye admin)
 npm run dev                 # http://localhost:3000
 npm test                    # Vitest (calificación)
 npx nuxt typecheck
 ```
-Cuenta de prueba local: `tests/fixtures/demo-accounts.json`.
+Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de correo del emulador: http://127.0.0.1:4000/auth o `GET http://127.0.0.1:9099/emulator/v1/projects/demo-aprendepixel/oobCodes`.
 
 ## Contenido (cómo crear cursos)
 - `content/competencies.json`: competencias por área (códigos LC-, MAT-, SC-, CN-, ING-). Referencia ICFES a validar contra la guía vigente.

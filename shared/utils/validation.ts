@@ -33,9 +33,12 @@ export const registerSchema = z
   })
   .refine((d) => d.email === d.emailConfirm, { path: ['emailConfirm'], message: 'Los correos no coinciden.' })
 
-export const loginSchema = z.object({ email: emailSchema, password: z.string().min(1).max(128) })
-
-export const resetPasswordSchema = z.object({ token: z.string().min(20).max(100), password: passwordSchema })
+/** Datos del perfil que el servidor guarda al registrar (la contraseña la maneja Firebase). */
+export const registerProfileSchema = z.object({
+  alias: aliasSchema,
+  accountType: z.enum(['student', 'teacher', 'guardian']).default('student'),
+  acceptTerms: z.literal(true, { error: 'Debes aceptar los términos y el aviso de privacidad.' }),
+})
 
 export const onboardingSchema = z.object({
   gradeNumber: z.number().int().min(1).max(11),

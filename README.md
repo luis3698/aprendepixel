@@ -56,7 +56,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 
 ### Cuentas y perfil
 - Acceso por correo: el sistema guía a **iniciar sesión** o **registrarse** según el caso.
-- Registro con confirmación del correo escrito, **verificación por enlace** y **recuperación de contraseña**.
+- Registro, ingreso, **verificación por enlace**, **recuperación de contraseña**, cambio de correo y eliminación de la cuenta con **Firebase Authentication**.
 - Configuración inicial: grado, selector en cascada **departamento → municipio → colegio** (17.871 establecimientos oficiales) y avatar pixel art.
 - Opción **"No encuentro mi colegio"** con solicitud de revisión.
 - Sin fotos: solo avatares pixel art, para proteger la privacidad de menores. Hay 14 avatares; 8 se desbloquean ganando insignias (diagnóstico, simulacros, cursos, repaso y rachas).
@@ -116,7 +116,7 @@ La plataforma apoya la preparación **gradual** en las competencias relacionadas
 | Base de datos | MySQL 8.4 |
 | ORM y migraciones | Drizzle ORM + drizzle-kit |
 | Validación | Zod (compartida entre cliente y servidor) |
-| Autenticación | Propia: argon2id + sesiones en base de datos |
+| Autenticación | Firebase Authentication (contraseñas y correos) + sesión propia en base de datos |
 | Correo | Nodemailer (SMTP) |
 | Contenido | Markdown (markdown-it) + JSON validado |
 | Pruebas | Vitest |
@@ -148,9 +148,28 @@ npm run db:seed
 npm run db:seed:schools
 npm run db:seed:content
 
-# 6. (Opcional) Crear estudiantes de demostración para ver el ranking
+# 6. Iniciar el emulador de Firebase (déjalo abierto en otra terminal)
+npm run firebase:emulador
+
+# 7. (Opcional) Cuentas de prueba en el emulador (estudiante, docentes, acudiente, editor y admin)
+npm run usuarios:prueba
+
+# 8. (Opcional) Crear estudiantes de demostración para ver el ranking
 npm run db:seed:demo
 ```
+
+### Firebase Authentication
+
+En desarrollo se usa el **emulador oficial de Firebase** (no necesita cuenta de Google ni Java): las cuentas viven en tu computador y se guardan en la carpeta `.firebase-emulador/`. Los correos no se envían: los enlaces de verificación y de restablecimiento aparecen en <http://127.0.0.1:4000/auth> y en la terminal del emulador.
+
+Para usar un proyecto real de Firebase:
+
+1. Crea el proyecto en <https://console.firebase.google.com> y activa **Authentication → Correo electrónico/contraseña**.
+2. En **Configuración del proyecto → General → Tus apps**, registra una app web y copia `apiKey`, `authDomain` y `projectId` a las variables `NUXT_PUBLIC_FIREBASE_*`.
+3. En **Cuentas de servicio**, genera una clave privada y pega el JSON (en una sola línea) en `NUXT_FIREBASE_SERVICE_ACCOUNT`.
+4. Deja vacías `NUXT_PUBLIC_FIREBASE_AUTH_EMULATOR_URL` y `NUXT_FIREBASE_AUTH_EMULATOR_HOST`.
+5. En **Authentication → Plantillas**, cambia la *URL de acción* a `https://<tu-dominio>/accion` y el idioma a español.
+6. Crea la cuenta de administración: `npm run admin:crear -- tu-correo@dominio.com`.
 
 ### Variables de entorno
 
@@ -160,6 +179,9 @@ npm run db:seed:demo
 | `NUXT_PUBLIC_SITE_URL` | URL pública del sitio (se usa en los enlaces de los correos) |
 | `NUXT_SMTP_HOST` / `NUXT_SMTP_PORT` | Servidor SMTP |
 | `NUXT_SMTP_USER` / `NUXT_SMTP_PASS` | Credenciales SMTP (en Gmail, una *contraseña de aplicación*) |
+| `NUXT_PUBLIC_FIREBASE_API_KEY` / `_AUTH_DOMAIN` / `_PROJECT_ID` | Configuración web de Firebase |
+| `NUXT_PUBLIC_FIREBASE_AUTH_EMULATOR_URL` / `NUXT_FIREBASE_AUTH_EMULATOR_HOST` | Emulador de Firebase (solo desarrollo) |
+| `NUXT_FIREBASE_SERVICE_ACCOUNT` | Cuenta de servicio de Firebase en JSON (solo producción; nunca se envía al navegador) |
 
 Si no se configura SMTP, en desarrollo los correos se muestran en la consola del servidor como `[DEMO MAIL]`.
 
@@ -176,6 +198,9 @@ Abre <http://localhost:3000>. El visor de base de datos Adminer queda disponible
 | Comando | Descripción |
 |---|---|
 | `npm run dev` | Servidor de desarrollo |
+| `npm run firebase:emulador` | Emulador local de Firebase Authentication (panel en <http://127.0.0.1:4000>) |
+| `npm run usuarios:prueba` | Cuentas de prueba en el emulador (`tests/fixtures/demo-accounts.json`) |
+| `npm run admin:crear -- <correo> [contraseña]` | Crear o actualizar la cuenta de administración |
 | `npm run build` / `npm run preview` | Compilación y vista previa de producción |
 | `npm run typecheck` | Verificación de tipos |
 | `npm test` | Pruebas unitarias |
@@ -277,7 +302,7 @@ npm run content:check    # Cada pregunta acepta su respuesta correcta y rechaza 
 
 ## Seguridad y privacidad
 
-La plataforma está dirigida a menores de edad. Entre otras medidas: contraseñas con argon2id, sesiones seguras, límites de intentos, protección CSRF, calificación solo en el servidor, recolección mínima de datos (sin documento, teléfono, dirección ni fotos) y rankings privados por defecto.
+La plataforma está dirigida a menores de edad. Entre otras medidas: contraseñas gestionadas por Firebase Authentication (nunca se guardan en nuestra base de datos), sesiones seguras, límites de intentos, protección CSRF, calificación solo en el servidor, recolección mínima de datos (sin documento, teléfono, dirección ni fotos) y rankings privados por defecto.
 
 Consulta [SECURITY.md](SECURITY.md) para reportar vulnerabilidades.
 

@@ -120,6 +120,20 @@
       "when": 1795987791813,
       "tag": "0016_course_review_events",
       "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "5",
+      "when": 1796002872719,
+      "tag": "0017_firebase_auth",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "5",
+      "when": 1796002875570,
+      "tag": "0018_drop_password_hash",
+      "breakpoints": true
     }
   ]
 }
