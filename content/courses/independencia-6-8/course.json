@@ -1,0 +1,466 @@
+{
+  "slug": "independencia-6-8",
+  "title": "La independencia de Colombia",
+  "summary": "Comprende las causas, los hechos y las consecuencias del proceso de independencia de la Nueva Granada.",
+  "description": "Un curso para **6.º a 8.º** sobre el contexto de la Colonia, las causas de la independencia, los hechos de 1810 y 1819 y la formación de la república, con lectura de distintas perspectivas.",
+  "area": "sociales",
+  "grades": [
+    6,
+    7,
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 55,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "SC-1",
+    "SC-2",
+    "SC-3"
+  ],
+  "objectives": [
+    "Explicar causas internas y externas de la independencia.",
+    "Ordenar los hechos principales del proceso.",
+    "Analizar consecuencias y perspectivas de distintos grupos."
+  ],
+  "glossary": [
+    {
+      "term": "criollo",
+      "definition": "Descendiente de españoles nacido en América."
+    },
+    {
+      "term": "Nueva Granada",
+      "definition": "Nombre del virreinato que incluía el territorio de la actual Colombia."
+    },
+    {
+      "term": "cabildo",
+      "definition": "Gobierno local de las ciudades en la Colonia."
+    }
+  ],
+  "modules": [
+    {
+      "key": "causas",
+      "title": "Causas de la independencia",
+      "lessons": [
+        {
+          "key": "colonia",
+          "title": "La sociedad colonial",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p1-criollos",
+              "type": "single_choice",
+              "stem": "¿Por qué los criollos estaban inconformes?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque no podían acceder a los cargos más altos del gobierno.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque no tenían riqueza."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque eran esclavizados."
+                }
+              ],
+              "explanation": "Los cargos altos eran para los peninsulares.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p1-comuneros",
+              "type": "single_choice",
+              "stem": "¿Qué fue la Revolución de los Comuneros (1781)?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una rebelión contra los impuestos de la Corona española.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La batalla final de la independencia."
+                },
+                {
+                  "key": "c",
+                  "label": "Una fiesta religiosa."
+                }
+              ],
+              "explanation": "Es un antecedente de la independencia.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            }
+          ]
+        },
+        {
+          "key": "externas",
+          "title": "Causas externas",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p2-napoleon",
+              "type": "single_choice",
+              "stem": "¿Por qué la invasión de Napoleón a España (1808) favoreció la independencia?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque dejó a España sin su rey y en América se crearon juntas de gobierno.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque Napoleón vino a la Nueva Granada."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque España se hizo más fuerte."
+                }
+              ],
+              "explanation": "El vacío de poder abrió el camino a las juntas.",
+              "difficulty": 3,
+              "competency": "SC-2"
+            },
+            {
+              "key": "p2-narino",
+              "type": "single_choice",
+              "stem": "¿Qué documento tradujo Antonio Nariño?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Declaración de los Derechos del Hombre y del Ciudadano.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La Constitución de 1991."
+                },
+                {
+                  "key": "c",
+                  "label": "El himno nacional."
+                }
+              ],
+              "explanation": "Difundió las ideas de la Revolución Francesa.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Causas de la independencia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-causas",
+            "type": "multi_choice",
+            "stem": "Elige causas **externas** de la independencia.",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Revolución Francesa.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La invasión de Napoleón a España.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El descontento de los criollos."
+              },
+              {
+                "key": "d",
+                "label": "Los impuestos coloniales."
+              }
+            ],
+            "explanation": "Las externas vienen de fuera del virreinato.",
+            "difficulty": 3,
+            "competency": "SC-3"
+          },
+          {
+            "key": "q1-ilustracion",
+            "type": "single_choice",
+            "stem": "¿Qué ideas defendía la Ilustración?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Libertad, igualdad y soberanía del pueblo.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El poder absoluto del rey."
+              },
+              {
+                "key": "c",
+                "label": "La esclavitud."
+              }
+            ],
+            "explanation": "Fueron inspiración para los independentistas.",
+            "difficulty": 2,
+            "competency": "SC-1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "hechos",
+      "title": "Hechos y consecuencias",
+      "lessons": [
+        {
+          "key": "1810-1819",
+          "title": "De 1810 a 1819",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p3-orden",
+              "type": "ordering",
+              "stem": "Ordena los hechos del más antiguo al más reciente.",
+              "items": [
+                {
+                  "key": "a",
+                  "label": "Revolución de los Comuneros"
+                },
+                {
+                  "key": "b",
+                  "label": "Grito de independencia (20 de julio)"
+                },
+                {
+                  "key": "c",
+                  "label": "Reconquista española"
+                },
+                {
+                  "key": "d",
+                  "label": "Batalla de Boyacá"
+                }
+              ],
+              "explanation": "1781 → 1810 → 1816 → 1819.",
+              "difficulty": 3,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p3-boyaca",
+              "type": "single_choice",
+              "stem": "¿Qué ocurrió el 7 de agosto de 1819?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Batalla de Boyacá.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El grito de independencia."
+                },
+                {
+                  "key": "c",
+                  "label": "La firma de la Constitución de 1991."
+                }
+              ],
+              "explanation": "Fue la victoria decisiva de la Campaña Libertadora.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            }
+          ]
+        },
+        {
+          "key": "perspectivas",
+          "title": "Consecuencias y perspectivas",
+          "minutes": 14,
+          "practice": [
+            {
+              "key": "p4-esclavitud",
+              "type": "numeric",
+              "stem": "¿En qué año se abolió la esclavitud en Colombia?",
+              "value": 1851,
+              "tolerance": 0,
+              "explanation": "Se abolió en **1851**, décadas después de la independencia.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p4-perspectiva",
+              "type": "single_choice",
+              "stem": "¿Qué afirmación muestra una perspectiva crítica sobre la independencia?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los criollos ganaron poder, pero indígenas y personas esclavizadas siguieron sin igualdad.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La independencia benefició a todos por igual."
+                },
+                {
+                  "key": "c",
+                  "label": "Nada cambió después de 1819."
+                }
+              ],
+              "explanation": "Reconoce efectos distintos según el grupo.",
+              "difficulty": 4,
+              "competency": "SC-2"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Hechos y consecuencias",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-gran-colombia",
+            "type": "single_choice",
+            "stem": "¿Qué países actuales formaban la Gran Colombia?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Colombia, Venezuela, Ecuador y Panamá.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Colombia, Perú y Chile."
+              },
+              {
+                "key": "c",
+                "label": "Solo Colombia."
+              }
+            ],
+            "explanation": "Existió hasta 1830.",
+            "difficulty": 2,
+            "competency": "SC-1"
+          },
+          {
+            "key": "q2-patria-boba",
+            "type": "single_choice",
+            "stem": "¿Por qué se llamó «Patria Boba» al periodo 1810–1816?",
+            "options": [
+              {
+                "key": "a",
+                "label": "Por los enfrentamientos internos entre centralistas y federalistas, que debilitaron a los independentistas.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Porque no pasó nada."
+              },
+              {
+                "key": "c",
+                "label": "Porque ganó España sin luchar."
+              }
+            ],
+            "explanation": "Las divisiones internas facilitaron la reconquista.",
+            "difficulty": 3,
+            "competency": "SC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: La independencia de Colombia",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-20-julio",
+        "type": "single_choice",
+        "stem": "¿Qué fecha se celebra como el grito de independencia de Colombia?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El 20 de julio de 1810.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El 7 de agosto de 1819."
+          },
+          {
+            "key": "c",
+            "label": "El 12 de octubre de 1492."
+          }
+        ],
+        "explanation": "Se formó la Junta de Gobierno en Santafé.",
+        "difficulty": 1,
+        "competency": "SC-1"
+      },
+      {
+        "key": "f-lideres",
+        "type": "single_choice",
+        "stem": "¿Quiénes dirigieron la Campaña Libertadora de 1819?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Simón Bolívar y Francisco de Paula Santander.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Antonio Nariño y Napoleón."
+          },
+          {
+            "key": "c",
+            "label": "Pablo Morillo y Fernando VII."
+          }
+        ],
+        "explanation": "Cruzaron los Andes desde los Llanos.",
+        "difficulty": 2,
+        "competency": "SC-1"
+      },
+      {
+        "key": "f-interna",
+        "type": "single_choice",
+        "stem": "¿Cuál es una causa **interna** de la independencia?",
+        "options": [
+          {
+            "key": "a",
+            "label": "La exclusión de los criollos de los cargos de gobierno.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La independencia de Estados Unidos."
+          },
+          {
+            "key": "c",
+            "label": "La Revolución Francesa."
+          }
+        ],
+        "explanation": "Ocurría dentro de la sociedad colonial.",
+        "difficulty": 3,
+        "competency": "SC-3"
+      },
+      {
+        "key": "f-consecuencia",
+        "type": "single_choice",
+        "stem": "¿Cuál fue una consecuencia de la independencia?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Los criollos asumieron el poder político.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Se abolió de inmediato toda desigualdad."
+          },
+          {
+            "key": "c",
+            "label": "España conservó el gobierno."
+          }
+        ],
+        "explanation": "El poder pasó a los criollos.",
+        "difficulty": 3,
+        "competency": "SC-2"
+      }
+    ]
+  }
+}

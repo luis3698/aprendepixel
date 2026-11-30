@@ -1,0 +1,428 @@
+{
+  "slug": "derechos-ninos-4-5",
+  "title": "Derechos de niños y niñas",
+  "summary": "Conoce tus derechos, tus deberes y a quién acudir si alguno de tus derechos no se respeta.",
+  "description": "Un curso para **4.º y 5.º** sobre los derechos de la infancia en la Constitución de Colombia (artículo 44) y la Convención sobre los Derechos del Niño, los deberes y las rutas de ayuda.",
+  "area": "sociales",
+  "grades": [
+    4,
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 45,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "1.0.0",
+  "reviewedAt": "2026-11-30",
+  "status": "published",
+  "competencies": [
+    "SC-1",
+    "SC-2",
+    "SC-3"
+  ],
+  "objectives": [
+    "Reconocer los derechos fundamentales de niños y niñas.",
+    "Relacionar derechos con deberes.",
+    "Identificar a quién acudir cuando un derecho se vulnera."
+  ],
+  "glossary": [
+    {
+      "term": "derecho",
+      "definition": "Lo que toda persona **merece** para vivir con dignidad."
+    },
+    {
+      "term": "deber",
+      "definition": "Responsabilidad que tenemos con los demás y con nosotros mismos."
+    },
+    {
+      "term": "vulnerar",
+      "definition": "No respetar o dañar un derecho."
+    }
+  ],
+  "modules": [
+    {
+      "key": "mis-derechos",
+      "title": "Mis derechos",
+      "lessons": [
+        {
+          "key": "art-44",
+          "title": "Derechos que nos protegen",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p1-derechos",
+              "type": "multi_choice",
+              "stem": "Elige los derechos que aparecen en el artículo 44.",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La educación.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La recreación.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Tener un nombre.",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Tener celular."
+                },
+                {
+                  "key": "e",
+                  "label": "No ir nunca al colegio."
+                }
+              ],
+              "explanation": "Educación, recreación y nombre están en el artículo 44.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p1-prevalecen",
+              "type": "single_choice",
+              "stem": "¿Qué significa que los derechos de los niños «prevalecen»?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que se deben proteger de manera prioritaria.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que los niños siempre tienen la razón."
+                },
+                {
+                  "key": "c",
+                  "label": "Que los adultos no tienen derechos."
+                }
+              ],
+              "explanation": "Tienen **prioridad** cuando hay que decidir.",
+              "difficulty": 3,
+              "competency": "SC-1"
+            }
+          ]
+        },
+        {
+          "key": "convencion",
+          "title": "Derechos en todo el mundo",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p2-discriminacion",
+              "type": "single_choice",
+              "stem": "¿Qué significa el principio de no discriminación?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que todos los niños tienen los mismos derechos sin importar su origen.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que algunos niños tienen más derechos."
+                },
+                {
+                  "key": "c",
+                  "label": "Que solo los niños de la ciudad tienen derechos."
+                }
+              ],
+              "explanation": "Los derechos son **para todos**.",
+              "difficulty": 2,
+              "competency": "SC-2"
+            },
+            {
+              "key": "p2-ano",
+              "type": "numeric",
+              "stem": "¿En qué año se aprobó la Convención sobre los Derechos del Niño?",
+              "value": 1989,
+              "tolerance": 0,
+              "explanation": "La ONU la aprobó en **1989**.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mis derechos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q1-ejemplo",
+            "type": "single_choice",
+            "stem": "A Luis no lo dejan ir a la escuela porque debe trabajar todo el día. ¿Qué derecho se vulnera?",
+            "options": [
+              {
+                "key": "a",
+                "label": "El derecho a la educación.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El derecho al nombre."
+              },
+              {
+                "key": "c",
+                "label": "Ninguno."
+              }
+            ],
+            "explanation": "Trabajar en vez de estudiar vulnera su derecho a la educación.",
+            "difficulty": 2,
+            "competency": "SC-1"
+          },
+          {
+            "key": "q1-todos",
+            "type": "true_false",
+            "stem": "Los derechos son para todos los niños, sin importar dónde nacieron.",
+            "answer": true,
+            "explanation": "Principio de no discriminación.",
+            "difficulty": 1,
+            "competency": "SC-2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "deberes-ayuda",
+      "title": "Deberes y rutas de ayuda",
+      "lessons": [
+        {
+          "key": "deberes",
+          "title": "Derechos y deberes",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "p3-pares",
+              "type": "matching",
+              "stem": "Relaciona cada derecho con un deber.",
+              "pairs": [
+                {
+                  "key": "a",
+                  "left": "Educación",
+                  "right": "Asistir a clase"
+                },
+                {
+                  "key": "b",
+                  "left": "Opinión",
+                  "right": "Escuchar a los demás"
+                },
+                {
+                  "key": "c",
+                  "left": "Ambiente sano",
+                  "right": "No botar basura"
+                }
+              ],
+              "explanation": "Cada derecho trae un deber.",
+              "difficulty": 2,
+              "competency": "SC-2"
+            },
+            {
+              "key": "p3-por-que",
+              "type": "single_choice",
+              "stem": "¿Por qué cumplir los deberes ayuda a los demás?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque así otros también pueden ejercer sus derechos.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque así nadie tiene derechos."
+                },
+                {
+                  "key": "c",
+                  "label": "No ayuda."
+                }
+              ],
+              "explanation": "Derechos y deberes se relacionan.",
+              "difficulty": 3,
+              "competency": "SC-3"
+            }
+          ]
+        },
+        {
+          "key": "rutas",
+          "title": "¿A quién acudir?",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "p4-linea",
+              "type": "numeric",
+              "stem": "¿Cuál es la línea gratuita del ICBF para proteger a niños y niñas?",
+              "value": 141,
+              "tolerance": 0,
+              "explanation": "La **Línea 141** del ICBF.",
+              "difficulty": 2,
+              "competency": "SC-1"
+            },
+            {
+              "key": "p4-contar",
+              "type": "single_choice",
+              "stem": "Un compañero te cuenta que en su casa lo golpean. ¿Qué es lo mejor que puedes hacer?",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Animarlo a contarle a un adulto de confianza o al orientador.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Guardar el secreto para siempre."
+                },
+                {
+                  "key": "c",
+                  "label": "Reírte de él."
+                }
+              ],
+              "explanation": "Buscar ayuda de un adulto lo protege.",
+              "difficulty": 2,
+              "competency": "SC-3"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Deberes y rutas de ayuda",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "q2-icbf",
+            "type": "single_choice",
+            "stem": "¿Qué entidad de Colombia protege a la niñez y la familia?",
+            "options": [
+              {
+                "key": "a",
+                "label": "El ICBF.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La Registraduría."
+              },
+              {
+                "key": "c",
+                "label": "El Banco de la República."
+              }
+            ],
+            "explanation": "El **Instituto Colombiano de Bienestar Familiar**.",
+            "difficulty": 2,
+            "competency": "SC-1"
+          },
+          {
+            "key": "q2-chisme",
+            "type": "true_false",
+            "stem": "Contar que alguien está siendo maltratado es chismear y no se debe hacer.",
+            "answer": false,
+            "explanation": "Es una forma de **proteger**.",
+            "difficulty": 1,
+            "competency": "SC-3"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Derechos de niños y niñas",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "f-articulo",
+        "type": "single_choice",
+        "stem": "¿Qué artículo de la Constitución habla de los derechos de los niños?",
+        "options": [
+          {
+            "key": "a",
+            "label": "El artículo 44.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El artículo 1."
+          },
+          {
+            "key": "c",
+            "label": "El artículo 200."
+          }
+        ],
+        "explanation": "El **artículo 44**.",
+        "difficulty": 2,
+        "competency": "SC-1"
+      },
+      {
+        "key": "f-recreacion",
+        "type": "single_choice",
+        "stem": "Jugar y descansar es parte del derecho a…",
+        "options": [
+          {
+            "key": "a",
+            "label": "La recreación.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La nacionalidad."
+          },
+          {
+            "key": "c",
+            "label": "La salud únicamente."
+          }
+        ],
+        "explanation": "Es el derecho a la **recreación**.",
+        "difficulty": 1,
+        "competency": "SC-1"
+      },
+      {
+        "key": "f-deber",
+        "type": "single_choice",
+        "stem": "¿Cuál es un deber relacionado con el derecho a expresar la opinión?",
+        "options": [
+          {
+            "key": "a",
+            "label": "Escuchar con respeto a los demás.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Gritar para ganar la discusión."
+          },
+          {
+            "key": "c",
+            "label": "No dejar hablar a nadie."
+          }
+        ],
+        "explanation": "Todos tienen derecho a opinar.",
+        "difficulty": 2,
+        "competency": "SC-2"
+      },
+      {
+        "key": "f-ayuda",
+        "type": "single_choice",
+        "stem": "¿A quién puede acudir un niño si sus derechos no se respetan?",
+        "options": [
+          {
+            "key": "a",
+            "label": "A un adulto de confianza, al ICBF o a la Comisaría de Familia.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "A nadie."
+          },
+          {
+            "key": "c",
+            "label": "Solo a sus compañeros de juego."
+          }
+        ],
+        "explanation": "Existen rutas de protección.",
+        "difficulty": 2,
+        "competency": "SC-3"
+      }
+    ]
+  }
+}
