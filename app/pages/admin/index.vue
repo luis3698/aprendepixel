@@ -42,6 +42,9 @@ const groupLabel = (g: Group) =>
       <p class="adm-muted">Avance de los estudiantes en toda la plataforma. Usa los filtros para ver un departamento, municipio, colegio o grado.</p>
     </div>
 
+    <AdminLiveDashboard />
+
+    <h2 style="margin-top: 8px">Avance de aprendizaje</h2>
     <section class="adm-card"><AdminFilters v-model="filters" /></section>
 
     <p v-if="error" class="adm-alert error">No pudimos cargar el tablero: {{ apiError(error).message }}</p>

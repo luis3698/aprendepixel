@@ -30,6 +30,7 @@
     "serve:prod": "node scripts/serve-prod.mjs"
   },
   "dependencies": {
+    "chart.js": "^4.6.2",
     "drizzle-orm": "^0.45.4",
     "firebase": "^13.4.0",
     "firebase-admin": "^14.5.1",
@@ -39,6 +40,7 @@
     "nuxt": "^4.7.0",
     "ulid": "^3.0.2",
     "vue": "^3.5.46",
+    "vue-chartjs": "^5.3.7",
     "vue-router": "^5.5.3",
     "zod": "^4.6.7"
   },
