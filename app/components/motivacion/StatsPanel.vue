@@ -6,7 +6,10 @@ type Stats = {
   streak: { current: number; best: number; freezes: number; status: 'none' | 'done_today' | 'pending_today' | 'broken'; activeDays: number }
   calendar: { date: string; state: 'active' | 'frozen' | 'empty' }[]
   badges: { code: string; name: string; description: string; icon: 'star' | 'book' | 'trophy' | 'flame' | 'home'; earned: boolean; awardedAt: string | null }[]
-  challenges: { code: string; period: 'daily' | 'weekly'; title: string; target: number; value: number; done: boolean; reward: number }[]
+  challenges: {
+    active: { code: string; kind: 'daily' | 'weekly' | 'mission'; title: string; detail: string; target: number; value: number; done: boolean; reward: number; href: string | null }[]
+    completed: { code: string; kind: string; title: string; reward: number }[]
+  }
   recent: { description: string; code: string; points: number; awardedAt: string }[]
 }
 const { data: stats, error, refresh } = await useFetch<Stats>('/api/me/stats')
@@ -83,21 +86,32 @@ const offset = computed(() => {
       </p>
     </section>
 
-    <!-- Retos -->
+    <!-- Retos dinámicos -->
     <section class="pixel-frame p-5" aria-labelledby="retos-title">
       <h2 id="retos-title" class="text-sm font-bold uppercase tracking-wide text-muted">Retos</h2>
-      <ul class="mt-3 grid gap-3 sm:grid-cols-2">
-        <li v-for="c in stats.challenges" :key="c.code" class="flex flex-col gap-2 rounded border-2 p-3" :class="c.done ? 'border-accent/70' : 'border-border'">
-          <p class="flex items-center justify-between gap-2 text-sm">
+      <p class="mt-1 text-xs text-muted">Cambian según tu avance: cuando cumples uno, aparece el siguiente.</p>
+      <TransitionGroup tag="ul" name="reto" class="mt-3 grid gap-3 sm:grid-cols-2">
+        <li v-for="c in stats.challenges.active" :key="c.code" class="flex flex-col gap-2 rounded border-2 p-3" :class="c.kind === 'mission' ? 'border-info/50' : 'border-border'">
+          <p class="flex items-start justify-between gap-2 text-sm">
             <span class="font-bold">{{ c.title }}</span>
-            <span class="shrink-0 text-xs" :class="c.done ? 'text-accent' : 'text-muted'">{{ c.done ? '✓ Cumplido' : `+${c.reward} pts` }}</span>
+            <span class="shrink-0 text-xs" :class="c.reward ? 'text-warning' : 'text-info'">{{ c.reward ? `+${c.reward} pts` : 'Misión' }}</span>
           </p>
-          <div class="h-2 overflow-hidden rounded-sm bg-bg" role="progressbar" :aria-valuenow="c.value" aria-valuemin="0" :aria-valuemax="c.target" :aria-label="c.title">
-            <div class="h-full bg-accent" :style="{ width: `${(c.value / c.target) * 100}%` }" />
+          <p class="text-xs text-muted">{{ c.detail }}</p>
+          <div v-if="c.target > 1" class="h-2 overflow-hidden rounded-sm bg-bg" role="progressbar" :aria-valuenow="c.value" aria-valuemin="0" :aria-valuemax="c.target" :aria-label="c.title">
+            <div class="h-full bg-accent" :style="{ width: `${Math.min(100, (c.value / c.target) * 100)}%` }" />
           </div>
-          <p class="text-xs text-muted">{{ c.value }} / {{ c.target }} · {{ c.period === 'daily' ? 'se renueva cada día' : 'se renueva cada lunes' }}</p>
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span v-if="c.target > 1" class="text-muted">{{ c.value }} / {{ c.target }}{{ c.code === 'M_FINISH_COURSE' ? ' %' : '' }}</span>
+            <NuxtLink v-if="c.href" :to="c.href" class="ml-auto font-bold text-accent underline">¡Vamos! →</NuxtLink>
+          </div>
         </li>
-      </ul>
+      </TransitionGroup>
+      <div v-if="stats.challenges.completed.length" class="mt-4">
+        <p class="text-xs font-bold uppercase text-accent">Cumplidos</p>
+        <ul class="mt-2 flex flex-wrap gap-2">
+          <li v-for="c in stats.challenges.completed" :key="c.code" class="rounded border-2 border-accent/60 px-2 py-1 text-xs">✓ {{ c.title }} <span class="text-warning">+{{ c.reward }}</span></li>
+        </ul>
+      </div>
     </section>
 
     <!-- Insignias -->
@@ -128,3 +142,15 @@ const offset = computed(() => {
     </section>
   </div>
 </template>
+
+<style scoped>
+.reto-enter-active,
+.reto-leave-active {
+  transition: all 0.3s steps(4);
+}
+.reto-enter-from,
+.reto-leave-to {
+  opacity: 0;
+  transform: translateY(6px);
+}
+</style>

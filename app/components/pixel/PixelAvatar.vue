@@ -64,6 +64,30 @@ const SPRITES: Record<string, { map: string[]; palette: Record<string, string> }
     palette: { o: '#450a0a', r: '#ef4444', y: '#fbbf24', a: '#f97316', k: '#0b120e' },
     map: ['.....yy.....', '....orro....', '...orkrro...', '...orrryo...', 'y..orrrro..y', 'ry.oaaaao.yr', 'rraoaaaaoarr', '.rraaaaaarr.', '..raayyaar..', '...oayyao...', '...y.yy.y...', '............'],
   },
+  'titi-gris': {
+    palette: { o: '#292524', f: '#a8a29e', c: '#fde2c4', k: '#0b120e', w: '#ffffff' },
+    map: ['............', '..oo....oo..', '.offoooooffo', 'offffffffffo', 'offccccccffo', 'ofckwccwkcfo', 'ofccccccccfo', 'offcckkccffo', '.offccccffo.', '..offffffo..', '...oooooo...', '............'],
+  },
+  'tucan-viajero': {
+    palette: { o: '#0b0b0b', b: '#1f2937', w: '#fefce8', y: '#facc15', r: '#f97316', e: '#60a5fa' },
+    map: ['............', '...oooo.....', '..obbbbo....', '.obbweboooo.', '.obbwwbyyyro', '.obbwwbyyrro', '.obbbbboooo.', '..obbbbbo...', '..obbbbbo...', '...obbbo....', '....o.o.....', '............'],
+  },
+  'oso-anteojos': {
+    palette: { o: '#0b0b0b', b: '#292524', c: '#fde68a', k: '#0b120e', n: '#57534e' },
+    map: ['.oo......oo.', 'obbo....obbo', 'obbboooobbbo', 'obbbbbbbbbbo', 'obccbbbbccbo', 'obckcbbckcbo', 'obccbbbbccbo', 'obbbcnncbbbo', '.obbccccbbo.', '..obbbbbbo..', '...oooooo...', '............'],
+  },
+  'rana-dorada': {
+    palette: { o: '#713f12', y: '#facc15', l: '#fef08a', k: '#0b120e', w: '#ffffff' },
+    map: ['............', '..ooo..ooo..', '.owkwoowkwo.', '.oyyyyyyyyo.', 'oyyyyyyyyyyo', 'oyyokkkkoyyo', 'oyyyyyyyyyyo', '.oyllllllyo.', 'oyyoyyyyoyyo', 'oyo.oooo.oyo', 'oo........oo', '............'],
+  },
+  'delfin-rosado': {
+    palette: { o: '#831843', p: '#f9a8d4', l: '#fce7f3', k: '#0b120e', b: '#38bdf8' },
+    map: ['............', '......oo....', '.....opo....', '..ooooppoo..', '.oppppppppo.', 'oppkppppppoo', 'ollllppppppo', '.oooopppppo.', '....oopppo..', '..bb..oppo..', 'bbbbbboobbbb', 'bbbbbbbbbbbb'],
+  },
+  'chiguiro-zen': {
+    palette: { o: '#422006', c: '#a16207', d: '#713f12', k: '#0b120e', g: '#4ade80', y: '#fde047' },
+    map: ['.....yy.....', '....oooo....', '..ooccccoo..', '.occcccccco.', '.ocdkccckdo.', 'occcccccccco', 'occccddcccco', 'occcdkkdccco', '.occcccccco.', '.ogggggggggo', 'oooooooooooo', '............'],
+  },
 }
 
 const sprite = computed(() => SPRITES[props.code ?? 'pixi'] ?? SPRITES.pixi!)

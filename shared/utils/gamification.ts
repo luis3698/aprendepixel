@@ -167,6 +167,12 @@ export const BADGES = [
   { code: 'tres-cursos', name: 'Coleccionista', description: 'Completaste 3 cursos.', icon: 'trophy' },
   { code: 'memoria-acero', name: 'Memoria de acero', description: 'Dominaste 10 preguntas en tu repaso.', icon: 'star' },
   { code: 'racha-30', name: 'Mes imparable', description: 'Lograste una racha de 30 días.', icon: 'flame' },
+  { code: 'adaptativo-50', name: 'Entrenamiento a la medida', description: 'Respondiste 50 preguntas en la práctica adaptativa.', icon: 'book' },
+  { code: 'cinco-areas', name: 'Explorador total', description: 'Empezaste cursos de las 5 áreas.', icon: 'home' },
+  { code: 'cinco-cursos', name: 'Biblioteca andante', description: 'Completaste 5 cursos.', icon: 'trophy' },
+  { code: 'racha-14', name: 'Dos semanas encendidas', description: 'Lograste una racha de 14 días.', icon: 'flame' },
+  { code: 'simulacro-90', name: 'Puntaje legendario', description: 'Obtuviste 90% o más en un simulacro.', icon: 'trophy' },
+  { code: 'retos-10', name: 'Cazador de retos', description: 'Cumpliste 10 retos diarios o semanales.', icon: 'star' },
 ] as const
 
 /**
@@ -188,6 +194,12 @@ export const AVATARS: { code: string; name: string; isDefault?: boolean; badge?:
   { code: 'mago-numeros', name: 'Mago de los números', badge: 'tres-cursos', how: 'Completa 3 cursos.' },
   { code: 'ballena-memoria', name: 'Ballena memoriosa', badge: 'memoria-acero', how: 'Domina 10 preguntas en el repaso.' },
   { code: 'fenix-pixel', name: 'Fénix pixel', badge: 'racha-30', how: 'Logra una racha de 30 días.' },
+  { code: 'titi-gris', name: 'Tití gris', badge: 'adaptativo-50', how: 'Responde 50 preguntas en la práctica adaptativa.' },
+  { code: 'tucan-viajero', name: 'Tucán viajero', badge: 'cinco-areas', how: 'Empieza cursos de las 5 áreas.' },
+  { code: 'oso-anteojos', name: 'Oso de anteojos', badge: 'cinco-cursos', how: 'Completa 5 cursos.' },
+  { code: 'rana-dorada', name: 'Rana dorada', badge: 'racha-14', how: 'Logra una racha de 14 días.' },
+  { code: 'delfin-rosado', name: 'Delfín rosado', badge: 'simulacro-90', how: 'Saca 90% o más en un simulacro.' },
+  { code: 'chiguiro-zen', name: 'Chigüiro zen', badge: 'retos-10', how: 'Cumple 10 retos diarios o semanales.' },
 ]
 
 // ---------- Retos ----------

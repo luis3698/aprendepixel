@@ -157,6 +157,11 @@ export async function syncGamification(db: Db, userId: number, now: Date = new D
     mock70: Date | null
     thirdCourse: Date | null
     mastered10: Date | null
+    adaptive50: Date | null
+    fiveAreas: Date | null
+    fiveCourses: Date | null
+    mock90: Date | null
+    challenges10: Date | null
   }
   const [facts] = await rows<Facts>(db, sql`
     SELECT
@@ -175,7 +180,14 @@ export async function syncGamification(db: Db, userId: number, now: Date = new D
       (SELECT MIN(at.submitted_at) FROM assessment_attempts at JOIN assessments a ON a.id = at.assessment_id
          WHERE at.user_id = ${userId} AND a.type = 'mock_exam' AND at.status = 'submitted' AND at.max_score > 0 AND at.score >= 0.7 * at.max_score) AS mock70,
       (SELECT completed_at FROM enrollments WHERE user_id = ${userId} AND completed_at IS NOT NULL ORDER BY completed_at LIMIT 1 OFFSET 2) AS thirdCourse,
-      (SELECT mastered_at FROM review_items WHERE user_id = ${userId} AND mastered_at IS NOT NULL ORDER BY mastered_at LIMIT 1 OFFSET 9) AS mastered10`)
+      (SELECT mastered_at FROM review_items WHERE user_id = ${userId} AND mastered_at IS NOT NULL ORDER BY mastered_at LIMIT 1 OFFSET 9) AS mastered10,
+      (SELECT answered_at FROM adaptive_answers WHERE user_id = ${userId} ORDER BY answered_at LIMIT 1 OFFSET 49) AS adaptive50,
+      (SELECT started FROM (SELECT c.area_id, MIN(e.started_at) AS started FROM enrollments e JOIN courses c ON c.id = e.course_id
+         WHERE e.user_id = ${userId} GROUP BY c.area_id ORDER BY started LIMIT 1 OFFSET 4) t5) AS fiveAreas,
+      (SELECT completed_at FROM enrollments WHERE user_id = ${userId} AND completed_at IS NOT NULL ORDER BY completed_at LIMIT 1 OFFSET 4) AS fiveCourses,
+      (SELECT MIN(at.submitted_at) FROM assessment_attempts at JOIN assessments a ON a.id = at.assessment_id
+         WHERE at.user_id = ${userId} AND a.type = 'mock_exam' AND at.status = 'submitted' AND at.max_score > 0 AND at.score >= 0.9 * at.max_score) AS mock90,
+      (SELECT awarded_at FROM point_ledger WHERE user_id = ${userId} AND source_type = 'challenge' ORDER BY awarded_at LIMIT 1 OFFSET 9) AS challenges10`)
   await giveBadge('primera-leccion', facts?.firstLesson)
   await giveBadge('curioso', facts?.answer25)
   await giveBadge('reto-perfecto', facts?.perfect)
@@ -186,8 +198,15 @@ export async function syncGamification(db: Db, userId: number, now: Date = new D
   await giveBadge('simulacro-70', facts?.mock70)
   await giveBadge('tres-cursos', facts?.thirdCourse)
   await giveBadge('memoria-acero', facts?.mastered10)
+  await giveBadge('adaptativo-50', facts?.adaptive50)
+  await giveBadge('cinco-areas', facts?.fiveAreas)
+  await giveBadge('cinco-cursos', facts?.fiveCourses)
+  await giveBadge('simulacro-90', facts?.mock90)
+  await giveBadge('retos-10', facts?.challenges10)
   const seven = milestones.find((m) => m.length === 7)
   if (seven) await giveBadge('racha-7', `${seven.day}T17:00:00Z`)
+  const fourteen = milestones.find((m) => m.length === 14)
+  if (fourteen) await giveBadge('racha-14', `${fourteen.day}T17:00:00Z`)
   const thirty = milestones.find((m) => m.length === 30)
   if (thirty) await giveBadge('racha-30', `${thirty.day}T17:00:00Z`)
 

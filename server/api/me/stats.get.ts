@@ -59,10 +59,15 @@ export default defineEventHandler(async (event) => {
     streak: { ...streak, activeDays: days.length },
     calendar,
     badges: badgeRows.map((b) => ({ ...b, earned: !!b.awardedAt })),
-    challenges: CHALLENGES.map((ch) => {
-      const value = Math.min(Number(progress[ch.code] ?? 0), ch.target)
-      return { ...ch, value, done: value >= ch.target, reward: ch.period === 'daily' ? 5 : 15 }
-    }),
+    // Retos dinámicos: los que dan puntos más misiones según el progreso (los cumplidos pasan a «Cumplidos»).
+    challenges: pickChallenges(
+      await missionFacts(
+        user.id,
+        CHALLENGES.map((ch) => ({ ...ch, value: Number(progress[ch.code] ?? 0), reward: ch.period === 'daily' ? 5 : 15 })),
+        streak.current,
+        active.has(today),
+      ),
+    ),
     recent,
   }
 })
