@@ -98,6 +98,8 @@ export default defineNuxtConfig({
      * cuenta de servicio en JSON (NUXT_FIREBASE_SERVICE_ACCOUNT). Nunca se envía al navegador.
      */
     firebaseServiceAccount: '',
+    /** Ruta a la cuenta de servicio en JSON (alternativa a pegarla en una línea), p. ej. secrets/firebase-admin.json. */
+    firebaseServiceAccountFile: '',
     firebaseAuthEmulatorHost: '',
     public: {
       appName: 'AprendePixel',
@@ -108,6 +110,10 @@ export default defineNuxtConfig({
         apiKey: 'demo-api-key',
         authDomain: 'demo-aprendepixel.firebaseapp.com',
         projectId: 'demo-aprendepixel',
+        messagingSenderId: '',
+        appId: '',
+        /** Clave pública para notificaciones push web (Cloud Messaging → Certificados push web). */
+        vapidKey: '',
         /** URL del emulador de Authentication (vacío en producción). */
         authEmulatorUrl: '',
       },

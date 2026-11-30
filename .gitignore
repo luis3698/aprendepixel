@@ -69,3 +69,6 @@ requerimientos-plataforma-educativa.md
 # Datos locales del emulador de Firebase (cuentas de prueba)
 .firebase-emulador/
 firebase-debug.log
+
+# Credenciales locales (cuenta de servicio de Firebase, etc.). Nunca se suben.
+secrets/

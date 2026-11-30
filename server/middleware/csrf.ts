@@ -14,7 +14,13 @@ export default defineEventHandler((event) => {
   const origin = getRequestHeader(event, 'origin')
   if (origin) {
     const host = getRequestHeader(event, 'x-forwarded-host') ?? getRequestHeader(event, 'host')
-    if (new URL(origin).host !== host) {
+    let originHost = ''
+    try {
+      originHost = new URL(origin).host
+    } catch {
+      // Origen inválido o «null» (p. ej. iframes con sandbox): se rechaza.
+    }
+    if (!originHost || originHost !== host) {
       throw createError({ statusCode: 403, statusMessage: 'Origen no permitido.' })
     }
   }

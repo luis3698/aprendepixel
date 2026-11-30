@@ -10,8 +10,10 @@ let auth: Auth | undefined
 export function useFirebaseAuth(): Auth {
   if (import.meta.server) throw new Error('Firebase Auth solo se usa en el navegador.')
   if (auth) return auth
-  const cfg = useRuntimeConfig().public.firebase as { apiKey: string; authDomain: string; projectId: string; authEmulatorUrl: string }
-  const app = getApps()[0] ?? initializeApp({ apiKey: cfg.apiKey, authDomain: cfg.authDomain, projectId: cfg.projectId })
+  const cfg = useRuntimeConfig().public.firebase as { apiKey: string; authDomain: string; projectId: string; messagingSenderId: string; appId: string; authEmulatorUrl: string }
+  const app =
+    getApps()[0] ??
+    initializeApp({ apiKey: cfg.apiKey, authDomain: cfg.authDomain, projectId: cfg.projectId, messagingSenderId: cfg.messagingSenderId || undefined, appId: cfg.appId || undefined })
   auth = getAuth(app)
   auth.languageCode = 'es'
   if (cfg.authEmulatorUrl) connectAuthEmulator(auth, cfg.authEmulatorUrl, { disableWarnings: true })

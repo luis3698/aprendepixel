@@ -2,6 +2,8 @@
  * Utilidades de los scripts de cuentas: Firebase Admin fuera de Nuxt y creación de la cuenta local enlazada.
  */
 import 'dotenv/config'
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { eq } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/mysql2'
 import { cert, getApps, initializeApp } from 'firebase-admin/app'
@@ -19,8 +21,9 @@ export function adminAuth() {
     process.env.FIREBASE_AUTH_EMULATOR_HOST = process.env.NUXT_FIREBASE_AUTH_EMULATOR_HOST
     return getAuth(getApps()[0] ?? initializeApp({ projectId }))
   }
-  const raw = process.env.NUXT_FIREBASE_SERVICE_ACCOUNT
-  if (!raw) throw new Error('Falta NUXT_FIREBASE_SERVICE_ACCOUNT (o NUXT_FIREBASE_AUTH_EMULATOR_HOST para el emulador).')
+  const file = process.env.NUXT_FIREBASE_SERVICE_ACCOUNT_FILE
+  const raw = process.env.NUXT_FIREBASE_SERVICE_ACCOUNT || (file ? readFileSync(resolve(file), 'utf8') : '')
+  if (!raw) throw new Error('Falta la cuenta de servicio: NUXT_FIREBASE_SERVICE_ACCOUNT_FILE (o el emulador con NUXT_FIREBASE_AUTH_EMULATOR_HOST).')
   return getAuth(getApps()[0] ?? initializeApp({ credential: cert(JSON.parse(raw)), projectId }))
 }
 

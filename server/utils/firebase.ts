@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { cert, getApps, initializeApp, type App } from 'firebase-admin/app'
 import { getAuth, type DecodedIdToken } from 'firebase-admin/auth'
 
@@ -20,8 +22,9 @@ export function firebaseApp() {
     app = getApps()[0] ?? initializeApp({ projectId })
     return app
   }
-  const raw = config.firebaseServiceAccount as string
-  if (!raw) throw createError({ statusCode: 500, statusMessage: 'Falta configurar Firebase en el servidor (NUXT_FIREBASE_SERVICE_ACCOUNT).' })
+  const file = config.firebaseServiceAccountFile as string
+  const raw = (config.firebaseServiceAccount as string) || (file ? readFileSync(resolve(file), 'utf8') : '')
+  if (!raw) throw createError({ statusCode: 500, statusMessage: 'Falta configurar Firebase en el servidor (NUXT_FIREBASE_SERVICE_ACCOUNT_FILE).' })
   app = getApps()[0] ?? initializeApp({ credential: cert(JSON.parse(raw)), projectId })
   return app
 }
