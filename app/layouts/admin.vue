@@ -12,6 +12,7 @@ const LINKS = [
   { to: '/admin/paquetes', label: 'Paquetes de cuentas' },
   { to: '/admin/notificaciones', label: 'Notificaciones' },
   { to: '/admin/contenido', label: 'Contenido' },
+  { to: '/admin/certificados', label: 'Certificados' },
   { to: '/admin/solicitudes', label: 'Solicitudes de colegios' },
 ]
 const active = (l: { to: string; exact?: boolean }) => (l.exact ? route.path === l.to : route.path.startsWith(l.to))

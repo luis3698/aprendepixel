@@ -66,7 +66,8 @@ Una aplicación web (celular, tableta y computador) con cursos cortos organizado
  │ ■ Instalable y sin conexión     │  │   eliminar, cambiar correo     │
  │ ■ Accesibilidad: Aa, voz,       │  │ ■ Paquetes de cuentas          │
  │   alto contraste                │  │ ■ Avisos push por público      │
- └────────────────────────────────┘  │ ■ Editor de contenido          │
+ └────────────────────────────────┘  │ ■ Editor de certificados       │
+                                     │ ■ Editor de contenido          │
                                      └────────────────────────────────┘
 ```
 

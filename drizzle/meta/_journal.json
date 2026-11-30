@@ -162,6 +162,13 @@
       "when": 1796041659788,
       "tag": "0022_push",
       "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "5",
+      "when": 1796057136684,
+      "tag": "0023_certificate_designer",
+      "breakpoints": true
     }
   ]
 }

@@ -15,6 +15,8 @@ type Certificate = {
   completedAt: string
   issuedAt: string
   grades: number[]
+  /** Diseño personalizado del curso (null = diseño por defecto). */
+  design: CertDesign | null
 }
 
 const route = useRoute()
@@ -30,6 +32,22 @@ const gradeText = computed(() => {
 })
 const siteUrl = useRuntimeConfig().public.siteUrl as string
 const verifyUrl = computed(() => (cert.value ? `${siteUrl.replace(/\/$/, '')}/certificado/${cert.value.code}` : ''))
+
+/** Datos automáticos para la plantilla personalizada. */
+const certData = computed<CertData | null>(() =>
+  cert.value
+    ? {
+        nombre: cert.value.alias,
+        curso: cert.value.title,
+        area: cert.value.area,
+        grados: gradeText.value,
+        horas: `${hours.value} ${hours.value === 1 ? 'hora' : 'horas'}`,
+        fecha: fmt(cert.value.completedAt),
+        codigo: cert.value.code,
+        url: verifyUrl.value,
+      }
+    : null,
+)
 
 function printPdf() {
   window.print()
@@ -50,7 +68,10 @@ function printPdf() {
       </div>
       <p class="no-print -mt-3 text-xs text-muted">Para guardarlo como PDF, en la ventana de impresión elige «Guardar como PDF».</p>
 
-      <article class="certificate" :style="{ '--area': cert.areaColor }" aria-label="Certificado">
+      <article v-if="cert.design && certData" class="certificate-custom" aria-label="Certificado">
+        <CertificateCanvas :design="cert.design" :data="certData" />
+      </article>
+      <article v-else class="certificate" :style="{ '--area': cert.areaColor }" aria-label="Certificado">
         <div class="certificate-inner">
           <header class="flex items-center justify-between gap-4">
             <div class="flex items-center gap-3">
@@ -143,7 +164,7 @@ function printPdf() {
 @media print {
   @page {
     size: A4 landscape;
-    margin: 10mm;
+    margin: 0;
   }
   body {
     background: #fff !important;
@@ -153,14 +174,28 @@ function printPdf() {
     visibility: hidden;
   }
   .certificate,
-  .certificate * {
+  .certificate *,
+  .certificate-custom,
+  .certificate-custom * {
     visibility: visible;
+  }
+  /* Plantilla personalizada: el lienzo mide exactamente una hoja A4 horizontal. */
+  .certificate-custom {
+    position: fixed;
+    inset: 0;
+  }
+  .certificate-custom .cc-wrap {
+    width: 1123px !important;
+    height: 794px !important;
+  }
+  .certificate-custom .cc-page {
+    transform: none !important;
   }
   .certificate {
     position: fixed;
-    inset: 0;
+    inset: 10mm;
     aspect-ratio: auto !important;
-    height: 186mm;
+    height: 190mm;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }

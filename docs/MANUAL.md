@@ -151,6 +151,19 @@ Envía avisos push a **todas las cuentas**, a un **rol**, a un **colegio** o a u
 
 Solo reciben avisos las cuentas activas que activaron las notificaciones en su perfil.
 
+### Certificados
+En **Certificados** se diseñan certificados propios y se asignan a los cursos:
+1. **Crear y diseñar**: escribe un nombre y pulsa el botón. La plantilla empieza con un diseño base (marco, título, nombre, curso y fecha).
+2. **Lienzo** (hoja A4 horizontal):
+   - Haz clic en un elemento para seleccionarlo y arrástralo para moverlo.
+   - Con el cuadro azul de la esquina cambias su tamaño; las imágenes conservan su proporción, salvo que mantengas Mayús.
+   - Atajos: flechas para mover (Mayús = 10 px), Supr para borrar, Ctrl+D para duplicar, Ctrl+Z y Ctrl+Y para deshacer y rehacer.
+3. **Agregar**: textos, el nombre del estudiante, rectángulos, círculos y líneas. En el panel derecho se cambian la fuente (legible, clásica, manuscrita, pixel), el tamaño, el color, la alineación, el giro, la opacidad y el orden de las capas.
+4. **Datos automáticos**: en cualquier texto puedes escribir `{{nombre}}`, `{{curso}}`, `{{area}}`, `{{grados}}`, `{{horas}}`, `{{fecha}}`, `{{codigo}}` y `{{url}}`. Al mostrarse el certificado se cambian por los datos reales. «Ver con datos de ejemplo» muestra cómo quedará.
+5. **Firmas, logos e imágenes**: sube PNG o JPG de hasta 2 MB. Las firmas quedan mejor en PNG con fondo transparente. Cada imagen se puede agregar al lienzo o usar como fondo. Solo se aceptan imágenes reales: un archivo SVG o con otro formato se rechaza aunque tenga la extensión .png.
+6. **Guardar cambios** y, abajo, elige los **cursos** que usarán la plantilla → **Guardar cursos**. Un curso solo puede usar una plantilla; los cursos sin plantilla usan el diseño por defecto.
+7. Los estudiantes ven y descargan el certificado en `/certificado/<código>`. El botón «Descargar PDF / Imprimir» genera una hoja A4 horizontal exacta. Los certificados ya emitidos también toman el diseño nuevo.
+
 ### Contenido y solicitudes de colegios
 - Crear y editar cursos, pruebas y rutas; limitarlos a ciertos colegios o grados (**contenido personalizado**).
 - **Solicitudes de colegios**: registrar lo que pide un colegio, crear el contenido, vincularlo y seguir su estado.

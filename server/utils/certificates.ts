@@ -74,6 +74,8 @@ export async function getCertificate(rawCode: string) {
     .innerJoin(grades, eq(grades.id, courseGrades.gradeId))
     .where(eq(courseGrades.courseId, row.courseId))
     .orderBy(asc(grades.number))
-  const { courseId: _c, ...rest } = row
-  return { ...rest, code: formatCertificateCode(row.code), grades: gradeRows.map((g) => g.number) }
+  const { courseId, ...rest } = row
+  // Diseño personalizado del curso (si la administración le asignó una plantilla).
+  const design = await templateForCourse(courseId)
+  return { ...rest, code: formatCertificateCode(row.code), grades: gradeRows.map((g) => g.number), design }
 }
