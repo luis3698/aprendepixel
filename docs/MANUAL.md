@@ -73,6 +73,29 @@ Una cuenta puede tener varios roles (por ejemplo, administrador y editor).
 - **Avatares**: 20 en total. 6 están libres desde el inicio y 14 se desbloquean con insignias (la galería de avatares dice cómo ganar cada uno).
 - **Puntajes destacados**: mensual e histórico, nacional, por departamento, municipio y colegio. Por defecto tu perfil es **privado**; tú decides si apareces.
 
+### Cuaderno de apuntes
+- En cada lección, abre **📝 Mis apuntes**. Lo que escribas se guarda solo.
+- Para **resaltar** una frase, selecciónala en el texto de la lección y pulsa **🖍 Resaltar la frase seleccionada**. La frase queda marcada en amarillo cada vez que vuelvas a la lección.
+- En **Perfil → Mi cuaderno de apuntes** (`/apuntes`) ves todos tus apuntes por curso. Puedes buscar en ellos e imprimirlos.
+
+### Foro de preguntas
+- En cada curso, el botón **💬 Foro de preguntas** abre el foro de ese curso.
+- Puedes hacer preguntas, responder las de otras personas y filtrar por «Sin resolver» o «Mis preguntas».
+- Las respuestas de docentes y del equipo aparecen marcadas como **Docente / equipo**. Quien pregunta, o un docente, puede marcar la pregunta como **resuelta**.
+- **Seguridad**:
+  - No se permiten groserías ni datos personales: teléfonos, correos, enlaces o redes sociales, aunque estén disfrazados («arroba», «punto com», números escritos en palabras).
+  - Cualquier mensaje se puede **reportar**. Con 3 reportes se oculta solo hasta que el equipo lo revise.
+  - Solo se muestra el alias, nunca el nombre ni el correo.
+- Cuando alguien responde tu pregunta, recibes una notificación, si las tienes activadas.
+
+### Plan de estudio
+- En **Perfil → Mi plan de estudio** (`/plan`) eliges qué días estudias, a qué hora y cuántos minutos.
+- A esa hora (hora de Colombia) recibes un recordatorio por notificación. Si ese día ya estudiaste, no te llega.
+- Para recibir los recordatorios hay que activar las notificaciones en ese dispositivo.
+
+### Tema de colores
+En el menú **Aa** (arriba a la derecha) puedes elegir el tema **Oscuro**, **Claro** o **Auto**, que sigue el tema del celular o el computador. La preferencia se guarda en tu cuenta.
+
 ### Chat educativo «Tutor Pixel»
 - Botón **¿Dudas?** en la esquina inferior derecha de todas las páginas.
 - Responde solo sobre cómo usar AprendePixel y sobre lo que estás estudiando. En una lección, conoce el contenido de esa lección.
@@ -102,6 +125,7 @@ Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos**
    - **Exportar** a Excel (CSV) o a un informe en PDF.
    - Quitar estudiantes o archivar el grupo.
 4. Los grupos también confirman el colegio de los estudiantes para el contenido personalizado de ese colegio.
+5. En el **foro** de cada curso, tus respuestas aparecen marcadas como «Docente / equipo» y puedes marcar preguntas como resueltas. Los editores y administradores pueden además ocultar o mostrar mensajes.
 
 ## 5. Manual del acudiente
 
@@ -163,6 +187,53 @@ En **Certificados** se diseñan certificados propios y se asignan a los cursos:
 5. **Firmas, logos e imágenes**: sube PNG o JPG de hasta 2 MB. Las firmas quedan mejor en PNG con fondo transparente. Cada imagen se puede agregar al lienzo o usar como fondo. Solo se aceptan imágenes reales: un archivo SVG o con otro formato se rechaza aunque tenga la extensión .png.
 6. **Guardar cambios** y, abajo, elige los **cursos** que usarán la plantilla → **Guardar cursos**. Un curso solo puede usar una plantilla; los cursos sin plantilla usan el diseño por defecto.
 7. Los estudiantes ven y descargan el certificado en `/certificado/<código>`. El botón «Descargar PDF / Imprimir» genera una hoja A4 horizontal exacta. Los certificados ya emitidos también toman el diseño nuevo.
+
+### Reportes
+En **Reportes** eliges un reporte y lo filtras por departamento, municipio, colegio o grado. Hay 8 reportes:
+- estudiantes uno por uno;
+- avance por colegio, municipio, departamento y grado;
+- avance por curso;
+- resultados de simulacros y diagnósticos;
+- actividad diaria de los últimos 30 días.
+
+Botones:
+- **Descargar para Excel (CSV)**: descarga todas las filas. El archivo abre bien en Excel con tildes y está protegido contra fórmulas maliciosas.
+- **Imprimir o guardar como PDF**: imprime una hoja A4 horizontal, con la fecha y los filtros usados.
+
+Cada descarga queda en la auditoría. Los reportes con datos de estudiantes son confidenciales.
+
+### Banco de preguntas
+- **Preguntas** muestra todas las preguntas (más de 900).
+  - Se buscan por texto y se filtran por área, tipo y dificultad.
+  - Se pueden ordenar por «más difíciles» (menos aciertos) o «más respondidas».
+- Al hacer clic en una pregunta ves:
+  - su enunciado, la respuesta correcta y la explicación;
+  - en qué lecciones o pruebas se usa;
+  - el porcentaje de acierto de los estudiantes.
+- **Reutilizar en un diagnóstico o simulacro** agrega una copia al final de la prueba elegida. Se guarda con el mismo sistema del editor de contenido, así que se puede seguir editando. Una prueba no puede tener la misma pregunta dos veces.
+
+### Importar cuentas desde Excel
+1. En **Paquetes de cuentas → Crear cuentas**, sube un archivo **.xlsx** o **.csv** con las columnas `correo` y `alias`. Pueden ir en cualquier orden; las demás columnas se ignoran.
+2. La vista previa marca las filas con errores: correo inválido, alias muy corto o correo repetido. Solo se crean las filas correctas, hasta 2000 por archivo.
+3. Al confirmar, las cuentas se crean por partes de 200 y cada persona recibe el correo para crear su contraseña.
+4. Usa el botón **Descargar plantilla** para tener el formato listo. El alias es el nombre visible en la plataforma: no uses el nombre completo de los estudiantes.
+
+### Anuncios en el sitio
+- **Anuncios** muestra un aviso arriba de todas las páginas del sitio.
+- Puede ir a todas las personas, a estudiantes, docentes, acudientes o a un colegio.
+- Tiene fecha de inicio y de fin opcional (hora de Colombia), un estilo (información, buena noticia o importante) y un enlace opcional.
+- Cada persona lo puede cerrar.
+- Se puede editar, desactivar o borrar.
+
+### Auditoría
+- **Auditoría** guarda quién hizo qué en la administración: cambios de roles, bloqueos, borrados, cambios de correo, paquetes, publicaciones, certificados, avisos, moderación del foro, reportes descargados y ajustes.
+- Se busca por texto, tipo de acción y fechas, y se descarga en CSV.
+- El registro no se puede editar ni borrar desde el sitio.
+
+### Ajustes del sitio: modo mantenimiento
+- En **Ajustes del sitio** activas el **modo mantenimiento**, con un mensaje y la hora estimada de regreso.
+- Mientras está activo, quienes visitan el sitio ven una página de mantenimiento y la API responde «en mantenimiento». La administración sigue funcionando, y las cuentas de administración y de editores pueden usar el sitio para revisarlo.
+- La página de inicio pública puede seguir viéndose porque es estática, pero no se puede entrar ni estudiar.
 
 ### Contenido y solicitudes de colegios
 - Crear y editar cursos, pruebas y rutas; limitarlos a ciertos colegios o grados (**contenido personalizado**).
@@ -255,6 +326,8 @@ Las cuentas del emulador no existen en el proyecto real: con Firebase real se em
 | `npm run user:role -- <correo> <rol> [--quitar]` | Dar o quitar un rol |
 | `npm test` / `npm run typecheck` | Pruebas y verificación de tipos |
 
+**Tareas automáticas**: el servidor envía cada 5 minutos los recordatorios del plan de estudio (tarea `study:reminders`). No hay que configurar nada más: corre mientras el servidor esté encendido.
+
 **Copias de seguridad**: la información vive en MySQL. En producción usa un MySQL administrado con copias automáticas diarias, o `mysqldump` programado.
 
 **Despliegue**: servidor Node.js 22+ con HTTPS, MySQL 8 y las variables del `.env` (en producción `NUXT_PUBLIC_SITE_URL` debe ser la URL pública con `https`).
@@ -270,6 +343,8 @@ Las cuentas del emulador no existen en el proyecto real: con Firebase real se em
 - **Calificación solo en el servidor**: las respuestas correctas nunca se envían antes de responder.
 - **Privacidad de menores**: sin fotos, documento, teléfono ni dirección; los puntajes son privados por defecto, con un umbral mínimo de participantes.
 - **Notificaciones**: solo enlazan a páginas del propio sitio y solo llegan a cuentas activas. Al cerrar sesión, al bloquear la cuenta o al cambiar la contraseña se borran los dispositivos registrados.
+- **Foro**: filtro automático de groserías y datos personales (también disfrazados), límite de publicaciones por hora, reportes de la comunidad y moderación del equipo. Solo se puede reportar lo que la persona puede ver.
+- **Auditoría**: las acciones de la administración quedan registradas, sin contraseñas ni datos sensibles.
 - **Chat**: se llama a Gemini desde el navegador (Firebase AI Logic). El límite de mensajes del navegador es solo una ayuda; la protección real es **App Check con Aplicar activado**, junto con las cuotas de Google Cloud (sección 9, pasos 8 y 9).
 - **Dependencias (`npm audit`)**: los avisos actuales están en paquetes internos de Firebase (Firestore y gRPC), que este proyecto no usa. La «solución» automática instalaría versiones antiguas de Firebase y Nuxt, así que no se aplica. Hay que revisarlo de nuevo al actualizar Firebase.
 - Antes de operar públicamente se requiere una revisión legal del tratamiento de datos de menores (Ley 1581 de 2012).

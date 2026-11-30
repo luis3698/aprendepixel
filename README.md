@@ -53,22 +53,25 @@ Una aplicación web (celular, tableta y computador) con cursos cortos organizado
 ## ▸ 1-2 · Poderes del juego
 
 ```text
- ┌─ ESTUDIANTE ───────────────────┐  ┌─ DOCENTE Y ACUDIENTE ──────────┐
- │ ■ 40 cursos · 5 rutas           │  │ ■ Grupos con código            │
- │ ■ 7 tipos de pregunta           │  │ ■ Asignar cursos y simulacros  │
- │ ■ Práctica adaptativa · Repaso  │  │ ■ Avance por estudiante        │
- │ ■ Diagnóstico · Simulacros Saber│  │ ■ Exportar a CSV y PDF         │
- │ ■ Retos dinámicos · Rachas      │  │ ■ Panel del acudiente          │
- │ ■ 18 insignias · 20 avatares    │  └────────────────────────────────┘
- │ ■ Chat educativo Tutor Pixel    │  ┌─ ADMINISTRACIÓN (/admin) ──────┐
- │ ■ Notificaciones push           │  │ ■ Tablero en vivo con gráficas │
- │ ■ Certificados verificables     │  │ ■ Usuarios: buscar, bloquear,  │
- │ ■ Instalable y sin conexión     │  │   eliminar, cambiar correo     │
- │ ■ Accesibilidad: Aa, voz,       │  │ ■ Paquetes de cuentas          │
- │   alto contraste                │  │ ■ Avisos push por público      │
- └────────────────────────────────┘  │ ■ Editor de certificados       │
-                                     │ ■ Editor de contenido          │
-                                     └────────────────────────────────┘
+ ┌─ ESTUDIANTE ─────────────────────┐  ┌─ DOCENTE Y ACUDIENTE ────────────┐
+ │ ■ 40 cursos · 5 rutas            │  │ ■ Grupos con código              │
+ │ ■ 7 tipos de pregunta            │  │ ■ Asignar cursos y simulacros    │
+ │ ■ Práctica adaptativa · Repaso   │  │ ■ Avance por estudiante          │
+ │ ■ Diagnóstico · Simulacros Saber │  │ ■ Exportar a CSV y PDF           │
+ │ ■ Retos dinámicos · Rachas       │  │ ■ Panel del acudiente            │
+ │ ■ 18 insignias · 20 avatares     │  └──────────────────────────────────┘
+ │ ■ Cuaderno de apuntes            │  ┌─ ADMINISTRACIÓN (/admin) ────────┐
+ │ ■ Foro de preguntas moderado     │  │ ■ Tablero en vivo con gráficas   │
+ │ ■ Plan de estudio + recordatorio │  │ ■ Usuarios: buscar, bloquear,    │
+ │ ■ Chat educativo Tutor Pixel     │  │   eliminar, cambiar correo       │
+ │ ■ Notificaciones push            │  │ ■ Paquetes e importar Excel      │
+ │ ■ Certificados verificables      │  │ ■ Reportes en Excel y PDF        │
+ │ ■ Instalable y sin conexión      │  │ ■ Banco de preguntas             │
+ │ ■ Tema oscuro, claro o auto      │  │ ■ Editor de certificados         │
+ │ ■ Accesibilidad: Aa, voz,        │  │ ■ Avisos push y anuncios         │
+ │   alto contraste                 │  │ ■ Auditoría · Mantenimiento      │
+ └──────────────────────────────────┘  │ ■ Editor de contenido            │
+                                       └──────────────────────────────────┘
 ```
 
 El detalle de cada función, por tipo de cuenta, está en el **[manual](docs/MANUAL.md)**.
