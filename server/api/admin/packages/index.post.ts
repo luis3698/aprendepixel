@@ -32,6 +32,7 @@ export default defineEventHandler(async (event) => {
         expiresAt: data.expiresAt ? new Date(`${data.expiresAt}T23:59:59-05:00`) : null,
         createdByUserId: admin.id,
       })
+      await audit(event, 'package.create', 'package', code, `Creó el paquete «${data.name}» (${code})`)
       return { code }
     } catch (e: any) {
       if (e?.cause?.code !== 'ER_DUP_ENTRY' && e?.code !== 'ER_DUP_ENTRY') throw e
