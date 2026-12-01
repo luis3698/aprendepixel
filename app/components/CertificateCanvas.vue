@@ -12,10 +12,12 @@ const props = defineProps<{
   selectedId?: string | null
   /** Ancho fijo en px (si no se da, ocupa el ancho del contenedor). */
   width?: number
+  /** Guías de alineación que se muestran mientras se arrastra (en px del lienzo). */
+  guides?: { x: number[]; y: number[] }
 }>()
 const emit = defineEmits<{
   select: [id: string | null]
-  'drag-start': [id: string, e: PointerEvent, mode: 'move' | 'resize']
+  'drag-start': [id: string, e: PointerEvent, mode: 'move' | ResizeCorner]
   scale: [scale: number]
 }>()
 
@@ -31,11 +33,11 @@ onMounted(() => {
 })
 onBeforeUnmount(() => ro?.disconnect())
 
-/** El cuadro para cambiar el tamaño mide siempre lo mismo en pantalla, aunque el lienzo esté reducido. */
-const handleStyle = computed(() => {
-  const size = 16 / scale.value
-  return { width: `${size}px`, height: `${size}px`, right: `${-size / 2}px`, bottom: `${-size / 2}px`, borderWidth: `${2 / scale.value}px` }
-})
+/** Los elementos ocultos no se dibujan (ni en el editor ni en el certificado). */
+const visible = computed(() => props.design.elements.filter((e) => !e.hidden))
+/** Medidas de la interfaz del editor que no cambian con el zoom (px en pantalla → px del lienzo). */
+const ui = (px: number) => `${px / scale.value}px`
+const corners: ResizeCorner[] = ['nw', 'ne', 'sw', 'se']
 const assetUrl = (id: string) => `/api/certificate-assets/${id}`
 
 function boxStyle(el: CertElement) {
@@ -74,11 +76,12 @@ function shapeStyle(el: CertShape) {
   }
 }
 
-function down(el: CertElement, e: PointerEvent, mode: 'move' | 'resize' = 'move') {
+function down(el: CertElement, e: PointerEvent, mode: 'move' | ResizeCorner = 'move') {
   if (!props.interactive) return
   e.stopPropagation()
   emit('select', el.id)
-  emit('drag-start', el.id, e, mode)
+  // Los elementos bloqueados se pueden elegir (para editarlos) pero no mover.
+  if (!el.locked) emit('drag-start', el.id, e, mode)
 }
 </script>
 
@@ -87,22 +90,44 @@ function down(el: CertElement, e: PointerEvent, mode: 'move' | 'resize' = 'move'
     <div
       class="cc-page"
       :class="interactive && 'is-interactive'"
-      :style="{ transform: `scale(${scale})`, background: design.background, backgroundImage: design.backgroundAssetId ? `url(${assetUrl(design.backgroundAssetId)})` : undefined }"
+      :style="{
+        transform: `scale(${scale})`,
+        background: design.background,
+        backgroundImage: design.backgroundAssetId ? `url(${assetUrl(design.backgroundAssetId)})` : undefined,
+        '--ui-1': ui(1),
+        '--ui-2': ui(2),
+      }"
       @pointerdown.self="interactive && emit('select', null)"
     >
       <div
-        v-for="el in design.elements"
+        v-for="el in visible"
         :key="el.id"
         class="cc-el"
-        :class="[`cc-${el.type}`, interactive && selectedId === el.id && 'is-selected']"
+        :class="[`cc-${el.type}`, interactive && selectedId === el.id && 'is-selected', el.locked && 'is-locked']"
         :style="boxStyle(el)"
         @pointerdown="down(el, $event)"
       >
         <div v-if="el.type === 'text'" class="cc-text" :style="textStyle(el)">{{ fillPlaceholders(el.text, data) }}</div>
         <img v-else-if="el.type === 'image'" :src="assetUrl(el.assetId)" alt="" draggable="false" :style="{ objectFit: el.fit }">
         <div v-else :style="shapeStyle(el)" />
-        <span v-if="interactive && selectedId === el.id" class="cc-handle" :style="handleStyle" aria-hidden="true" @pointerdown="down(el, $event, 'resize')" />
+        <template v-if="interactive && selectedId === el.id && !el.locked">
+          <span
+            v-for="c in corners"
+            :key="c"
+            class="cc-handle"
+            :class="`cc-${c}`"
+            :style="{ width: ui(11), height: ui(11), margin: ui(-5.5), borderWidth: ui(1.5) }"
+            aria-hidden="true"
+            @pointerdown="down(el, $event, c)"
+          />
+        </template>
       </div>
+
+      <!-- Guías de alineación (solo mientras se arrastra en el editor). -->
+      <template v-if="interactive && guides">
+        <span v-for="x in guides.x" :key="`gx${x}`" class="cc-guide cc-guide-x" :style="{ left: `${x}px`, width: ui(1) }" />
+        <span v-for="y in guides.y" :key="`gy${y}`" class="cc-guide cc-guide-y" :style="{ top: `${y}px`, height: ui(1) }" />
+      </template>
     </div>
   </div>
 </template>
@@ -125,6 +150,9 @@ function down(el: CertElement, e: PointerEvent, mode: 'move' | 'resize' = 'move'
   overflow: hidden;
   print-color-adjust: exact;
   -webkit-print-color-adjust: exact;
+}
+.cc-page.is-interactive {
+  overflow: visible;
 }
 .cc-el {
   position: absolute;
@@ -149,17 +177,42 @@ function down(el: CertElement, e: PointerEvent, mode: 'move' | 'resize' = 'move'
   cursor: move;
   touch-action: none;
 }
+.is-interactive .cc-el.is-locked {
+  cursor: default;
+}
 .is-interactive .cc-el:hover {
-  outline: 1px dashed #60a5fa;
+  outline: var(--ui-1) solid rgb(11 139 208 / 0.55);
 }
 .is-interactive .cc-el.is-selected {
-  outline: 2px solid #2563eb;
+  outline: var(--ui-2) solid #0b8bd0;
+}
+.is-interactive .cc-el.is-selected.is-locked {
+  outline-style: dashed;
 }
 .cc-handle {
   position: absolute;
-  background: #2563eb;
-  border: 2px solid #fff;
-  border-radius: 3px;
-  cursor: nwse-resize;
+  background: #fff;
+  border-style: solid;
+  border-color: #0b8bd0;
+  border-radius: 2px;
+  z-index: 2;
+}
+.cc-nw { left: 0; top: 0; cursor: nwse-resize; }
+.cc-ne { right: 0; top: 0; cursor: nesw-resize; }
+.cc-sw { left: 0; bottom: 0; cursor: nesw-resize; }
+.cc-se { right: 0; bottom: 0; cursor: nwse-resize; }
+.cc-guide {
+  position: absolute;
+  background: #e0218a;
+  pointer-events: none;
+  z-index: 3;
+}
+.cc-guide-x {
+  top: -2000px;
+  bottom: -2000px;
+}
+.cc-guide-y {
+  left: -2000px;
+  right: -2000px;
 }
 </style>

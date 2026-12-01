@@ -56,6 +56,9 @@ const box = {
   h: z.number().min(4).max(CERT_H * 2),
   rotation: z.number().min(-180).max(180).default(0),
   opacity: z.number().min(0).max(1).default(1),
+  /** Capas: oculto (no se dibuja en el certificado) y bloqueado (no se mueve por error en el editor). */
+  hidden: z.boolean().optional(),
+  locked: z.boolean().optional(),
 }
 
 export const certTextSchema = z.object({
@@ -101,7 +104,15 @@ export type CertShape = z.infer<typeof certShapeSchema>
 export type CertElement = z.infer<typeof certElementSchema>
 export type CertDesign = z.infer<typeof certDesignSchema>
 
+/** Esquina desde la que se cambia el tamaño de un elemento en el editor. */
+export type ResizeCorner = 'nw' | 'ne' | 'sw' | 'se'
+
 export const newElementId = () => Math.random().toString(36).slice(2, 10).padEnd(6, '0')
+
+/** Milímetros ↔ píxeles del lienzo (A4 horizontal: 297 mm = 1123 px). */
+export const PX_PER_MM = CERT_W / 297
+export const pxToMm = (px: number) => Math.round((px / PX_PER_MM) * 10) / 10
+export const mmToPx = (mm: number) => Math.round(mm * PX_PER_MM)
 
 /** Diseño inicial de una plantilla nueva (marco, títulos y datos automáticos en su lugar). */
 export function defaultCertDesign(): CertDesign {
