@@ -10,5 +10,5 @@ export default defineEventHandler(async (event) => {
     .where(and(eq(guardianLinkCodes.studentUserId, student.id), isNull(guardianLinkCodes.usedAt), isNull(guardianLinkCodes.expiresAt), isNotNull(guardianLinkCodes.code)))
     .orderBy(desc(guardianLinkCodes.id))
     .limit(1)
-  return { code: row?.code ?? null }
+  return { code: decryptText(row?.code) }
 })

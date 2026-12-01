@@ -66,8 +66,8 @@ export const guardianLinkCodes = mysqlTable(
     id: id(),
     studentUserId: fk('student_user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
     codeHash: char('code_hash', { length: 64 }).notNull(),
-    /** Código visible para el estudiante (permanente hasta que lo cambie). Los códigos antiguos de 48 h no lo guardan. */
-    code: char('code', { length: 8 }),
+    /** Código visible para el estudiante, CIFRADO (AES-256-GCM, clave en .env). Los códigos antiguos de 48 h no lo guardan. */
+    code: varchar('code', { length: 120 }),
     /** Vacío = no vence (código permanente). */
     expiresAt: dt('expires_at'),
     usedAt: dt('used_at'),

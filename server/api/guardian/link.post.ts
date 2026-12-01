@@ -29,6 +29,14 @@ export default defineEventHandler(async (event) => {
       .select({ n: sql<number>`COUNT(*)` })
       .from(guardianLinks)
       .where(and(eq(guardianLinks.studentUserId, row.studentUserId), eq(guardianLinks.status, 'active'), ne(guardianLinks.guardianUserId, guardian.id)))
+    // Si el estudiante desvinculó a este acudiente, el mismo código ya no sirve: necesita uno creado después.
+    const [prev] = await tx
+      .select({ revokedAt: guardianLinks.revokedAt, revokedBy: guardianLinks.revokedByUserId })
+      .from(guardianLinks)
+      .where(and(eq(guardianLinks.guardianUserId, guardian.id), eq(guardianLinks.studentUserId, row.studentUserId)))
+    if (prev?.revokedAt && prev.revokedBy === row.studentUserId && row.createdAt <= prev.revokedAt) {
+      return { error: 'El estudiante te desvinculó. Para volver a vincularte, pídele que cambie su código y te dé el nuevo.' }
+    }
     if (Number(active?.n ?? 0) >= MAX_GUARDIANS) return { error: `Este estudiante ya tiene ${MAX_GUARDIANS} acudientes vinculados. Debe desvincular uno antes.` }
     // Los códigos antiguos (de 48 horas) siguen siendo de un solo uso.
     if (row.expiresAt) await tx.update(guardianLinkCodes).set({ usedAt: now }).where(eq(guardianLinkCodes.id, row.id))

@@ -101,6 +101,8 @@ export default defineNuxtConfig({
     /** Ruta a la cuenta de servicio en JSON (alternativa a pegarla en una línea), p. ej. secrets/firebase-admin.json. */
     firebaseServiceAccountFile: '',
     firebaseAuthEmulatorHost: '',
+    /** Clave para cifrar datos que se vuelven a mostrar (p. ej. el código de acudientes). Mínimo 32 caracteres. */
+    encryptionKey: '',
     public: {
       appName: 'AprendePixel',
       siteUrl: 'http://localhost:3000',
