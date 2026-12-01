@@ -63,7 +63,7 @@ tunnel.on('error', () => {
 })
 
 const publicUrl = await new Promise((ok, fail) => {
-  const timer = setTimeout(() => fail(new Error('Cloudflare no entregó un enlace en 60 segundos. Revisa tu conexión e inténtalo de nuevo.')), 60_000)
+  const timer = setTimeout(() => fail(new Error('Cloudflare no entregó un enlace en 2 minutos. A veces su servicio gratuito tarda: espera un momento y vuelve a ejecutar «npm run tunel».')), 120_000)
   const onData = (chunk) => {
     const m = String(chunk).match(/https:\/\/[a-z0-9-]+\.trycloudflare\.com/)
     if (m) {
