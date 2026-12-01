@@ -17,7 +17,11 @@ const sending = ref(false)
 const list = ref<HTMLElement>()
 const field = ref<HTMLTextAreaElement>()
 const demo = computed(() => import.meta.client && firebaseIsDemo())
-const hidden = computed(() => chatHiddenOn(route.path))
+// La administración puede apagar el chat para todo el sitio (Ajustes del sitio). Se revisa al cargar y al cambiar de página.
+const { data: siteStatus, refresh: refreshStatus } = useFetch<{ chat: { enabled: boolean; message: string } }>('/api/site/status', { server: false, lazy: true })
+watch(() => route.path, () => refreshStatus())
+const chatOff = computed(() => siteStatus.value?.chat.enabled === false)
+const hidden = computed(() => chatHiddenOn(route.path) || chatOff.value || !siteStatus.value)
 
 /** Historial de la conversación (se envía al modelo en cada pregunta). */
 let history: Content[] = []
@@ -110,6 +114,12 @@ async function scrollDown() {
 async function send(text = input.value) {
   const question = text.trim().slice(0, CHAT_MAX_CHARS)
   if (!question || sending.value) return
+  // Por si la administración lo apagó mientras la página estaba abierta.
+  await refreshStatus()
+  if (chatOff.value) {
+    open.value = false
+    return
+  }
   const rate = rateAllowed()
   if (!rate.allowed) {
     messages.value.push({ role: 'model', text: `Hiciste muchas preguntas seguidas. Descansa un momento y vuelve en ${Math.ceil(rate.retryInMs / 60000)} minuto(s).`, error: true })

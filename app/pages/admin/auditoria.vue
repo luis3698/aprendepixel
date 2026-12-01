@@ -16,7 +16,7 @@ const AREAS = {
   forum: 'Moderación del foro',
   request: 'Solicitudes de colegios',
   announcement: 'Anuncios',
-  settings: 'Ajustes del sitio',
+  settings: 'Ajustes del sitio (mantenimiento y chat)',
   report: 'Reportes descargados',
   question: 'Banco de preguntas',
 } as const

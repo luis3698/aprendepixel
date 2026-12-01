@@ -39,3 +39,34 @@ export async function setMaintenance(value: Maintenance, userId: number) {
     .onDuplicateKeyUpdate({ set: { value, updatedByUserId: userId } })
   cache = { value, at: Date.now() }
 }
+
+/** Chat educativo (Tutor Pixel): se puede apagar desde Ajustes del sitio. Encendido por defecto. */
+export const chatSettingsSchema = z.object({
+  enabled: z.boolean(),
+  /** Mensaje opcional que ven los estudiantes mientras está apagado. */
+  message: z.string().trim().max(200).default(''),
+})
+export type ChatSettings = z.infer<typeof chatSettingsSchema>
+const DEFAULT_CHAT: ChatSettings = { enabled: true, message: '' }
+let chatCache: { value: ChatSettings; at: number } | null = null
+
+export async function getChatSettings(fresh = false): Promise<ChatSettings> {
+  if (!fresh && chatCache && Date.now() - chatCache.at < TTL_MS) return chatCache.value
+  try {
+    const [row] = await useDb().select({ value: siteSettings.value }).from(siteSettings).where(eq(siteSettings.key, 'chat'))
+    const raw = typeof row?.value === 'string' ? JSON.parse(row.value) : row?.value
+    const parsed = chatSettingsSchema.safeParse(raw)
+    chatCache = { value: parsed.success ? parsed.data : DEFAULT_CHAT, at: Date.now() }
+  } catch {
+    chatCache = { value: DEFAULT_CHAT, at: Date.now() }
+  }
+  return chatCache.value
+}
+
+export async function setChatSettings(value: ChatSettings, userId: number) {
+  await useDb()
+    .insert(siteSettings)
+    .values({ key: 'chat', value, updatedByUserId: userId })
+    .onDuplicateKeyUpdate({ set: { value, updatedByUserId: userId } })
+  chatCache = { value, at: Date.now() }
+}
