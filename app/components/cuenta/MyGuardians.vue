@@ -31,9 +31,9 @@ async function copy() {
   }
 }
 async function unlink(g: Guardian) {
-  if (!confirm(`¿Desvincular a ${g.alias}? Dejará de ver tu progreso.`)) return
+  if (!confirm(`¿Desvincular a ${g.alias}? Dejará de ver tu progreso y tu código cambiará por uno nuevo (comparte el nuevo solo con quien quieras vincular).`)) return
   await $fetch(`/api/guardian/my-guardians/${g.id}`, { method: 'DELETE' })
-  await refresh()
+  await Promise.all([refresh(), refreshCode()])
 }
 </script>
 
