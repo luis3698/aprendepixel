@@ -10,6 +10,7 @@
     </main>
     <AppFooter />
     <RewardToasts />
+    <RewardCelebration />
     <ClientOnly><ChatTutor /></ClientOnly>
   </div>
 </template>

@@ -7,7 +7,9 @@ import { pushTokens, users } from '../database/schema'
  * Notificaciones push con Firebase Cloud Messaging (FCM).
  * Solo funcionan con el proyecto real de Firebase: con el emulador no hay mensajería, y el envío se omite sin error.
  */
-export type PushMessage = { title: string; body: string; link?: string | null }
+/** `image`: nombre de una imagen de public/notificaciones (trophy, flame, star, book, home, reto). */
+export type PushMessage = { title: string; body: string; link?: string | null; image?: string | null }
+const PUSH_IMAGES = new Set(['trophy', 'flame', 'star', 'book', 'home', 'reto'])
 
 /** Enlace interno del sitio (empieza por «/»): así una notificación nunca lleva a otra página web. */
 export const pushLinkSchema = z
@@ -56,7 +58,7 @@ export async function sendPush(userIds: number[], msg: PushMessage): Promise<{ d
     const res = await messaging.sendEachForMulticast({
       tokens: batch,
       // Solo «data»: el service worker propio (public/firebase-messaging-sw.js) arma la notificación.
-      data: { title: msg.title, body: msg.body, link },
+      data: { title: msg.title, body: msg.body, link, ...(msg.image && PUSH_IMAGES.has(msg.image) ? { image: msg.image } : {}) },
       webpush: { headers: { Urgency: 'normal', TTL: String(60 * 60 * 24 * 3) }, fcmOptions: { link: `${site}${link}` } },
     })
     delivered += res.successCount

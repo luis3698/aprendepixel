@@ -176,6 +176,13 @@
       "when": 1796057790842,
       "tag": "0024_community",
       "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "5",
+      "when": 1796129602545,
+      "tag": "0025_guardian_permanent_code",
+      "breakpoints": true
     }
   ]
 }

@@ -34,7 +34,10 @@ const bands = ['1.º a 3.º', '4.º a 5.º', '6.º a 8.º', '9.º a 11.º']
         </div>
       </div>
       <div class="pixel-frame flex flex-col items-center gap-4 p-8">
-        <PixelPixiMascot :size="160" mood="happy" />
+        <ClientOnly>
+          <PixelPixiLive :size="176" />
+          <template #fallback><PixelPixiMascot :size="176" mood="happy" /></template>
+        </ClientOnly>
         <p class="text-center text-muted">¡Hola! Soy <strong class="text-text">Pixi</strong>. Te acompaño en cada lección.</p>
       </div>
     </section>

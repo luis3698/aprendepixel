@@ -1,19 +1,16 @@
 import { and, eq, isNull } from 'drizzle-orm'
 import { guardianLinkCodes } from '../../database/schema'
 
-const CODE_HOURS = 48
-
 /**
- * POST /api/guardian/codes — el ESTUDIANTE genera un código para que su acudiente lo vincule.
- * Un solo uso, vence en 48 h; en la base de datos solo se guarda su hash. Generar uno nuevo anula los anteriores.
+ * POST /api/guardian/codes — el ESTUDIANTE crea (o cambia) su código para acudientes.
+ * El código es permanente: no vence y sirve para varios acudientes, hasta que el estudiante lo cambie.
+ * Cambiarlo anula el anterior (los acudientes ya vinculados siguen vinculados).
  */
 export default defineEventHandler(async (event) => {
   const student = await requireRole(event, 'student')
   const db = useDb()
-  const now = new Date()
-  await db.update(guardianLinkCodes).set({ usedAt: now }).where(and(eq(guardianLinkCodes.studentUserId, student.id), isNull(guardianLinkCodes.usedAt)))
+  await db.update(guardianLinkCodes).set({ usedAt: new Date() }).where(and(eq(guardianLinkCodes.studentUserId, student.id), isNull(guardianLinkCodes.usedAt)))
   const code = generateCode(8)
-  const expiresAt = minutesFromNow(CODE_HOURS * 60)
-  await db.insert(guardianLinkCodes).values({ studentUserId: student.id, codeHash: sha256(code), expiresAt })
-  return { code, expiresAt }
+  await db.insert(guardianLinkCodes).values({ studentUserId: student.id, codeHash: sha256(code), code, expiresAt: null })
+  return { code }
 })

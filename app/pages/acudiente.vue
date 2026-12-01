@@ -50,7 +50,7 @@ async function setVisibility(s: Student, value: Student['rankingVisibility']) {
   }
 }
 async function unlink(s: Student) {
-  if (!confirm(`¿Dejar de acompañar a ${s.alias}?`)) return
+  if (!confirm(`¿Desvincularte de ${s.alias}? Dejarás de ver su progreso. Para volver a acompañarlo necesitarás su código.`)) return
   await $fetch(`/api/guardian/students/${s.id}`, { method: 'DELETE' })
   await refresh()
 }
@@ -75,7 +75,7 @@ const streakText = (s: Student['streak']) =>
     <section class="pixel-frame p-5" aria-labelledby="vincular">
       <h2 id="vincular" class="font-bold">Vincular a un estudiante</h2>
       <form class="mt-3 flex flex-wrap items-end gap-3" novalidate @submit.prevent="link">
-        <div class="min-w-48 flex-1"><UiField v-model="code" label="Código del estudiante" hint="8 caracteres. Vence 48 horas después de generarlo." autocomplete="off" /></div>
+        <div class="min-w-48 flex-1"><UiField v-model="code" label="Código del estudiante" hint="8 caracteres. Lo encuentras en el perfil del estudiante, en «Mis acudientes»." autocomplete="off" /></div>
         <button class="btn btn-primary" :disabled="busy || code.trim().length < 8">{{ busy ? 'Vinculando…' : 'Vincular' }}</button>
       </form>
     </section>
@@ -90,7 +90,7 @@ const streakText = (s: Student['streak']) =>
           <h2 :id="`st-${s.id}`" class="pixel-title text-sm">{{ s.alias }}</h2>
           <p class="text-sm text-muted">{{ s.grade ? `${s.grade}.º grado` : 'Grado sin definir' }}<template v-if="s.schoolName"> · {{ s.schoolName }}</template></p>
         </div>
-        <button type="button" class="text-xs underline text-muted hover:text-danger" @click="unlink(s)">Dejar de acompañar</button>
+        <button type="button" class="btn btn-secondary !min-h-9 text-sm" @click="unlink(s)">Desvincularme</button>
       </header>
 
       <dl class="grid grid-cols-2 gap-3 sm:grid-cols-4">

@@ -2,7 +2,13 @@
  * Service worker de notificaciones push (Firebase Cloud Messaging).
  * Firebase lo registra solo, con su propio alcance, al activar las notificaciones.
  * No importa el SDK de Firebase: lee el mensaje directamente (solo campos «data»).
+ *
+ * Logros y retos llevan una imagen pixel art (public/notificaciones) y, en celulares que lo permiten,
+ * una vibración de celebración. Si el sitio está abierto y a la vista, la notificación llega en silencio y
+ * se cierra sola: la página ya muestra el aviso animado.
  */
+const IMAGES = ['trophy', 'flame', 'star', 'book', 'home', 'reto']
+
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()))
 
@@ -16,16 +22,31 @@ self.addEventListener('push', (event) => {
   const data = payload.data || {}
   const title = String(data.title || 'AprendePixel').slice(0, 80)
   const body = String(data.body || '').slice(0, 240)
-  // Solo rutas del propio sitio.
+  // Solo rutas del propio sitio y solo imágenes conocidas.
   const link = typeof data.link === 'string' && /^\/(?!\/)/.test(data.link) ? data.link : '/perfil'
+  const image = IMAGES.includes(data.image) ? data.image : null
+
   event.waitUntil(
-    self.registration.showNotification(title, {
-      body,
-      icon: '/icons/icon-192.png',
-      badge: '/icons/icon-192.png',
-      lang: 'es-CO',
-      tag: payload.fcmMessageId || undefined,
-      data: { link },
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(async (list) => {
+      const onScreen = list.some((c) => new URL(c.url).origin === self.location.origin && c.visibilityState === 'visible')
+      const tag = payload.fcmMessageId || `ap-${Date.now()}`
+      await self.registration.showNotification(title, {
+        body,
+        icon: image ? `/notificaciones/${image}.png` : '/icons/icon-192.png',
+        image: image ? `/notificaciones/${image}-banner.png` : undefined,
+        badge: '/icons/icon-192.png',
+        lang: 'es-CO',
+        tag,
+        silent: onScreen,
+        vibrate: image && !onScreen ? [90, 50, 90, 50, 220] : undefined,
+        data: { link },
+      })
+      if (onScreen) {
+        // Ya se ve el aviso animado en la página: se cierra sola en unos segundos.
+        await new Promise((r) => setTimeout(r, 4000))
+        const shown = await self.registration.getNotifications({ tag })
+        shown.forEach((n) => n.close())
+      }
     }),
   )
 })
