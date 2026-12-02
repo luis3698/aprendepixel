@@ -35,6 +35,17 @@ export function openDb() {
 type Db = ReturnType<typeof openDb>['db']
 type Role = (typeof s.roles.code.enumValues)[number]
 
+/** Devuelve `base` o, si ya existe, `base 2`, `base 3`… (máximo 30 caracteres, como el alias del perfil). */
+async function uniqueAlias(db: Db, base: string) {
+  for (let n = 1; n < 1000; n++) {
+    const suffix = n === 1 ? '' : ` ${n}`
+    const candidate = base.slice(0, 30 - suffix.length) + suffix
+    const [taken] = await db.select({ id: s.profiles.userId }).from(s.profiles).where(eq(s.profiles.alias, candidate))
+    if (!taken) return candidate
+  }
+  throw new Error('No se pudo encontrar un alias libre.')
+}
+
 /**
  * Crea la cuenta en Firebase con el correo ya verificado y la cuenta local enlazada, con sus roles y perfil.
  * Si el correo YA tiene cuenta (en Firebase o local), se niega salvo `force`: así nadie puede registrar antes
@@ -49,6 +60,8 @@ export async function ensureAccount(db: Db, opts: { email: string; password: str
   if ((existingFb || user) && !opts.force) {
     throw new Error(`El correo ${email} ya tiene una cuenta. Si estás seguro de que es tuya, repite el comando con --forzar.`)
   }
+  // El alias es único: si ya lo usa otra cuenta se le agrega un número (antes la cuenta quedaba a medias).
+  const alias = user ? opts.alias : await uniqueAlias(db, opts.alias)
   if (existingFb) await auth.deleteUser(existingFb.uid)
   const fbUser = await auth.createUser({ email, password: opts.password, emailVerified: true })
   if (user) await db.update(s.sessions).set({ revokedAt: new Date() }).where(eq(s.sessions.userId, user.id))
@@ -57,7 +70,7 @@ export async function ensureAccount(db: Db, opts: { email: string; password: str
     const [res] = await db.insert(s.users).values({ publicId: ulid(), firebaseUid: fbUser.uid, email, status: 'active', emailVerifiedAt: now }).$returningId()
     user = { id: res!.id }
     const isStudent = opts.roles.includes('student')
-    await db.insert(s.profiles).values({ userId: user.id, alias: opts.alias, onboardingCompletedAt: isStudent ? null : now })
+    await db.insert(s.profiles).values({ userId: user.id, alias, onboardingCompletedAt: isStudent ? null : now })
     await db.insert(s.consents).values([
       { userId: user.id, type: 'terms', version: CONSENT_VERSION, grantedAt: now },
       { userId: user.id, type: 'privacy', version: CONSENT_VERSION, grantedAt: now },

@@ -93,7 +93,12 @@ El detalle de cada función, por tipo de cuenta, está en el **[manual](docs/MAN
 ```powershell
 npm install
 Copy-Item .env.example .env
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 ```
+
+Pega el resultado en `NUXT_ENCRYPTION_KEY` del `.env` (cifra el código de acudiente).
+
+> 🪟 En PowerShell, si `npm` dice que la ejecución de scripts está deshabilitada, usa `npm.cmd` (y `npx.cmd`).
 
 ```text
  NIVEL 2 ▓▓▓░░░░░░░  Base de datos (MySQL en Docker)

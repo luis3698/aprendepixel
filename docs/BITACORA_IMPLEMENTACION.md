@@ -3,7 +3,7 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado:** Fases 1–7 funcionales. Contenido: 40 cursos, 165 lecciones, 5 rutas, 4 diagnósticos y 11 simulacros (904 preguntas). Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
+**Estado (2026-12-02):** Fases 1–7 funcionales, más las funciones posteriores (ver «Funciones posteriores a la fase 7»). Contenido: 40 cursos, 165 lecciones, 5 rutas, 4 diagnósticos y 11 simulacros (904 preguntas). Base de datos: 76 tablas y 27 migraciones (0000–0026). Verificado hoy: 122 pruebas, `nuxt typecheck` y `content:check` sin errores, y el sitio funcionando con el proyecto real de Firebase. Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
 
 ## Mejoras seleccionadas por el usuario (en orden de implementación)
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
@@ -18,6 +18,19 @@ Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, exc
 - [x] 10. Pruebas de práctica tipo Saber (no oficiales) en `content/tests/saber-{3,4,5,9}-practica.json`: 3.º (Lenguaje y Matemáticas, 20 preguntas, 40 min), 4.º como puente entre Saber 3.º y 5.º (Lenguaje, Matemáticas y Ciencias, 18 preguntas, 40 min), 5.º y 9.º (Lenguaje, Matemáticas, Ciencias Naturales y Competencias Ciudadanas, 24 preguntas, 60 y 80 min). 86 preguntas originales con textos y gráficas compartidas, competencia, dificultad y explicación. `/simulacros` ahora agrupa por nivel (básica y Saber 11) y marca la prueba recomendada para el grado del estudiante. Los docentes pueden asignarlas a sus grupos.
 - [x] 11. Más simulacros Saber 11: «Simulacro tipo Saber 11 · N.º 2» (25 preguntas, 45 min) y 5 simulacros por área (`saber11-<área>-1`: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés; 8 preguntas, 20 min). 65 preguntas originales. `/simulacros` muestra tres grupos: básica, Saber 11 completos y Saber 11 por área (claves que empiezan por `saber11-`).
 - [x] 12. Catálogo completo: 40 cursos (5 áreas × 4 bandas × 2). Los 35 nuevos tienen 2 módulos × 2 lecciones, 2 preguntas de práctica por lección, reto por módulo y evaluación final (16 preguntas cada uno). 5 rutas: Primeros pasos, Exploradores 1.º–3.º, Aventura 4.º–5.º, Secundaria 6.º–8.º y Rumbo a Saber 11. Revisar con docentes los datos históricos, legales y económicos antes de producción.
+
+## Funciones posteriores a la fase 7
+Detalle de uso en [MANUAL.md](MANUAL.md); aquí solo las decisiones técnicas.
+- **Notificaciones push** (migración 0022): Firebase Cloud Messaging; `server/utils/push.ts` solo envía a cuentas activas y a rutas internas; los dispositivos se borran al cerrar sesión, bloquear la cuenta o cambiar la contraseña. Los avisos de logros llevan imagen (`public/notificaciones/<tipo>.png` y `<tipo>-banner.png`, generadas con `npm run imagenes:logros`; el service worker `public/firebase-messaging-sw.js` las muestra).
+- **Chat «Tutor Pixel»**: Firebase AI Logic (Gemini Developer API) llamado desde el navegador, con modelo de respaldo, App Check con Fraud Defense (reCAPTCHA Enterprise) como protección real y límite de mensajes en el cliente solo como ayuda. Se puede apagar para todo el sitio desde Ajustes del sitio (`site_settings`, `/api/admin/settings/chat`, `/api/site/status`).
+- **Cuaderno de apuntes y foro** (migración 0024): apuntes con frases resaltadas por lección; foro por curso con filtro automático de groserías y datos personales (también disfrazados, con protección contra textos que vuelven lento el filtro), reportes (3 ocultan el mensaje) y moderación; solo se reporta lo que la persona puede ver.
+- **Tema claro/oscuro/auto** y **plan de estudio** con recordatorios: tarea programada `study:reminders` cada 5 minutos (`server/tasks/study/reminders.ts`, hora de Colombia).
+- **Administración ampliada**: auditoría, anuncios, modo mantenimiento (`server/middleware/03.maintenance.ts`), paquetes de cuentas e importación desde Excel/CSV, reportes en CSV/PDF, banco de preguntas con estadísticas, avisos push por público (migración 0021 para paquetes y actividad).
+- **Certificados con diseño propio** (migración 0023): plantillas con elementos validados en servidor (`shared/utils/certificate-design.ts`), imágenes verificadas por contenido real (no por extensión), datos automáticos `{{nombre}}`, `{{curso}}`… y plantilla por curso. El editor (`/admin/certificados/:id`) se rediseñó como estudio de pantalla completa con reglas en mm, guías, capas, zoom, deshacer/rehacer y atajos.
+- **Código de acudiente permanente** (migraciones 0025 y 0026): ya no vence ni es de un solo uso; sirve para hasta 4 acudientes. Se guarda su hash (para buscarlo) y una copia cifrada con AES-256-GCM (`server/utils/crypto-box.ts`, clave `NUXT_ENCRYPTION_KEY`) para volver a mostrarlo. Al desvincular a un acudiente el código se reemplaza (`server/utils/guardian-code.ts`), y un acudiente desvinculado no puede reutilizar un código anterior a su desvinculación.
+- **Pixi y celebraciones**: `PixiLive` (ojos que siguen el cursor), `PixelCelebration` (acierto) y `RewardCelebration` (insignia, reto o curso; cola en `useRewards`). Todo respeta «movimiento reducido».
+- **Compartir por internet**: `npm run tunel` (Cloudflare Quick Tunnel) inicia el sitio en producción en el puerto 3001, autoriza el dominio en Firebase Authentication y lo quita al cerrar; solo confía en la IP de Cloudflare cuando se inicia con el túnel.
+- **Scripts de cuentas** (`server/database/seeds/_accounts.ts`): si el alias «Administrador» ya está en uso, se agrega un número antes de crear la cuenta en Firebase (antes la cuenta quedaba a medias: usuario sin perfil).
 
 ## Acceso con Firebase (solicitud del usuario, 2026-11-30)
 - Se empezó de cero: se borraron las cuentas locales anteriores (decisión del usuario).
@@ -95,12 +108,13 @@ Contenido de demostración original. Antes de producción, revisar con docentes 
 ## Stack
 - Nuxt 4.7 + Vue 3 + TypeScript; Tailwind CSS 4; Zod (validación compartida en `shared/utils`); markdown-it (html deshabilitado).
 - MySQL 8.4 (Docker) + Drizzle ORM 0.45 / drizzle-kit 0.31; tsx para scripts; Vitest.
-- Auth: Firebase Authentication (contraseñas, verificación, recuperación, cambio de correo, borrado) + sesión propia en BD (cookie HttpOnly `ap_session`). Nodemailer (Gmail SMTP) para los demás correos.
+- Auth: Firebase Authentication (contraseñas, verificación, recuperación, cambio de correo, borrado) + sesión propia en BD (cookie HttpOnly `ap_session`). Los correos los envía Firebase; el proyecto ya no usa Nodemailer ni SMTP propio.
+- Firebase Cloud Messaging (push) y Firebase AI Logic (chat con Gemini); `@vite-pwa/nuxt` para la app instalable; Chart.js para el tablero; `read-excel-file` para importar cuentas.
 
 ## Comandos
 ```
 npm install
-copy .env.example .env      # NUXT_SMTP_USER/PASS para correos reales (si no, salen en consola como [DEMO MAIL])
+copy .env.example .env      # completar NUXT_PUBLIC_FIREBASE_*, NUXT_ENCRYPTION_KEY y secrets/ (ver MANUAL.md §8–9)
 npm run db:up               # MySQL 3306 + Adminer http://localhost:8080 (servidor: mysql, usuario: aprendepixel)
 npm run db:migrate
 npm run db:seed             # catálogos (idempotente)
@@ -109,9 +123,11 @@ npm run db:seed:content     # cursos de content/ (solo los modificados; "-- --fo
 npm run content:check       # verifica que cada clave de respuesta acepte la correcta y rechace una incorrecta
 npm run firebase:emulador   # emulador de Firebase Auth (otra terminal); panel http://127.0.0.1:4000
 npm run usuarios:prueba     # cuentas de prueba en el emulador (incluye admin)
-npm run dev                 # http://localhost:3000
-npm test                    # Vitest (calificación)
-npx nuxt typecheck
+npm run dev                 # http://localhost:3000 (en PowerShell: npm.cmd)
+npm run dev:emulador        # lo mismo, apuntando al emulador de Firebase
+npm test                    # Vitest (19 archivos, 122 pruebas)
+npm run typecheck
+npm run tunel               # compartir el sitio por internet (requiere npm run build)
 ```
 Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de correo del emulador: http://127.0.0.1:4000/auth o `GET http://127.0.0.1:9099/emulator/v1/projects/demo-aprendepixel/oobCodes`.
 
@@ -123,7 +139,7 @@ Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de co
 - El importador usa claves estables: reimportar NO duplica ni borra progreso (verificado). Lecciones/módulos eliminados del JSON se borran (cascada a su progreso); preguntas eliminadas pasan a `retired`.
 
 ## Estructura clave
-- Esquema `server/database/schema/`: `reference`, `identity`, `profile`, `catalog` (competencies, courses, course_objectives/grades/competencies/prerequisites, modules, lessons), `assessment` (assessments con CHECK de padre por tipo, questions, question_options, question_numeric_answers, question_text_answers, assessment_questions), `progress` (enrollments, lesson_progress, assessment_attempts, attempt_answers). 40 tablas; migraciones 0000–0004.
+- Esquema `server/database/schema/`: `reference`, `identity`, `profile`, `catalog` (competencies, courses, course_objectives/grades/competencies/prerequisites, modules, lessons), `assessment` (assessments con CHECK de padre por tipo, questions, question_options, question_numeric_answers, question_text_answers, assessment_questions), `progress` (enrollments, lesson_progress, assessment_attempts, attempt_answers); después se sumaron foro, apuntes, acudientes, grupos, gamificación, paquetes, push, certificados y ajustes. 76 tablas; migraciones 0000–0026.
 - `server/utils/`: `grading.ts` (funciones puras + `solutionFor`), `learning.ts` (preguntas públicas sin respuestas y con opciones barajadas, claves de respuesta, inscripción, finalización de curso), `markdown.ts`, más auth (`security`, `session`, `rate-limit`, `mail`, `accounts`), `db`.
 - API: `courses` (catálogo con filtros area/grade/difficulty/maxMinutes/q), `courses/:slug`, `courses/:slug/lessons/:key` (+ `/complete`), `courses/:slug/assessments/:key` (+ `/answer` para prácticas, `/submit` para retos/final), `me/learning`; además auth, geo, profile.
 - Páginas: `/cursos` (filtros en la URL, botón "Para mi grado"), `/cursos/:slug`, `/cursos/:slug/leccion/:key`, `/cursos/:slug/evaluacion/:key`, `/perfil` (continuar estudiando + estadísticas).
@@ -136,15 +152,16 @@ Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de co
 - Curso completado = todas las lecciones + final aprobado.
 - Calificación siempre en servidor; las respuestas correctas nunca viajan al navegador antes de responder (verificado).
 
-## Simulado / pendiente
-- 5 de ~40 cursos (todos marcados "Contenido de demostración"). Faltan 15 celdas de la tabla del catálogo.
-- Cambio de correo y eliminación de cuenta (Fase 2) sin UI. Ranking se calcula al consultar (suficiente para el MVP; precalcular con tarea programada si crece el volumen).
-- Hay una cuenta `darchenco` (privada, sin puntos) creada fuera de esta sesión; no se tocó.
-- Correo real requiere SMTP en `.env`.
-
-## Siguiente tarea
-1. Generar cursos por lotes de área (mismo formato) y validar con el importador.
-2. Fase 4: activity_days/streaks, point_rules + point_ledger, insignias, retos, ranking mensual/histórico con umbral de privacidad.
+## Pendiente
+Decisiones u operaciones que **no** son huecos de código (todo lo planeado está implementado):
+- **Firebase local sin VAPID ni App Check**: en el `.env` de desarrollo faltan `NUXT_PUBLIC_FIREBASE_VAPID_KEY` y `NUXT_PUBLIC_FIREBASE_APP_CHECK_SITE_KEY`; sin ellos no hay notificaciones push (el botón «Enviar aviso» sale desactivado) y el chat no pasa App Check. Se obtienen en la consola (MANUAL §9, pasos 5 y 8).
+- **Revisión legal** del tratamiento de datos de menores (Ley 1581 de 2012) antes de operar públicamente.
+- **Revisión del contenido con docentes**: los cursos son de demostración (datos legales, históricos y económicos, ver «Catálogo actual»).
+- **Cuentas docentes**: verificarlas con la institución antes de producción. Opcional: que un administrador confirme a los docentes de cada colegio (hoy el colegio del grupo sale del perfil del docente).
+- **Escala**: el ranking se calcula al consultar; si crece el volumen, precalcularlo con una tarea programada.
+- **`npm audit`**: los avisos son de paquetes internos de Firebase que el proyecto no usa; revisar al actualizar Firebase (MANUAL §11).
+- **No verificado en navegador real**: `prefers-reduced-motion` (la regla CSS y las animaciones nuevas lo respetan, pero no se probó con emulación).
+- **Cuentas de Firebase real sin datos locales**: si se reinicia la base de datos, las cuentas que ya existían en Firebase no tienen fila local (ver MANUAL §9 y §12).
 
 ## Verificaciones (2026-11-29)
 - `nuxt typecheck` sin errores; Vitest 8/8 (todos los tipos, tolerancia numérica, normalización de texto, respuestas malformadas).
@@ -154,3 +171,4 @@ Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de co
 - Lote 2 (2026-11-29): 4 cursos importados sin errores de esquema; `content:check` 121/121 coherentes; catálogo muestra 5 cursos y filtros por grado/área correctos; lección de lectura sin desbordamiento en móvil.
 - Fase 4 (2026-11-29): Vitest 21/21 (racha con protectores, semanas ISO, zona horaria, niveles); sync idempotente (2.ª ejecución 0 puntos; 15 usuarios); ranking por API: privados excluidos, "solo colegio" solo en colegio, Antioquia (4) y Cali (3) ocultos por umbral, empates correctos, sin correo/ids/colegio en la respuesta; navegador: panel de perfil, cambio de privacidad → aparece en colegio y no en nacional, avisos "+7 (acierto + reto diario)" y "+10 lección"; total 97 = 78+7+2+10.
 - No verificado: `prefers-reduced-motion` en navegador real (regla CSS presente, sin emulación disponible).
+- Revisión completa (2026-12-02): `npm test` 19 archivos / 122 pruebas; `nuxt typecheck` sin errores; `content:check` 904 preguntas coherentes. Búsqueda de código sin uso (componentes, composables, utilidades, endpoints, imágenes públicas, dependencias): sin hallazgos. Sitio levantado con el proyecto real de Firebase (`/api/health` con base de datos conectada; `/acceso` y `/cursos` responden 200). No se probó el inicio de sesión en navegador con Firebase real.

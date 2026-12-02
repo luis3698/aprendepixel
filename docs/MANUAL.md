@@ -69,6 +69,8 @@ Una cuenta puede tener varios roles (por ejemplo, administrador y editor).
 - **Puntos y niveles** por aprendizaje real (no se suman dos veces por lo mismo).
 - **Racha**: estudia al menos una lección o práctica al día. Cada semana recibes un protector de racha.
 - **Retos dinámicos** (perfil → Retos): hay retos diarios y semanales que dan puntos, más «misiones» que cambian según tu progreso: salvar tu racha, continuar tu siguiente lección, terminar un curso que llevas a más del 50 %, repasar, explorar un área nueva, presentar el diagnóstico o un simulacro. Cuando cumples un reto pasa a «Cumplidos» y aparece otro.
+- **Celebraciones**: al acertar una pregunta aparece una animación breve con confeti pixel y Pixi saltando. Al ganar una insignia, cumplir un reto o completar un curso aparece una tarjeta grande con la insignia girando; se cierra sola o con su botón y no bloquea la página. Con «movimiento reducido» (del sistema o del menú **Aa**) las animaciones se muestran quietas.
+- **Pixi**: la mascota de la página de inicio; sus ojos siguen el cursor (o el último toque en pantallas táctiles) y parpadea.
 - **Insignias**: 18 en total.
 - **Avatares**: 20 en total. 6 están libres desde el inicio y 14 se desbloquean con insignias (la galería de avatares dice cómo ganar cada uno).
 - **Puntajes destacados**: mensual e histórico, nacional, por departamento, municipio y colegio. Por defecto tu perfil es **privado**; tú decides si apareces.
@@ -104,14 +106,15 @@ En el menú **Aa** (arriba a la derecha) puedes elegir el tema **Oscuro**, **Cla
 - No compartas datos personales en el chat.
 
 ### Notificaciones
-En **Perfil → Notificaciones → Activar notificaciones**. Llegan avisos cuando tu docente te asigna un curso o un simulacro, y novedades de la plataforma. Se desactivan solas al cerrar sesión en ese dispositivo.
+En **Perfil → Notificaciones → Activar notificaciones**. Llegan avisos cuando tu docente te asigna un curso o un simulacro, cuando ganas una insignia, cumples un reto o completas un curso (con una imagen pixel art del logro), cuando alguien responde tu pregunta en el foro, como recordatorio de tu plan de estudio y con novedades de la plataforma. Se desactivan solas al cerrar sesión en ese dispositivo.
 
 ### Sin conexión
 Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos** para estudiarlos sin internet. Lo que respondas sin conexión se envía solo cuando vuelva la señal.
 
 ### Grupos y acudientes
 - **Unirme a un grupo**: en el perfil escribe el código que te dio tu docente.
-- **Vincular a un acudiente**: genera un código personal (vence en 48 horas) y dáselo a tu acudiente. Puedes desvincularlo cuando quieras.
+- **Vincular a un acudiente**: en tu perfil, en **Mis acudientes**, genera tu código y dáselo a tu acudiente. El código es **permanente** (no vence), sirve para varios acudientes (hasta 4 a la vez) y lo puedes cambiar cuando quieras; cambiarlo no desvincula a quienes ya están vinculados.
+- **Desvincular a un acudiente**: puedes hacerlo cuando quieras. Tu código cambia solo por uno nuevo, así esa persona no puede volver a entrar con el código que ya conocía; para volver necesita el código nuevo que tú le des. Cada vez que alguien se vincula recibes un aviso.
 
 ## 4. Manual del docente
 
@@ -130,7 +133,7 @@ Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos**
 ## 5. Manual del acudiente
 
 1. Regístrate con el tipo de cuenta **Acudiente**.
-2. Pide al estudiante su código de vinculación y escríbelo en `/acudiente`.
+2. Pide al estudiante su código de acudiente (lo ve en su perfil) y escríbelo en `/acudiente`. Si el estudiante te desvinculó, el código anterior ya no sirve: pídele el nuevo.
 3. Verás su progreso, racha, cursos y diagnóstico, y podrás ajustar su visibilidad en los puntajes (queda registrado como consentimiento).
 
 ## 6. Manual del editor de contenido
@@ -178,7 +181,7 @@ Solo reciben avisos las cuentas activas que activaron las notificaciones en su p
 ### Certificados
 En **Certificados** se diseñan certificados propios y se asignan a los cursos:
 1. **Crear y diseñar**: escribe un nombre y pulsa el botón. La plantilla empieza con un diseño base (marco, título, nombre, curso y fecha).
-2. **Lienzo** (hoja A4 horizontal):
+2. **Estudio de pantalla completa**: el editor muestra la hoja A4 horizontal sobre una mesa de trabajo, con **reglas en milímetros**, marcas de corte, **guías de alineación**, **zoom** (ajustar a la pantalla o un porcentaje), un panel de **capas** y un inspector con las propiedades del elemento elegido. Los paneles de la izquierda son Elementos, Imágenes, Fondo, Capas y Cursos.
    - Haz clic en un elemento para seleccionarlo y arrástralo para moverlo.
    - Con el cuadro azul de la esquina cambias su tamaño; las imágenes conservan su proporción, salvo que mantengas Mayús.
    - Atajos: flechas para mover (Mayús = 10 px), Supr para borrar, Ctrl+D para duplicar, Ctrl+Z y Ctrl+Y para deshacer y rehacer.
@@ -230,8 +233,13 @@ Cada descarga queda en la auditoría. Los reportes con datos de estudiantes son 
 - Se busca por texto, tipo de acción y fechas, y se descarga en CSV.
 - El registro no se puede editar ni borrar desde el sitio.
 
-### Ajustes del sitio: modo mantenimiento
-- En **Ajustes del sitio** activas el **modo mantenimiento**, con un mensaje y la hora estimada de regreso.
+### Ajustes del sitio
+**Chat educativo «Tutor Pixel»**
+- En **Ajustes del sitio** puedes **activar o desactivar el chat** para todo el sitio. Al desactivarlo (pide confirmación), el botón «¿Dudas?» desaparece para todas las personas en unos segundos, sin reiniciar el sitio, y puedes volver a activarlo cuando quieras.
+- Para cortar por completo el uso de Gemini (por ejemplo, por costos), desactiva también Firebase AI Logic en la consola de Firebase.
+
+**Modo mantenimiento**
+- Activas el **modo mantenimiento**, con un mensaje y la hora estimada de regreso.
 - Mientras está activo, quienes visitan el sitio ven una página de mantenimiento y la API responde «en mantenimiento». La administración sigue funcionando, y las cuentas de administración y de editores pueden usar el sitio para revisarlo.
 - La página de inicio pública puede seguir viéndose porque es estática, pero no se puede entrar ni estudiar.
 
@@ -253,6 +261,16 @@ npm run db:seed:schools
 npm run db:seed:content
 ```
 
+> **Windows (PowerShell):** si aparece «la ejecución de scripts está deshabilitada» al usar `npm`, escribe `npm.cmd` en su lugar (por ejemplo `npm.cmd run dev`). Los comandos de este manual funcionan igual.
+
+Genera también la clave que cifra el código de acudiente y pégala en `NUXT_ENCRYPTION_KEY` del `.env` (64 caracteres hexadecimales):
+
+```powershell
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+
+Sin esa clave el sitio funciona, pero el estudiante solo ve su código de acudiente en el momento de crearlo y no puede volver a consultarlo.
+
 ### Opción A: con el proyecto real de Firebase (producción y demostración final)
 Llena el `.env` (ver la sección 9) y ejecuta:
 
@@ -260,6 +278,8 @@ Llena el `.env` (ver la sección 9) y ejecuta:
 npm run admin:crear -- tu-correo@dominio.com
 npm run dev
 ```
+
+Si el correo ya existe en tu proyecto de Firebase, el comando pide `--forzar` y **recrea** esa cuenta (nueva contraseña y nuevo UID). Si el alias «Administrador» ya lo usa otra cuenta, el comando agrega un número al alias.
 
 ### Opción B: sin internet, con el emulador de Firebase (desarrollo)
 No hace falta tocar el `.env`. En una terminal:
@@ -296,7 +316,9 @@ En <https://console.firebase.google.com>, con tu proyecto:
    | `appId` | `NUXT_PUBLIC_FIREBASE_APP_ID` |
 
 5. **Configuración del proyecto → Cloud Messaging → Certificados push web**: genera el par de claves y copia la clave pública en `NUXT_PUBLIC_FIREBASE_VAPID_KEY`.
-6. **Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada**: guarda el archivo JSON como `secrets/firebase-admin.json`. La carpeta `secrets/` nunca se sube a git. **No compartas este archivo con nadie.**
+6. **Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada**: guarda el archivo JSON en `secrets/` (por ejemplo `secrets/firebase-admin.json`) y deja su ruta en `NUXT_FIREBASE_SERVICE_ACCOUNT_FILE`. La carpeta `secrets/` nunca se sube a git. **No compartas este archivo con nadie.**
+
+   > Atajo para el paso 4: con `npx firebase login` iniciado, `npx firebase apps:sdkconfig WEB <appId> --project <id-del-proyecto>` imprime `apiKey`, `authDomain`, `projectId`, `messagingSenderId` y `appId`. La clave privada (este paso) y la clave VAPID (paso 5) solo se obtienen en la consola.
 7. **Firebase AI Logic** (menú *Compilación* / *AI Logic*): pulsa *Comenzar* y elige **Gemini Developer API**. El modelo se cambia con `NUXT_PUBLIC_FIREBASE_AI_MODEL` (por defecto `gemini-3.8-flash`). Si está saturado o no responde en 20 segundos, el chat usa el modelo de respaldo `NUXT_PUBLIC_FIREBASE_AI_FALLBACK_MODEL` (por defecto `gemini-flash-lite-latest`).
 8. **Muy recomendado – App Check** (si «Aplicar» está activo para AI Logic, el chat no funciona sin esto):
    1. Entra a Google Cloud **con la misma cuenta de Google del proyecto de Firebase** y revisa que arriba a la izquierda esté seleccionado ese proyecto (no otro).
@@ -310,7 +332,7 @@ En <https://console.firebase.google.com>, con tu proyecto:
 10. Deja **vacías** `NUXT_PUBLIC_FIREBASE_AUTH_EMULATOR_URL` y `NUXT_FIREBASE_AUTH_EMULATOR_HOST`.
 11. Crea la cuenta de administración: `npm run admin:crear -- tu-correo@dominio.com`.
 
-Las cuentas del emulador no existen en el proyecto real: con Firebase real se empieza desde cero.
+Las cuentas del emulador no existen en el proyecto real: con Firebase real se empieza desde cero. Las cuentas que ya existan en el proyecto real (por ejemplo, de una instalación anterior) no tienen fila en una base de datos nueva y **no se crean solas al ingresar**: el sitio responde «Tu registro no se completó». Para recuperar una cuenta de administración usa `npm run admin:crear -- <correo> --forzar` (recrea su acceso con una contraseña nueva), o enlaza una fila local existente cambiando `users.firebase_uid` por el UID real de Firebase.
 
 ## 10. Operación y mantenimiento
 
@@ -325,6 +347,16 @@ Las cuentas del emulador no existen en el proyecto real: con Firebase real se em
 | `npm run admin:crear -- <correo>` | Crear o actualizar una cuenta de administración |
 | `npm run user:role -- <correo> <rol> [--quitar]` | Dar o quitar un rol |
 | `npm test` / `npm run typecheck` | Pruebas y verificación de tipos |
+| `npm run content:check` | Verifica que cada pregunta acepte su respuesta correcta |
+| `npm run db:seed:schools` | Importa los colegios del MEN (17.871) |
+| `npm run usuarios:prueba` | Cuentas de prueba en el emulador (nunca corre contra Firebase real) |
+| `npm run db:seed:demo` | Estudiantes de demostración sin acceso (solo desarrollo) |
+| `npm run review:backfill` | Carga al repaso los errores anteriores de cada estudiante |
+| `npm run icons` | Regenera los íconos de la app instalable |
+| `npm run imagenes:logros` | Regenera las imágenes pixel art de las notificaciones de logros (`public/notificaciones/`) |
+| `npm run serve:prod` | Ejecuta la versión compilada en el puerto 3001 (después de `npm run build`) |
+| `npm run tunel` | Comparte el sitio por internet (ver más abajo) |
+| `npm run db:studio` | Explorador visual de la base de datos |
 
 **Tareas automáticas**: el servidor envía cada 5 minutos los recordatorios del plan de estudio (tarea `study:reminders`). No hay que configurar nada más: corre mientras el servidor esté encendido.
 
@@ -372,6 +404,7 @@ Ten en cuenta:
 - **Límites de intentos** en el ingreso, el registro y la recuperación.
 - **Calificación solo en el servidor**: las respuestas correctas nunca se envían antes de responder.
 - **Privacidad de menores**: sin fotos, documento, teléfono ni dirección; los puntajes son privados por defecto, con un umbral mínimo de participantes.
+- **Código de acudiente**: se guarda cifrado (AES-256-GCM) con `NUXT_ENCRYPTION_KEY`, que vive solo en el `.env`; para validarlo se compara su hash. Al desvincular a un acudiente el código cambia solo, y quien fue desvinculado no puede volver con el código anterior. Máximo 4 acudientes por estudiante y límite de intentos al vincular. **Si pierdes la clave**, los códigos guardados dejan de poder mostrarse y cada estudiante genera uno nuevo.
 - **Notificaciones**: solo enlazan a páginas del propio sitio y solo llegan a cuentas activas. Al cerrar sesión, al bloquear la cuenta o al cambiar la contraseña se borran los dispositivos registrados.
 - **Foro**: filtro automático de groserías y datos personales (también disfrazados), límite de publicaciones por hora, reportes de la comunidad y moderación del equipo. Solo se puede reportar lo que la persona puede ver.
 - **Auditoría**: las acciones de la administración quedan registradas, sin contraseñas ni datos sensibles.
@@ -391,3 +424,8 @@ Ten en cuenta:
 | El botón «Enviar aviso» está desactivado | Falta la clave VAPID o la cuenta de servicio, o el sitio está usando el emulador. |
 | Las gráficas del tablero salen vacías la primera vez | Recarga la página (Vite prepara la librería de gráficas la primera vez). |
 | Error de conexión a MySQL | `npm run db:up` y espera a que el contenedor esté listo. |
+| En PowerShell: «la ejecución de scripts está deshabilitada» | Usa `npm.cmd` (y `npx.cmd`) en lugar de `npm` y `npx`. |
+| El emulador dice «Port 9099 is not open» o «port taken» | Ya hay un emulador abierto. Ciérralo (Ctrl + C en su terminal) antes de lanzar otro. |
+| Nuxt pregunta por la telemetría al arrancar | Responde «No», o define `NUXT_TELEMETRY_DISABLED=1`. |
+| El estudiante no ve su código de acudiente al volver a su perfil | Falta `NUXT_ENCRYPTION_KEY` en el `.env`. Defínela y pídele que cree el código otra vez. |
+| «Tu registro no se completó» al ingresar con una cuenta que sí está en Firebase | La base de datos no tiene la fila local de esa cuenta. Para administradores: `npm run admin:crear -- <correo> --forzar`. Para otras cuentas, enlaza la fila existente con `users.firebase_uid` o pide que se registren de nuevo con otro correo. |
