@@ -3,7 +3,7 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado (2026-12-02):** Fases 1–7 funcionales, más las funciones posteriores (ver «Funciones posteriores a la fase 7»). Contenido: 40 cursos, 165 lecciones, 5 rutas, 4 diagnósticos y 11 simulacros (904 preguntas). Base de datos: 77 tablas y 28 migraciones (0000–0027). Verificado hoy: 122 pruebas, `nuxt typecheck` y `content:check` sin errores, y el sitio funcionando con el proyecto real de Firebase. Repositorio público: github.com/luis3698/aprendepixel (rama `main`).
+**Estado (2026-12-02):** Fases 1–7 funcionales, más las funciones posteriores (ver «Funciones posteriores a la fase 7»). Contenido: 40 cursos, 165 lecciones, 5 rutas, 4 diagnósticos y 11 simulacros (904 preguntas). Base de datos: 77 tablas y 28 migraciones (0000–0027). Verificado hoy: 122 pruebas, `nuxt typecheck` y `content:check` sin errores, y el sitio funcionando con el proyecto real de Firebase. Repositorio privado: github.com/luis3698/aprendepixel (rama `main`); `.env` y `secrets/` nunca se suben (están en `.gitignore`).
 
 ## Mejoras seleccionadas por el usuario (en orden de implementación)
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
