@@ -12,8 +12,8 @@ export default defineEventHandler(async (event) => {
   const audience = [sql`a.audience = 'all'`]
   for (const r of ['student', 'teacher', 'guardian'] as const) if (roles.includes(r)) audience.push(sql`a.audience = ${r}`)
   if (schoolIds.length) audience.push(sql`(a.audience = 'school' AND a.school_id IN (${sql.join(schoolIds.map((s) => sql`${s}`), sql`, `)}))`)
-  const items = await rows<{ id: string; title: string; body: string; link: string | null; tone: string }>(sql`
-    SELECT a.public_id AS id, a.title, a.body, a.link, a.tone FROM announcements a
+  const items = await rows<{ id: string; title: string; body: string; link: string | null; image: string | null; tone: string }>(sql`
+    SELECT a.public_id AS id, a.title, a.body, a.link, a.image_id AS image, a.tone FROM announcements a
     WHERE a.active = 1 AND a.starts_at <= NOW(3) AND (a.ends_at IS NULL OR a.ends_at > NOW(3))
       AND (${sql.join(audience, sql` OR `)})
     ORDER BY a.starts_at DESC LIMIT 3`)

@@ -12,7 +12,10 @@ const { data: packages } = await useFetch<{ packages: { id: string; name: string
 const ROLES = { student: 'Estudiantes', teacher: 'Docentes', guardian: 'Acudientes', editor: 'Editores', admin: 'Administradores' } as const
 const AUDIENCES = { all: 'Todas las cuentas', role: 'Un rol', school: 'Un colegio', package: 'Un paquete de cuentas' } as const
 
-const form = reactive({ audience: 'all' as keyof typeof AUDIENCES, role: 'student' as keyof typeof ROLES, pkg: '', title: '', body: '', link: '' })
+/** Portadas pixel art disponibles (public/notificaciones/<nombre>-banner.png). */
+const IMAGES = { '': 'Sin portada', trophy: 'Trofeo', flame: 'Llama de racha', star: 'Estrella', book: 'Libro', home: 'Casa', reto: 'Reto' } as const
+
+const form = reactive({ audience: 'all' as keyof typeof AUDIENCES, role: 'student' as keyof typeof ROLES, pkg: '', title: '', body: '', link: '', image: '' as keyof typeof IMAGES })
 const geo = ref<AdminFilterValue>({ department: '', municipality: '', school: '', grade: '' })
 const preview = ref<{ users: number; devices: number } | null>(null)
 const msg = ref<{ tone: 'ok' | 'error'; text: string } | null>(null)
@@ -26,6 +29,7 @@ const payload = (dryRun: boolean) => ({
   title: form.title.trim() || 'Vista previa',
   body: form.body.trim() || 'Vista previa',
   link: form.link.trim() || null,
+  image: form.image || null,
   dryRun,
 })
 watch([() => form.audience, () => form.role, () => form.pkg, () => geo.value.school], () => (preview.value = null))
@@ -51,6 +55,7 @@ async function send() {
     form.title = ''
     form.body = ''
     form.link = ''
+    form.image = ''
     preview.value = null
     await refresh()
   } catch (e) {
@@ -117,6 +122,12 @@ const fmt = (d: string) => new Date(d).toLocaleString('es-CO', { dateStyle: 'med
         <label for="n-link">Abrir al tocar (opcional)</label>
         <input id="n-link" v-model="form.link" maxlength="200" placeholder="/cursos" pattern="/.*">
         <span class="adm-muted">Una ruta del sitio que empiece por «/». Si lo dejas vacío, abre el perfil.</span>
+      </div>
+      <div class="adm-field">
+        <label for="n-img">Portada (opcional)</label>
+        <select id="n-img" v-model="form.image"><option v-for="(label, key) in IMAGES" :key="key" :value="key">{{ label }}</option></select>
+        <img v-if="form.image" :src="`/notificaciones/${form.image}-banner.png`" :alt="`Vista previa de la portada: ${IMAGES[form.image]}`" style="max-width: 360px; width: 100%; image-rendering: pixelated; border: 2px solid currentColor">
+        <span class="adm-muted">Imagen grande que aparece dentro de la notificación (Chrome y Edge en computador y Android; algunos sistemas solo muestran el ícono).</span>
       </div>
       <p v-if="preview" class="adm-muted">Llegará a <strong>{{ preview.users }}</strong> cuenta(s) activa(s) con <strong>{{ preview.devices }}</strong> dispositivo(s) registrados.</p>
       <p v-if="msg" class="adm-alert" :class="msg.tone === 'error' ? 'error' : 'ok'">{{ msg.text }}</p>

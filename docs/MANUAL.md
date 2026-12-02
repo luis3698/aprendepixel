@@ -172,11 +172,11 @@ Un **paquete** es un lote de cuentas de un colegio, con un código único (`PX-X
 
 ### Notificaciones
 Envía avisos push a **todas las cuentas**, a un **rol**, a un **colegio** o a un **paquete**:
-1. Elige el público y escribe el título (80 caracteres), el mensaje (240) y, si quieres, la página que se abre al tocar la notificación (una ruta del sitio, por ejemplo `/cursos`).
+1. Elige el público y escribe el título (80 caracteres), el mensaje (240) y, si quieres, la página que se abre al tocar la notificación (una ruta del sitio, por ejemplo `/cursos`). También puedes elegir una **portada** pixel art (trofeo, llama, estrella, libro, casa o reto): es la imagen grande de la notificación, con vista previa en el formulario. Chrome y Edge la muestran en computador y Android; otros sistemas solo muestran el ícono.
 2. Usa **Contar destinatarios** para ver cuántas cuentas y dispositivos lo recibirán.
 3. **Enviar aviso** pide confirmación. El historial muestra cuántos avisos se entregaron y cuántos fallaron.
 
-Solo reciben avisos las cuentas activas que activaron las notificaciones en su perfil.
+Solo reciben avisos las cuentas activas que activaron las notificaciones en su perfil. Los avisos de la administración siempre se muestran, aunque el sitio esté abierto; solo los logros y retos llegan en silencio con el sitio a la vista, porque la página ya los celebra.
 
 ### Certificados
 En **Certificados** se diseñan certificados propios y se asignan a los cursos:
@@ -225,7 +225,9 @@ Cada descarga queda en la auditoría. Los reportes con datos de estudiantes son 
 - **Anuncios** muestra un aviso arriba de todas las páginas del sitio.
 - Puede ir a todas las personas, a estudiantes, docentes, acudientes o a un colegio.
 - Tiene fecha de inicio y de fin opcional (hora de Colombia), un estilo (información, buena noticia o importante) y un enlace opcional.
+- Puede llevar una **portada**: una imagen PNG o JPG de hasta 2 MB (máximo 4000 × 4000 px) que se muestra arriba del anuncio. Funciona mejor en formato panorámico, por ejemplo 1200 × 400 px. El formulario muestra una vista previa y permite quitarla; al reemplazarla o borrar el anuncio, la imagen anterior se elimina.
 - Cada persona lo puede cerrar.
+- Un anuncio nuevo aparece sin recargar: al cambiar de página, al volver a la pestaña o como máximo en un minuto.
 - Se puede editar, desactivar o borrar.
 
 ### Auditoría

@@ -3,9 +3,9 @@
  * Firebase lo registra solo, con su propio alcance, al activar las notificaciones.
  * No importa el SDK de Firebase: lee el mensaje directamente (solo campos «data»).
  *
- * Logros y retos llevan una imagen pixel art (public/notificaciones) y, en celulares que lo permiten,
- * una vibración de celebración. Si el sitio está abierto y a la vista, la notificación llega en silencio y
- * se cierra sola: la página ya muestra el aviso animado.
+ * Logros, retos y avisos con portada llevan una imagen pixel art (public/notificaciones) y, en celulares que
+ * lo permiten, una vibración de celebración. Solo en logros y retos («celebrated»), si el sitio está abierto y
+ * a la vista, la notificación llega en silencio y se cierra sola: la página ya muestra el aviso animado.
  */
 const IMAGES = ['trophy', 'flame', 'star', 'book', 'home', 'reto']
 
@@ -28,7 +28,8 @@ self.addEventListener('push', (event) => {
 
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(async (list) => {
-      const onScreen = list.some((c) => new URL(c.url).origin === self.location.origin && c.visibilityState === 'visible')
+      // Solo logros y retos (celebrated) se silencian con el sitio a la vista; un aviso de la administración siempre se muestra.
+      const onScreen = data.celebrated === '1' && list.some((c) => new URL(c.url).origin === self.location.origin && c.visibilityState === 'visible')
       const tag = payload.fcmMessageId || `ap-${Date.now()}`
       await self.registration.showNotification(title, {
         body,

@@ -10,6 +10,7 @@ export default defineEventHandler(async (event) => {
     const [s] = await useDb().select({ id: schools.id }).from(schools).where(eq(schools.id, data.schoolId!))
     if (!s) throw createError({ statusCode: 400, message: 'El colegio no existe.' })
   }
+  await assertImageExists(data.imageId)
   const publicId = ulid()
   await useDb()
     .insert(announcements)

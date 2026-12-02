@@ -11,6 +11,7 @@ const body = z
     title: z.string().trim().min(3, 'Escribe un título.').max(80),
     body: z.string().trim().min(3, 'Escribe el mensaje.').max(240),
     link: pushLinkSchema.nullable().optional(),
+    image: z.enum(PUSH_IMAGE_NAMES).nullable().optional(),
     dryRun: z.boolean().optional(),
   })
   .refine((d) => d.audience !== 'role' || d.role, { message: 'Elige un rol.' })
@@ -36,7 +37,7 @@ export default defineEventHandler(async (event) => {
   if (data.dryRun) return { users: ids.length, devices: Number(devices?.n ?? 0), available: pushAvailable() }
   if (!pushAvailable()) throw createError({ statusCode: 409, message: 'Las notificaciones push necesitan el proyecto real de Firebase (revisa el archivo .env).' })
 
-  const res = await sendPush(ids, { title: data.title, body: data.body, link: data.link ?? null })
+  const res = await sendPush(ids, { title: data.title, body: data.body, link: data.link ?? null, image: data.image ?? null })
   await useDb()
     .insert(pushBroadcasts)
     .values({

@@ -1,4 +1,4 @@
-import { boolean, char, datetime, foreignKey, index, int, json, mysqlEnum, mysqlTable, primaryKey, smallint, text, tinyint, uniqueIndex, varchar } from 'drizzle-orm/mysql-core'
+import { boolean, char, customType, datetime, foreignKey, index, int, json, mysqlEnum, mysqlTable, primaryKey, smallint, text, tinyint, uniqueIndex, varchar } from 'drizzle-orm/mysql-core'
 import { fk, id, timestamps } from './_columns'
 import { courses, lessons } from './catalog'
 import { users } from './identity'
@@ -10,6 +10,7 @@ import { schools } from './profile'
  * anuncios, registro de auditoría de la administración y ajustes del sitio (p. ej. modo mantenimiento).
  */
 const dt = (name: string) => datetime(name, { mode: 'date', fsp: 3 })
+const mediumBlob = customType<{ data: Buffer; driverData: Buffer }>({ dataType: () => 'mediumblob' })
 
 /** Cuaderno de apuntes: una nota y frases resaltadas por persona y lección. */
 export const lessonNotes = mysqlTable(
@@ -98,6 +99,8 @@ export const announcements = mysqlTable(
     title: varchar('title', { length: 100 }).notNull(),
     body: varchar('body', { length: 400 }).notNull(),
     link: varchar('link', { length: 200 }),
+    /** Portada opcional: id público de una fila de announcement_images. */
+    imageId: char('image_id', { length: 26 }),
     tone: mysqlEnum('tone', ['info', 'success', 'warning']).notNull().default('info'),
     audience: mysqlEnum('audience', ['all', 'student', 'teacher', 'guardian', 'school']).notNull().default('all'),
     schoolId: fk('school_id'),
@@ -112,6 +115,23 @@ export const announcements = mysqlTable(
     index('idx_announcements_active').on(t.active, t.startsAt),
     foreignKey({ name: 'fk_announcements_school', columns: [t.schoolId], foreignColumns: [schools.id] }).onDelete('cascade'),
   ],
+)
+
+/** Portadas de los anuncios (PNG o JPG subidos por la administración), guardadas en la base de datos. */
+export const announcementImages = mysqlTable(
+  'announcement_images',
+  {
+    id: id(),
+    publicId: char('public_id', { length: 26 }).notNull(),
+    mime: mysqlEnum('mime', ['image/png', 'image/jpeg']).notNull(),
+    width: smallint('width', { unsigned: true }).notNull(),
+    height: smallint('height', { unsigned: true }).notNull(),
+    size: int('size', { unsigned: true }).notNull(),
+    data: mediumBlob('data').notNull(),
+    createdByUserId: fk('created_by_user_id').references(() => users.id, { onDelete: 'set null' }),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_announcement_images_public_id').on(t.publicId)],
 )
 
 /** Registro de auditoría: qué hizo cada persona de la administración (sin contraseñas ni datos sensibles). */

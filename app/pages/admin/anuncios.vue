@@ -5,7 +5,7 @@ import type { AdminFilterValue } from '~/types/admin'
 definePageMeta({ layout: 'admin', middleware: 'admin' })
 useSeoMeta({ title: 'Anuncios · Administración', robots: 'noindex' })
 
-type Item = { id: string; title: string; body: string; link: string | null; tone: 'info' | 'success' | 'warning'; audience: string; school_id: number | null; school_name: string | null; starts_at: string; ends_at: string | null; active: boolean }
+type Item = { id: string; title: string; body: string; link: string | null; image: string | null; tone: 'info' | 'success' | 'warning'; audience: string; school_id: number | null; school_name: string | null; starts_at: string; ends_at: string | null; active: boolean }
 const { data, refresh } = await useFetch<{ items: Item[] }>('/api/admin/announcements')
 
 const AUDIENCES = { all: 'Todas las personas', student: 'Estudiantes', teacher: 'Docentes', guardian: 'Acudientes', school: 'Un colegio' } as const
@@ -13,7 +13,7 @@ const TONES = { info: 'Información (azul)', success: 'Buena noticia (verde)', w
 
 /** Fecha UTC → «AAAA-MM-DDTHH:MM» en hora de Colombia (para los campos de fecha y hora). */
 const toLocal = (d: Date | string) => new Date(new Date(d).getTime() - 5 * 3600_000).toISOString().slice(0, 16)
-const blank = () => ({ title: '', body: '', link: '', tone: 'info' as Item['tone'], audience: 'all' as keyof typeof AUDIENCES, startsAt: toLocal(new Date()), endsAt: '', active: true })
+const blank = () => ({ title: '', body: '', link: '', imageId: '', tone: 'info' as Item['tone'], audience: 'all' as keyof typeof AUDIENCES, startsAt: toLocal(new Date()), endsAt: '', active: true })
 const form = reactive(blank())
 const geo = ref<AdminFilterValue>({ department: '', municipality: '', school: '', grade: '' })
 const editing = ref<string | null>(null)
@@ -22,7 +22,7 @@ const busy = ref(false)
 
 function edit(i: Item) {
   editing.value = i.id
-  Object.assign(form, { title: i.title, body: i.body, link: i.link ?? '', tone: i.tone, audience: i.audience, startsAt: toLocal(i.starts_at), endsAt: i.ends_at ? toLocal(i.ends_at) : '', active: i.active })
+  Object.assign(form, { title: i.title, body: i.body, link: i.link ?? '', imageId: i.image ?? '', tone: i.tone, audience: i.audience, startsAt: toLocal(i.starts_at), endsAt: i.ends_at ? toLocal(i.ends_at) : '', active: i.active })
   geo.value = { department: '', municipality: '', school: i.school_id ? String(i.school_id) : '', grade: '' }
   window.scrollTo({ top: 0, behavior: 'smooth' })
 }
@@ -34,9 +34,30 @@ function reset() {
 const payload = () => ({
   ...form,
   link: form.link.trim() || null,
+  imageId: form.imageId || null,
   endsAt: form.endsAt || null,
   schoolId: form.audience === 'school' && geo.value.school ? Number(geo.value.school) : null,
 })
+const uploading = ref(false)
+/** Sube la portada elegida y la deja lista en el formulario (se enlaza al guardar el anuncio). */
+async function pickImage(e: Event) {
+  const input = e.target as HTMLInputElement
+  const file = input.files?.[0]
+  input.value = ''
+  if (!file) return
+  msg.value = null
+  uploading.value = true
+  try {
+    const fd = new FormData()
+    fd.append('file', file)
+    const r = await $fetch<{ id: string }>('/api/admin/announcements/image', { method: 'POST', body: fd })
+    form.imageId = r.id
+  } catch (err) {
+    msg.value = { tone: 'error', text: apiError(err).message }
+  } finally {
+    uploading.value = false
+  }
+}
 async function save() {
   msg.value = null
   busy.value = true
@@ -83,6 +104,15 @@ const fmt = (d: string) => new Date(d).toLocaleString('es-CO', { dateStyle: 'med
         <div class="adm-field"><label for="an-tone">Estilo</label><select id="an-tone" v-model="form.tone"><option v-for="(l, k) in TONES" :key="k" :value="k">{{ l }}</option></select></div>
         <div class="adm-field"><label for="an-aud">¿Para quién?</label><select id="an-aud" v-model="form.audience"><option v-for="(l, k) in AUDIENCES" :key="k" :value="k">{{ l }}</option></select></div>
       </div>
+      <div class="adm-field">
+        <label for="an-img">Portada (opcional)</label>
+        <input id="an-img" type="file" accept="image/png,image/jpeg" :disabled="uploading" @change="pickImage">
+        <span class="adm-muted">PNG o JPG de hasta 2 MB. Se ve mejor en formato panorámico, por ejemplo 1200 × 400 px.</span>
+        <div v-if="form.imageId" class="adm-row" style="align-items: flex-start">
+          <img :src="`/api/announcements/image/${form.imageId}`" alt="Vista previa de la portada" style="max-width: 360px; width: 100%; max-height: 160px; object-fit: cover; border: 2px solid currentColor">
+          <button type="button" class="adm-btn adm-btn-ghost adm-btn-sm" @click="form.imageId = ''">Quitar portada</button>
+        </div>
+      </div>
       <AdminFilters v-if="form.audience === 'school'" v-model="geo" />
       <div class="adm-row">
         <div class="adm-field"><label for="an-start">Desde (hora de Colombia)</label><input id="an-start" v-model="form.startsAt" type="datetime-local" required></div>
@@ -102,7 +132,10 @@ const fmt = (d: string) => new Date(d).toLocaleString('es-CO', { dateStyle: 'med
           <thead><tr><th>Anuncio</th><th>Para</th><th>Fechas</th><th>Estado</th><th /></tr></thead>
           <tbody>
             <tr v-for="i in data?.items" :key="i.id">
-              <td><strong>{{ i.title }}</strong><br><span class="adm-muted">{{ i.body }}</span></td>
+              <td>
+                <img v-if="i.image" :src="`/api/announcements/image/${i.image}`" alt="" style="width: 120px; height: 40px; object-fit: cover; border: 1px solid currentColor; margin-bottom: 4px">
+                <strong>{{ i.title }}</strong><br><span class="adm-muted">{{ i.body }}</span>
+              </td>
               <td>{{ i.audience === 'school' ? (i.school_name ?? 'Colegio') : AUDIENCES[i.audience as keyof typeof AUDIENCES] }}</td>
               <td style="white-space: nowrap">{{ fmt(i.starts_at) }}<br><span class="adm-muted">{{ i.ends_at ? `hasta ${fmt(i.ends_at)}` : 'sin fecha de fin' }}</span></td>
               <td><span class="adm-badge" :class="state(i) === 'Visible' ? 'ok' : 'warn'">{{ state(i) }}</span></td>
