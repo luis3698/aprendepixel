@@ -57,20 +57,26 @@ Una aplicación web (celular, tableta y computador) con cursos cortos organizado
  │ ■ 55 cursos (1.º a 11.º) · rutas │  │ ■ Grupos con código              │
  │ ■ 7 tipos de pregunta            │  │ ■ Asignar cursos y simulacros    │
  │ ■ Práctica adaptativa · Repaso   │  │ ■ Avance por estudiante          │
- │ ■ Diagnóstico · Simulacros Saber │  │ ■ Exportar a CSV y PDF           │
- │ ■ Retos dinámicos · Rachas       │  │ ■ Panel del acudiente            │
+ │ ■ Tarjetas de memoria            │  │ ■ Mapa de calor por competencia  │
+ │ ■ Diagnóstico · Simulacros Saber │  │ ■ Refuerzos automáticos          │
+ │ ■ Análisis de cada simulacro     │  │ ■ Alertas tempranas              │
+ │ ■ Jefe final en cada módulo      │  │ ■ Exportar a CSV y PDF           │
+ │ ■ Ligas semanales                │  │ ■ Panel del acudiente con        │
+ │ ■ Retos dinámicos · Rachas       │  │   resumen semanal                │
  │ ■ 18 insignias · 20 avatares     │  └──────────────────────────────────┘
  │ ■ Cuaderno de apuntes            │  ┌─ ADMINISTRACIÓN (/admin) ────────┐
  │ ■ Foro de preguntas moderado     │  │ ■ Tablero en vivo con gráficas   │
- │ ■ Plan de estudio + recordatorio │  │ ■ Usuarios: buscar, bloquear,    │
- │ ■ Chat educativo Tutor Pixel     │  │   eliminar, cambiar correo       │
+ │ ■ Plan de estudio + recordatorio │  │ ■ Mapa de Colombia               │
+ │ ■ Chat educativo Tutor Pixel     │  │ ■ Usuarios: buscar, bloquear,    │
+ │ ■ «Explícamelo distinto» con IA  │  │   eliminar, cambiar correo       │
  │ ■ Notificaciones push            │  │ ■ Paquetes e importar Excel      │
  │ ■ Certificados verificables      │  │ ■ Reportes en Excel y PDF        │
  │ ■ Instalable y sin conexión      │  │ ■ Banco de preguntas             │
  │ ■ Tema oscuro, claro o auto      │  │ ■ Editor de certificados         │
  │ ■ Accesibilidad: Aa, voz,        │  │ ■ Avisos push y anuncios         │
- │   alto contraste                 │  │ ■ Auditoría · Mantenimiento      │
- └──────────────────────────────────┘  │ ■ Editor de contenido            │
+ │   alto contraste                 │  │ ■ Encuestas de satisfacción      │
+ └──────────────────────────────────┘  │ ■ Auditoría · Mantenimiento      │
+                                       │ ■ Editor de contenido            │
                                        └──────────────────────────────────┘
 ```
 

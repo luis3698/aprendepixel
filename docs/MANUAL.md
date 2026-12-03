@@ -59,12 +59,16 @@ Una cuenta puede tener varios roles (por ejemplo, administrador y editor).
 - **Más actividades a mayor grado**: un curso de 1.º tiene 3 módulos, 6 lecciones y 33 actividades; uno de 11.º tiene 5 módulos, 10 lecciones y 91 actividades, y la dificultad también sube. En Matemáticas, la **multiplicación y la división** empiezan en 2.º.
 - **Lecciones**: cada lección tiene explicación, palabras clave, lectura en voz alta y preguntas de práctica con pistas y explicación.
 - **Retos de módulo y evaluación final**: al aprobarlos se completa el curso y se obtiene el **certificado** (con código de verificación).
+- **Jefe final del módulo**: cada reto de módulo es una batalla contra un jefe pixel art (la evaluación final es el «jefe supremo»). Mientras respondes, tus ataques se cargan; al entregar, la batalla se repite pregunta por pregunta: cada acierto le quita vida al jefe y cada error te quita un corazón. Vencer al jefe es lo mismo que aprobar. En la página del curso ves qué jefes ya venciste.
+- **«Explícamelo distinto»**: debajo de cada lección, y en cada pregunta de práctica que fallas, puedes pedirle al Tutor Pixel (IA) otra explicación: con un ejemplo de la vida diaria, paso a paso, más sencilla o con una comparación. En las preguntas, el tutor explica el concepto sin darte la respuesta.
 - **Rutas de aprendizaje**: una ruta por grado (los cinco cursos de ese grado) y «Rumbo a Saber 11» (los cursos de 9.º a 11.º).
 - **Mapa de mundos**: cada área es un mundo pixel art con una estación por grado.
 - **Práctica adaptativa**: las preguntas suben o bajan de dificultad según tus respuestas.
 - **Repaso**: las preguntas que fallaste vuelven a los 1, 3, 7, 14 y 30 días.
+- **Tarjetas de memoria** (Cursos → Tarjetas, `/tarjetas`): las palabras clave del glosario de tus cursos. Piensas qué significa la palabra, volteas la tarjeta (clic o Espacio) y dices si la sabías (teclas 1 y 2). Las que te cuestan vuelven mañana y las que dominas, a los 3, 7, 14 y 30 días. Cada sesión trae hasta 15 tarjetas (como máximo 8 nuevas) y puedes filtrar por curso.
 - **Diagnóstico**: 10 preguntas que recomiendan cursos.
 - **Simulacros tipo Saber** (3.º, 5.º, 9.º y 11): con tiempo límite. No son oficiales. Los de **Saber 11 tienen la misma cantidad de preguntas que el examen real** (Guía de orientación Saber 11 del ICFES): por área, Lectura Crítica 41, Matemáticas 50, Sociales y Ciudadanas 50, Ciencias Naturales 58 e Inglés 55; y un simulacro completo de 254 preguntas en dos sesiones de 4 h 30 min (120 y 134 preguntas), con preguntas distintas a las de los simulacros por área.
+- **Análisis del simulacro**: al entregar un simulacro (y en «Ver mi último resultado») aparece un análisis: cuánto mejoraste frente a tu intento anterior en cada competencia, tu tiempo promedio por pregunta y las que más te tardaron, las preguntas en las que cambiaste la respuesta varias veces (dudas), las que dejaste sin responder y qué competencias repasar primero.
 
 ### Motivación
 - **Puntos y niveles** por aprendizaje real (no se suman dos veces por lo mismo).
@@ -74,6 +78,7 @@ Una cuenta puede tener varios roles (por ejemplo, administrador y editor).
 - **Pixi**: la mascota de la página de inicio; sus ojos siguen el cursor (o el último toque en pantallas táctiles) y parpadea.
 - **Insignias**: 18 en total.
 - **Avatares**: 20 en total. 6 están libres desde el inicio y 14 se desbloquean con insignias (la galería de avatares dice cómo ganar cada uno).
+- **Ligas semanales** (`/ligas`, también desde Puntajes): cada lunes entras a un grupo de hasta 20 estudiantes de tu liga (Bronce, Plata, Oro, Esmeralda y Diamante) en cuanto sumas puntos. Al cerrar la semana (domingo a medianoche, hora de Colombia) los primeros suben de liga y los últimos bajan; si no sumas puntos en la semana, bajas. Solo se ve el alias de quien eligió aparecer en los puntajes públicos; los demás salen como «Estudiante anónimo».
 - **Puntajes destacados**: mensual e histórico, nacional, por departamento, municipio y colegio. Por defecto tu perfil es **privado**; tú decides si apareces.
 
 ### Cuaderno de apuntes
@@ -113,7 +118,7 @@ En **Perfil → Notificaciones → Activar notificaciones**. Llegan avisos cuand
 Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos** para estudiarlos sin internet. Lo que respondas sin conexión se envía solo cuando vuelva la señal.
 
 ### Grupos y acudientes
-- **Unirme a un grupo**: en el perfil escribe el código que te dio tu docente.
+- **Unirme a un grupo**: en el perfil escribe el código que te dio tu docente. En «Mis grupos» ves lo asignado y los **refuerzos para ti**: lecciones que tu docente te asignó para tu competencia más débil.
 - **Vincular a un acudiente**: en tu perfil, en **Mis acudientes**, genera tu código y dáselo a tu acudiente. El código es **permanente** (no vence), sirve para varios acudientes (hasta 4 a la vez) y lo puedes cambiar cuando quieras; cambiarlo no desvincula a quienes ya están vinculados.
 - **Desvincular a un acudiente**: puedes hacerlo cuando quieras. Tu código cambia solo por uno nuevo, así esa persona no puede volver a entrar con el código que ya conocía; para volver necesita el código nuevo que tú le des. Cada vez que alguien se vincula recibes un aviso.
 
@@ -128,6 +133,9 @@ Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos**
    - Ver la **tabla de avance** (solo apodos; nunca el correo).
    - **Exportar** a Excel (CSV) o a un informe en PDF.
    - Quitar estudiantes o archivar el grupo.
+   - **Alertas tempranas**: cada mañana se revisa quién lleva 5 o más días sin estudiar, quién perdió una racha de 3 o más días, y a quién le bajaron los aciertos 15 puntos o más (últimas 2 semanas frente a las 4 anteriores). Te llega una notificación (máximo una por semana por cada situación y estudiante) y las ves en el grupo durante 14 días.
+   - **Mapa de calor por competencia**: el porcentaje de aciertos de cada estudiante en cada competencia (prácticas, retos, evaluaciones, simulacros y práctica adaptativa), con el promedio del grupo y la competencia más débil de cada uno resaltada. Con menos de 4 respuestas no se muestra.
+   - **Refuerzo personalizado**: el botón «✨ Asignar refuerzos» le asigna a cada estudiante una lección que trabaja su competencia más débil, del grado más cercano al suyo y que aún no haya hecho. Reciben un aviso, y en el grupo ves quién ya la completó.
 4. Los grupos también confirman el colegio de los estudiantes para el contenido personalizado de ese colegio.
 5. En el **foro** de cada curso, tus respuestas aparecen marcadas como «Docente / equipo» y puedes marcar preguntas como resueltas. Los editores y administradores pueden además ocultar o mostrar mensajes.
 
@@ -136,6 +144,8 @@ Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos**
 1. Regístrate con el tipo de cuenta **Acudiente**.
 2. Pide al estudiante su código de acudiente (lo ve en su perfil) y escríbelo en `/acudiente`. Si el estudiante te desvinculó, el código anterior ya no sirve: pídele el nuevo.
 3. Verás su progreso, racha, cursos y diagnóstico, y podrás ajustar su visibilidad en los puntajes (queda registrado como consentimiento).
+4. **Alertas tempranas**: si el estudiante deja de estudiar, pierde una racha o le bajan los aciertos, te llega una notificación y la ves en su tarjeta.
+5. **Resumen semanal**: cada domingo a las 6:00 p. m. te llega un resumen de la semana (días que estudió, lecciones, logros y pruebas) con una sugerencia para conversar con el estudiante. El mismo resumen está siempre en `/acudiente`.
 
 ## 6. Manual del editor de contenido
 
@@ -173,6 +183,12 @@ El sitio de administración está en `/admin`, con su propio ingreso (solo para 
 
 ### Estudiantes
 Listado con ubicación, avance, puntos y última actividad.
+
+### Mapa de Colombia
+- **Mapa de Colombia** (`/admin/mapa`) muestra cada departamento (y Bogotá) como una casilla ubicada aproximadamente donde está en el mapa.
+- El color indica el valor frente al departamento con más: estudiantes, activos en 30 días, % de activos, lecciones completadas o % de aciertos (30 días). Se puede filtrar por grado.
+- Al tocar una casilla se ve el detalle del departamento; al lado hay una tabla ordenada con los mismos datos.
+- Solo usa agregados; los estudiantes sin municipio ni colegio se cuentan aparte.
 
 ### Usuarios
 - **Buscar** por nombre (alias), correo o colegio, y filtrar por rol, estado, colegio y paquete.
@@ -249,6 +265,12 @@ Cada descarga queda en la auditoría. Los reportes con datos de estudiantes son 
 - Cada persona lo puede cerrar.
 - Un anuncio nuevo aparece sin recargar: al cambiar de página, al volver a la pestaña o como máximo en un minuto.
 - Se puede editar, desactivar o borrar.
+
+### Encuestas de satisfacción
+- **Encuestas** (`/admin/encuestas`) crea encuestas para todas las personas, estudiantes, docentes o acudientes, con fecha de cierre opcional.
+- Tipos de pregunta: recomendación (0 a 10, para el **NPS**), escala (1 a 5) y texto libre; cada una puede ser opcional. Al crearla se sugiere una plantilla.
+- Cada persona la ve una sola vez, en una tarjeta abajo a la izquierda del sitio (unos segundos después de entrar y nunca durante pruebas con nota). Puede responderla u omitirla.
+- Los **resultados** son anónimos: NPS con promotores, pasivos y detractores, promedio y distribución de cada escala, y los comentarios. Se puede cerrar o reabrir la encuesta.
 
 ### Auditoría
 - **Auditoría** guarda quién hizo qué en la administración: cambios de roles, bloqueos, borrados, cambios de correo, paquetes, publicaciones, certificados, avisos, moderación del foro, reportes descargados y ajustes.
@@ -382,7 +404,16 @@ Las cuentas del emulador no existen en el proyecto real: con Firebase real se em
 | `npm run tunel` | Comparte el sitio por internet (ver más abajo) |
 | `npm run db:studio` | Explorador visual de la base de datos |
 
-**Tareas automáticas**: el servidor envía cada 5 minutos los recordatorios del plan de estudio (tarea `study:reminders`). No hay que configurar nada más: corre mientras el servidor esté encendido.
+**Tareas automáticas** (corren mientras el servidor esté encendido; no hay que configurar nada más):
+
+| Tarea | Cuándo | Qué hace |
+|---|---|---|
+| `study:reminders` | Cada 5 minutos | Recordatorios del plan de estudio |
+| `alerts:daily` | 8:00 a. m. (hora de Colombia) | Alertas tempranas a docentes y acudientes |
+| `guardian:weekly` | Domingos, 6:00 p. m. | Resumen semanal a los acudientes |
+| `leagues:weekly` | Lunes, 0:00 | Cierra la semana de las ligas (si no corre, la semana se cierra cuando cada estudiante entra a la siguiente) |
+
+Las tres últimas se revisan cada hora y solo actúan a su hora de Colombia, sin importar la zona horaria del servidor. En desarrollo se pueden ejecutar a mano: `POST /_nitro/tasks/<nombre>` con el cuerpo `{"payload":{"force":true}}`.
 
 ### Compartir el sitio desde tu computador (túnel)
 Sirve para mostrarle AprendePixel a alguien en otra red, sin contratar un servidor.
