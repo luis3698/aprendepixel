@@ -6,6 +6,7 @@ type Group = {
   teacherAlias: string
   assignments: { slug: string; title: string; dueDate: string | null; pct: number; completed: boolean; overdue: boolean }[]
   tests: { key: string; title: string; type: 'diagnostic' | 'mock_exam'; dueDate: string | null; pct: number | null; done: boolean; overdue: boolean }[]
+  refuerzos: { competencia: string; lessonTitle: string; courseTitle: string; link: string; completed: boolean }[]
 }
 const { data: groups, refresh } = await useFetch<Group[]>('/api/groups/mine', { default: () => [] })
 const code = ref('')
@@ -54,7 +55,18 @@ const testLink = (t: { key: string; type: string }) => (t.type === 'diagnostic' 
             <span class="text-sm font-bold" :class="a.completed ? 'text-accent' : ''">{{ a.completed ? '✓ Completo' : `${a.pct}%` }}</span>
           </li>
         </ul>
-        <p v-else-if="!g.tests.length" class="mt-2 text-sm text-muted">Tu docente aún no ha asignado cursos.</p>
+        <p v-else-if="!g.tests.length && !g.refuerzos.length" class="mt-2 text-sm text-muted">Tu docente aún no ha asignado cursos.</p>
+        <div v-if="g.refuerzos.length" class="mt-3 border-t border-border pt-3">
+          <p class="text-sm font-bold">💪 Refuerzos para ti</p>
+          <ul class="mt-2 flex flex-col gap-2">
+            <li v-for="r in g.refuerzos" :key="r.link" class="flex flex-wrap items-center gap-3">
+              <NuxtLink :to="r.link" class="flex-1 hover:text-accent">
+                {{ r.lessonTitle }} <span class="text-xs text-muted">· {{ r.courseTitle }} · para mejorar en: {{ r.competencia }}</span>
+              </NuxtLink>
+              <span class="text-sm font-bold" :class="r.completed ? 'text-accent' : ''">{{ r.completed ? '✓ Hecho' : 'Pendiente' }}</span>
+            </li>
+          </ul>
+        </div>
         <ul v-if="g.tests.length" class="mt-3 flex flex-col gap-2 border-t border-border pt-3">
           <li v-for="t in g.tests" :key="t.key" class="flex flex-wrap items-center gap-3">
             <NuxtLink :to="testLink(t)" class="flex-1 hover:text-accent">📝 {{ t.title }}</NuxtLink>

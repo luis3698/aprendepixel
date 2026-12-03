@@ -1,5 +1,6 @@
-import { and, asc, eq, inArray, isNull } from 'drizzle-orm'
+import { and, asc, eq, inArray, isNull, sql } from 'drizzle-orm'
 import { classGroupAssignments, classGroupMembers, classGroups, courses, profiles } from '../../database/schema'
+import { refuerzosDe } from '../../utils/reinforcement'
 
 /** GET /api/groups/mine — grupos del estudiante con sus cursos asignados y su propio avance. */
 export default defineEventHandler(async (event) => {
@@ -23,11 +24,15 @@ export default defineEventHandler(async (event) => {
   const today = colombiaDate()
   const tests = await assignedTests(groups.map((g) => g.id))
   const results = await latestTestResults([student.id], tests)
+  const refuerzos = await refuerzosDe(sql`r.student_user_id = ${student.id}`)
 
   return groups.map((g) => ({
     id: g.publicId,
     name: g.name,
     teacherAlias: g.teacherAlias,
+    refuerzos: refuerzos
+      .filter((r) => r.groupId === g.id)
+      .map((r) => ({ competencia: r.competencia, lessonTitle: r.lessonTitle, courseTitle: r.courseTitle, link: `/cursos/${r.courseSlug}/leccion/${r.lessonKey}`, completed: r.completed })),
     assignments: assigned
       .filter((a) => a.groupId === g.id)
       .map((a) => {

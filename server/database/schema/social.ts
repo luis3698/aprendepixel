@@ -1,7 +1,7 @@
 import { sql } from 'drizzle-orm'
 import { char, check, date, datetime, index, mysqlEnum, mysqlTable, primaryKey, uniqueIndex, varchar } from 'drizzle-orm/mysql-core'
 import { fk, id, timestamps } from './_columns'
-import { courses } from './catalog'
+import { courses, lessons } from './catalog'
 import { assessments } from './assessment'
 import { users } from './identity'
 import { grades } from './reference'
@@ -57,6 +57,26 @@ export const classGroupAssignments = mysqlTable(
     ...timestamps,
   },
   (t) => [uniqueIndex('uq_class_group_assignments_group_course').on(t.groupId, t.courseId)],
+)
+
+/**
+ * Refuerzos personalizados: el docente asigna a cada estudiante una lección que trabaja su competencia más débil.
+ * Se completa cuando el estudiante termina la lección (lesson_progress).
+ */
+export const classGroupReinforcements = mysqlTable(
+  'class_group_reinforcements',
+  {
+    id: id(),
+    groupId: fk('group_id').notNull().references(() => classGroups.id, { onDelete: 'cascade' }),
+    studentUserId: fk('student_user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    lessonId: fk('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),
+    competencyCode: varchar('competency_code', { length: 60 }).notNull(),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex('uq_class_group_reinforcements').on(t.groupId, t.studentUserId, t.lessonId),
+    index('idx_class_group_reinforcements_student').on(t.studentUserId),
+  ],
 )
 
 /** Códigos que genera el estudiante para vincular a su acudiente (un solo uso, vencen; se guarda el hash). */

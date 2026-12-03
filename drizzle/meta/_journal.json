@@ -197,6 +197,13 @@
       "when": 1796231911807,
       "tag": "0027_announcement_images",
       "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "5",
+      "when": 1796273260089,
+      "tag": "0028_group_reinforcements",
+      "breakpoints": true
     }
   ]
 }
