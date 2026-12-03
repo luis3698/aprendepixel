@@ -7,6 +7,7 @@ import {
   decimal,
   datetime,
   index,
+  int,
   json,
   mysqlEnum,
   mysqlTable,
@@ -112,6 +113,9 @@ export const attemptAnswers = mysqlTable(
     isCorrect: boolean('is_correct').notNull(),
     pointsAwarded: smallint('points_awarded', { unsigned: true }).notNull(),
     tryNumber: smallint('try_number', { unsigned: true }).notNull().default(1),
+    /** Simulacros: tiempo aproximado dedicado a la pregunta (ms) y cuántas veces se cambió la respuesta. */
+    timeMs: int('time_ms', { unsigned: true }),
+    answerChanges: smallint('answer_changes', { unsigned: true }),
     answeredAt: dt('answered_at').notNull(),
     ...timestamps,
   },

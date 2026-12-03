@@ -1,6 +1,7 @@
 import type { H3Event } from 'h3'
-import { and, desc, eq, inArray, isNull } from 'drizzle-orm'
+import { and, desc, eq, inArray, isNull, lt } from 'drizzle-orm'
 import type { AnswerResult, CourseOption } from '../../shared/utils/tests'
+import { analizarSimulacro, type AnalisisSimulacro } from '../../shared/utils/test-analysis'
 import {
   assessmentAttempts,
   assessments,
@@ -86,15 +87,43 @@ export async function summarizeAttempt(attemptId: number, type: 'diagnostic' | '
   }))
   const byArea = breakdownByArea(results).map((a) => ({ ...a, level: levelLabel(a.pct) }))
   const elapsed = attempt!.submittedAt ? Math.round((attempt!.submittedAt.getTime() - attempt!.startedAt.getTime()) / 1000) : null
+  const pct = attempt!.maxScore ? Math.round(((attempt!.score ?? 0) / attempt!.maxScore) * 100) : 0
+  const byCompetency = type === 'mock_exam' ? breakdownByCompetency(results) : []
+
+  // Análisis del simulacro: tiempo, dudas, comparación con el intento anterior y qué repasar.
+  let analisis: AnalisisSimulacro | null = null
+  if (type === 'mock_exam') {
+    const preguntas = qs.map((q, i) => {
+      const a = answers.find((x) => x.questionId === q.id)
+      const c = ctx.get(q.id)
+      return { n: i + 1, correct: !!a?.isCorrect, answered: !!a, ms: a?.timeMs ?? null, changes: a?.answerChanges ?? null, competency: c?.competencyCode ?? null, competencyName: c?.competencyName ?? null }
+    })
+    const [prev] = attempt!.submittedAt
+      ? await db
+          .select({ id: assessmentAttempts.id, score: assessmentAttempts.score, maxScore: assessmentAttempts.maxScore })
+          .from(assessmentAttempts)
+          .where(and(eq(assessmentAttempts.userId, userId), eq(assessmentAttempts.assessmentId, attempt!.assessmentId), eq(assessmentAttempts.status, 'submitted'), lt(assessmentAttempts.submittedAt, attempt!.submittedAt)))
+          .orderBy(desc(assessmentAttempts.submittedAt))
+          .limit(1)
+      : []
+    let anterior: { pct: number; competencias: { code: string; name: string; pct: number }[] } | null = null
+    if (prev) {
+      const prevAnswers = await db.select({ questionId: attemptAnswers.questionId, isCorrect: attemptAnswers.isCorrect }).from(attemptAnswers).where(eq(attemptAnswers.attemptId, prev.id))
+      const prevResults: AnswerResult[] = qs.map((q) => ({ ...ctx.get(q.id)!, correct: !!prevAnswers.find((a) => a.questionId === q.id && a.isCorrect), points: q.points }))
+      anterior = { pct: prev.maxScore ? Math.round(((prev.score ?? 0) / prev.maxScore) * 100) : 0, competencias: breakdownByCompetency(prevResults) }
+    }
+    analisis = analizarSimulacro(preguntas, { pct, competencias: byCompetency }, anterior)
+  }
   return {
     attemptId: attempt!.publicId,
     submittedAt: attempt!.submittedAt,
     score: attempt!.score ?? 0,
     maxScore: attempt!.maxScore ?? 0,
-    pct: attempt!.maxScore ? Math.round(((attempt!.score ?? 0) / attempt!.maxScore) * 100) : 0,
+    pct,
     elapsedSeconds: elapsed,
     byArea,
-    byCompetency: type === 'mock_exam' ? breakdownByCompetency(results) : [],
+    byCompetency,
+    analisis,
     recommendations: type === 'diagnostic' ? recommendCourses(byArea, await courseOptions(await viewerForUser(userId)), await userGrade(userId)) : [],
   }
 }

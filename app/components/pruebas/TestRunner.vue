@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { PublicQuestion, Response, Solution } from '~/types/learning'
 import type { Rewards } from '~/composables/useRewards'
+import type { AnalisisSimulacro } from '#shared/utils/test-analysis'
 
 /**
  * Ejecuta un diagnóstico o simulacro: introducción → preguntas (con temporizador controlado por el servidor) → resultados.
@@ -19,6 +20,7 @@ type Summary = {
   byArea: Area[]
   byCompetency: Area[]
   recommendations: { area: Area; course: { slug: string; title: string }; level: { key: string; label: string } }[]
+  analisis: AnalisisSimulacro | null
 }
 type Test = {
   key: string
@@ -49,6 +51,19 @@ const confirming = ref(false)
 const errorMsg = ref('')
 const heading = ref<HTMLElement>()
 const runKey = ref(0)
+
+// ---- Tiempo aproximado y cambios de respuesta por pregunta (para el análisis del simulacro) ----
+// A cada pregunta se le atribuye el tiempo desde la interacción anterior (máx. 20 min por tramo, por si la pestaña quedó abierta).
+const meta: Record<string, { ms: number; changes: number }> = {}
+let lastInteraction = 0
+function onAnswer(id: string, value: Response | null) {
+  responses[id] = value
+  const now = Date.now()
+  const m = (meta[id] ??= { ms: 0, changes: 0 })
+  m.ms += Math.min(now - lastInteraction, 20 * 60_000)
+  m.changes++
+  lastInteraction = now
+}
 
 // ---- Temporizador (basado en la hora del servidor) ----
 const deadline = ref<number | null>(null)
@@ -96,6 +111,8 @@ async function start() {
     offset.value = new Date(res.serverNow).getTime() - Date.now()
     deadline.value = res.deadline ? new Date(res.deadline).getTime() : null
     Object.keys(responses).forEach((k) => delete responses[k])
+    Object.keys(meta).forEach((k) => delete meta[k])
+    lastInteraction = Date.now()
     announced.clear()
     result.value = null
     viewingLast.value = false
@@ -120,7 +137,7 @@ async function submit() {
   errorMsg.value = ''
   try {
     const answers = Object.fromEntries(Object.entries(responses).filter(([, v]) => v))
-    const res = await $fetch<Result>(`/api/tests/${props.testKey}/submit`, { method: 'POST', body: { attemptId: attemptId.value, answers } })
+    const res = await $fetch<Result>(`/api/tests/${props.testKey}/submit`, { method: 'POST', body: { attemptId: attemptId.value, answers, meta } })
     clearInterval(timer)
     result.value = res
     showRewards(res.rewards)
@@ -180,7 +197,7 @@ const barClass = (k?: string) => (k === 'fuerte' ? 'bg-accent' : k === 'medio' ?
         <article v-for="(q, i) in test.questions" :key="`${runKey}-${q.id}`" class="pixel-frame flex flex-col gap-4 p-5" :aria-labelledby="`st-${q.id}`">
           <p class="text-xs font-bold uppercase tracking-wide text-muted">Pregunta {{ i + 1 }} de {{ total }}</p>
           <div :id="`st-${q.id}`" class="prose-pixel !max-w-none" v-html="q.stemHtml" />
-          <QuizQuestionInput :question="q" :labelledby="`st-${q.id}`" @change="responses[q.id] = $event" />
+          <QuizQuestionInput :question="q" :labelledby="`st-${q.id}`" @change="onAnswer(q.id, $event)" />
         </article>
 
         <div class="pixel-frame sticky bottom-16 flex flex-col gap-3 p-4 sm:flex-row sm:items-center md:bottom-4">
@@ -268,6 +285,8 @@ const barClass = (k?: string) => (k === 'fuerte' ? 'bg-accent' : k === 'medio' ?
           </tbody>
         </table>
       </section>
+
+      <PruebasSimulacroAnalysis v-if="summary.analisis" :analisis="summary.analisis" />
 
       <!-- Revisión pregunta por pregunta (solo justo después de presentar) -->
       <section v-if="result" class="flex flex-col gap-3" aria-labelledby="rev-res">

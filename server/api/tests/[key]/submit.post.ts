@@ -12,7 +12,15 @@ const GRACE_MS = 30_000
  */
 export default defineEventHandler(async (event) => {
   const user = await requireUser(event)
-  const body = await readValidated(event, z.object({ attemptId: z.string().length(26), answers: z.record(z.string().length(26), z.unknown()) }))
+  const body = await readValidated(
+    event,
+    z.object({
+      attemptId: z.string().length(26),
+      answers: z.record(z.string().length(26), z.unknown()),
+      /** Opcional: tiempo aproximado (ms) y cambios de respuesta por pregunta, para el análisis del simulacro. */
+      meta: z.record(z.string().length(26), z.object({ ms: z.number().int().min(0).max(16_200_000), changes: z.number().int().min(0).max(500) })).optional(),
+    }),
+  )
   const t = await getStandaloneTest(getRouterParam(event, 'key') ?? '', event)
   const db = useDb()
 
@@ -45,7 +53,10 @@ export default defineEventHandler(async (event) => {
     const answered = graded.filter((r) => r.response !== null)
     if (answered.length) {
       await tx.insert(attemptAnswers).values(
-        answered.map((r) => ({ attemptId: attempt.id, questionId: r.q.id, responseJson: r.response, isCorrect: r.correct, pointsAwarded: r.points, answeredAt: now })),
+        answered.map((r) => {
+          const m = body.meta?.[r.q.publicId]
+          return { attemptId: attempt.id, questionId: r.q.id, responseJson: r.response, isCorrect: r.correct, pointsAwarded: r.points, timeMs: m?.ms ?? null, answerChanges: m?.changes ?? null, answeredAt: now }
+        }),
       )
     }
   })
