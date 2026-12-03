@@ -43,6 +43,8 @@ const resultHeading = ref<HTMLElement>()
 const answeredCount = computed(() => Object.values(responses).filter(Boolean).length)
 const total = computed(() => assessment.value?.questions.length ?? 0)
 const byId = computed(() => new Map(result.value?.results.map((r) => [r.id, r])))
+/** Resultados en el orden de las preguntas, para la batalla contra el jefe. */
+const batalla = computed(() => (result.value && assessment.value ? { aciertos: assessment.value.questions.map((q) => !!byId.value.get(q.id)?.correct), aprobado: result.value.passed } : null))
 
 async function submit() {
   sending.value = true
@@ -90,6 +92,10 @@ async function tryAgain() {
         Es una práctica: no es una prueba oficial.
       </p>
     </header>
+
+    <ClientOnly>
+      <CursosBossBattle :clave="assessment.key" :final="assessment.type === 'final_exam'" :total="total" :aprobar-pct="assessment.passingScorePct" :respondidas="answeredCount" :resultado="batalla" />
+    </ClientOnly>
 
     <!-- Resultado -->
     <section v-if="result" class="pixel-frame flex flex-col items-center gap-3 p-6 text-center" aria-live="polite">

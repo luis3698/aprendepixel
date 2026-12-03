@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { jefePara } from '#shared/utils/boss'
 type AssessmentSummary = { key: string; title: string; passingScorePct: number; best: { pct: number; passed: boolean } | null } | null
 type CourseDetail = {
   slug: string
@@ -120,7 +121,7 @@ const gradeLabel = computed(() => {
               <li v-if="m.quiz">
                 <component :is="user ? NuxtLink : 'span'" :to="user ? `/cursos/${course.slug}/evaluacion/${m.quiz.key}` : undefined" class="flex items-center gap-3 rounded px-3 py-2 font-bold" :class="user && 'hover:bg-surface-2'">
                   <span :class="m.quiz.best?.passed ? 'text-accent' : 'text-warning'" aria-hidden="true">★</span>
-                  <span class="flex-1">{{ m.quiz.title }}</span>
+                  <span class="flex-1">{{ m.quiz.title }}<span class="block text-xs font-normal text-muted">⚔️ Jefe: {{ jefePara(m.quiz.key).nombre }}{{ m.quiz.best?.passed ? ' · ¡vencido!' : '' }}</span></span>
                   <span v-if="m.quiz.best" class="text-xs" :class="m.quiz.best.passed ? 'text-accent' : 'text-muted'">Mejor: {{ m.quiz.best.pct }}%</span>
                 </component>
               </li>
