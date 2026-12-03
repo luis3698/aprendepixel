@@ -255,6 +255,7 @@ const selectClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 t
       </div>
     </section>
 
+    <DocenteEarlyAlerts v-if="group.members.length" :group-id="id" />
     <DocenteMasteryHeatmap v-if="group.members.length" :group-id="id" />
     <DocenteSmartReinforcement v-if="group.members.length" :group-id="id" />
 

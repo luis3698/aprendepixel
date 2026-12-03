@@ -13,6 +13,7 @@ import {
   schools,
   users,
 } from '../../../database/schema'
+import { alertasRecientes, resumenSemanal } from '../../../utils/early-alerts'
 
 /** GET /api/guardian/students — resumen del progreso de cada estudiante vinculado al acudiente. */
 export default defineEventHandler(async (event) => {
@@ -42,7 +43,7 @@ export default defineEventHandler(async (event) => {
 
   return Promise.all(
     students.map(async ({ userId, ...s }) => {
-      const [[pts], days, courseRows, diag] = await Promise.all([
+      const [[pts], days, courseRows, diag, alertas, semana] = await Promise.all([
         db
           .select({
             total: sql<number>`COALESCE(SUM(${pointLedger.points}), 0)`,
@@ -64,6 +65,8 @@ export default defineEventHandler(async (event) => {
           .where(and(eq(assessmentAttempts.userId, userId), eq(assessmentAttempts.status, 'submitted'), eq(assessments.type, 'diagnostic')))
           .orderBy(desc(assessmentAttempts.submittedAt))
           .limit(1),
+        alertasRecientes(sql`u.id = ${userId}`),
+        resumenSemanal(userId),
       ])
       const dates = days.map((d) => String(d.d).slice(0, 10))
       const streak = computeStreak(dates, today)
@@ -80,6 +83,8 @@ export default defineEventHandler(async (event) => {
           const p = progress.get(c.id)
           return { slug: c.slug, title: c.title, completed: !!c.completedAt, pct: p?.total ? Math.round((p.done / p.total) * 100) : 0 }
         }),
+        alertas: alertas.map(({ studentId: _s, alias: _a, ...a }) => a),
+        semana,
         diagnostic: diag[0] ? { title: diag[0].title, pct: diag[0].max ? Math.round(((diag[0].score ?? 0) / diag[0].max) * 100) : 0, at: diag[0].at } : null,
       }
     }),

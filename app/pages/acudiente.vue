@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { ETIQUETA_ALERTA, type TipoAlerta } from '#shared/utils/alerts'
+
 definePageMeta({ middleware: ['auth', 'role'], role: 'guardian' })
 useSeoMeta({ title: 'Panel de acudiente' })
 
@@ -16,6 +18,8 @@ type Student = {
   lastActivityAt: string | null
   courses: { slug: string; title: string; completed: boolean; pct: number }[]
   diagnostic: { title: string; pct: number; at: string } | null
+  alertas: { kind: TipoAlerta; message: string; createdAt: string }[]
+  semana: { diasEstudiados: number; lecciones: number; logros: string[]; pruebas: { titulo: string; pct: number }[]; sugerencia: string; desde: string; hasta: string }
 }
 const route = useRoute()
 const { user } = useAuth()
@@ -59,6 +63,8 @@ const visibilityOptions = [
   { value: 'school', label: 'Solo su colegio' },
   { value: 'public', label: 'Público' },
 ] as const
+const iconoAlerta: Record<TipoAlerta, string> = { inactividad: '💤', racha: '🔥', desempeno: '📉' }
+const fechaCorta = (d: string) => new Date(d.length === 10 ? `${d}T12:00:00` : d).toLocaleDateString('es-CO', { day: 'numeric', month: 'short' })
 const streakText = (s: Student['streak']) =>
   s.status === 'done_today' ? 'estudió hoy' : s.status === 'pending_today' ? 'aún no estudia hoy' : s.status === 'broken' ? 'racha reiniciada' : 'sin racha'
 </script>
@@ -99,6 +105,26 @@ const streakText = (s: Student['streak']) =>
         <div class="rounded border-2 border-border p-3"><dt class="text-xs text-muted">Racha</dt><dd class="font-bold">{{ s.streak.current }} {{ s.streak.current === 1 ? 'día' : 'días' }} <span class="block text-xs font-normal text-muted">{{ streakText(s.streak) }}</span></dd></div>
         <div class="rounded border-2 border-border p-3"><dt class="text-xs text-muted">Días activos (7 días)</dt><dd class="font-bold">{{ s.activeDaysLast7 }} de 7</dd></div>
       </dl>
+
+      <ul v-if="s.alertas.length" class="flex flex-col gap-2" aria-label="Alertas tempranas">
+        <li v-for="(a, i) in s.alertas" :key="i" class="flex flex-wrap items-center gap-2 rounded border-2 border-warning/50 px-3 py-2 text-sm">
+          <span aria-hidden="true">{{ iconoAlerta[a.kind] }}</span>
+          <strong>{{ ETIQUETA_ALERTA[a.kind] }}</strong>
+          <span class="text-muted">{{ a.message }}</span>
+          <span class="ml-auto text-xs text-muted">{{ fechaCorta(a.createdAt) }}</span>
+        </li>
+      </ul>
+
+      <section class="rounded border-2 border-accent/50 p-4" :aria-labelledby="`sem-${s.id}`">
+        <h3 :id="`sem-${s.id}`" class="text-sm font-bold">📬 Su semana ({{ fechaCorta(s.semana.desde) }} – {{ fechaCorta(s.semana.hasta) }})</h3>
+        <p class="mt-1 text-sm">
+          Estudió <strong>{{ s.semana.diasEstudiados }} de 7 días</strong> y completó <strong>{{ s.semana.lecciones }} {{ s.semana.lecciones === 1 ? 'lección' : 'lecciones' }}</strong>.
+          <template v-if="s.semana.logros.length"> Logros: {{ s.semana.logros.join(', ') }}.</template>
+        </p>
+        <p v-if="s.semana.pruebas.length" class="mt-1 text-sm text-muted">Pruebas: {{ s.semana.pruebas.map((p) => `${p.titulo} (${p.pct}%)`).join(' · ') }}</p>
+        <p class="mt-2 text-sm"><span aria-hidden="true">💬</span> <strong>Para conversar:</strong> {{ s.semana.sugerencia }}</p>
+        <p class="mt-1 text-xs text-muted">Cada domingo en la tarde te enviamos este resumen por notificación.</p>
+      </section>
 
       <div>
         <h3 class="text-sm font-bold">Cursos</h3>

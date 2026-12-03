@@ -79,6 +79,22 @@ export const classGroupReinforcements = mysqlTable(
   ],
 )
 
+/**
+ * Alertas tempranas (inactividad, racha perdida, baja de desempeño). Las crea la tarea diaria alerts:daily;
+ * las ven el docente del grupo y el acudiente vinculado. Como máximo una por tipo y estudiante cada 7 días.
+ */
+export const studentAlerts = mysqlTable(
+  'student_alerts',
+  {
+    id: id(),
+    studentUserId: fk('student_user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    kind: mysqlEnum('kind', ['inactividad', 'racha', 'desempeno']).notNull(),
+    message: varchar('message', { length: 255 }).notNull(),
+    ...timestamps,
+  },
+  (t) => [index('idx_student_alerts_student').on(t.studentUserId, t.kind, t.createdAt), index('idx_student_alerts_created').on(t.createdAt)],
+)
+
 /** Códigos que genera el estudiante para vincular a su acudiente (un solo uso, vencen; se guarda el hash). */
 export const guardianLinkCodes = mysqlTable(
   'guardian_link_codes',
