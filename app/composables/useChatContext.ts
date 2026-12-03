@@ -12,3 +12,9 @@ export function provideChatContext(source: () => ChatContext | null) {
   watch(source, (v) => (ctx.value = v), { immediate: true })
   onBeforeUnmount(() => (ctx.value = null))
 }
+
+/** Pedido para el tutor desde otra parte de la página (p. ej. «Explícamelo distinto»): el chat se abre y lo envía. */
+export const useTutorRequest = () => useState<string | null>('tutor-request', () => null)
+
+/** Si el tutor está disponible en esta página (activo en el sitio y no oculto durante pruebas con nota). */
+export const useTutorAvailable = () => useState<boolean>('tutor-available', () => false)

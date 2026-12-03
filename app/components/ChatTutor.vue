@@ -45,6 +45,19 @@ watch(open, async (v) => {
 // Si aparece una prueba con nota, el chat se cierra.
 watch(hidden, (h) => h && (open.value = false))
 
+// «Explícamelo distinto» y otros pedidos desde la página: se abre el chat y se envía el mensaje.
+const request = useTutorRequest()
+const available = useTutorAvailable()
+watch(hidden, (h) => (available.value = !h), { immediate: true })
+watch(request, async (text) => {
+  if (!text) return
+  request.value = null
+  if (hidden.value) return
+  open.value = true
+  await nextTick()
+  if (user.value && !demo.value) send(text)
+})
+
 /** Modelo principal y de respaldo (se usa si el principal está saturado o no responde a tiempo). */
 function modelNames() {
   const cfg = firebasePublicConfig()

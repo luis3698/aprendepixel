@@ -117,6 +117,8 @@ const nextTo = computed(() => {
       <div ref="lessonBody" class="prose-pixel" :lang="lessonLang" v-html="lesson.contentHtml" />
     </article>
 
+    <ClientOnly><TutorExplainDifferently :tema="lesson.title" /></ClientOnly>
+
     <ClientOnly><CursosLessonNotes :course-slug="lesson.course.slug" :lesson-key="lesson.key" :target="() => lessonBody" /></ClientOnly>
 
     <details v-if="lesson.glossary.length" class="pixel-frame p-5">

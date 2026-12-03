@@ -22,6 +22,8 @@ const { prefs } = usePreferences()
 const { enqueue } = useOffline()
 const savedOffline = ref(false)
 const stem = ref<HTMLElement>()
+/** Enunciado en texto plano (para pedirle al tutor otra explicación). */
+const stemText = computed(() => props.question.stemHtml.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim())
 
 async function check() {
   if (!response.value) {
@@ -93,6 +95,7 @@ function retry() {
         </p>
         <div class="prose-pixel !max-w-none text-sm" v-html="feedback.explanationHtml" />
         <QuizSolutionText v-if="!feedback.correct" :question="question" :solution="feedback.solution" />
+        <ClientOnly><TutorExplainDifferently v-if="!feedback.correct" compacto :tema="stemText" :pregunta="stemText" /></ClientOnly>
       </div>
     </div>
 

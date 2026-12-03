@@ -46,3 +46,26 @@ export function chatRateCheck(sent: number[], now: number): { allowed: boolean; 
 export function chatHiddenOn(path: string): boolean {
   return /^\/simulacros\/[^/]+/.test(path) || /^\/cursos\/[^/]+\/evaluacion\//.test(path) || path.startsWith('/diagnostico')
 }
+
+/** «Explícamelo distinto»: formas de volver a explicar un tema con el tutor. */
+export const ESTILOS_EXPLICACION = [
+  { id: 'ejemplo', etiqueta: 'Con un ejemplo de la vida diaria', icono: '🏪', pedido: 'con un ejemplo de la vida diaria en Colombia' },
+  { id: 'pasos', etiqueta: 'Paso a paso', icono: '🪜', pedido: 'paso a paso, en pasos numerados y muy cortos' },
+  { id: 'sencillo', etiqueta: 'Más sencillo', icono: '🧒', pedido: 'con palabras muy sencillas, como para alguien más pequeño' },
+  { id: 'comparacion', etiqueta: 'Con una comparación', icono: '🔗', pedido: 'con una comparación o analogía fácil de recordar' },
+] as const
+
+export type EstiloExplicacion = (typeof ESTILOS_EXPLICACION)[number]['id']
+
+/**
+ * Mensaje para pedir otra explicación. Con `pregunta`, se refiere a una pregunta de práctica que el estudiante falló:
+ * el tutor explica el concepto sin dar la respuesta. Cabe en CHAT_MAX_CHARS.
+ */
+export function pedirExplicacion(estilo: EstiloExplicacion, tema: string, pregunta?: string): string {
+  const e = ESTILOS_EXPLICACION.find((x) => x.id === estilo) ?? ESTILOS_EXPLICACION[0]
+  const limpio = (t: string, n: number) => t.replace(/\s+/g, ' ').trim().slice(0, n)
+  const base = pregunta
+    ? `No entendí esta pregunta de práctica: «${limpio(pregunta, 220)}». Explícame el concepto ${e.pedido}, sin darme la respuesta.`
+    : `No me quedó claro «${limpio(tema, 120)}». Explícamelo de otra forma, ${e.pedido}.`
+  return base.slice(0, CHAT_MAX_CHARS)
+}

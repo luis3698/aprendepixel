@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CHAT_LIMIT, CHAT_MAX_CHARS, buildTutorMessage, chatHiddenOn, chatRateCheck } from '../../shared/utils/chat-tutor'
+import { CHAT_LIMIT, CHAT_MAX_CHARS, buildTutorMessage, chatHiddenOn, chatRateCheck, pedirExplicacion } from '../../shared/utils/chat-tutor'
 
 describe('chat educativo', () => {
   const page = { path: '/cursos/fracciones/leccion/l1', pageTitle: 'Qué es una fracción', grade: 5, context: { kind: 'lesson' as const, title: 'Qué es una fracción', course: 'Fracciones', text: 'Una fracción representa partes de un todo.' } }
@@ -30,5 +30,18 @@ describe('chat educativo', () => {
     expect(chatHiddenOn('/diagnostico')).toBe(true)
     expect(chatHiddenOn('/simulacros')).toBe(false)
     expect(chatHiddenOn('/cursos/fracciones/leccion/l1')).toBe(false)
+  })
+})
+
+describe('pedirExplicacion', () => {
+  it('pide otra explicación del tema con el estilo elegido', () => {
+    const m = pedirExplicacion('pasos', 'Las fracciones')
+    expect(m).toContain('«Las fracciones»')
+    expect(m).toContain('paso a paso')
+  })
+  it('para una pregunta fallada pide el concepto sin la respuesta y respeta el límite', () => {
+    const m = pedirExplicacion('ejemplo', 'x', 'a'.repeat(1000))
+    expect(m).toContain('sin darme la respuesta')
+    expect(m.length).toBeLessThanOrEqual(CHAT_MAX_CHARS)
   })
 })

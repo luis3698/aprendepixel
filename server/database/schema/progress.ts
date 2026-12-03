@@ -19,7 +19,7 @@ import {
 } from 'drizzle-orm/mysql-core'
 import { fk, id, timestamps } from './_columns'
 import { assessments, questions } from './assessment'
-import { courses, lessons } from './catalog'
+import { courses, lessons, glossaryTerms } from './catalog'
 import { users } from './identity'
 import { subjectAreas } from './reference'
 
@@ -99,6 +99,29 @@ export const reviewItems = mysqlTable(
     primaryKey({ name: 'pk_review_items', columns: [t.userId, t.questionId] }),
     index('idx_review_items_user_due').on(t.userId, t.masteredAt, t.dueDate),
     check('chk_review_items_box', sql`${t.box} BETWEEN 1 AND 5`),
+  ],
+)
+
+/**
+ * Tarjetas de memoria: términos del glosario de los cursos del estudiante, con repaso espaciado (cajas 1 a 5,
+ * los mismos intervalos que el repaso de preguntas). El estudiante se autoevalúa: «Lo sabía» / «Aún no».
+ */
+export const flashcardProgress = mysqlTable(
+  'flashcard_progress',
+  {
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    termId: fk('term_id').notNull().references(() => glossaryTerms.id, { onDelete: 'cascade' }),
+    box: tinyint('box', { unsigned: true }).notNull().default(1),
+    dueDate: date('due_date', { mode: 'string' }).notNull(),
+    timesKnown: smallint('times_known', { unsigned: true }).notNull().default(0),
+    timesForgot: smallint('times_forgot', { unsigned: true }).notNull().default(0),
+    lastReviewedAt: dt('last_reviewed_at').notNull(),
+    masteredAt: dt('mastered_at'),
+    ...timestamps,
+  },
+  (t) => [
+    primaryKey({ name: 'pk_flashcard_progress', columns: [t.userId, t.termId] }),
+    index('idx_flashcard_progress_user_due').on(t.userId, t.masteredAt, t.dueDate),
   ],
 )
 
