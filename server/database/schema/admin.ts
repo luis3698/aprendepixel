@@ -1,5 +1,5 @@
 import { sql } from 'drizzle-orm'
-import { check, index, json, mysqlEnum, mysqlTable, text, uniqueIndex, varchar } from 'drizzle-orm/mysql-core'
+import { boolean, char, check, datetime, index, json, mysqlEnum, mysqlTable, text, uniqueIndex, varchar } from 'drizzle-orm/mysql-core'
 import { fk, id, timestamps } from './_columns'
 import { assessments } from './assessment'
 import { courses, learningPaths } from './catalog'
@@ -86,4 +86,40 @@ export const schoolContentRequests = mysqlTable(
     ...timestamps,
   },
   (t) => [index('idx_school_content_requests_status').on(t.status, t.createdAt), index('idx_school_content_requests_school').on(t.schoolId)],
+)
+
+/**
+ * Encuestas de satisfacción creadas en /admin/encuestas. Se muestran una vez a cada persona de la audiencia
+ * (puede responder u omitir). Preguntas: NPS (0-10), escala (1-5) y texto.
+ */
+export const surveys = mysqlTable(
+  'surveys',
+  {
+    id: id(),
+    publicId: char('public_id', { length: 26 }).notNull(),
+    title: varchar('title', { length: 120 }).notNull(),
+    intro: varchar('intro', { length: 255 }),
+    audience: mysqlEnum('audience', ['all', 'student', 'teacher', 'guardian']).notNull(),
+    /** [{ id, tipo: 'nps' | 'escala' | 'texto', texto, opcional? }] */
+    questions: json('questions').notNull(),
+    isActive: boolean('is_active').notNull().default(true),
+    endsAt: datetime('ends_at', { mode: 'date', fsp: 3 }),
+    createdByUserId: fk('created_by_user_id').references(() => users.id, { onDelete: 'set null' }),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_surveys_public_id').on(t.publicId), index('idx_surveys_active').on(t.isActive, t.audience)],
+)
+
+export const surveyResponses = mysqlTable(
+  'survey_responses',
+  {
+    id: id(),
+    surveyId: fk('survey_id').notNull().references(() => surveys.id, { onDelete: 'cascade' }),
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    /** Respuestas por id de pregunta; vacío si la persona omitió la encuesta. */
+    answers: json('answers'),
+    skipped: boolean('skipped').notNull().default(false),
+    ...timestamps,
+  },
+  (t) => [uniqueIndex('uq_survey_responses_user').on(t.surveyId, t.userId)],
 )

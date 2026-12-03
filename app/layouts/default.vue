@@ -12,5 +12,6 @@
     <RewardToasts />
     <RewardCelebration />
     <ClientOnly><ChatTutor /></ClientOnly>
+    <ClientOnly><SurveyPrompt /></ClientOnly>
   </div>
 </template>

@@ -8,6 +8,7 @@ const route = useRoute()
 const LINKS = [
   { to: '/admin', label: 'Tablero', exact: true },
   { to: '/admin/estudiantes', label: 'Estudiantes' },
+  { to: '/admin/mapa', label: 'Mapa de Colombia' },
   { to: '/admin/usuarios', label: 'Usuarios' },
   { to: '/admin/paquetes', label: 'Paquetes de cuentas' },
   { to: '/admin/notificaciones', label: 'Notificaciones' },
@@ -17,6 +18,7 @@ const LINKS = [
   { to: '/admin/reportes', label: 'Reportes' },
   { to: '/admin/preguntas', label: 'Banco de preguntas' },
   { to: '/admin/anuncios', label: 'Anuncios' },
+  { to: '/admin/encuestas', label: 'Encuestas' },
   { to: '/admin/auditoria', label: 'Auditoría' },
   { to: '/admin/ajustes', label: 'Ajustes del sitio' },
 ]
