@@ -1,0 +1,1402 @@
+{
+  "slug": "lectura-6",
+  "title": "Lectura 6.º: Narradores, textos expositivos y mitos",
+  "summary": "Tipos de narrador, estructura de textos expositivos, mitos universales, intención comunicativa, figuras literarias y uso de la coma para 6.º.",
+  "description": "Un curso para **6.º** que analiza **quién cuenta** una historia, cómo se organizan los textos que explican, qué buscan los textos (informar, convencer, entretener) y cómo se usan los signos de puntuación.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **6.º**. Tiene 60 actividades.",
+  "area": "lectura",
+  "grades": [
+    6
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-2"
+  ],
+  "prerequisites": [
+    "lectura-5"
+  ],
+  "objectives": [
+    "Identificar el tipo de narrador de un relato.",
+    "Reconocer la estructura de un texto expositivo.",
+    "Comparar mitos de distintas culturas.",
+    "Identificar la intención comunicativa de un texto.",
+    "Usar correctamente la coma."
+  ],
+  "glossary": [
+    {
+      "term": "narrador",
+      "definition": "La voz que cuenta la historia."
+    },
+    {
+      "term": "texto expositivo",
+      "definition": "Texto que explica un tema de forma objetiva."
+    },
+    {
+      "term": "intención comunicativa",
+      "definition": "Propósito con el que se escribe un texto: informar, convencer, entretener, dar instrucciones."
+    },
+    {
+      "term": "hipérbole",
+      "definition": "Exageración con fines expresivos."
+    }
+  ],
+  "modules": [
+    {
+      "key": "el-narrador",
+      "title": "¿Quién cuenta la historia?",
+      "lessons": [
+        {
+          "key": "tipos-de-narrador",
+          "title": "Tipos de narrador",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tipos-de-narrador-1",
+              "stem": "> Esa mañana me desperté antes que el gallo. Mi abuelo ya estaba en la cocina, soplando el fogón. \"Hoy vamos al río\", me dijo, y yo sentí que el corazón se me salía. Nunca había pescado. Caminamos una hora entre cafetales hasta que el ruido del agua nos envolvió. Al final no pescamos nada, pero aprendí que la paciencia también es una forma de esperar algo bueno.\n\n¿Qué tipo de narrador tiene este relato?",
+              "explanation": "Cuenta su propia experiencia en primera persona: **protagonista**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Observador"
+                },
+                {
+                  "key": "b",
+                  "label": "Omnisciente"
+                },
+                {
+                  "key": "c",
+                  "label": "Protagonista",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-narrador-2",
+              "stem": "> Martín abrió el sobre con manos temblorosas. Llevaba meses esperando la respuesta de la beca. Afuera, su madre fingía barrer el patio, pero no dejaba de mirar por la ventana. Martín leyó la primera línea, cerró los ojos y sonrió.\n\n¿Qué tipo de narrador tiene este fragmento?",
+              "explanation": "Narra en tercera persona solo lo que se ve (no dice qué piensan): **observador**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Protagonista"
+                },
+                {
+                  "key": "b",
+                  "label": "Observador",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Testigo en primera persona"
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-narrador-3",
+              "stem": "\"Laura sonreía, pero por dentro sentía que todo iba a salir mal.\" ¿Qué narrador puede saber esto?",
+              "explanation": "Solo el **omnisciente** conoce los pensamientos de los personajes.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Observador"
+                },
+                {
+                  "key": "b",
+                  "label": "Testigo"
+                },
+                {
+                  "key": "c",
+                  "label": "Omnisciente",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-narrador-4",
+              "stem": "> Esa mañana me desperté antes que el gallo. Mi abuelo ya estaba en la cocina, soplando el fogón. \"Hoy vamos al río\", me dijo, y yo sentí que el corazón se me salía. Nunca había pescado. Caminamos una hora entre cafetales hasta que el ruido del agua nos envolvió. Al final no pescamos nada, pero aprendí que la paciencia también es una forma de esperar algo bueno.\n\nEl narrador sabe lo que piensa el abuelo.",
+              "explanation": "Solo cuenta lo que el abuelo **dice y hace**; habla de sus propios sentimientos.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "tiempo-y-espacio",
+          "title": "Tiempo, espacio y conflicto",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tiempo-y-espacio-1",
+              "stem": "> Esa mañana me desperté antes que el gallo. Mi abuelo ya estaba en la cocina, soplando el fogón. \"Hoy vamos al río\", me dijo, y yo sentí que el corazón se me salía. Nunca había pescado. Caminamos una hora entre cafetales hasta que el ruido del agua nos envolvió. Al final no pescamos nada, pero aprendí que la paciencia también es una forma de esperar algo bueno.\n\n¿Por dónde caminaron el abuelo y el narrador?",
+              "explanation": "Caminaron una hora **entre cafetales**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por una ciudad"
+                },
+                {
+                  "key": "b",
+                  "label": "Por una playa"
+                },
+                {
+                  "key": "c",
+                  "label": "Entre cafetales",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tiempo-y-espacio-2",
+              "stem": "> Esa mañana me desperté antes que el gallo. Mi abuelo ya estaba en la cocina, soplando el fogón. \"Hoy vamos al río\", me dijo, y yo sentí que el corazón se me salía. Nunca había pescado. Caminamos una hora entre cafetales hasta que el ruido del agua nos envolvió. Al final no pescamos nada, pero aprendí que la paciencia también es una forma de esperar algo bueno.\n\n¿Qué aprendió el narrador?",
+              "explanation": "Lo dice al final: **la paciencia también es una forma de esperar algo bueno**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que el río es peligroso."
+                },
+                {
+                  "key": "b",
+                  "label": "Que la paciencia es una forma de esperar algo bueno.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "A pescar muy rápido."
+                }
+              ]
+            },
+            {
+              "key": "tiempo-y-espacio-3",
+              "stem": "> Martín abrió el sobre con manos temblorosas. Llevaba meses esperando la respuesta de la beca. Afuera, su madre fingía barrer el patio, pero no dejaba de mirar por la ventana. Martín leyó la primera línea, cerró los ojos y sonrió.\n\n¿Qué esperaba Martín?",
+              "explanation": "Llevaba meses esperando **la respuesta de la beca**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La respuesta de una beca",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un regalo de cumpleaños"
+                },
+                {
+                  "key": "c",
+                  "label": "Una carta de un amigo"
+                }
+              ]
+            },
+            {
+              "key": "tiempo-y-espacio-4",
+              "stem": "> Martín abrió el sobre con manos temblorosas. Llevaba meses esperando la respuesta de la beca. Afuera, su madre fingía barrer el patio, pero no dejaba de mirar por la ventana. Martín leyó la primera línea, cerró los ojos y sonrió.\n\n¿Qué se puede inferir del final?",
+              "explanation": "Cierra los ojos y **sonríe**: todo indica una buena noticia.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No entendió la carta."
+                },
+                {
+                  "key": "b",
+                  "label": "Le negaron la beca."
+                },
+                {
+                  "key": "c",
+                  "label": "Recibió una buena noticia.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: ¿Quién cuenta la historia?",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "el-narrador-r1",
+            "stem": "Une cada fragmento con su narrador.",
+            "explanation": "Primera persona propia → protagonista; sabe pensamientos → omnisciente; cuenta lo que vio → testigo.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "\"Yo nunca había visto el mar.\"",
+                "right": "protagonista"
+              },
+              {
+                "key": "p2",
+                "left": "\"Ana pensaba en su padre mientras cocinaba.\"",
+                "right": "omnisciente"
+              },
+              {
+                "key": "p3",
+                "left": "\"Vi cómo mi vecino escondía la caja.\"",
+                "right": "testigo"
+              }
+            ]
+          },
+          {
+            "key": "el-narrador-r2",
+            "stem": "¿Qué elemento del relato es \"el problema que mueve la historia\"?",
+            "explanation": "Es el **conflicto**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El conflicto",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El espacio"
+              },
+              {
+                "key": "c",
+                "label": "El narrador"
+              }
+            ]
+          },
+          {
+            "key": "el-narrador-r3",
+            "stem": "¿En qué persona narra un narrador protagonista?",
+            "explanation": "Usa **yo**: primera persona.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Segunda persona"
+              },
+              {
+                "key": "b",
+                "label": "Tercera persona"
+              },
+              {
+                "key": "c",
+                "label": "Primera persona",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "el-narrador-r4",
+            "stem": "El narrador omnisciente conoce los pensamientos de los personajes.",
+            "explanation": "Por eso se llama **omnisciente** (que todo lo sabe).",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-expositivos",
+      "title": "Textos expositivos",
+      "lessons": [
+        {
+          "key": "estructura-expositiva",
+          "title": "Introducción, desarrollo y conclusión",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "estructura-expositiva-1",
+              "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Qué función cumple el frailejón según el texto?",
+              "explanation": "El texto dice que **capta la humedad y la libera lentamente**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Da frutos para el ganado."
+                },
+                {
+                  "key": "b",
+                  "label": "Capta la humedad de la neblina y la libera al suelo.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Impide que llueva."
+                }
+              ]
+            },
+            {
+              "key": "estructura-expositiva-2",
+              "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Qué relación explica el segundo párrafo?",
+              "explanation": "El conector **\"por eso\"** marca la relación causa–efecto.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una comparación entre ciudades."
+                },
+                {
+                  "key": "b",
+                  "label": "Causa y efecto: el frailejón retiene agua, por eso nacen ríos.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Una secuencia de pasos de una receta."
+                }
+              ]
+            },
+            {
+              "key": "estructura-expositiva-3",
+              "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Qué palabra introduce el problema en el último párrafo?",
+              "explanation": "**Sin embargo** introduce una idea que contrasta.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Además"
+                },
+                {
+                  "key": "b",
+                  "label": "Sin embargo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Por eso"
+                }
+              ]
+            },
+            {
+              "key": "estructura-expositiva-4",
+              "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\nEl texto expresa sobre todo la opinión del autor.",
+              "explanation": "Es **expositivo**: presenta información con datos de forma objetiva.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "resumir",
+          "title": "Resumir un texto",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "resumir-1",
+              "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Cuál es el mejor resumen?",
+              "explanation": "Recoge las **ideas principales** de los tres párrafos.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El frailejón es una planta."
+                },
+                {
+                  "key": "b",
+                  "label": "Bogotá es una ciudad grande."
+                },
+                {
+                  "key": "c",
+                  "label": "Los páramos producen agua gracias al frailejón y hoy están amenazados.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "resumir-2",
+              "stem": "¿Qué se debe eliminar al hacer un resumen? (marca todas)",
+              "explanation": "Un resumen conserva lo esencial y **quita lo secundario**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ejemplos secundarios",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El tema"
+                },
+                {
+                  "key": "c",
+                  "label": "La idea principal"
+                },
+                {
+                  "key": "d",
+                  "label": "Detalles repetidos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "resumir-3",
+              "stem": "Ordena los pasos para resumir.",
+              "explanation": "Ese es el proceso para resumir.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Leer todo el texto"
+                },
+                {
+                  "key": "i2",
+                  "label": "Subrayar las ideas principales"
+                },
+                {
+                  "key": "i3",
+                  "label": "Eliminar detalles"
+                },
+                {
+                  "key": "i4",
+                  "label": "Escribir con tus palabras"
+                }
+              ]
+            },
+            {
+              "key": "resumir-4",
+              "stem": "Un buen resumen copia todas las frases del texto original.",
+              "explanation": "Se escribe **con tus palabras** y es más corto.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos expositivos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-expositivos-r1",
+            "stem": "¿Qué parte de un texto expositivo presenta el tema?",
+            "explanation": "La **introducción**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La conclusión"
+              },
+              {
+                "key": "b",
+                "label": "El título del autor"
+              },
+              {
+                "key": "c",
+                "label": "La introducción",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-expositivos-r2",
+            "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Qué porción de los páramos del mundo tiene Colombia?",
+            "explanation": "El texto dice **cerca de la mitad**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Todos"
+              },
+              {
+                "key": "b",
+                "label": "Cerca de la mitad",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Una décima parte"
+              }
+            ]
+          },
+          {
+            "key": "textos-expositivos-r3",
+            "stem": "¿Qué lenguaje usan los textos expositivos?",
+            "explanation": "Usan lenguaje **objetivo**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Objetivo, con datos",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Lleno de opiniones"
+              },
+              {
+                "key": "c",
+                "label": "Rimado"
+              }
+            ]
+          },
+          {
+            "key": "textos-expositivos-r4",
+            "stem": "Un resumen debe conservar las ideas principales.",
+            "explanation": "Las **ideas principales** son el corazón del resumen.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "mitos-del-mundo",
+      "title": "Mitos del mundo",
+      "lessons": [
+        {
+          "key": "mitos-universales",
+          "title": "Mitos griegos e indígenas",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "mitos-universales-1",
+              "stem": "¿Qué hizo Prometeo según el mito griego?",
+              "explanation": "Prometeo **robó el fuego** a los dioses.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Creó el mar."
+                },
+                {
+                  "key": "b",
+                  "label": "Robó el fuego para dárselo a los humanos.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Construyó Troya."
+                }
+              ]
+            },
+            {
+              "key": "mitos-universales-2",
+              "stem": "Según el mito muisca, ¿qué hizo Bochica?",
+              "explanation": "Bochica **abrió el Salto del Tequendama**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Robó el fuego."
+                },
+                {
+                  "key": "b",
+                  "label": "Abrió el Salto del Tequendama para salvar a su pueblo de una inundación.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Creó los páramos."
+                }
+              ]
+            },
+            {
+              "key": "mitos-universales-3",
+              "stem": "¿Qué tienen en común los mitos de distintas culturas?",
+              "explanation": "Todos buscan **explicar orígenes** y transmitir valores.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Explican el origen del mundo o de la naturaleza.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Todos ocurren en Grecia."
+                },
+                {
+                  "key": "c",
+                  "label": "Son noticias recientes."
+                }
+              ]
+            },
+            {
+              "key": "mitos-universales-4",
+              "stem": "Los mitos ocurren en un tiempo antiguo o \"fuera del tiempo\".",
+              "explanation": "Los mitos se sitúan en un **tiempo remoto**, antes del mundo actual.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "figuras-literarias",
+          "title": "Más figuras literarias",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "figuras-literarias-1",
+              "stem": "¿Qué figura hay en: \"Tengo tanta hambre que me comería un elefante\"?",
+              "explanation": "\"Tengo tanta hambre que me comería un elefante\" es una **hipérbole**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Metáfora"
+                },
+                {
+                  "key": "b",
+                  "label": "Hipérbole",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Onomatopeya"
+                }
+              ]
+            },
+            {
+              "key": "figuras-literarias-2",
+              "stem": "¿Qué figura hay en: \"El guau guau del perro me despertó\"?",
+              "explanation": "\"El guau guau del perro me despertó\" es una **onomatopeya**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Metáfora"
+                },
+                {
+                  "key": "b",
+                  "label": "Onomatopeya",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Hipérbole"
+                }
+              ]
+            },
+            {
+              "key": "figuras-literarias-3",
+              "stem": "¿Qué figura hay en: \"Tu sonrisa es un amanecer\"?",
+              "explanation": "\"Tu sonrisa es un amanecer\" es una **metáfora**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hipérbole"
+                },
+                {
+                  "key": "b",
+                  "label": "Onomatopeya"
+                },
+                {
+                  "key": "c",
+                  "label": "Metáfora",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "figuras-literarias-4",
+              "stem": "La hipérbole es una exageración con fines expresivos.",
+              "explanation": "Exagera para **enfatizar**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mitos del mundo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "mitos-del-mundo-r1",
+            "stem": "¿Qué tipo de texto es el relato de Bochica?",
+            "explanation": "Explica un origen con un héroe sobrenatural: **mito**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Instructivo"
+              },
+              {
+                "key": "b",
+                "label": "Mito",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Noticia"
+              }
+            ]
+          },
+          {
+            "key": "mitos-del-mundo-r2",
+            "stem": "\"Hace un calor que derrite las piedras\" es una…",
+            "explanation": "Es una **exageración**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "onomatopeya"
+              },
+              {
+                "key": "b",
+                "label": "hipérbole",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "comparación"
+              }
+            ]
+          },
+          {
+            "key": "mitos-del-mundo-r3",
+            "stem": "\"¡Pum! cayó la puerta\" contiene una…",
+            "explanation": "\"Pum\" imita un sonido: **onomatopeya**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "metáfora"
+              },
+              {
+                "key": "b",
+                "label": "onomatopeya",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "hipérbole"
+              }
+            ]
+          },
+          {
+            "key": "mitos-del-mundo-r4",
+            "stem": "Los mitos transmiten valores de una cultura.",
+            "explanation": "Por eso siguen contándose.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "intencion-y-puntuacion",
+      "title": "Intención comunicativa y puntuación",
+      "lessons": [
+        {
+          "key": "intencion-comunicativa",
+          "title": "¿Para qué se escribió?",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "intencion-comunicativa-1",
+              "stem": "¿Cuál es la intención principal de un afiche que dice \"¡Compra ya el nuevo jugo Frutix!\"?",
+              "explanation": "La intención de un afiche que dice \"¡Compra ya el nuevo jugo Frutix!\" es **convencer**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Convencer",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Informar"
+                },
+                {
+                  "key": "c",
+                  "label": "Instruir"
+                }
+              ]
+            },
+            {
+              "key": "intencion-comunicativa-2",
+              "stem": "¿Cuál es la intención principal de un manual para armar una bicicleta?",
+              "explanation": "La intención de un manual para armar una bicicleta es **instruir**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Convencer"
+                },
+                {
+                  "key": "b",
+                  "label": "Informar"
+                },
+                {
+                  "key": "c",
+                  "label": "Instruir",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "intencion-comunicativa-3",
+              "stem": "¿Cuál es la intención principal de un artículo de enciclopedia sobre los volcanes?",
+              "explanation": "La intención de un artículo de enciclopedia sobre los volcanes es **informar**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Informar",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Convencer"
+                },
+                {
+                  "key": "c",
+                  "label": "Instruir"
+                }
+              ]
+            },
+            {
+              "key": "intencion-comunicativa-4",
+              "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Cuál es la intención principal del texto?",
+              "explanation": "Explica qué son y por qué importan: **informar**.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Informar sobre los páramos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Vender frailejones"
+                },
+                {
+                  "key": "c",
+                  "label": "Contar una historia de miedo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "la-coma",
+          "title": "Usos de la coma",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "la-coma-1",
+              "stem": "¿Cuál oración usa bien la coma?",
+              "explanation": "Cuando se llama a alguien (vocativo), va **coma**: \"María, cierra…\".",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "María cierra la, puerta."
+                },
+                {
+                  "key": "b",
+                  "label": "María, cierra la puerta.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "María cierra, la puerta."
+                }
+              ]
+            },
+            {
+              "key": "la-coma-2",
+              "stem": "¿Dónde falta coma? \"Necesito lápiz borrador regla y cuaderno.\"",
+              "explanation": "En una **enumeración** se separan los elementos con coma: lápiz, borrador, regla y cuaderno.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Antes de \"y\""
+                },
+                {
+                  "key": "b",
+                  "label": "Después de cuaderno"
+                },
+                {
+                  "key": "c",
+                  "label": "Entre lápiz, borrador y regla",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "la-coma-3",
+              "stem": "¿Qué uso de la coma hay en \"Medellín, la ciudad de la eterna primavera, es muy visitada\"?",
+              "explanation": "La frase entre comas **explica** qué es Medellín.",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vocativo"
+                },
+                {
+                  "key": "b",
+                  "label": "Enumeración"
+                },
+                {
+                  "key": "c",
+                  "label": "Explicación",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "la-coma-4",
+              "stem": "Antes de \"y\" en una enumeración simple se pone coma.",
+              "explanation": "En una enumeración simple **no** va coma antes de \"y\".",
+              "difficulty": 3,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Intención comunicativa y puntuación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "intencion-y-puntuacion-r1",
+            "stem": "¿Cuál es la intención de un reglamento de convivencia?",
+            "explanation": "Indica cómo actuar: **instruir**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Entretener"
+              },
+              {
+                "key": "b",
+                "label": "Contar un mito"
+              },
+              {
+                "key": "c",
+                "label": "Instruir sobre normas",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "intencion-y-puntuacion-r2",
+            "stem": "¿Qué uso de la coma hay en \"Pedro, ayúdame\"?",
+            "explanation": "Se llama a Pedro: **vocativo**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Vocativo",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Enumeración"
+              },
+              {
+                "key": "c",
+                "label": "Explicación"
+              }
+            ]
+          },
+          {
+            "key": "intencion-y-puntuacion-r3",
+            "stem": "¿Qué texto tiene la intención de convencer?",
+            "explanation": "La **publicidad** busca convencer.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una enciclopedia"
+              },
+              {
+                "key": "b",
+                "label": "Una publicidad",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Una receta"
+              }
+            ]
+          },
+          {
+            "key": "intencion-y-puntuacion-r4",
+            "stem": "Cambiar una coma de lugar puede cambiar el sentido de una oración.",
+            "explanation": "\"No, quiero ir\" y \"No quiero ir\" dicen cosas **opuestas**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 6.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "\"Desde mi ventana vi cómo el ladrón saltaba la reja.\" ¿Qué narrador es?",
+        "explanation": "Cuenta lo que **vio**, sin ser el protagonista: testigo.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Omnisciente"
+          },
+          {
+            "key": "b",
+            "label": "Protagonista"
+          },
+          {
+            "key": "c",
+            "label": "Testigo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> Esa mañana me desperté antes que el gallo. Mi abuelo ya estaba en la cocina, soplando el fogón. \"Hoy vamos al río\", me dijo, y yo sentí que el corazón se me salía. Nunca había pescado. Caminamos una hora entre cafetales hasta que el ruido del agua nos envolvió. Al final no pescamos nada, pero aprendí que la paciencia también es una forma de esperar algo bueno.\n\n¿Quién es el protagonista del relato?",
+        "explanation": "El narrador cuenta **su propia** experiencia.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El gallo"
+          },
+          {
+            "key": "b",
+            "label": "El narrador",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El río"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Qué amenaza a los páramos según el texto?",
+        "explanation": "El texto menciona **ganadería, cultivos y minería**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La ganadería, los cultivos y la minería",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La neblina"
+          },
+          {
+            "key": "c",
+            "label": "El exceso de frailejones"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> **Los páramos, fábricas de agua**\n>\n> Los páramos son ecosistemas de alta montaña, ubicados por lo general entre los 3.000 y los 4.000 metros sobre el nivel del mar. Colombia tiene cerca de la mitad de los páramos del mundo.\n>\n> Su planta más conocida es el frailejón, que capta la humedad de la neblina y la libera lentamente al suelo. Por eso, de los páramos nacen muchos ríos que abastecen de agua a ciudades como Bogotá.\n>\n> Sin embargo, la ganadería, los cultivos y la minería amenazan estos ecosistemas. Cuando un páramo se daña, puede tardar décadas en recuperarse.\n\n¿Por qué se llama a los páramos \"fábricas de agua\"?",
+        "explanation": "Retienen humedad y **de ellos nacen ríos**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque llueve todos los días."
+          },
+          {
+            "key": "b",
+            "label": "Porque allí hay fábricas."
+          },
+          {
+            "key": "c",
+            "label": "Porque retienen agua y de ellos nacen ríos.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué tienen en común Prometeo y Bochica?",
+        "explanation": "Ambos son figuras míticas que **benefician a los humanos**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Son personajes de mitos que ayudan a los humanos.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Son personajes de noticias."
+          },
+          {
+            "key": "c",
+            "label": "Son autores de poemas."
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "\"Esperé siglos en la fila del banco\" es una…",
+        "explanation": "Es una **exageración**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "onomatopeya"
+          },
+          {
+            "key": "b",
+            "label": "hipérbole",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "metáfora"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué intención tiene una carta para pedir permiso al rector?",
+        "explanation": "Busca **solicitar** (convencer de dar un permiso).",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Informar una noticia"
+          },
+          {
+            "key": "b",
+            "label": "Solicitar algo",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Entretener"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuál oración está bien puntuada?",
+        "explanation": "Después de un conector inicial va **coma**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Sin embargo, el partido continuó.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Sin embargo el, partido continuó."
+          },
+          {
+            "key": "c",
+            "label": "Sin, embargo el partido continuó."
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Une cada texto con su intención.",
+        "explanation": "Cada tipo de texto tiene un propósito principal.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Receta",
+            "right": "instruir"
+          },
+          {
+            "key": "p2",
+            "left": "Poema",
+            "right": "expresar"
+          },
+          {
+            "key": "p3",
+            "left": "Noticia",
+            "right": "informar"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "En un texto expositivo predominan los datos y las explicaciones.",
+        "explanation": "Así se reconoce un texto **expositivo**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-11",
+        "stem": "Ordena la estructura de un texto expositivo.",
+        "explanation": "Presenta, explica y cierra.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Introducción"
+          },
+          {
+            "key": "i2",
+            "label": "Desarrollo"
+          },
+          {
+            "key": "i3",
+            "label": "Conclusión"
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles son características de los mitos? (marca todas)",
+        "explanation": "Los mitos tienen seres sobrenaturales y **explican orígenes**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Dan instrucciones de cocina"
+          },
+          {
+            "key": "b",
+            "label": "Ocurren la semana pasada"
+          },
+          {
+            "key": "c",
+            "label": "Explican orígenes",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Tienen dioses o héroes",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

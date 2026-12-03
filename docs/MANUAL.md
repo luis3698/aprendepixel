@@ -55,15 +55,16 @@ Una cuenta puede tener varios roles (por ejemplo, administrador y editor).
 5. En la bienvenida elige grado, departamento, municipio, colegio y avatar.
 
 ### Estudiar
-- **Cursos**: catálogo con filtros por área, grado, dificultad y duración. El botón «Para mi grado» filtra automáticamente.
+- **Cursos**: hay **un curso por cada grado (1.º a 11.º) y cada área** (Lectura, Matemáticas, Sociales, Ciencias Naturales e Inglés): 55 en total. Cada curso sigue los Derechos Básicos de Aprendizaje (DBA) y los Estándares Básicos de Competencias del MEN para su grado, y recomienda el del grado anterior como base. El catálogo se filtra por área, grado, dificultad y duración; el botón «Para mi grado» filtra automáticamente.
+- **Más actividades a mayor grado**: un curso de 1.º tiene 3 módulos, 6 lecciones y 33 actividades; uno de 11.º tiene 5 módulos, 10 lecciones y 91 actividades, y la dificultad también sube. En Matemáticas, la **multiplicación y la división** empiezan en 2.º.
 - **Lecciones**: cada lección tiene explicación, palabras clave, lectura en voz alta y preguntas de práctica con pistas y explicación.
 - **Retos de módulo y evaluación final**: al aprobarlos se completa el curso y se obtiene el **certificado** (con código de verificación).
-- **Rutas de aprendizaje**: secuencias de cursos hacia una meta.
-- **Mapa de mundos**: cada área es un mundo pixel art.
+- **Rutas de aprendizaje**: una ruta por grado (los cinco cursos de ese grado) y «Rumbo a Saber 11» (los cursos de 9.º a 11.º).
+- **Mapa de mundos**: cada área es un mundo pixel art con una estación por grado.
 - **Práctica adaptativa**: las preguntas suben o bajan de dificultad según tus respuestas.
 - **Repaso**: las preguntas que fallaste vuelven a los 1, 3, 7, 14 y 30 días.
 - **Diagnóstico**: 10 preguntas que recomiendan cursos.
-- **Simulacros tipo Saber** (3.º, 5.º, 9.º y 11): con tiempo límite. No son oficiales.
+- **Simulacros tipo Saber** (3.º, 5.º, 9.º y 11): con tiempo límite. No son oficiales. Los de **Saber 11 tienen la misma cantidad de preguntas que el examen real** (Guía de orientación Saber 11 del ICFES): por área, Lectura Crítica 41, Matemáticas 50, Sociales y Ciudadanas 50, Ciencias Naturales 58 e Inglés 55; y un simulacro completo de 254 preguntas en dos sesiones de 4 h 30 min (120 y 134 preguntas), con preguntas distintas a las de los simulacros por área.
 
 ### Motivación
 - **Puntos y niveles** por aprendizaje real (no se suman dos veces por lo mismo).
@@ -142,6 +143,25 @@ Puedes instalar la app (menú del navegador → Instalar) y **descargar cursos**
 - Lecciones en Markdown (sin HTML, por seguridad) y preguntas de 7 tipos: selección única, selección múltiple, verdadero/falso, emparejar, ordenar, numérica y respuesta corta. También hay ejercicios interactivos: recta numérica, fracciones y gráficas de barras.
 - `/editor/reportes`: errores reportados por los estudiantes.
 - Revisión automática: `npm run content:check` verifica que cada pregunta acepte su respuesta correcta.
+
+### Contenido en archivos (para desarrolladores)
+
+Los 55 cursos y los simulacros de Saber 11 se escriben en `scripts/contenido/` con un formato compacto y se **generan** hacia `content/`:
+
+- `scripts/contenido/cursos/<área>/<grado>.mjs`: un archivo por curso (lecciones en Markdown y actividades). En Matemáticas, muchas actividades se generan con `cursos/matematicas/_gen.mjs`, que **calcula** cada respuesta.
+- `scripts/contenido/plan.mjs`: cuántos módulos, lecciones y actividades tiene cada grado. El generador se detiene si un curso no cumple el plan.
+- `scripts/contenido/pruebas/`: simulacros de Saber 11 (`saber11.mjs` arma las pruebas; `_lectura.mjs`, `_matematicas.mjs`, etc. tienen las preguntas).
+
+Para cambiar un curso o un simulacro, edita su fuente y ejecuta:
+
+```powershell
+npm.cmd run content:generar
+npm.cmd run content:revisar
+npm.cmd run db:seed:content
+npm.cmd run content:check
+```
+
+No edites a mano `content/courses/*` ni los `content/tests/saber11-*` y `simulacro-saber11-sesion-*`: se sobrescriben al generar. Los cursos que se editan desde `/admin` siguen mandando sobre los archivos. Los cursos que desaparecen de los archivos se **archivan** al importar (salen del catálogo, pero se conservan el progreso y los certificados), y las pruebas sin archivo se despublican.
 
 ## 7. Manual del administrador
 
@@ -350,6 +370,8 @@ Las cuentas del emulador no existen en el proyecto real: con Firebase real se em
 | `npm run user:role -- <correo> <rol> [--quitar]` | Dar o quitar un rol |
 | `npm test` / `npm run typecheck` | Pruebas y verificación de tipos |
 | `npm run content:check` | Verifica que cada pregunta acepte su respuesta correcta |
+| `npm run content:generar` | Genera los cursos, rutas y simulacros de Saber 11 desde `scripts/contenido/` |
+| `npm run content:revisar` | Valida el contenido generado con el esquema (sin tocar la base de datos) |
 | `npm run db:seed:schools` | Importa los colegios del MEN (17.871) |
 | `npm run usuarios:prueba` | Cuentas de prueba en el emulador (nunca corre contra Firebase real) |
 | `npm run db:seed:demo` | Estudiantes de demostración sin acceso (solo desarrollo) |

@@ -1,0 +1,228 @@
+{
+  "key": "saber11-ciencias-1",
+  "type": "mock_exam",
+  "title": "Simulacro por área: Ciencias Naturales · N.º 1",
+  "description": "8 preguntas de **Ciencias Naturales** con **20 minutos**: biología, física, química e indagación.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 1200,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "c1-mitocondria",
+      "type": "single_choice",
+      "stem": "**1.** ¿Qué organelo realiza la respiración celular, que obtiene energía de la glucosa?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La mitocondria.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "El ribosoma."
+        },
+        {
+          "key": "c",
+          "label": "El cloroplasto."
+        },
+        {
+          "key": "d",
+          "label": "El aparato de Golgi."
+        }
+      ],
+      "explanation": "La mitocondria produce la energía (ATP) de la célula. El cloroplasto hace fotosíntesis.",
+      "difficulty": 1,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c2-newton",
+      "type": "single_choice",
+      "stem": "**2.** Si se duplica la masa de un objeto y se le aplica la misma fuerza, su aceleración:",
+      "options": [
+        {
+          "key": "a",
+          "label": "se reduce a la mitad.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "se duplica."
+        },
+        {
+          "key": "c",
+          "label": "no cambia."
+        },
+        {
+          "key": "d",
+          "label": "se cuadruplica."
+        }
+      ],
+      "explanation": "Segunda ley de Newton: a = F ÷ m. Con el doble de masa y la misma fuerza, la aceleración es la mitad.",
+      "difficulty": 3,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c3-agua-mar",
+      "type": "single_choice",
+      "stem": "**3.** ¿Por qué el agua de mar no se congela a 0 °C?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Porque las sales disueltas bajan su punto de congelación.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Porque siempre está caliente."
+        },
+        {
+          "key": "c",
+          "label": "Porque se mueve con las olas."
+        },
+        {
+          "key": "d",
+          "label": "Porque tiene menos oxígeno."
+        }
+      ],
+      "explanation": "Los solutos disueltos hacen que el agua necesite una temperatura más baja para congelarse.",
+      "difficulty": 3,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c4-control",
+      "type": "single_choice",
+      "stem": "**4.** Para probar si un fertilizante aumenta el crecimiento de unas plantas, ¿qué grupo de control se necesita?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Plantas iguales en las mismas condiciones, pero sin fertilizante.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Plantas con el doble de fertilizante."
+        },
+        {
+          "key": "c",
+          "label": "Plantas de otra especie."
+        },
+        {
+          "key": "d",
+          "label": "No se necesita grupo de control."
+        }
+      ],
+      "explanation": "El grupo de control permite comparar: la única diferencia debe ser el fertilizante.",
+      "difficulty": 3,
+      "competency": "CN-3"
+    },
+    {
+      "key": "c5-grupos",
+      "type": "single_choice",
+      "stem": "**5.** Los elementos de un mismo grupo (columna) de la tabla periódica tienen:",
+      "options": [
+        {
+          "key": "a",
+          "label": "propiedades químicas parecidas, porque tienen el mismo número de electrones de valencia.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "la misma masa."
+        },
+        {
+          "key": "c",
+          "label": "el mismo número de neutrones."
+        },
+        {
+          "key": "d",
+          "label": "el mismo estado a temperatura ambiente."
+        }
+      ],
+      "explanation": "Los electrones de valencia determinan cómo reacciona un elemento.",
+      "difficulty": 3,
+      "competency": "CN-1"
+    },
+    {
+      "key": "c6-serie",
+      "type": "single_choice",
+      "stem": "**6.** En un circuito **en serie** con tres bombillas, una se funde. ¿Qué pasa con las otras dos?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Se apagan, porque se interrumpe el circuito.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Brillan más."
+        },
+        {
+          "key": "c",
+          "label": "Siguen igual."
+        },
+        {
+          "key": "d",
+          "label": "También se funden."
+        }
+      ],
+      "explanation": "En serie hay un solo camino para la corriente: si se abre en un punto, deja de circular por todo el circuito.",
+      "difficulty": 2,
+      "competency": "CN-2"
+    },
+    {
+      "key": "c7-solubilidad",
+      "type": "single_choice",
+      "stem": "**7.** La tabla muestra la solubilidad de una sal en agua:\n\n| Temperatura | Solubilidad (g en 100 g de agua) |\n|---|---|\n| 20 °C | 32 |\n| 40 °C | 64 |\n| 60 °C | 110 |\n\n¿Qué conclusión es válida?",
+      "options": [
+        {
+          "key": "a",
+          "label": "La solubilidad de la sal aumenta con la temperatura.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "La solubilidad disminuye con la temperatura."
+        },
+        {
+          "key": "c",
+          "label": "La solubilidad no cambia."
+        },
+        {
+          "key": "d",
+          "label": "La solubilidad se duplica exactamente cada 20 °C."
+        }
+      ],
+      "explanation": "Aumenta en cada medición. Se duplica de 20 a 40 °C, pero de 40 a 60 °C no (64 → 110), así que la última opción no se cumple.",
+      "difficulty": 4,
+      "competency": "CN-3"
+    },
+    {
+      "key": "c8-resistencia",
+      "type": "single_choice",
+      "stem": "**8.** ¿Cómo se explica que algunas bacterias se vuelvan resistentes a un antibiótico?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Las bacterias resistentes sobreviven y se reproducen, y su proporción en la población aumenta.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Cada bacteria aprende a resistir."
+        },
+        {
+          "key": "c",
+          "label": "El antibiótico fortalece a cada bacteria."
+        },
+        {
+          "key": "d",
+          "label": "Todas las bacterias mutan a propósito."
+        }
+      ],
+      "explanation": "Es **selección natural**: el antibiótico elimina a las sensibles y deja a las que ya tenían resistencia.",
+      "difficulty": 4,
+      "competency": "CN-1"
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+  "slug": "sociales-4",
+  "title": "Sociales 4.º: Regiones y primeros pobladores",
+  "summary": "Regiones naturales de Colombia, pueblos indígenas precolombinos, la Conquista y la Colonia, y los derechos de los niños para 4.º.",
+  "description": "Un curso para **4.º** que recorre las **seis regiones naturales** de Colombia, conoce a los **pueblos indígenas** que vivían aquí antes de 1492, explica la **Conquista y la Colonia** y repasa los derechos de niños, niñas y adolescentes.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **4.º**. Tiene 50 actividades.",
+  "area": "sociales",
+  "grades": [
+    4
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-1"
+  ],
+  "prerequisites": [
+    "sociales-3"
+  ],
+  "objectives": [
+    "Ubicar y describir las regiones naturales de Colombia.",
+    "Reconocer culturas indígenas precolombinas.",
+    "Explicar los cambios que trajo la Conquista.",
+    "Describir la sociedad colonial.",
+    "Identificar derechos de la niñez y quién los protege."
+  ],
+  "glossary": [
+    {
+      "term": "región natural",
+      "definition": "Zona con relieve, clima y vegetación parecidos."
+    },
+    {
+      "term": "precolombino",
+      "definition": "Anterior a la llegada de Cristóbal Colón a América (1492)."
+    },
+    {
+      "term": "encomienda",
+      "definition": "Sistema colonial en el que un español recibía indígenas para que le trabajaran y pagaran tributo."
+    },
+    {
+      "term": "mestizaje",
+      "definition": "Mezcla de pueblos y culturas."
+    }
+  ],
+  "modules": [
+    {
+      "key": "regiones-naturales",
+      "title": "Regiones naturales de Colombia",
+      "lessons": [
+        {
+          "key": "seis-regiones",
+          "title": "Las seis regiones",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "seis-regiones-1",
+              "stem": "¿Qué región natural tiene tres cordilleras y la mayor parte de la población?",
+              "explanation": "Esa es la región **Andina**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Andina",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Orinoquía"
+                },
+                {
+                  "key": "c",
+                  "label": "Insular"
+                }
+              ]
+            },
+            {
+              "key": "seis-regiones-2",
+              "stem": "¿Qué región natural tiene grandes llanuras dedicadas a la ganadería?",
+              "explanation": "Esa es la región **Orinoquía**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Andina"
+                },
+                {
+                  "key": "b",
+                  "label": "Insular"
+                },
+                {
+                  "key": "c",
+                  "label": "Orinoquía",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "seis-regiones-3",
+              "stem": "¿Qué región natural tiene las islas de San Andrés y Providencia?",
+              "explanation": "Esa es la región **Insular**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Orinoquía"
+                },
+                {
+                  "key": "b",
+                  "label": "Andina"
+                },
+                {
+                  "key": "c",
+                  "label": "Insular",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "recursos-y-cultura-regional",
+          "title": "Riqueza de cada región",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "recursos-y-cultura-regional-1",
+              "stem": "Une cada región con un ritmo musical típico.",
+              "explanation": "Cada región tiene su **música**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Caribe",
+                  "right": "vallenato"
+                },
+                {
+                  "key": "p2",
+                  "left": "Pacífica",
+                  "right": "currulao"
+                },
+                {
+                  "key": "p3",
+                  "left": "Orinoquía",
+                  "right": "joropo"
+                }
+              ]
+            },
+            {
+              "key": "recursos-y-cultura-regional-2",
+              "stem": "¿En qué región se habla creole y vive el pueblo raizal?",
+              "explanation": "En **San Andrés y Providencia**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Andina"
+                },
+                {
+                  "key": "b",
+                  "label": "Amazonía"
+                },
+                {
+                  "key": "c",
+                  "label": "Insular",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "recursos-y-cultura-regional-3",
+              "stem": "La Amazonía es importante por su enorme biodiversidad.",
+              "explanation": "Es una de las regiones con **más especies** del planeta.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Regiones naturales de Colombia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "regiones-naturales-r1",
+            "stem": "¿Qué región es la más lluviosa?",
+            "explanation": "La región **Pacífica** es de las más lluviosas del mundo.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Orinoquía"
+              },
+              {
+                "key": "b",
+                "label": "Pacífica",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Caribe"
+              }
+            ]
+          },
+          {
+            "key": "regiones-naturales-r2",
+            "stem": "¿Dónde está el desierto de La Guajira?",
+            "explanation": "En la región **Caribe**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Región Caribe",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Región Amazonía"
+              },
+              {
+                "key": "c",
+                "label": "Región Insular"
+              }
+            ]
+          },
+          {
+            "key": "regiones-naturales-r3",
+            "stem": "¿Cuántas regiones naturales tiene Colombia?",
+            "explanation": "Tiene **6** regiones naturales.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "6",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "3"
+              },
+              {
+                "key": "c",
+                "label": "10"
+              }
+            ]
+          },
+          {
+            "key": "regiones-naturales-r4",
+            "stem": "La diversidad cultural es una riqueza del país.",
+            "explanation": "Cada región aporta **cultura y saberes**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "pueblos-precolombinos",
+      "title": "Pueblos precolombinos",
+      "lessons": [
+        {
+          "key": "culturas-indigenas",
+          "title": "Culturas indígenas",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "culturas-indigenas-1",
+              "stem": "¿Por qué se reconoce a los **muiscas**?",
+              "explanation": "Los muiscas son conocidos por **orfebrería y la ceremonia de el dorado**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Orfebrería y la ceremonia de El Dorado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Canales para controlar las inundaciones"
+                },
+                {
+                  "key": "c",
+                  "label": "Ciudades de piedra en la Sierra Nevada"
+                }
+              ]
+            },
+            {
+              "key": "culturas-indigenas-2",
+              "stem": "¿Por qué se reconoce a los **taironas**?",
+              "explanation": "Los taironas son conocidos por **ciudades de piedra en la sierra nevada**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Canales para controlar las inundaciones"
+                },
+                {
+                  "key": "b",
+                  "label": "Ciudades de piedra en la Sierra Nevada",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Orfebrería y la ceremonia de El Dorado"
+                }
+              ]
+            },
+            {
+              "key": "culturas-indigenas-3",
+              "stem": "¿Por qué se reconoce a los **zenúes**?",
+              "explanation": "Los zenúes son conocidos por **canales para controlar las inundaciones**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Orfebrería y la ceremonia de El Dorado"
+                },
+                {
+                  "key": "b",
+                  "label": "Canales para controlar las inundaciones",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ciudades de piedra en la Sierra Nevada"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "herencia-indigena",
+          "title": "Una herencia viva",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "herencia-indigena-1",
+              "stem": "¿Qué alimento de origen americano cultivaban los pueblos indígenas?",
+              "explanation": "El **maíz** es originario de América.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El arroz"
+                },
+                {
+                  "key": "b",
+                  "label": "El maíz",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El trigo"
+                }
+              ]
+            },
+            {
+              "key": "herencia-indigena-2",
+              "stem": "Hoy en Colombia todavía viven muchos pueblos indígenas con sus lenguas.",
+              "explanation": "Hay más de **100 pueblos** y unas **65 lenguas** nativas.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "herencia-indigena-3",
+              "stem": "¿Qué significa que Colombia es pluriétnica y multicultural?",
+              "explanation": "Reconoce la **diversidad** de pueblos y culturas.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que en ella conviven muchos pueblos y culturas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que todos hablan la misma lengua"
+                },
+                {
+                  "key": "c",
+                  "label": "Que solo hay una cultura"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Pueblos precolombinos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "pueblos-precolombinos-r1",
+            "stem": "¿Qué pueblo construyó Ciudad Perdida?",
+            "explanation": "Los **taironas**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Los zenúes"
+              },
+              {
+                "key": "b",
+                "label": "Los taironas",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Los muiscas"
+              }
+            ]
+          },
+          {
+            "key": "pueblos-precolombinos-r2",
+            "stem": "¿Dónde está el parque arqueológico de San Agustín?",
+            "explanation": "En el **Huila**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "En el Huila",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "En La Guajira"
+              },
+              {
+                "key": "c",
+                "label": "En Nariño"
+              }
+            ]
+          },
+          {
+            "key": "pueblos-precolombinos-r3",
+            "stem": "¿Con qué leyenda se relaciona a los muiscas?",
+            "explanation": "La ceremonia de **El Dorado** en la laguna de Guatavita.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El Mohán"
+              },
+              {
+                "key": "b",
+                "label": "La Llorona"
+              },
+              {
+                "key": "c",
+                "label": "El Dorado",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "pueblos-precolombinos-r4",
+            "stem": "Los pueblos indígenas llegaron a Colombia después de los españoles.",
+            "explanation": "Vivían aquí **miles de años antes**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "conquista-y-colonia",
+      "title": "Conquista y Colonia",
+      "lessons": [
+        {
+          "key": "la-conquista",
+          "title": "La llegada de los europeos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "la-conquista-1",
+              "stem": "Ordena la fundación de estas ciudades.",
+              "explanation": "Primero Santa Marta, luego Cartagena y después Bogotá.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Santa Marta (1525)"
+                },
+                {
+                  "key": "i2",
+                  "label": "Cartagena (1533)"
+                },
+                {
+                  "key": "i3",
+                  "label": "Santafé de Bogotá (1538)"
+                }
+              ]
+            },
+            {
+              "key": "la-conquista-2",
+              "stem": "¿Qué causó gran parte de las muertes de indígenas durante la Conquista?",
+              "explanation": "Enfermedades como la **viruela** y las **guerras**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los terremotos"
+                },
+                {
+                  "key": "b",
+                  "label": "Las guerras y las enfermedades traídas de Europa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El frío"
+                }
+              ]
+            },
+            {
+              "key": "la-conquista-3",
+              "stem": "¿Quién fundó Santafé de Bogotá?",
+              "explanation": "**Gonzalo Jiménez de Quesada**, en 1538.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Simón Bolívar"
+                },
+                {
+                  "key": "b",
+                  "label": "Cristóbal Colón"
+                },
+                {
+                  "key": "c",
+                  "label": "Gonzalo Jiménez de Quesada",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "la-colonia",
+          "title": "La sociedad colonial",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "la-colonia-1",
+              "stem": "¿Cómo se llamaban los hijos de españoles nacidos en América?",
+              "explanation": "Se llamaban **criollos**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Criollos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Mestizos"
+                },
+                {
+                  "key": "c",
+                  "label": "Peninsulares"
+                }
+              ]
+            },
+            {
+              "key": "la-colonia-2",
+              "stem": "¿Por qué puerto llegaron muchas personas africanas esclavizadas?",
+              "explanation": "Por **Cartagena**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cartagena",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Leticia"
+                },
+                {
+                  "key": "c",
+                  "label": "Buenaventura"
+                }
+              ]
+            },
+            {
+              "key": "la-colonia-3",
+              "stem": "En la Colonia, todos los grupos sociales tenían los mismos derechos.",
+              "explanation": "La sociedad colonial era **desigual**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Conquista y Colonia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "conquista-y-colonia-r1",
+            "stem": "¿En qué año llegó Colón a América?",
+            "explanation": "En **1492**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1810"
+              },
+              {
+                "key": "b",
+                "label": "1991"
+              },
+              {
+                "key": "c",
+                "label": "1492",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "conquista-y-colonia-r2",
+            "stem": "¿Cómo se llamó el territorio colombiano durante la Colonia?",
+            "explanation": "Fue el **Nuevo Reino de Granada**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Nuevo Reino de Granada",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "República de Colombia"
+              },
+              {
+                "key": "c",
+                "label": "Gran Tolima"
+              }
+            ]
+          },
+          {
+            "key": "conquista-y-colonia-r3",
+            "stem": "¿Qué era la encomienda?",
+            "explanation": "Era un sistema de **trabajo forzado**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un tipo de comida"
+              },
+              {
+                "key": "b",
+                "label": "Una fiesta religiosa"
+              },
+              {
+                "key": "c",
+                "label": "Un sistema en que indígenas debían trabajar y pagar tributo a un español",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "conquista-y-colonia-r4",
+            "stem": "El mestizaje es la mezcla de pueblos y culturas.",
+            "explanation": "De él nace buena parte de la **cultura colombiana**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "derechos-de-la-ninez",
+      "title": "Derechos de la niñez",
+      "lessons": [
+        {
+          "key": "mis-derechos",
+          "title": "Mis derechos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "mis-derechos-1",
+              "stem": "¿Cuáles son derechos de la niñez? (marca todos)",
+              "explanation": "El trabajo infantil **vulnera** los derechos de los niños.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Juego",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Educación",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Trabajar para mantener a la familia"
+                },
+                {
+                  "key": "d",
+                  "label": "Nombre y nacionalidad",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mis-derechos-2",
+              "stem": "¿Qué documento internacional protege a los niños desde 1989?",
+              "explanation": "La **Convención sobre los Derechos del Niño**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El himno nacional"
+                },
+                {
+                  "key": "b",
+                  "label": "Un reglamento deportivo"
+                },
+                {
+                  "key": "c",
+                  "label": "La Convención sobre los Derechos del Niño",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mis-derechos-3",
+              "stem": "Los niños tienen derecho a expresar su opinión y ser escuchados.",
+              "explanation": "Es el derecho a la **participación**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "quien-me-protege",
+          "title": "¿Quién me protege?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "quien-me-protege-1",
+              "stem": "¿Qué entidad del Estado protege a la niñez en Colombia?",
+              "explanation": "El **Instituto Colombiano de Bienestar Familiar**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El ICBF",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un equipo de fútbol"
+                },
+                {
+                  "key": "c",
+                  "label": "Un banco"
+                }
+              ]
+            },
+            {
+              "key": "quien-me-protege-2",
+              "stem": "¿A qué línea gratuita se puede llamar si un niño está en peligro?",
+              "explanation": "La **línea 141** del ICBF.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "123456"
+                },
+                {
+                  "key": "b",
+                  "label": "141",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "000"
+                }
+              ]
+            },
+            {
+              "key": "quien-me-protege-3",
+              "stem": "Solo el Estado debe proteger los derechos de los niños.",
+              "explanation": "Es una responsabilidad **compartida**: familia, sociedad y Estado.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Derechos de la niñez",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "derechos-de-la-ninez-r1",
+            "stem": "¿Quiénes deben proteger los derechos de la niñez?",
+            "explanation": "La responsabilidad es **compartida**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Solo los profesores"
+              },
+              {
+                "key": "b",
+                "label": "Solo los niños"
+              },
+              {
+                "key": "c",
+                "label": "La familia, la sociedad y el Estado",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "derechos-de-la-ninez-r2",
+            "stem": "El trabajo infantil está permitido si el niño quiere.",
+            "explanation": "El trabajo infantil **vulnera** los derechos de los niños.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "derechos-de-la-ninez-r3",
+            "stem": "¿Qué significa que los derechos de los niños \"prevalecen\"?",
+            "explanation": "**Prevalecen**: tienen prioridad.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Que solo valen en el colegio"
+              },
+              {
+                "key": "b",
+                "label": "Que son menos importantes"
+              },
+              {
+                "key": "c",
+                "label": "Que están por encima de los derechos de los demás",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "derechos-de-la-ninez-r4",
+            "stem": "¿A qué edad termina la protección especial del Código de Infancia y Adolescencia?",
+            "explanation": "Protege a los **menores de 18 años**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "A los 18 años",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "A los 10 años"
+              },
+              {
+                "key": "c",
+                "label": "A los 30 años"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 4.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿En qué región natural está la mayoría de la población colombiana?",
+        "explanation": "La región **Andina**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Amazonía"
+          },
+          {
+            "key": "b",
+            "label": "Insular"
+          },
+          {
+            "key": "c",
+            "label": "Andina",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué región tiene manglares y una cultura afrodescendiente muy fuerte?",
+        "explanation": "La región **Pacífica**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Orinoquía"
+          },
+          {
+            "key": "b",
+            "label": "Pacífica",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Andina"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué pueblo precolombino habitaba el altiplano cundiboyacense?",
+        "explanation": "Los **muiscas**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Los muiscas",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Los zenúes"
+          },
+          {
+            "key": "c",
+            "label": "Los taironas"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué alimento es originario de América?",
+        "explanation": "La **papa** es americana.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La caña de azúcar"
+          },
+          {
+            "key": "b",
+            "label": "El trigo"
+          },
+          {
+            "key": "c",
+            "label": "La papa",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué ciudad fundó Pedro de Heredia en 1533?",
+        "explanation": "**Cartagena**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cartagena",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Santa Marta"
+          },
+          {
+            "key": "c",
+            "label": "Popayán"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Quiénes eran los mestizos en la Colonia?",
+        "explanation": "Los **mestizos** eran hijos de indígenas y europeos.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Africanos libres"
+          },
+          {
+            "key": "b",
+            "label": "Hijos de indígenas y europeos",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Españoles nacidos en España"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué entidad atiende la línea 141?",
+        "explanation": "El **ICBF**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Banco de la República"
+          },
+          {
+            "key": "b",
+            "label": "El ICBF",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La Registraduría"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "La Constitución de 1991 reconoce a Colombia como un país pluriétnico y multicultural.",
+        "explanation": "Reconoce la **diversidad** del país.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-9",
+        "stem": "Une cada región con un producto.",
+        "explanation": "Cada región aporta a la **economía**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Andina",
+            "right": "café"
+          },
+          {
+            "key": "p2",
+            "left": "Orinoquía",
+            "right": "ganado"
+          },
+          {
+            "key": "p3",
+            "left": "Insular",
+            "right": "turismo"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Cuáles fueron consecuencias de la Conquista? (marca todas)",
+        "explanation": "La Conquista transformó la **población y la cultura**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Llegada del idioma español",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Invención del internet"
+          },
+          {
+            "key": "c",
+            "label": "Muerte de muchos indígenas",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

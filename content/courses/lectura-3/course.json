@@ -1,0 +1,1000 @@
+{
+  "slug": "lectura-3",
+  "title": "Lectura 3.º: Fábulas, noticias y poemas",
+  "summary": "Fábulas con moraleja, noticias, poemas con rima, idea principal, sinónimos y antónimos para 3.º.",
+  "description": "Un curso para **3.º** que lee tres tipos de textos —**fábulas, noticias y poemas**— para encontrar su idea principal y su propósito. También trabaja sinónimos, antónimos y el sujeto y el predicado de la oración.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **3.º**. Tiene 41 actividades.",
+  "area": "lectura",
+  "grades": [
+    3
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 79,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-1"
+  ],
+  "prerequisites": [
+    "lectura-2"
+  ],
+  "objectives": [
+    "Identificar la moraleja de una fábula.",
+    "Responder qué, quién, cuándo y dónde en una noticia.",
+    "Reconocer rima y versos en un poema.",
+    "Usar sinónimos y antónimos.",
+    "Distinguir sujeto y predicado."
+  ],
+  "glossary": [
+    {
+      "term": "moraleja",
+      "definition": "Enseñanza que deja una fábula."
+    },
+    {
+      "term": "verso",
+      "definition": "Cada línea de un poema."
+    },
+    {
+      "term": "sinónimo",
+      "definition": "Palabra que significa lo mismo que otra: feliz – contento."
+    },
+    {
+      "term": "antónimo",
+      "definition": "Palabra de significado contrario: alto – bajo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "fabulas",
+      "title": "Fábulas",
+      "lessons": [
+        {
+          "key": "que-es-una-fabula",
+          "title": "¿Qué es una fábula?",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "que-es-una-fabula-1",
+              "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\n¿Cómo ayudó la paloma a la hormiga?",
+              "explanation": "La paloma **dejó caer una hoja** para que la hormiga subiera.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Llamó a otras hormigas."
+                },
+                {
+                  "key": "b",
+                  "label": "La sacó con el pico."
+                },
+                {
+                  "key": "c",
+                  "label": "Le tiró una hoja al agua.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "que-es-una-fabula-2",
+              "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\n¿Cómo ayudó la hormiga a la paloma?",
+              "explanation": "La hormiga **mordió el pie del cazador** y este falló el tiro.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Le avisó a la paloma."
+                },
+                {
+                  "key": "b",
+                  "label": "Mordió el pie del cazador.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Escondió la honda."
+                }
+              ]
+            },
+            {
+              "key": "que-es-una-fabula-3",
+              "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\nLos personajes de esta fábula son animales que actúan como personas.",
+              "explanation": "La hormiga y la paloma **piensan y ayudan** como lo haría una persona.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "que-es-una-fabula-4",
+              "stem": "¿Qué tiene una fábula al final?",
+              "explanation": "Las fábulas terminan con una **moraleja**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un índice"
+                },
+                {
+                  "key": "b",
+                  "label": "Una receta"
+                },
+                {
+                  "key": "c",
+                  "label": "Una moraleja",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "la-moraleja",
+          "title": "La moraleja",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "la-moraleja-1",
+              "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\n¿Cuál es la moraleja?",
+              "explanation": "La fábula lo dice al final: **haz el bien sin mirar a quién**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Haz el bien sin mirar a quién.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Las palomas son más fuertes que las hormigas."
+                },
+                {
+                  "key": "c",
+                  "label": "No hay que beber agua de los arroyos."
+                }
+              ]
+            },
+            {
+              "key": "la-moraleja-2",
+              "stem": "En una fábula, un zorro se burla de un cuervo y termina sin comida por ser orgulloso. ¿Qué moraleja le queda mejor?",
+              "explanation": "La consecuencia viene del **orgullo**: esa es la enseñanza.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El orgullo trae problemas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Hay que comer queso."
+                },
+                {
+                  "key": "c",
+                  "label": "Los cuervos vuelan alto."
+                }
+              ]
+            },
+            {
+              "key": "la-moraleja-3",
+              "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\nOrdena los hechos.",
+              "explanation": "Primero la paloma ayuda a la hormiga y después la hormiga devuelve el favor.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "La hormiga cayó al arroyo."
+                },
+                {
+                  "key": "i2",
+                  "label": "La paloma tiró una hoja."
+                },
+                {
+                  "key": "i3",
+                  "label": "El cazador apuntó a la paloma."
+                },
+                {
+                  "key": "i4",
+                  "label": "La hormiga mordió al cazador."
+                }
+              ]
+            },
+            {
+              "key": "la-moraleja-4",
+              "stem": "La moraleja siempre es el título de la fábula.",
+              "explanation": "La moraleja es la **enseñanza**; suele estar al final o hay que deducirla.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fábulas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fabulas-r1",
+            "stem": "¿Qué es una moraleja?",
+            "explanation": "La **moraleja** es la enseñanza.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El nombre del autor"
+              },
+              {
+                "key": "b",
+                "label": "La enseñanza de una fábula",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El lugar de la historia"
+              }
+            ]
+          },
+          {
+            "key": "fabulas-r2",
+            "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\n¿Qué palabra describe mejor a la paloma?",
+            "explanation": "Ayudó sin esperar nada: es **solidaria**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Egoísta"
+              },
+              {
+                "key": "b",
+                "label": "Perezosa"
+              },
+              {
+                "key": "c",
+                "label": "Solidaria",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "fabulas-r3",
+            "stem": "Las fábulas suelen ser historias largas, de muchos capítulos.",
+            "explanation": "Las fábulas son **cortas**.",
+            "difficulty": 3,
+            "competency": "LC-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "noticias",
+      "title": "La noticia",
+      "lessons": [
+        {
+          "key": "partes-de-la-noticia",
+          "title": "Partes de una noticia",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "partes-de-la-noticia-1",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Cuántos árboles sembraron?",
+              "explanation": "Sembraron **300** árboles; 120 es el número de estudiantes.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "300",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "15"
+                },
+                {
+                  "key": "c",
+                  "label": "120"
+                }
+              ]
+            },
+            {
+              "key": "partes-de-la-noticia-2",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Dónde ocurrió el hecho?",
+              "explanation": "La entrada dice **Ráquira, Boyacá**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En Ráquira, Boyacá",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En Bogotá"
+                },
+                {
+                  "key": "c",
+                  "label": "En una ciudad de la costa"
+                }
+              ]
+            },
+            {
+              "key": "partes-de-la-noticia-3",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Cuál es el titular?",
+              "explanation": "El **titular** es la frase corta del principio que resume la noticia.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los árboles fueron donados por la alcaldía"
+                },
+                {
+                  "key": "b",
+                  "label": "Ráquira, Boyacá, 15 de abril"
+                },
+                {
+                  "key": "c",
+                  "label": "Estudiantes de Ráquira siembran 300 árboles",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "partes-de-la-noticia-4",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\nLa noticia cuenta un hecho inventado.",
+              "explanation": "Las noticias informan **hechos reales**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "preguntas-de-la-noticia",
+          "title": "Qué, quién, cuándo, dónde y por qué",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "preguntas-de-la-noticia-1",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Por qué sembraron los árboles?",
+              "explanation": "Mariana lo explica: **\"queremos que la quebrada vuelva a tener agua todo el año\"**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para vender madera."
+                },
+                {
+                  "key": "b",
+                  "label": "Para que la quebrada tenga agua todo el año.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Para ganar un premio."
+                }
+              ]
+            },
+            {
+              "key": "preguntas-de-la-noticia-2",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Quién donó los árboles?",
+              "explanation": "Los árboles fueron donados por **la alcaldía**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mariana"
+                },
+                {
+                  "key": "b",
+                  "label": "Los estudiantes"
+                },
+                {
+                  "key": "c",
+                  "label": "La alcaldía",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "preguntas-de-la-noticia-3",
+              "stem": "Une cada pregunta con su respuesta según la noticia.",
+              "explanation": "Así se organiza la información de una noticia.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "¿Quiénes?",
+                  "right": "120 estudiantes"
+                },
+                {
+                  "key": "p2",
+                  "left": "¿Qué?",
+                  "right": "sembraron árboles"
+                },
+                {
+                  "key": "p3",
+                  "left": "¿Dónde?",
+                  "right": "cerca de la quebrada"
+                }
+              ]
+            },
+            {
+              "key": "preguntas-de-la-noticia-4",
+              "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\nLas palabras entre comillas son:",
+              "explanation": "Las **comillas** muestran las palabras exactas que dijo alguien (una cita).",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El título"
+                },
+                {
+                  "key": "b",
+                  "label": "Lo que dijo una persona",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Una pregunta"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La noticia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "noticias-r1",
+            "stem": "¿Qué parte de la noticia resume el hecho en pocas palabras?",
+            "explanation": "El **titular** resume la noticia.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El cuerpo"
+              },
+              {
+                "key": "b",
+                "label": "El titular",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La firma"
+              }
+            ]
+          },
+          {
+            "key": "noticias-r2",
+            "stem": "¿Qué propósito tiene una noticia?",
+            "explanation": "La noticia **informa**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Enseñar una moraleja"
+              },
+              {
+                "key": "b",
+                "label": "Informar un hecho real",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Dar los pasos de una receta"
+              }
+            ]
+          },
+          {
+            "key": "noticias-r3",
+            "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Qué proyecto tiene el colegio?",
+            "explanation": "La siembra hizo parte del **proyecto ambiental**.",
+            "difficulty": 3,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un proyecto de fútbol"
+              },
+              {
+                "key": "b",
+                "label": "Un proyecto ambiental",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un proyecto de música"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "poesia-y-palabras",
+      "title": "Poesía y palabras",
+      "lessons": [
+        {
+          "key": "versos-y-rima",
+          "title": "Versos y rima",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "versos-y-rima-1",
+              "stem": "> **El río**\n>\n> Baja el río cantando\n> entre piedras de cristal,\n> lleva peces de colores\n> y un secreto para el mar.\n\n¿Cuántos versos tiene el poema?",
+              "explanation": "Cada línea es un verso: hay **4**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2"
+                },
+                {
+                  "key": "b",
+                  "label": "6"
+                },
+                {
+                  "key": "c",
+                  "label": "4",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "versos-y-rima-2",
+              "stem": "¿Qué palabra rima con **canción**?",
+              "explanation": "Can-**ción** y cora-**zón** terminan con el mismo sonido \"-ón\".",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "cantar"
+                },
+                {
+                  "key": "b",
+                  "label": "corazón",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "canto"
+                }
+              ]
+            },
+            {
+              "key": "versos-y-rima-3",
+              "stem": "> **El río**\n>\n> Baja el río cantando\n> entre piedras de cristal,\n> lleva peces de colores\n> y un secreto para el mar.\n\n¿Qué hace el río en el poema?",
+              "explanation": "El primer verso dice: \"Baja el río **cantando**\".",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se seca."
+                },
+                {
+                  "key": "b",
+                  "label": "Duerme."
+                },
+                {
+                  "key": "c",
+                  "label": "Baja cantando.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "versos-y-rima-4",
+              "stem": "> **El río**\n>\n> Baja el río cantando\n> entre piedras de cristal,\n> lleva peces de colores\n> y un secreto para el mar.\n\nEn el poema, el río hace cosas de persona, como cantar y tener un secreto.",
+              "explanation": "El poeta le da al río acciones humanas: **canta** y **lleva un secreto**.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "sinonimos-antonimos-oracion",
+          "title": "Sinónimos, antónimos y la oración",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "sinonimos-antonimos-oracion-1",
+              "stem": "¿Cuál es un **antónimo** de **alto**?",
+              "explanation": "**alto** y **bajo** tienen significados contrarios.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "bajo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "triste"
+                },
+                {
+                  "key": "c",
+                  "label": "caliente"
+                }
+              ]
+            },
+            {
+              "key": "sinonimos-antonimos-oracion-2",
+              "stem": "¿Cuál es un **antónimo** de **frío**?",
+              "explanation": "**frío** y **caliente** tienen significados contrarios.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "triste"
+                },
+                {
+                  "key": "b",
+                  "label": "bajo"
+                },
+                {
+                  "key": "c",
+                  "label": "caliente",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sinonimos-antonimos-oracion-3",
+              "stem": "¿Cuál es un **antónimo** de **alegre**?",
+              "explanation": "**alegre** y **triste** tienen significados contrarios.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "bajo"
+                },
+                {
+                  "key": "b",
+                  "label": "caliente"
+                },
+                {
+                  "key": "c",
+                  "label": "triste",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sinonimos-antonimos-oracion-4",
+              "stem": "En \"Mi abuela teje una ruana\", ¿cuál es el sujeto?",
+              "explanation": "¿Quién teje? **Mi abuela**: ese es el sujeto.",
+              "difficulty": 2,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mi abuela",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "teje una ruana"
+                },
+                {
+                  "key": "c",
+                  "label": "una ruana"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Poesía y palabras",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "poesia-y-palabras-r1",
+            "stem": "Une cada palabra con su sinónimo.",
+            "explanation": "Los sinónimos significan lo mismo.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "contento",
+                "right": "feliz"
+              },
+              {
+                "key": "p2",
+                "left": "veloz",
+                "right": "rápido"
+              },
+              {
+                "key": "p3",
+                "left": "hermoso",
+                "right": "lindo"
+              }
+            ]
+          },
+          {
+            "key": "poesia-y-palabras-r2",
+            "stem": "En \"El cóndor vuela sobre los Andes\", ¿cuál es el predicado?",
+            "explanation": "El predicado dice qué hace el sujeto: **vuela sobre los Andes**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "vuela sobre los Andes",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "los Andes"
+              },
+              {
+                "key": "c",
+                "label": "El cóndor"
+              }
+            ]
+          },
+          {
+            "key": "poesia-y-palabras-r3",
+            "stem": "¿Cómo se llama cada línea de un poema?",
+            "explanation": "Cada línea es un **verso**.",
+            "difficulty": 3,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Párrafo"
+              },
+              {
+                "key": "b",
+                "label": "Verso",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Título"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 3.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué texto tiene moraleja?",
+        "explanation": "La **fábula** deja una moraleja.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La noticia"
+          },
+          {
+            "key": "b",
+            "label": "La receta"
+          },
+          {
+            "key": "c",
+            "label": "La fábula",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué texto informa un hecho real y reciente?",
+        "explanation": "La **noticia** informa hechos reales.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El poema"
+          },
+          {
+            "key": "b",
+            "label": "La noticia",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La fábula"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> **La hormiga y la paloma**\n>\n> Una hormiga bajó a beber a un arroyo y la corriente la arrastró. Una paloma que estaba en una rama vio lo que pasaba, arrancó una hoja y la dejó caer al agua. La hormiga subió a la hoja y llegó a la orilla. Días después, un cazador apuntaba a la paloma con su honda. La hormiga lo vio y le mordió el pie. El cazador gritó, falló el tiro y la paloma escapó volando.\n>\n> *Moraleja: haz el bien sin mirar a quién; algún día te lo devolverán.*\n\n¿Por qué el cazador falló el tiro?",
+        "explanation": "El mordisco de la hormiga lo hizo **gritar y fallar**.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque la hormiga le mordió el pie.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Porque la paloma se escondió."
+          },
+          {
+            "key": "c",
+            "label": "Porque llovía."
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> **Estudiantes de Ráquira siembran 300 árboles**\n>\n> *Ráquira, Boyacá, 15 de abril.* Ayer, 120 estudiantes de la Institución Educativa San Antonio sembraron 300 árboles nativos cerca de la quebrada del pueblo. La actividad hizo parte del proyecto ambiental del colegio. \"Queremos que la quebrada vuelva a tener agua todo el año\", dijo Mariana, estudiante de quinto. Los árboles fueron donados por la alcaldía.\n\n¿Qué dato responde a la pregunta \"¿quiénes?\"?",
+        "explanation": "**120 estudiantes** realizaron la siembra.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La quebrada"
+          },
+          {
+            "key": "b",
+            "label": "300 árboles"
+          },
+          {
+            "key": "c",
+            "label": "120 estudiantes",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué palabra rima con **estrella**?",
+        "explanation": "Estr-**ella** y b-**ella** riman.",
+        "difficulty": 3,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "bella",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "estrellar"
+          },
+          {
+            "key": "c",
+            "label": "cielo"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuál es un sinónimo de **contento**?",
+        "explanation": "**Contento** y **alegre** significan lo mismo.",
+        "difficulty": 3,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "cansado"
+          },
+          {
+            "key": "b",
+            "label": "alegre",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "triste"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "En \"La profesora explica la tarea\", ¿cuál es el sujeto?",
+        "explanation": "¿Quién explica? **La profesora**.",
+        "difficulty": 3,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "la tarea"
+          },
+          {
+            "key": "b",
+            "label": "La profesora",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "explica la tarea"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Un poema se escribe en versos.",
+        "explanation": "Los poemas se escriben en **versos** agrupados en estrofas.",
+        "difficulty": 3,
+        "competency": "LC-1",
+        "type": "true_false",
+        "answer": true
+      }
+    ]
+  }
+}

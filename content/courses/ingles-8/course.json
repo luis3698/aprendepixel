@@ -1,0 +1,1809 @@
+{
+  "slug": "ingles-8",
+  "title": "Inglés 8.º: Future plans, health and the planet",
+  "summary": "Futuro (going to / will), salud y consejos (should, must), el medio ambiente, el pasado continuo y conversaciones cortas en inglés para 8.º (A2).",
+  "description": "Un curso para **8.º** (nivel **A2**) que habla de **planes y predicciones**, da **consejos de salud**, lee y opina sobre el **medio ambiente**, narra con el **pasado continuo** y entrena la elección de respuestas adecuadas en **conversaciones**, como en la prueba de inglés.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **8.º**. Tiene 74 actividades.",
+  "area": "ingles",
+  "grades": [
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-3"
+  ],
+  "prerequisites": [
+    "ingles-7"
+  ],
+  "objectives": [
+    "Hablar de planes con going to y de predicciones con will.",
+    "Dar consejos con should y expresar obligación con must.",
+    "Comprender textos sobre problemas ambientales.",
+    "Usar el pasado continuo con when y while.",
+    "Elegir respuestas adecuadas en conversaciones."
+  ],
+  "glossary": [
+    {
+      "term": "going to",
+      "definition": "Ir a (planes)."
+    },
+    {
+      "term": "should",
+      "definition": "Debería (consejo)."
+    },
+    {
+      "term": "recycle",
+      "definition": "Reciclar."
+    },
+    {
+      "term": "was / were + -ing",
+      "definition": "Pasado continuo: estaba haciendo algo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "future",
+      "title": "El futuro",
+      "lessons": [
+        {
+          "key": "going-to",
+          "title": "Plans: going to",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "going-to-1",
+              "stem": "Completa: \"We ___ going to travel to Leticia in July.\"",
+              "explanation": "Con we: **are**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "am"
+                },
+                {
+                  "key": "c",
+                  "label": "is"
+                }
+              ]
+            },
+            {
+              "key": "going-to-2",
+              "stem": "Mira las nubes negras. ¿Qué dices?",
+              "explanation": "Evidencia presente: **going to**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "It rains every day."
+                },
+                {
+                  "key": "b",
+                  "label": "It's going to rain.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "It rained."
+                }
+              ]
+            },
+            {
+              "key": "going-to-3",
+              "stem": "¿Qué significa **I'm going to buy a bike**?",
+              "explanation": "Plan futuro: **voy a comprar**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Voy a comprar una bicicleta",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Estoy comprando una bicicleta"
+                },
+                {
+                  "key": "c",
+                  "label": "Compré una bicicleta"
+                }
+              ]
+            },
+            {
+              "key": "going-to-4",
+              "stem": "\"Going to\" se usa para planes ya decididos.",
+              "explanation": "Ejemplo: *I'm going to visit my grandma.*",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "will",
+          "title": "Predictions and decisions: will",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "will-1",
+              "stem": "Suena el teléfono. ¿Qué dices?",
+              "explanation": "Decisión en el momento: **I'll**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I answered it."
+                },
+                {
+                  "key": "b",
+                  "label": "I'm going to answer it next year."
+                },
+                {
+                  "key": "c",
+                  "label": "I'll answer it!",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "will-2",
+              "stem": "¿Qué significa **won't**?",
+              "explanation": "**won't** = will not.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "was not"
+                },
+                {
+                  "key": "b",
+                  "label": "will not",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "want not"
+                }
+              ]
+            },
+            {
+              "key": "will-3",
+              "stem": "Completa: \"I think robots ___ do many jobs in the future.\"",
+              "explanation": "Predicción: **will**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "will",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "did"
+                },
+                {
+                  "key": "c",
+                  "label": "are"
+                }
+              ]
+            },
+            {
+              "key": "will-4",
+              "stem": "Une cada oración con su uso.",
+              "explanation": "Usos de **going to** y **will**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "I'm going to study tonight. I planned it.",
+                  "right": "plan"
+                },
+                {
+                  "key": "p2",
+                  "left": "I promise I'll call you.",
+                  "right": "promesa"
+                },
+                {
+                  "key": "p3",
+                  "left": "It's cold. I'll close the window.",
+                  "right": "decisión espontánea"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El futuro",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "future-r1",
+            "stem": "Completa: \"My parents ___ going to paint the house.\"",
+            "explanation": "Con they: **are going to**.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "is"
+              },
+              {
+                "key": "b",
+                "label": "will"
+              },
+              {
+                "key": "c",
+                "label": "are",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "future-r2",
+            "stem": "Completa: \"Don't worry. I ___ forget your birthday.\"",
+            "explanation": "Promesa negativa: **won't**.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "didn't"
+              },
+              {
+                "key": "b",
+                "label": "won't",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "don't"
+              }
+            ]
+          },
+          {
+            "key": "future-r3",
+            "stem": "¿Qué expresa \"I think Colombia will win\"?",
+            "explanation": "Es una **predicción**.",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una rutina"
+              },
+              {
+                "key": "b",
+                "label": "Una predicción",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un hecho pasado"
+              }
+            ]
+          },
+          {
+            "key": "future-r4",
+            "stem": "\"I'll\" es la forma corta de \"I will\".",
+            "explanation": "I'll = I will.",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "health",
+      "title": "Salud y consejos",
+      "lessons": [
+        {
+          "key": "illnesses",
+          "title": "What’s the matter?",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "illnesses-1",
+              "stem": "¿Qué significa **I have a headache.**?",
+              "explanation": "\"I have a headache.\" = **Me duele la cabeza.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tengo fiebre."
+                },
+                {
+                  "key": "b",
+                  "label": "Me duele la cabeza.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Me duele la garganta."
+                },
+                {
+                  "key": "d",
+                  "label": "Me duele el estómago."
+                }
+              ]
+            },
+            {
+              "key": "illnesses-2",
+              "stem": "¿Qué significa **I have a sore throat.**?",
+              "explanation": "\"I have a sore throat.\" = **Me duele la garganta.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tengo fiebre."
+                },
+                {
+                  "key": "b",
+                  "label": "Me duele la garganta.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Me duele el estómago."
+                },
+                {
+                  "key": "d",
+                  "label": "Me duele la cabeza."
+                }
+              ]
+            },
+            {
+              "key": "illnesses-3",
+              "stem": "¿Qué significa **I have a fever.**?",
+              "explanation": "\"I have a fever.\" = **Tengo fiebre.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Me duele la garganta."
+                },
+                {
+                  "key": "b",
+                  "label": "Me duele la cabeza."
+                },
+                {
+                  "key": "c",
+                  "label": "Tengo fiebre.",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Me duele el estómago."
+                }
+              ]
+            },
+            {
+              "key": "illnesses-4",
+              "stem": "¿Qué significa **I have a stomachache.**?",
+              "explanation": "\"I have a stomachache.\" = **Me duele el estómago.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tengo fiebre."
+                },
+                {
+                  "key": "b",
+                  "label": "Me duele la garganta."
+                },
+                {
+                  "key": "c",
+                  "label": "Me duele el estómago.",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Me duele la cabeza."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "should-must",
+          "title": "Should and must",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "should-must-1",
+              "stem": "Tu amigo tiene fiebre. ¿Qué consejo le das?",
+              "explanation": "Consejo: **should see a doctor**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "You should see a doctor.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "You should run a marathon."
+                },
+                {
+                  "key": "c",
+                  "label": "You must eat candy."
+                }
+              ]
+            },
+            {
+              "key": "should-must-2",
+              "stem": "Completa: \"You ___ use your phone while driving. It's dangerous and illegal.\"",
+              "explanation": "Prohibición: **mustn't**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "should"
+                },
+                {
+                  "key": "b",
+                  "label": "must"
+                },
+                {
+                  "key": "c",
+                  "label": "mustn't",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "should-must-3",
+              "stem": "¿Cuál oración está bien?",
+              "explanation": "Forma base después de should: **should rest**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "She should rest.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "She shoulds rest."
+                },
+                {
+                  "key": "c",
+                  "label": "She should to rest."
+                }
+              ]
+            },
+            {
+              "key": "should-must-4",
+              "stem": "\"Should\" se usa para dar consejos.",
+              "explanation": "You **should** sleep 8 hours.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Salud y consejos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "health-r1",
+            "stem": "\"I have a cough.\" ¿Qué tiene?",
+            "explanation": "**cough** = tos.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Fiebre"
+              },
+              {
+                "key": "b",
+                "label": "Tos",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Dolor de pie"
+              }
+            ]
+          },
+          {
+            "key": "health-r2",
+            "stem": "Completa: \"You ___ wear a seatbelt in the car.\" (obligación)",
+            "explanation": "Obligación: **must**.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "mustn't"
+              },
+              {
+                "key": "b",
+                "label": "must",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "shouldn't"
+              }
+            ]
+          },
+          {
+            "key": "health-r3",
+            "stem": "¿Cómo preguntas qué le pasa a alguien?",
+            "explanation": "**What's the matter?**",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "What's the matter?",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Where are you from?"
+              },
+              {
+                "key": "c",
+                "label": "What time is it?"
+              }
+            ]
+          },
+          {
+            "key": "health-r4",
+            "stem": "\"You shouldn't eat junk food\" es un consejo.",
+            "explanation": "Usa **shouldn't**.",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "environment",
+      "title": "El medio ambiente",
+      "lessons": [
+        {
+          "key": "environment-vocabulary",
+          "title": "Environmental problems",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "environment-vocabulary-1",
+              "stem": "Une cada palabra con su significado.",
+              "explanation": "Vocabulario **ambiental**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "pollution",
+                  "right": "contaminación"
+                },
+                {
+                  "key": "p2",
+                  "left": "garbage",
+                  "right": "basura"
+                },
+                {
+                  "key": "p3",
+                  "left": "deforestation",
+                  "right": "deforestación"
+                }
+              ]
+            },
+            {
+              "key": "environment-vocabulary-2",
+              "stem": "What can you do to reduce waste?",
+              "explanation": "**Reduce, reuse, recycle**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Recycle and reuse",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Buy more plastic"
+                },
+                {
+                  "key": "c",
+                  "label": "Throw garbage in the river"
+                }
+              ]
+            },
+            {
+              "key": "environment-vocabulary-3",
+              "stem": "Ordena las 3 R (de la más a la menos importante).",
+              "explanation": "Primero **reducir**, luego reutilizar y al final reciclar.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Reduce"
+                },
+                {
+                  "key": "i2",
+                  "label": "Reuse"
+                },
+                {
+                  "key": "i3",
+                  "label": "Recycle"
+                }
+              ]
+            },
+            {
+              "key": "environment-vocabulary-4",
+              "stem": "¿Qué significa **save energy**?",
+              "explanation": "**save** = ahorrar.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vender energía"
+                },
+                {
+                  "key": "b",
+                  "label": "Ahorrar energía",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Gastar energía"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reading-environment",
+          "title": "Reading: the Magdalena River",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "reading-environment-1",
+              "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\nWhy is the Magdalena in danger?",
+              "explanation": "Factories, cities and **deforestation**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Because of waste and deforestation",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Because of tourists only"
+                },
+                {
+                  "key": "c",
+                  "label": "Because it has too much water"
+                }
+              ]
+            },
+            {
+              "key": "reading-environment-2",
+              "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\nWhat do the students do every month?",
+              "explanation": "They **clean the riverbank**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Clean the riverbank",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Sell fish"
+                },
+                {
+                  "key": "c",
+                  "label": "Swim in the river"
+                }
+              ]
+            },
+            {
+              "key": "reading-environment-3",
+              "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\nWhat are they going to do next year?",
+              "explanation": "They are going to **plant 1,000 trees**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Build a factory"
+                },
+                {
+                  "key": "b",
+                  "label": "Plant 1,000 trees",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Move to Bogotá"
+                }
+              ]
+            },
+            {
+              "key": "reading-environment-4",
+              "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\nAbout 80 % of Colombians live in the Magdalena basin.",
+              "explanation": "The text says **about 80 %**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El medio ambiente",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "environment-r1",
+            "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\nWhere are the students from?",
+            "explanation": "From **Honda**.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Bogotá"
+              },
+              {
+                "key": "b",
+                "label": "Barranquilla"
+              },
+              {
+                "key": "c",
+                "label": "Honda",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "environment-r2",
+            "stem": "¿Qué significa **climate change**?",
+            "explanation": "**climate change** = cambio climático.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Clima frío"
+              },
+              {
+                "key": "b",
+                "label": "Cambio climático",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Cambio de ropa"
+              }
+            ]
+          },
+          {
+            "key": "environment-r3",
+            "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\n\"If everyone helps, the river will be cleaner.\" This sentence expresses…",
+            "explanation": "Es una **predicción** con condición (*if*).",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "a prediction with a condition",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "a daily routine"
+              },
+              {
+                "key": "c",
+                "label": "a past action"
+              }
+            ]
+          },
+          {
+            "key": "environment-r4",
+            "stem": "\"Reuse\" significa reutilizar.",
+            "explanation": "**reuse** = reutilizar.",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "past-continuous",
+      "title": "Pasado continuo",
+      "lessons": [
+        {
+          "key": "was-doing",
+          "title": "What were you doing?",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "was-doing-1",
+              "stem": "Completa: \"At 7 p.m. we ___ dinner.\"",
+              "explanation": "Con we: **were having**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "had having"
+                },
+                {
+                  "key": "b",
+                  "label": "were having",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "was having"
+                }
+              ]
+            },
+            {
+              "key": "was-doing-2",
+              "stem": "Completa: \"She ___ reading when the phone rang.\"",
+              "explanation": "Con she: **was**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "were"
+                },
+                {
+                  "key": "b",
+                  "label": "is"
+                },
+                {
+                  "key": "c",
+                  "label": "was",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "was-doing-3",
+              "stem": "Completa: \"I was sleeping ___ the alarm rang.\"",
+              "explanation": "Acción corta que interrumpe: **when**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "while"
+                },
+                {
+                  "key": "b",
+                  "label": "during"
+                },
+                {
+                  "key": "c",
+                  "label": "when",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "was-doing-4",
+              "stem": "\"While I was studying, my brother was playing\" usa el pasado continuo.",
+              "explanation": "**was studying / was playing**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "telling-a-story",
+          "title": "Telling a story",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "telling-a-story-1",
+              "stem": "\"It was raining. Suddenly, the lights went out.\" ¿Qué acción interrumpe?",
+              "explanation": "La acción corta en pasado simple: **the lights went out**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "The lights went out",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ninguna"
+                },
+                {
+                  "key": "c",
+                  "label": "It was raining"
+                }
+              ]
+            },
+            {
+              "key": "telling-a-story-2",
+              "stem": "¿Qué significa **suddenly**?",
+              "explanation": "**suddenly** = de repente.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Finalmente"
+                },
+                {
+                  "key": "b",
+                  "label": "Lentamente"
+                },
+                {
+                  "key": "c",
+                  "label": "De repente",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "telling-a-story-3",
+              "stem": "Ordena los conectores de una historia.",
+              "explanation": "Así se organiza un **relato**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "First"
+                },
+                {
+                  "key": "i2",
+                  "label": "Then"
+                },
+                {
+                  "key": "i3",
+                  "label": "Suddenly"
+                },
+                {
+                  "key": "i4",
+                  "label": "Finally"
+                }
+              ]
+            },
+            {
+              "key": "telling-a-story-4",
+              "stem": "Completa: \"While they ___ , the teacher came in.\"",
+              "explanation": "Acción larga con while: **were talking**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "were talking",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "talked"
+                },
+                {
+                  "key": "c",
+                  "label": "are talking"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Pasado continuo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "past-continuous-r1",
+            "stem": "Completa: \"What ___ you doing at 10 o'clock last night?\"",
+            "explanation": "Con you: **were**.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "did"
+              },
+              {
+                "key": "b",
+                "label": "were",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "was"
+              }
+            ]
+          },
+          {
+            "key": "past-continuous-r2",
+            "stem": "Completa: \"He ___ when he fell.\" (run)",
+            "explanation": "Con he: **was running**.",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "was running",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "runs"
+              },
+              {
+                "key": "c",
+                "label": "were running"
+              }
+            ]
+          },
+          {
+            "key": "past-continuous-r3",
+            "stem": "¿Qué tiempo describe el fondo de una historia?",
+            "explanation": "El **pasado continuo**.",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El presente simple"
+              },
+              {
+                "key": "b",
+                "label": "El futuro"
+              },
+              {
+                "key": "c",
+                "label": "El pasado continuo",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "past-continuous-r4",
+            "stem": "\"When\" suele ir con la acción corta en pasado simple.",
+            "explanation": "*…when the phone **rang**.*",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "conversations",
+      "title": "Conversaciones",
+      "lessons": [
+        {
+          "key": "appropriate-responses",
+          "title": "Choosing the right answer",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "appropriate-responses-1",
+              "stem": "**\"Thank you for your help!\"** — ¿Qué respondes?",
+              "explanation": "A un agradecimiento: **You're welcome.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "You're welcome.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "See you yesterday."
+                },
+                {
+                  "key": "c",
+                  "label": "Yes, I am."
+                }
+              ]
+            },
+            {
+              "key": "appropriate-responses-2",
+              "stem": "**\"Can I use your phone?\"** — ¿Qué respondes?",
+              "explanation": "Para prestar algo: **Sure, here you are.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I'm fine, thanks."
+                },
+                {
+                  "key": "b",
+                  "label": "It's Tuesday."
+                },
+                {
+                  "key": "c",
+                  "label": "Sure, here you are.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "appropriate-responses-3",
+              "stem": "**\"I'm sorry, I broke your pencil.\"** — ¿Qué respondes?",
+              "explanation": "A una disculpa: **Don't worry**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Congratulations!"
+                },
+                {
+                  "key": "b",
+                  "label": "Nice to meet you."
+                },
+                {
+                  "key": "c",
+                  "label": "Don't worry, it's OK.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "appropriate-responses-4",
+              "stem": "**\"How about playing basketball after school?\"** — ¿Qué respondes?",
+              "explanation": "A una invitación: **Great idea!**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I'm 14."
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, it is."
+                },
+                {
+                  "key": "c",
+                  "label": "Great idea!",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "social-situations",
+          "title": "Social situations",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "social-situations-1",
+              "stem": "**\"I passed my English exam!\"** — ¿Qué respondes?",
+              "explanation": "Ante una buena noticia: **Congratulations!**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Never mind."
+                },
+                {
+                  "key": "b",
+                  "label": "Excuse me."
+                },
+                {
+                  "key": "c",
+                  "label": "Congratulations!",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "social-situations-2",
+              "stem": "**\"Would you like some coffee?\"** — ¿Qué respondes?",
+              "explanation": "A un ofrecimiento: **Yes, please.**",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Yes, I would like coffee yesterday."
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, please.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "You're welcome."
+                }
+              ]
+            },
+            {
+              "key": "social-situations-3",
+              "stem": "Quieres preguntarle algo a un desconocido en la calle. ¿Cómo empiezas?",
+              "explanation": "Para llamar la atención: **Excuse me**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Excuse me…",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Congratulations…"
+                },
+                {
+                  "key": "c",
+                  "label": "Goodbye…"
+                }
+              ]
+            },
+            {
+              "key": "social-situations-4",
+              "stem": "Une cada situación con la expresión adecuada.",
+              "explanation": "Expresiones **sociales**.",
+              "difficulty": 3,
+              "competency": "ING-3",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Es el cumpleaños de tu amigo",
+                  "right": "Happy birthday!"
+                },
+                {
+                  "key": "p2",
+                  "left": "Te despides en la tarde",
+                  "right": "See you later!"
+                },
+                {
+                  "key": "p3",
+                  "left": "Pides ayuda con cortesía",
+                  "right": "Could you help me, please?"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Conversaciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "conversations-r1",
+            "stem": "**\"Nice to meet you.\"** — ¿Qué respondes?",
+            "explanation": "**Nice to meet you too.**",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "I'm sorry."
+              },
+              {
+                "key": "b",
+                "label": "You're welcome."
+              },
+              {
+                "key": "c",
+                "label": "Nice to meet you too.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "conversations-r2",
+            "stem": "**\"Sorry, I'm late.\"** — ¿Qué respondes?",
+            "explanation": "**That's OK.**",
+            "difficulty": 3,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "That's OK.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Thank you."
+              },
+              {
+                "key": "c",
+                "label": "Congratulations."
+              }
+            ]
+          },
+          {
+            "key": "conversations-r3",
+            "stem": "**\"Could you close the window, please?\"** — ¿Qué respondes?",
+            "explanation": "**Of course.**",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "It's my birthday."
+              },
+              {
+                "key": "b",
+                "label": "I'm from Cali."
+              },
+              {
+                "key": "c",
+                "label": "Of course.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "conversations-r4",
+            "stem": "\"You're welcome\" es la respuesta a \"Thank you\".",
+            "explanation": "Significa **de nada**.",
+            "difficulty": 4,
+            "competency": "ING-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 8.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Completa: \"Next year I ___ going to learn French.\"",
+        "explanation": "**am going to**.",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "will"
+          },
+          {
+            "key": "b",
+            "label": "was"
+          },
+          {
+            "key": "c",
+            "label": "am",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "Completa: \"I'm hungry. — OK, I ___ make you a sandwich.\"",
+        "explanation": "Decisión en el momento: **I'll**.",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "'m going"
+          },
+          {
+            "key": "b",
+            "label": "'ll",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "did"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "\"I have a toothache.\" ¿Qué le duele?",
+        "explanation": "**toothache** = dolor de muela.",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un diente",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El ojo"
+          },
+          {
+            "key": "c",
+            "label": "La espalda"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa: \"You look tired. You ___ go to bed early.\"",
+        "explanation": "Consejo: **should**.",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "won't"
+          },
+          {
+            "key": "b",
+            "label": "mustn't"
+          },
+          {
+            "key": "c",
+            "label": "should",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Completa: \"Students ___ bring weapons to school.\" (prohibición)",
+        "explanation": "Prohibición: **mustn't**.",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "mustn't",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "should"
+          },
+          {
+            "key": "c",
+            "label": "must"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "> **Save the Magdalena River**\n>\n> The Magdalena is the most important river in Colombia. About 80 % of Colombians live in its basin. However, it is in danger. Factories and cities throw waste into it, and deforestation causes erosion. Last year, a group of students from Honda started a project: every month they clean the riverbank and teach people to recycle. \"We are going to plant 1,000 trees next year,\" says Andrés, one of the leaders. \"If everyone helps, the river will be cleaner.\"\n\nWhat does Andrés think?",
+        "explanation": "\"If everyone helps, the river **will be cleaner**.\"",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Nobody can help."
+          },
+          {
+            "key": "b",
+            "label": "The river will be cleaner if everyone helps.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "The river is clean now."
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué significa **recycle**?",
+        "explanation": "**recycle** = reciclar.",
+        "difficulty": 3,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Romper"
+          },
+          {
+            "key": "b",
+            "label": "Reciclar",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Reducir"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"I ___ my homework when my friend called.\"",
+        "explanation": "Con I: **was doing**.",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "was doing",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "were doing"
+          },
+          {
+            "key": "c",
+            "label": "do"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Completa: \"While we were eating, the cat ___ on the table.\"",
+        "explanation": "Acción corta: **jumped**.",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "jumps"
+          },
+          {
+            "key": "b",
+            "label": "jumped",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "was jump"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "**\"Let's go to the park!\"** — ¿Qué respondes?",
+        "explanation": "A una propuesta: **Good idea!**",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "I'm sorry to hear that."
+          },
+          {
+            "key": "b",
+            "label": "You're welcome."
+          },
+          {
+            "key": "c",
+            "label": "Good idea!",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "**\"My grandmother is sick.\"** — ¿Qué respondes?",
+        "explanation": "Ante una mala noticia: **I'm sorry to hear that.**",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Congratulations!"
+          },
+          {
+            "key": "b",
+            "label": "Great idea!"
+          },
+          {
+            "key": "c",
+            "label": "I'm sorry to hear that.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles son problemas ambientales? (marca todos)",
+        "explanation": "Los otros no son **problemas ambientales**.",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "climate change",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "birthday"
+          },
+          {
+            "key": "c",
+            "label": "homework"
+          },
+          {
+            "key": "d",
+            "label": "deforestation",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "pollution",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Une cada verbo modal con su uso.",
+        "explanation": "Usos de los **modales**.",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "should",
+            "right": "consejo"
+          },
+          {
+            "key": "p2",
+            "left": "must",
+            "right": "obligación"
+          },
+          {
+            "key": "p3",
+            "left": "will",
+            "right": "predicción o promesa"
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena las palabras para formar una oración.",
+        "explanation": "**They are going to travel tomorrow.**",
+        "difficulty": 4,
+        "competency": "ING-3",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "They"
+          },
+          {
+            "key": "i2",
+            "label": "are"
+          },
+          {
+            "key": "i3",
+            "label": "going"
+          },
+          {
+            "key": "i4",
+            "label": "to"
+          },
+          {
+            "key": "i5",
+            "label": "travel"
+          },
+          {
+            "key": "i6",
+            "label": "tomorrow"
+          }
+        ]
+      }
+    ]
+  }
+}

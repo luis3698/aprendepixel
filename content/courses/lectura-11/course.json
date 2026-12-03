@@ -1,0 +1,2080 @@
+{
+  "slug": "lectura-11",
+  "title": "Lectura 11.º: Lectura crítica para Saber 11",
+  "summary": "Textos literarios, filosóficos, informativos y discontinuos; comparación de textos, sesgos y evaluación de argumentos, como en la prueba de Lectura Crítica de Saber 11.",
+  "description": "Un curso para **11.º** que entrena las tres competencias de la prueba de **Lectura Crítica**: entender contenidos locales, comprender el sentido global y reflexionar y evaluar. Trabaja con los tipos de texto de la prueba: literarios, filosóficos, informativos y discontinuos, y con pares de textos que se contradicen.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **11.º**. Tiene 91 actividades.",
+  "area": "lectura",
+  "grades": [
+    11
+  ],
+  "difficulty": 5,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-2"
+  ],
+  "prerequisites": [
+    "lectura-10"
+  ],
+  "objectives": [
+    "Interpretar textos literarios y su lenguaje figurado.",
+    "Analizar textos filosóficos: problema, tesis y argumentos.",
+    "Evaluar textos informativos y sus fuentes.",
+    "Interpretar textos discontinuos y sus límites.",
+    "Comparar textos con posturas distintas y evaluar argumentos."
+  ],
+  "glossary": [
+    {
+      "term": "sesgo",
+      "definition": "Inclinación que distorsiona la presentación de la información."
+    },
+    {
+      "term": "supuesto",
+      "definition": "Idea que el autor da por cierta sin decirla."
+    },
+    {
+      "term": "matriz energética",
+      "definition": "Conjunto de fuentes de energía de un país."
+    },
+    {
+      "term": "consulta previa",
+      "definition": "Derecho de los pueblos étnicos a ser consultados sobre proyectos que los afectan."
+    }
+  ],
+  "modules": [
+    {
+      "key": "textos-literarios",
+      "title": "Textos literarios",
+      "lessons": [
+        {
+          "key": "interpretar-literatura",
+          "title": "Interpretar un texto literario",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "interpretar-literatura-1",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Qué significa la frase de la madre?",
+              "explanation": "Los objetos amados **pertenecen al lugar** donde fueron amados.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los recuerdos pertenecen al lugar donde se vivieron.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "No le gustaban las fotos."
+                },
+                {
+                  "key": "c",
+                  "label": "Las fotos están dañadas."
+                }
+              ]
+            },
+            {
+              "key": "interpretar-literatura-2",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\nLa comparación de la torre con \"un dedo que señalaba algo que nadie quería mirar\" sugiere…",
+              "explanation": "La imagen apunta a una **pérdida incómoda**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "que la torre estaba a punto de caer."
+                },
+                {
+                  "key": "b",
+                  "label": "que la iglesia era muy alta."
+                },
+                {
+                  "key": "c",
+                  "label": "que la inundación dejó una pérdida que muchos preferían ignorar.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "interpretar-literatura-3",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Qué buscaba el narrador al visitar la torre?",
+              "explanation": "Lo dice: \"**buscaba entender** por qué mi madre…\".",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Entender la decisión de su madre.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Pescar."
+                },
+                {
+                  "key": "c",
+                  "label": "Recuperar las fotos."
+                }
+              ]
+            },
+            {
+              "key": "interpretar-literatura-4",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Cuál es el tema principal?",
+              "explanation": "Habla de la **memoria** de un pueblo perdido.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La construcción de represas"
+                },
+                {
+                  "key": "b",
+                  "label": "La memoria y el desarraigo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La pesca artesanal"
+                }
+              ]
+            },
+            {
+              "key": "interpretar-literatura-5",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\nEl narrador cuenta la historia en tercera persona.",
+              "explanation": "Usa **primera persona** (\"mi madre\", \"yo iba\").",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "figuras-y-sentido",
+          "title": "Lenguaje figurado y sentido",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "figuras-y-sentido-1",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n\"A salvo del olvido de los que se van\" sugiere que…",
+              "explanation": "Es una **paradoja**: lo hundido queda \"a salvo\".",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "quienes se mudan terminan olvidando, y los recuerdos bajo el agua quedan protegidos de ello.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "los que se van no tienen recuerdos."
+                },
+                {
+                  "key": "c",
+                  "label": "el agua borra los recuerdos."
+                }
+              ]
+            },
+            {
+              "key": "figuras-y-sentido-2",
+              "stem": "¿Qué pregunta conviene hacerse ante una figura literaria en Saber 11?",
+              "explanation": "Se evalúa el **efecto** del recurso.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "¿En qué año se inventó?"
+                },
+                {
+                  "key": "b",
+                  "label": "¿Cuántas letras tiene?"
+                },
+                {
+                  "key": "c",
+                  "label": "¿Qué aporta al sentido del texto?",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "figuras-y-sentido-3",
+              "stem": "\"Su silencio fue un grito\" es un ejemplo de…",
+              "explanation": "Une ideas opuestas para crear sentido: **paradoja**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "paradoja u oxímoron",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "dato estadístico"
+                },
+                {
+                  "key": "c",
+                  "label": "cita"
+                }
+              ]
+            },
+            {
+              "key": "figuras-y-sentido-4",
+              "stem": "En lectura crítica es más importante el efecto de una figura que su nombre técnico.",
+              "explanation": "Las preguntas suelen indagar por la **función**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "figuras-y-sentido-5",
+              "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Qué tono predomina?",
+              "explanation": "Es un tono **nostálgico**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Publicitario"
+                },
+                {
+                  "key": "b",
+                  "label": "Nostálgico y reflexivo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Humorístico"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos literarios",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-literarios-r1",
+            "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Por qué asomaba la torre en las sequías?",
+            "explanation": "Con la sequía **baja el agua**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Porque bajaba el nivel del agua.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Porque la reconstruyeron."
+              },
+              {
+                "key": "c",
+                "label": "Porque la sacaron con grúas."
+              }
+            ]
+          },
+          {
+            "key": "textos-literarios-r2",
+            "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Qué relación hay entre la madre y el narrador?",
+            "explanation": "Él busca **entenderla**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Están enemistados."
+              },
+              {
+                "key": "b",
+                "label": "El narrador intenta comprender la decisión de su madre.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "No se conocen."
+              }
+            ]
+          },
+          {
+            "key": "textos-literarios-r3",
+            "stem": "Una metáfora en un texto literario sirve para…",
+            "explanation": "Condensa sentido en una **imagen**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "citar fuentes."
+              },
+              {
+                "key": "b",
+                "label": "dar datos exactos."
+              },
+              {
+                "key": "c",
+                "label": "crear una imagen que condensa una idea.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-literarios-r4",
+            "stem": "Los textos literarios en Saber 11 pueden ser fragmentos de cuentos, novelas o poemas.",
+            "explanation": "Forman parte de los **textos continuos literarios**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "textos-literarios-r5",
+            "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Qué hecho real del contexto colombiano evoca el texto?",
+            "explanation": "Varios pueblos fueron **inundados por represas**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un mundial de fútbol"
+              },
+              {
+                "key": "b",
+                "label": "Pueblos inundados por la construcción de represas",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La llegada del ferrocarril"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-filosoficos",
+      "title": "Textos filosóficos",
+      "lessons": [
+        {
+          "key": "problema-y-tesis",
+          "title": "Problema, tesis y argumento",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "problema-y-tesis-1",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué problema plantea el texto?",
+              "explanation": "El texto gira en torno a la **libertad**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "¿Qué es la libertad?",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "¿Quién fue Spinoza?"
+                },
+                {
+                  "key": "c",
+                  "label": "¿Qué es la publicidad?"
+                }
+              ]
+            },
+            {
+              "key": "problema-y-tesis-2",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué concepción de libertad cuestiona el texto?",
+              "explanation": "Empieza cuestionando lo que \"**se suele creer**\".",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Conocer las causas."
+                },
+                {
+                  "key": "b",
+                  "label": "Hacer lo que uno quiere.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Luchar contra las cadenas."
+                }
+              ]
+            },
+            {
+              "key": "problema-y-tesis-3",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\nSegún Spinoza, somos libres en la medida en que…",
+              "explanation": "Es la **tesis** atribuida a Spinoza.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "no tenemos ningún límite."
+                },
+                {
+                  "key": "b",
+                  "label": "comprendemos las causas que nos mueven.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "obedecemos la costumbre."
+                }
+              ]
+            },
+            {
+              "key": "problema-y-tesis-4",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué función cumple el ejemplo del esclavo?",
+              "explanation": "Es una **analogía** que ilustra la tesis.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ilustrar con una analogía la tesis sobre la libertad.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Contradecir a Spinoza."
+                },
+                {
+                  "key": "c",
+                  "label": "Narrar un hecho histórico."
+                }
+              ]
+            },
+            {
+              "key": "problema-y-tesis-5",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\nEl texto concluye que la libertad es la ausencia total de límites.",
+              "explanation": "Concluye lo contrario: es **conocimiento** de los límites.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "objeciones",
+          "title": "Objeciones y consecuencias",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "objeciones-1",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Cuál sería una objeción a la tesis del texto?",
+              "explanation": "Señala un **límite** de la tesis.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Spinoza era filósofo."
+                },
+                {
+                  "key": "b",
+                  "label": "La publicidad existe."
+                },
+                {
+                  "key": "c",
+                  "label": "Comprender las causas no basta si no hay condiciones para actuar de otro modo.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "objeciones-2",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\nSi la tesis es cierta, ¿qué se seguiría para la educación?",
+              "explanation": "Comprender causas = **más libertad**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que hay que eliminar los colegios."
+                },
+                {
+                  "key": "b",
+                  "label": "Que educar en pensamiento crítico aumenta la libertad.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Que la publicidad es libertad."
+                }
+              ]
+            },
+            {
+              "key": "objeciones-3",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué supuesto tiene el autor?",
+              "explanation": "Supone que **la publicidad, la costumbre y el miedo** moldean deseos.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que nadie tiene deseos."
+                },
+                {
+                  "key": "b",
+                  "label": "Que algunos deseos nos son impuestos desde fuera.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Que la publicidad no influye."
+                }
+              ]
+            },
+            {
+              "key": "objeciones-4",
+              "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué factores menciona el texto como fuentes de deseos impuestos? (marca todos)",
+              "explanation": "El texto menciona esos tres.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La costumbre",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La herencia genética"
+                },
+                {
+                  "key": "c",
+                  "label": "El miedo",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La publicidad",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "objeciones-5",
+              "stem": "Una objeción es un argumento que cuestiona una tesis.",
+              "explanation": "Así se define la **objeción**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos filosóficos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-filosoficos-r1",
+            "stem": "En un texto filosófico, la \"tesis\" es…",
+            "explanation": "Es la **respuesta** al problema.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "una pregunta sin respuesta."
+              },
+              {
+                "key": "b",
+                "label": "la respuesta que el autor da al problema.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "el título."
+              }
+            ]
+          },
+          {
+            "key": "textos-filosoficos-r2",
+            "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué tipo de argumento es el del esclavo?",
+            "explanation": "Compara dos situaciones: **analogía**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Dato estadístico"
+              },
+              {
+                "key": "b",
+                "label": "Analogía",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Cita de ley"
+              }
+            ]
+          },
+          {
+            "key": "textos-filosoficos-r3",
+            "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿A qué filósofo se atribuye la idea central?",
+            "explanation": "A **Spinoza**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Platón"
+              },
+              {
+                "key": "b",
+                "label": "Spinoza",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Sófocles"
+              }
+            ]
+          },
+          {
+            "key": "textos-filosoficos-r4",
+            "stem": "Identificar el problema de un texto filosófico ayuda a entender su tesis.",
+            "explanation": "La tesis **responde** al problema.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "textos-filosoficos-r5",
+            "stem": "Pensar qué pasaría si una tesis fuera cierta es analizar sus…",
+            "explanation": "Se evalúan sus **consecuencias**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "consecuencias",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "fuentes"
+              },
+              {
+                "key": "c",
+                "label": "ilustraciones"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-informativos",
+      "title": "Textos informativos",
+      "lessons": [
+        {
+          "key": "estructura-informativa",
+          "title": "Estructura y relaciones",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "estructura-informativa-1",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Por qué la matriz eléctrica colombiana es vulnerable?",
+              "explanation": "Con El Niño **bajan los embalses**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque depende mucho de las lluvias para los embalses.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque usa solo energía solar."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque no tiene hidroeléctricas."
+                }
+              ]
+            },
+            {
+              "key": "estructura-informativa-2",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué relación expresa \"Por ello\"?",
+              "explanation": "Introduce una **consecuencia**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un ejemplo."
+                },
+                {
+                  "key": "b",
+                  "label": "Contraste con lo anterior."
+                },
+                {
+                  "key": "c",
+                  "label": "Consecuencia: la vulnerabilidad lleva a impulsar renovables.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "estructura-informativa-3",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué obstáculo social han enfrentado algunos proyectos eólicos?",
+              "explanation": "Lo menciona el texto.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Exceso de viento"
+                },
+                {
+                  "key": "b",
+                  "label": "Falta de consulta previa con comunidades wayuu",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Falta de sol"
+                }
+              ]
+            },
+            {
+              "key": "estructura-informativa-4",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué palabra introduce los problemas de los proyectos eólicos?",
+              "explanation": "**Sin embargo** introduce el contraste.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por ello"
+                },
+                {
+                  "key": "b",
+                  "label": "Sin embargo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cerca"
+                }
+              ]
+            },
+            {
+              "key": "estructura-informativa-5",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\nSegún el texto, las plantas térmicas son más baratas y limpias que las hidroeléctricas.",
+              "explanation": "Dice que son **más costosas y contaminantes**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "evaluar-informacion",
+          "title": "Evaluar la información",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "evaluar-informacion-1",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué información fortalecería el texto?",
+              "explanation": "Fuentes y **otras voces** lo harían más completo.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La fuente del dato del 65 % y testimonios de las comunidades.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un poema sobre el viento."
+                },
+                {
+                  "key": "c",
+                  "label": "Más adjetivos."
+                }
+              ]
+            },
+            {
+              "key": "evaluar-informacion-2",
+              "stem": "¿Qué es un sesgo en un texto informativo?",
+              "explanation": "Así se define el **sesgo**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un error de ortografía."
+                },
+                {
+                  "key": "b",
+                  "label": "Una inclinación que distorsiona la presentación de la información.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un dato verificable."
+                }
+              ]
+            },
+            {
+              "key": "evaluar-informacion-3",
+              "stem": "Un informe sobre una mina que solo entrevista a sus directivos probablemente…",
+              "explanation": "Falta **diversidad de fuentes**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "es un poema."
+                },
+                {
+                  "key": "b",
+                  "label": "presenta un sesgo a favor de la empresa.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "es completamente neutral."
+                }
+              ]
+            },
+            {
+              "key": "evaluar-informacion-4",
+              "stem": "Un texto puede ser verdadero en sus datos y aun así estar sesgado en lo que omite.",
+              "explanation": "La **omisión** también sesga.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "evaluar-informacion-5",
+              "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué perspectiva está menos representada?",
+              "explanation": "Se las menciona, pero **no se les da la voz**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La de las comunidades wayuu",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La del sistema eléctrico"
+                },
+                {
+                  "key": "c",
+                  "label": "La de los embalses"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos informativos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-informativos-r1",
+            "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué fenómeno climático reduce las lluvias?",
+            "explanation": "**El Niño** reduce las lluvias en Colombia.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Niña"
+              },
+              {
+                "key": "b",
+                "label": "El Niño",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Los huracanes"
+              }
+            ]
+          },
+          {
+            "key": "textos-informativos-r2",
+            "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿En qué región se han impulsado parques eólicos?",
+            "explanation": "En **La Guajira**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Guajira",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Nariño"
+              },
+              {
+                "key": "c",
+                "label": "Amazonas"
+              }
+            ]
+          },
+          {
+            "key": "textos-informativos-r3",
+            "stem": "Revisar las fuentes es parte de evaluar un texto informativo.",
+            "explanation": "Las fuentes dan **confiabilidad**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "textos-informativos-r4",
+            "stem": "La omisión de voces afectadas en un texto puede indicar…",
+            "explanation": "Es una forma de **sesgo**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "una metáfora"
+              },
+              {
+                "key": "b",
+                "label": "una rima"
+              },
+              {
+                "key": "c",
+                "label": "un sesgo",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-informativos-r5",
+            "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Cuál es la idea global del texto?",
+            "explanation": "Integra el **problema, la respuesta y los obstáculos**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Colombia busca diversificar su energía, pero enfrenta obstáculos.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Las hidroeléctricas deben cerrarse."
+              },
+              {
+                "key": "c",
+                "label": "El viento es peligroso."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-discontinuos",
+      "title": "Textos discontinuos",
+      "lessons": [
+        {
+          "key": "interpretar-datos",
+          "title": "Interpretar tablas y gráficas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "interpretar-datos-1",
+              "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Qué porcentaje leyó al menos un libro por gusto?",
+              "explanation": "100 − 28 = **72 %**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "72 %",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "28 %"
+                },
+                {
+                  "key": "c",
+                  "label": "41 %"
+                }
+              ]
+            },
+            {
+              "key": "interpretar-datos-2",
+              "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Cuántos estudiantes, aproximadamente, leyeron más de 5 libros?",
+              "explanation": "9 % de 300 = **27**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "27",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "90"
+                },
+                {
+                  "key": "c",
+                  "label": "9"
+                }
+              ]
+            },
+            {
+              "key": "interpretar-datos-3",
+              "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Qué conclusión se apoya en los datos?",
+              "explanation": "69 % leyó 2 o menos. Las demás **generalizan** más allá de la muestra.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los estudiantes rurales leen más."
+                },
+                {
+                  "key": "b",
+                  "label": "Los jóvenes colombianos no leen."
+                },
+                {
+                  "key": "c",
+                  "label": "La mayoría de los encuestados leyó dos libros o menos por gusto.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "interpretar-datos-4",
+              "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Por qué no se puede concluir sobre todos los estudiantes del país?",
+              "explanation": "La **nota** limita el alcance.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque la tabla tiene cuatro filas."
+                },
+                {
+                  "key": "b",
+                  "label": "Porque los porcentajes suman 100."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque la muestra es de tres colegios urbanos de una ciudad.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "interpretar-datos-5",
+              "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\nMás de la mitad de los estudiantes leyó 3 o más libros.",
+              "explanation": "Solo el **31 %** (22 + 9).",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "formatos-mixtos",
+          "title": "Formatos mixtos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "formatos-mixtos-1",
+              "stem": "Un afiche muestra un pulmón negro y la frase \"Cada cigarrillo cuenta\". ¿Qué relación tienen imagen y texto?",
+              "explanation": "La imagen refuerza el **mensaje de advertencia**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se complementan para advertir sobre el daño de fumar.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Se contradicen."
+                },
+                {
+                  "key": "c",
+                  "label": "No tienen relación."
+                }
+              ]
+            },
+            {
+              "key": "formatos-mixtos-2",
+              "stem": "Una gráfica muestra que las ventas subieron \"200 %\", pero el eje empieza en 95. ¿Qué debe hacer el lector?",
+              "explanation": "Las **escalas** pueden engañar.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ignorar el eje."
+                },
+                {
+                  "key": "b",
+                  "label": "Revisar la escala, porque puede exagerar el cambio.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Creer que el cambio es enorme."
+                }
+              ]
+            },
+            {
+              "key": "formatos-mixtos-3",
+              "stem": "¿Qué es un texto mixto?",
+              "explanation": "Combina **lenguaje verbal y visual**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Uno que combina texto e imagen, como un cómic.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Uno sin título."
+                },
+                {
+                  "key": "c",
+                  "label": "Uno escrito en dos idiomas."
+                }
+              ]
+            },
+            {
+              "key": "formatos-mixtos-4",
+              "stem": "Las notas al pie de una tabla pueden limitar las conclusiones posibles.",
+              "explanation": "Como en la encuesta de lectura.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "formatos-mixtos-5",
+              "stem": "Ordena una estrategia para leer un texto discontinuo.",
+              "explanation": "Así se evita concluir de más.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Identificar propósito y emisor"
+                },
+                {
+                  "key": "i2",
+                  "label": "Relacionar imagen y texto"
+                },
+                {
+                  "key": "i3",
+                  "label": "Revisar escalas y notas"
+                },
+                {
+                  "key": "i4",
+                  "label": "Sacar conclusiones apoyadas en los datos"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos discontinuos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-discontinuos-r1",
+            "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Qué grupo es el más numeroso?",
+            "explanation": "Con **41 %**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ninguno"
+              },
+              {
+                "key": "b",
+                "label": "1 o 2 libros",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Más de 5"
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r2",
+            "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Cuántos estudiantes no leyeron ningún libro por gusto?",
+            "explanation": "28 % de 300 = **84**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "120"
+              },
+              {
+                "key": "b",
+                "label": "84",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "28"
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r3",
+            "stem": "Un texto discontinuo se puede leer de forma no lineal.",
+            "explanation": "Se recorre **por partes**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "textos-discontinuos-r4",
+            "stem": "¿Cuál es un error frecuente al leer gráficas?",
+            "explanation": "Hay que limitarse a **lo que muestran**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Leer el título."
+              },
+              {
+                "key": "b",
+                "label": "Mirar las unidades."
+              },
+              {
+                "key": "c",
+                "label": "Concluir más de lo que muestran los datos.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r5",
+            "stem": "¿Qué tipo de texto es una infografía?",
+            "explanation": "Combina formatos: **discontinuo/mixto**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Discontinuo o mixto",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Continuo literario"
+              },
+              {
+                "key": "c",
+                "label": "Dramático"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-en-dialogo",
+      "title": "Comparar textos y evaluar argumentos",
+      "lessons": [
+        {
+          "key": "dos-posturas",
+          "title": "Dos textos, dos posturas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "dos-posturas-1",
+              "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿En qué coinciden ambos textos?",
+              "explanation": "Ambos reconocen un **problema**; difieren en la solución.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El celular no afecta la atención."
+                },
+                {
+                  "key": "b",
+                  "label": "El uso del celular en clase es un problema que requiere alguna medida.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Hay que prohibir todos los aparatos."
+                }
+              ]
+            },
+            {
+              "key": "dos-posturas-2",
+              "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿Qué propone el texto B?",
+              "explanation": "B propone **formación digital**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Eliminar las clases."
+                },
+                {
+                  "key": "b",
+                  "label": "Formación digital para usar el celular con criterio.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Prohibir el celular."
+                }
+              ]
+            },
+            {
+              "key": "dos-posturas-3",
+              "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿Qué palabra del texto A muestra una postura absoluta?",
+              "explanation": "Decir que es \"la **única** forma\" es una afirmación absoluta.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "\"estudios\""
+                },
+                {
+                  "key": "b",
+                  "label": "\"única\"",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "\"clase\""
+                }
+              ]
+            },
+            {
+              "key": "dos-posturas-4",
+              "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿Qué debilidad tiene el texto A?",
+              "explanation": "Descarta otras alternativas: **falso dilema**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Presenta la prohibición como la única opción (falso dilema).",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Es demasiado largo."
+                },
+                {
+                  "key": "c",
+                  "label": "No menciona el celular."
+                }
+              ]
+            },
+            {
+              "key": "dos-posturas-5",
+              "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\nEl texto B rechaza que el celular pueda tener usos educativos.",
+              "explanation": "Dice que **puede ser una herramienta de aprendizaje**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "validez-y-sesgos",
+          "title": "Validez, supuestos y sesgos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "validez-y-sesgos-1",
+              "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿Qué supuesto tiene el texto B?",
+              "explanation": "B supone que **la formación funciona**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que los estudios son falsos."
+                },
+                {
+                  "key": "b",
+                  "label": "Que los estudiantes pueden aprender a usar el celular con criterio.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Que el celular no existe."
+                }
+              ]
+            },
+            {
+              "key": "validez-y-sesgos-2",
+              "stem": "\"Como el ministro lo dijo, debe ser cierto.\" ¿Qué problema tiene?",
+              "explanation": "Es una **falacia de autoridad** si no hay razones.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Es una metáfora."
+                },
+                {
+                  "key": "b",
+                  "label": "Apela a la autoridad sin dar razones.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Es un dato verificable."
+                }
+              ]
+            },
+            {
+              "key": "validez-y-sesgos-3",
+              "stem": "Una conclusión es válida cuando…",
+              "explanation": "La validez depende de la **relación lógica**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "coincide con mi opinión."
+                },
+                {
+                  "key": "b",
+                  "label": "es la más larga."
+                },
+                {
+                  "key": "c",
+                  "label": "se sigue lógicamente de las premisas.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "validez-y-sesgos-4",
+              "stem": "¿Cuáles son preguntas para evaluar un argumento? (marca todas)",
+              "explanation": "Las otras no evalúan el **razonamiento**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "¿Qué supuestos tiene?",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "¿Cuántas palabras usa?"
+                },
+                {
+                  "key": "c",
+                  "label": "¿La conclusión se sigue de las premisas?",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "¿Tiene rima?"
+                }
+              ]
+            },
+            {
+              "key": "validez-y-sesgos-5",
+              "stem": "En la prueba, la respuesta correcta es la mejor sustentada en el texto.",
+              "explanation": "Es la **regla de oro** de Lectura Crítica.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Comparar textos y evaluar argumentos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-en-dialogo-r1",
+            "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿Qué tipo de argumento usa el texto A?",
+            "explanation": "\"Los estudios muestran…\": **evidencia**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Apela a una anécdota personal"
+              },
+              {
+                "key": "b",
+                "label": "Usa una metáfora"
+              },
+              {
+                "key": "c",
+                "label": "Apela a estudios",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-en-dialogo-r2",
+            "stem": "\"O prohibimos el celular o los estudiantes nunca aprenderán.\" Esto es…",
+            "explanation": "Reduce todo a dos opciones: **falso dilema**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "un falso dilema",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "un dato"
+              },
+              {
+                "key": "c",
+                "label": "una analogía válida"
+              }
+            ]
+          },
+          {
+            "key": "textos-en-dialogo-r3",
+            "stem": "Lo que un autor da por cierto sin decirlo es un…",
+            "explanation": "Es un **supuesto**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "verso"
+              },
+              {
+                "key": "b",
+                "label": "título"
+              },
+              {
+                "key": "c",
+                "label": "supuesto",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-en-dialogo-r4",
+            "stem": "Dos textos pueden coincidir en el diagnóstico y diferir en la solución.",
+            "explanation": "Como los textos A y B.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "textos-en-dialogo-r5",
+            "stem": "Ante dos textos opuestos, una pregunta típica de Saber 11 es…",
+            "explanation": "Busca **coincidencias** entre posturas.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "¿Cuál es más largo?"
+              },
+              {
+                "key": "b",
+                "label": "¿Cuál tiene más comas?"
+              },
+              {
+                "key": "c",
+                "label": "¿Qué afirmación aceptarían ambos autores?",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 11.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Qué representa la torre que asoma sobre el agua?",
+        "explanation": "Es un **símbolo** de la memoria.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un faro para lanchas"
+          },
+          {
+            "key": "b",
+            "label": "Una construcción nueva"
+          },
+          {
+            "key": "c",
+            "label": "La memoria de un pueblo que no desaparece del todo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> Cuando la represa inundó el pueblo, mi madre se negó a llevarse las fotos. \"Las cosas que uno ama se quedan donde fueron amadas\", dijo. Durante años, en las sequías, la torre de la iglesia asomaba sobre el agua como un dedo que señalaba algo que nadie quería mirar. Yo iba a verla en lancha. No buscaba recuerdos: buscaba entender por qué mi madre había preferido dejarlos allá abajo, a salvo del olvido de los que se van.\n\n¿Por qué la madre no se llevó las fotos?",
+        "explanation": "Lo dice su frase sobre **las cosas que uno ama**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "No tenía espacio."
+          },
+          {
+            "key": "b",
+            "label": "Creía que los recuerdos debían quedarse donde se vivieron.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Las fotos estaban mojadas."
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\n¿Qué relación establece el texto entre conocimiento y libertad?",
+        "explanation": "Es la **tesis** del texto.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "A mayor comprensión de las causas, mayor libertad.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "No tienen relación."
+          },
+          {
+            "key": "c",
+            "label": "Son opuestos."
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> Se suele creer que la libertad consiste en hacer lo que uno quiere. Pero si mis deseos me fueron impuestos por la publicidad, la costumbre o el miedo, ¿soy libre al seguirlos? Spinoza sostenía que somos libres en la medida en que comprendemos las causas que nos mueven. Según esto, la libertad no sería ausencia de límites, sino conocimiento de ellos: el esclavo que ignora sus cadenas está más atado que quien las conoce y lucha contra ellas.\n\nLa pregunta \"¿soy libre al seguirlos?\" es…",
+        "explanation": "Busca **hacer reflexionar**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "una instrucción."
+          },
+          {
+            "key": "b",
+            "label": "una pregunta de encuesta."
+          },
+          {
+            "key": "c",
+            "label": "una pregunta retórica que cuestiona la idea común de libertad.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Qué porcentaje de la energía eléctrica proviene de hidroeléctricas?",
+        "explanation": "**Cerca del 65 %**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cerca del 65 %",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Cerca del 20 %"
+          },
+          {
+            "key": "c",
+            "label": "El 100 %"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "> **Energías renovables en Colombia**\n>\n> Cerca del 65 % de la energía eléctrica de Colombia proviene de hidroeléctricas. Esto hace que la matriz sea relativamente limpia en emisiones, pero vulnerable: durante el fenómeno de El Niño, la reducción de lluvias baja los embalses y obliga a encender plantas térmicas, más costosas y contaminantes. Por ello, desde 2018 el país ha impulsado parques solares y eólicos, especialmente en La Guajira. Sin embargo, algunos proyectos eólicos han enfrentado retrasos por falta de consulta previa con comunidades wayuu y por dificultades en las líneas de transmisión.\n\n¿Por qué es costoso el fenómeno de El Niño para el sistema eléctrico?",
+        "explanation": "Bajan los embalses y **se encienden térmicas**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Aumenta las lluvias."
+          },
+          {
+            "key": "b",
+            "label": "Obliga a usar plantas térmicas más costosas.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Destruye los parques solares."
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Qué porcentaje leyó de 3 a 5 libros?",
+        "explanation": "**22 %**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "9 %"
+          },
+          {
+            "key": "b",
+            "label": "22 %",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "41 %"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "> **Resultados de una encuesta sobre hábitos de lectura (300 estudiantes de grado 11)**\n>\n> | Libros leídos por gusto en el último año | % de estudiantes |\n> |---|---|\n> | Ninguno | 28 % |\n> | 1 o 2 | 41 % |\n> | 3 a 5 | 22 % |\n> | Más de 5 | 9 % |\n>\n> *Nota: la encuesta se aplicó en tres colegios urbanos de una misma ciudad.*\n\n¿Qué conclusión NO se puede sacar?",
+        "explanation": "La encuesta **no incluyó** estudiantes rurales.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Los estudiantes rurales leen menos que los urbanos.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El 28 % no leyó ningún libro por gusto."
+          },
+          {
+            "key": "c",
+            "label": "El grupo más grande leyó 1 o 2 libros."
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "> **Texto A.** Prohibir los celulares en los colegios es la única forma de recuperar la atención en clase. Los estudios muestran que la sola presencia del teléfono reduce la concentración.\n>\n> **Texto B.** Prohibir es la salida fácil. El celular puede ser una herramienta de aprendizaje si se enseña a usarlo con criterio. Lo que falta no son prohibiciones, sino formación digital.\n\n¿Qué afirmación aceptarían ambos autores?",
+        "explanation": "Ambos reconocen un **problema de atención**.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El celular no tiene ningún efecto."
+          },
+          {
+            "key": "b",
+            "label": "El celular puede afectar la atención en clase si no se regula su uso.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El celular debe prohibirse siempre."
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué competencia evalúa preguntar por el significado de una expresión en su contexto?",
+        "explanation": "Es **contenido local**.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Reflexión y evaluación"
+          },
+          {
+            "key": "b",
+            "label": "Sentido global"
+          },
+          {
+            "key": "c",
+            "label": "Contenidos locales",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Qué competencia evalúa preguntar por la validez de un argumento?",
+        "explanation": "Es **reflexión y evaluación**.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Contenidos locales"
+          },
+          {
+            "key": "b",
+            "label": "Ninguna"
+          },
+          {
+            "key": "c",
+            "label": "Reflexión y evaluación",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Un texto que solo presenta datos favorables a una empresa probablemente tiene…",
+        "explanation": "Selecciona información: **sesgo**.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "una rima"
+          },
+          {
+            "key": "b",
+            "label": "un narrador omnisciente"
+          },
+          {
+            "key": "c",
+            "label": "un sesgo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "¿Qué tipos de texto aparecen en la prueba de Lectura Crítica? (marca todos)",
+        "explanation": "La prueba incluye **continuos y discontinuos**, literarios e informativos.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Literarios",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Recetas de cocina exclusivamente"
+          },
+          {
+            "key": "c",
+            "label": "Discontinuos",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Filosóficos",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Une cada competencia con una pregunta típica.",
+        "explanation": "Las tres competencias de la prueba.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Contenidos locales",
+            "right": "¿Qué significa esta palabra en el párrafo?"
+          },
+          {
+            "key": "p2",
+            "left": "Sentido global",
+            "right": "¿Qué función cumple el tercer párrafo?"
+          },
+          {
+            "key": "p3",
+            "left": "Reflexión y evaluación",
+            "right": "¿Qué supuesto tiene el autor?"
+          }
+        ]
+      },
+      {
+        "key": "final-15",
+        "stem": "Una respuesta que coincide con mi opinión es correcta aunque el texto no la sustente.",
+        "explanation": "Manda el **texto**, no la opinión personal.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-16",
+        "stem": "Ordena el análisis de un texto argumentativo.",
+        "explanation": "De la comprensión a la evaluación.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Identificar el problema"
+          },
+          {
+            "key": "i2",
+            "label": "Identificar la tesis"
+          },
+          {
+            "key": "i3",
+            "label": "Analizar los argumentos"
+          },
+          {
+            "key": "i4",
+            "label": "Evaluar supuestos y validez"
+          }
+        ]
+      }
+    ]
+  }
+}

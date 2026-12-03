@@ -1,0 +1,1411 @@
+{
+  "slug": "matematicas-8",
+  "title": "Matemáticas 8.º: Álgebra y geometría",
+  "summary": "Expresiones algebraicas, productos notables, factorización, ecuaciones con paréntesis, teorema de Pitágoras, volúmenes y probabilidad.",
+  "description": "Un curso para **8.º** que entra de lleno en el **álgebra**: reducir y evaluar expresiones, desarrollar productos notables, factorizar y resolver ecuaciones. En geometría, el teorema de Pitágoras y el volumen de prismas y cilindros.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **8.º**. Tiene 74 actividades.",
+  "area": "matematicas",
+  "grades": [
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-7"
+  ],
+  "objectives": [
+    "Evaluar y reducir expresiones algebraicas.",
+    "Desarrollar productos notables y factorizar.",
+    "Resolver ecuaciones lineales con paréntesis.",
+    "Aplicar el teorema de Pitágoras.",
+    "Calcular volúmenes y probabilidades."
+  ],
+  "glossary": [
+    {
+      "term": "término semejante",
+      "definition": "Términos con la misma parte literal: 3x y −5x."
+    },
+    {
+      "term": "factorizar",
+      "definition": "Escribir una expresión como producto de factores."
+    },
+    {
+      "term": "hipotenusa",
+      "definition": "Lado opuesto al ángulo recto en un triángulo rectángulo."
+    },
+    {
+      "term": "espacio muestral",
+      "definition": "Conjunto de todos los resultados posibles de un experimento."
+    }
+  ],
+  "modules": [
+    {
+      "key": "expresiones-algebraicas",
+      "title": "Expresiones algebraicas",
+      "lessons": [
+        {
+          "key": "evaluar-expresiones",
+          "title": "Evaluar expresiones",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "evaluar-expresiones-1",
+              "stem": "Si x = 2, ¿cuánto vale 5x² − 9x?",
+              "explanation": "5(2)² − 9(2) = 20 − (18) = **2**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "evaluar-expresiones-2",
+              "stem": "Si x = −3, ¿cuánto vale 3x² − 5x?",
+              "explanation": "3(−3)² − 5(−3) = 27 − (−15) = **42**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 42,
+              "tolerance": 0
+            },
+            {
+              "key": "evaluar-expresiones-3",
+              "stem": "Si x = −1, ¿cuánto vale 2x² − 9x?",
+              "explanation": "2(−1)² − 9(−1) = 2 − (−9) = **11**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 11,
+              "tolerance": 0
+            },
+            {
+              "key": "evaluar-expresiones-4",
+              "stem": "Si x = 3, ¿cuánto vale 6x² − 1x?",
+              "explanation": "6(3)² − 1(3) = 54 − (3) = **51**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 51,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "terminos-semejantes",
+          "title": "Reducir términos semejantes",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "terminos-semejantes-1",
+              "stem": "Reduce: 5x + 4y + 3x + 4y",
+              "explanation": "Se suman los coeficientes de cada letra: x: 5 + 3 = 8; y: 4 + 4 = 8. Resultado: **8x + 8y**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "8x + 8y",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "8x + 9y"
+                },
+                {
+                  "key": "c",
+                  "label": "9x + 7y"
+                },
+                {
+                  "key": "d",
+                  "label": "16xy"
+                }
+              ]
+            },
+            {
+              "key": "terminos-semejantes-2",
+              "stem": "Si x = −4, ¿cuánto vale 6x² − 4x?",
+              "explanation": "6(−4)² − 4(−4) = 96 − (−16) = **112**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 112,
+              "tolerance": 0
+            },
+            {
+              "key": "terminos-semejantes-3",
+              "stem": "Reduce: 9x + 2y − 6x − 3y",
+              "explanation": "Se suman los coeficientes de cada letra: x: 9 − 6 = 3; y: 2 − 3 = -1. Resultado: **3x −y**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "11x − 9y"
+                },
+                {
+                  "key": "b",
+                  "label": "3x + 0y"
+                },
+                {
+                  "key": "c",
+                  "label": "2xy"
+                },
+                {
+                  "key": "d",
+                  "label": "3x −y",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "terminos-semejantes-4",
+              "stem": "Si x = 2, ¿cuánto vale 6x² − 5x?",
+              "explanation": "6(2)² − 5(2) = 24 − (10) = **14**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 14,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Expresiones algebraicas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "expresiones-algebraicas-r1",
+            "stem": "Si x = 4, ¿cuánto vale 2x² − 5x?",
+            "explanation": "2(4)² − 5(4) = 32 − (20) = **12**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 12,
+            "tolerance": 0
+          },
+          {
+            "key": "expresiones-algebraicas-r2",
+            "stem": "Reduce: 2x + 5y + 5x + 5y",
+            "explanation": "Se suman los coeficientes de cada letra: x: 2 + 5 = 7; y: 5 + 5 = 10. Resultado: **7x + 10y**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "7x + 10y",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "7x + 11y"
+              },
+              {
+                "key": "c",
+                "label": "17xy"
+              }
+            ]
+          },
+          {
+            "key": "expresiones-algebraicas-r3",
+            "stem": "Si x = 1, ¿cuánto vale 3x² − 1x?",
+            "explanation": "3(1)² − 1(1) = 3 − (1) = **2**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2,
+            "tolerance": 0
+          },
+          {
+            "key": "expresiones-algebraicas-r4",
+            "stem": "Reduce: 3x + 4y + 3x + 1y",
+            "explanation": "Se suman los coeficientes de cada letra: x: 3 + 3 = 6; y: 4 + 1 = 5. Resultado: **6x + 5y**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "6x + 6y"
+              },
+              {
+                "key": "b",
+                "label": "11xy"
+              },
+              {
+                "key": "c",
+                "label": "7x + 4y"
+              },
+              {
+                "key": "d",
+                "label": "6x + 5y",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "productos-y-factorizacion",
+      "title": "Productos notables y factorización",
+      "lessons": [
+        {
+          "key": "productos-notables",
+          "title": "Productos notables",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "productos-notables-1",
+              "stem": "Desarrolla (x + 3)²",
+              "explanation": "(a + b)² = a² + 2ab + b²: **x² + 6x + 9**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "x² + 6x + 9",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "x² − 6x + 9"
+                },
+                {
+                  "key": "c",
+                  "label": "x² + 3x + 9"
+                },
+                {
+                  "key": "d",
+                  "label": "x² + 9"
+                }
+              ]
+            },
+            {
+              "key": "productos-notables-2",
+              "stem": "Desarrolla (x + 4)²",
+              "explanation": "(a + b)² = a² + 2ab + b²: **x² + 8x + 16**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "x² + 4x + 16"
+                },
+                {
+                  "key": "b",
+                  "label": "x² − 8x + 16"
+                },
+                {
+                  "key": "c",
+                  "label": "x² + 8x + 16",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "x² + 16"
+                }
+              ]
+            },
+            {
+              "key": "productos-notables-3",
+              "stem": "Desarrolla (x − 5)²",
+              "explanation": "(a − b)² = a² − 2ab + b²: **x² − 10x + 25**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "x² − 10x + 25",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "x² + 10x + 25"
+                },
+                {
+                  "key": "c",
+                  "label": "x² − 5x + 25"
+                },
+                {
+                  "key": "d",
+                  "label": "x² + 25"
+                }
+              ]
+            },
+            {
+              "key": "productos-notables-4",
+              "stem": "Desarrolla (x + 6)²",
+              "explanation": "(a + b)² = a² + 2ab + b²: **x² + 12x + 36**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "x² + 12x + 36",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "x² + 36"
+                },
+                {
+                  "key": "c",
+                  "label": "x² + 6x + 36"
+                },
+                {
+                  "key": "d",
+                  "label": "x² − 12x + 36"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "factorizacion",
+          "title": "Factorizar",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "factorizacion-1",
+              "stem": "Factoriza: 24x² + 54x",
+              "explanation": "El factor común es 6x: **6x(4x + 9)**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "6x(4x + 9)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "6(4x² + 9)"
+                },
+                {
+                  "key": "c",
+                  "label": "x(24x + 54x)"
+                },
+                {
+                  "key": "d",
+                  "label": "24x(x + 9)"
+                }
+              ]
+            },
+            {
+              "key": "factorizacion-2",
+              "stem": "Factoriza: x² − 144",
+              "explanation": "Diferencia de cuadrados: a² − b² = (a + b)(a − b). Aquí: **(x + 12)(x − 12)**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "(x − 12)²"
+                },
+                {
+                  "key": "b",
+                  "label": "(x + 12)²"
+                },
+                {
+                  "key": "c",
+                  "label": "(x + 12)(x − 12)",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "x(x − 144)"
+                }
+              ]
+            },
+            {
+              "key": "factorizacion-3",
+              "stem": "Factoriza: 28x² + 14x",
+              "explanation": "El factor común es 7x: **7x(4x + 2)**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "x(28x + 14x)"
+                },
+                {
+                  "key": "b",
+                  "label": "7x(4x + 2)",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "7(4x² + 2)"
+                },
+                {
+                  "key": "d",
+                  "label": "28x(x + 2)"
+                }
+              ]
+            },
+            {
+              "key": "factorizacion-4",
+              "stem": "Factoriza: x² − 4",
+              "explanation": "Diferencia de cuadrados: a² − b² = (a + b)(a − b). Aquí: **(x + 2)(x − 2)**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "(x − 2)²"
+                },
+                {
+                  "key": "b",
+                  "label": "(x + 2)²"
+                },
+                {
+                  "key": "c",
+                  "label": "(x + 2)(x − 2)",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "x(x − 4)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Productos notables y factorización",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "productos-y-factorizacion-r1",
+            "stem": "Desarrolla (x − 8)²",
+            "explanation": "(a − b)² = a² − 2ab + b²: **x² − 16x + 64**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "x² − 8x + 64"
+              },
+              {
+                "key": "b",
+                "label": "x² − 16x + 64",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "x² + 16x + 64"
+              },
+              {
+                "key": "d",
+                "label": "x² + 64"
+              }
+            ]
+          },
+          {
+            "key": "productos-y-factorizacion-r2",
+            "stem": "Factoriza: 40x² + 40x",
+            "explanation": "El factor común es 8x: **8x(5x + 5)**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "40x(x + 5)"
+              },
+              {
+                "key": "b",
+                "label": "8(5x² + 5)"
+              },
+              {
+                "key": "c",
+                "label": "8x(5x + 5)",
+                "correct": true
+              },
+              {
+                "key": "d",
+                "label": "x(40x + 40x)"
+              }
+            ]
+          },
+          {
+            "key": "productos-y-factorizacion-r3",
+            "stem": "Factoriza: x² − 4",
+            "explanation": "Diferencia de cuadrados: a² − b² = (a + b)(a − b). Aquí: **(x + 2)(x − 2)**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "x(x − 4)"
+              },
+              {
+                "key": "b",
+                "label": "(x − 2)²"
+              },
+              {
+                "key": "c",
+                "label": "(x + 2)²"
+              },
+              {
+                "key": "d",
+                "label": "(x + 2)(x − 2)",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "productos-y-factorizacion-r4",
+            "stem": "Desarrolla (x − 9)²",
+            "explanation": "(a − b)² = a² − 2ab + b²: **x² − 18x + 81**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "x² − 18x + 81",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "x² + 81"
+              },
+              {
+                "key": "c",
+                "label": "x² − 9x + 81"
+              },
+              {
+                "key": "d",
+                "label": "x² + 18x + 81"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "ecuaciones-lineales",
+      "title": "Ecuaciones lineales",
+      "lessons": [
+        {
+          "key": "ecuaciones-con-parentesis",
+          "title": "Ecuaciones con paréntesis",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "ecuaciones-con-parentesis-1",
+              "stem": "Resuelve: 3(x + 1) − 3 = −18",
+              "explanation": "3x + 3 − 3 = −18 → 3x = −18 → x = **−6**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -6,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-con-parentesis-2",
+              "stem": "Resuelve: 3(x + 1) − 4 = 23",
+              "explanation": "3x + 3 − 4 = 23 → 3x = 24 → x = **8**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-con-parentesis-3",
+              "stem": "Resuelve: 3(x + 6) − 3 = 9",
+              "explanation": "3x + 18 − 3 = 9 → 3x = −6 → x = **−2**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -2,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-con-parentesis-4",
+              "stem": "Resuelve: 2(x + 5) − 1 = 23",
+              "explanation": "2x + 10 − 1 = 23 → 2x = 14 → x = **7**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "problemas-con-ecuaciones",
+          "title": "Problemas con ecuaciones",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "problemas-con-ecuaciones-1",
+              "stem": "Resuelve: 8x + 1 = 17",
+              "explanation": "8x = 17 − 1 = 16 → x = 16 ÷ 8 = **2**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "problemas-con-ecuaciones-2",
+              "stem": "Resuelve: 5(x + 6) − 8 = 7",
+              "explanation": "5x + 30 − 8 = 7 → 5x = −15 → x = **−3**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -3,
+              "tolerance": 0
+            },
+            {
+              "key": "problemas-con-ecuaciones-3",
+              "stem": "Resuelve: 8x − 9 = 47",
+              "explanation": "8x = 47 + 9 = 56 → x = 56 ÷ 8 = **7**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            },
+            {
+              "key": "problemas-con-ecuaciones-4",
+              "stem": "Un rectángulo tiene un largo que es 5 cm mayor que su ancho y su perímetro es 50 cm. Si x es el ancho, ¿qué ecuación sirve?",
+              "explanation": "Perímetro = 2·ancho + 2·largo = **2x + 2(x + 5) = 50** → x = 10 cm.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2x + 2(x + 5) = 50",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "x(x + 5) = 50"
+                },
+                {
+                  "key": "c",
+                  "label": "x + (x + 5) = 50"
+                },
+                {
+                  "key": "d",
+                  "label": "2x + 5 = 50"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ecuaciones lineales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ecuaciones-lineales-r1",
+            "stem": "Resuelve: 5(x + 5) − 4 = 11",
+            "explanation": "5x + 25 − 4 = 11 → 5x = −10 → x = **−2**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -2,
+            "tolerance": 0
+          },
+          {
+            "key": "ecuaciones-lineales-r2",
+            "stem": "Resuelve: 2x + 9 = 11",
+            "explanation": "2x = 11 − 9 = 2 → x = 2 ÷ 2 = **1**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1,
+            "tolerance": 0
+          },
+          {
+            "key": "ecuaciones-lineales-r3",
+            "stem": "Resuelve: 2(x + 2) − 7 = 1",
+            "explanation": "2x + 4 − 7 = 1 → 2x = 4 → x = **2**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2,
+            "tolerance": 0
+          },
+          {
+            "key": "ecuaciones-lineales-r4",
+            "stem": "Resuelve: 9x + 1 = −80",
+            "explanation": "9x = −80 − 1 = −81 → x = −81 ÷ 9 = **−9**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -9,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "pitagoras-y-volumen",
+      "title": "Pitágoras y volúmenes",
+      "lessons": [
+        {
+          "key": "teorema-de-pitagoras",
+          "title": "Teorema de Pitágoras",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "teorema-de-pitagoras-1",
+              "stem": "Los catetos de un triángulo rectángulo miden 3 y 4 cm. ¿Cuánto mide la hipotenusa?",
+              "explanation": "c² = 3² + 4² = 25 → c = **5 cm**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 5,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            {
+              "key": "teorema-de-pitagoras-2",
+              "stem": "Los catetos de un triángulo rectángulo miden 9 y 12 cm. ¿Cuánto mide la hipotenusa?",
+              "explanation": "c² = 9² + 12² = 225 → c = **15 cm**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 15,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            {
+              "key": "teorema-de-pitagoras-3",
+              "stem": "Una escalera de 15 m se apoya en una pared con la base a 9 m. ¿A qué altura llega?",
+              "explanation": "h² = 15² − 9² = 144 → h = **12 m**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0,
+              "unit": "m"
+            },
+            {
+              "key": "teorema-de-pitagoras-4",
+              "stem": "Una escalera de 20 m se apoya en una pared con la base a 12 m. ¿A qué altura llega?",
+              "explanation": "h² = 20² − 12² = 256 → h = **16 m**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 16,
+              "tolerance": 0,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "key": "volumen-prismas-cilindros",
+          "title": "Volumen de prismas y cilindros",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "volumen-prismas-cilindros-1",
+              "stem": "Un tanque tiene forma de prisma rectangular de 9 m × 12 m de base y 16 m de alto. ¿Cuál es su volumen?",
+              "explanation": "V = área de la base × altura = 108 × 16 = **1728 m³**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 1728,
+              "tolerance": 0,
+              "unit": "m³"
+            },
+            {
+              "key": "volumen-prismas-cilindros-2",
+              "stem": "¿Cuál es el volumen de un cilindro de radio 6 cm y altura 11 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "V = π·r²·h = 3,14 × 36 × 11 = **1.243,44 cm³**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 1243.44,
+              "tolerance": 0.01,
+              "unit": "cm³"
+            },
+            {
+              "key": "volumen-prismas-cilindros-3",
+              "stem": "Un tanque tiene forma de prisma rectangular de 5 m × 10 m de base y 4 m de alto. ¿Cuál es su volumen?",
+              "explanation": "V = área de la base × altura = 50 × 4 = **200 m³**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 200,
+              "tolerance": 0,
+              "unit": "m³"
+            },
+            {
+              "key": "volumen-prismas-cilindros-4",
+              "stem": "¿Cuál es el volumen de un cilindro de radio 3 cm y altura 12 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "V = π·r²·h = 3,14 × 9 × 12 = **339,12 cm³**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 339.12,
+              "tolerance": 0.01,
+              "unit": "cm³"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Pitágoras y volúmenes",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "pitagoras-y-volumen-r1",
+            "stem": "Los catetos de un triángulo rectángulo miden 8 y 15 cm. ¿Cuánto mide la hipotenusa?",
+            "explanation": "c² = 8² + 15² = 289 → c = **17 cm**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 17,
+            "tolerance": 0,
+            "unit": "cm"
+          },
+          {
+            "key": "pitagoras-y-volumen-r2",
+            "stem": "Un tanque tiene forma de prisma rectangular de 12 m × 5 m de base y 6 m de alto. ¿Cuál es su volumen?",
+            "explanation": "V = área de la base × altura = 60 × 6 = **360 m³**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 360,
+            "tolerance": 0,
+            "unit": "m³"
+          },
+          {
+            "key": "pitagoras-y-volumen-r3",
+            "stem": "¿Cuál es el volumen de un cilindro de radio 3 cm y altura 8 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+            "explanation": "V = π·r²·h = 3,14 × 9 × 8 = **226,08 cm³**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 226.08,
+            "tolerance": 0.01,
+            "unit": "cm³"
+          },
+          {
+            "key": "pitagoras-y-volumen-r4",
+            "stem": "Los catetos de un triángulo rectángulo miden 3 y 4 cm. ¿Cuánto mide la hipotenusa?",
+            "explanation": "c² = 3² + 4² = 25 → c = **5 cm**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 5,
+            "tolerance": 0,
+            "unit": "cm"
+          }
+        ]
+      }
+    },
+    {
+      "key": "probabilidad-y-datos",
+      "title": "Probabilidad y datos",
+      "lessons": [
+        {
+          "key": "espacio-muestral",
+          "title": "Espacio muestral y probabilidad",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "espacio-muestral-1",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un 6?",
+              "explanation": "Casos favorables: 1 de 6. P = 1/6 = **1/6**.",
+              "difficulty": 3,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/3"
+                },
+                {
+                  "key": "b",
+                  "label": "1/2"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "5/6"
+                }
+              ]
+            },
+            {
+              "key": "espacio-muestral-2",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un múltiplo de 3?",
+              "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+              "difficulty": 3,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2/3"
+                },
+                {
+                  "key": "b",
+                  "label": "1/3",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "1/2"
+                }
+              ]
+            },
+            {
+              "key": "espacio-muestral-3",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número mayor que 4?",
+              "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+              "difficulty": 3,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2/3"
+                },
+                {
+                  "key": "b",
+                  "label": "1/2"
+                },
+                {
+                  "key": "c",
+                  "label": "1/3",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "espacio-muestral-4",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número primo?",
+              "explanation": "Casos favorables: 3 de 6. P = 3/6 = **1/2**.",
+              "difficulty": 3,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/2",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "2/3"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "analizar-datos",
+          "title": "Analizar datos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "analizar-datos-1",
+              "stem": "En una encuesta a 20 estudiantes, 14 prefieren el fútbol. ¿Qué porcentaje es?",
+              "explanation": "Frecuencia relativa = 14/20 = 0,70 → **70 %**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 70,
+              "tolerance": 0.01,
+              "unit": "%"
+            },
+            {
+              "key": "analizar-datos-2",
+              "stem": "Halla la mediana de: 6, 28, 20, 15, 17",
+              "explanation": "Ordenados: 6, 15, 17, 20, 28. El dato central es **17**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 17,
+              "tolerance": 0
+            },
+            {
+              "key": "analizar-datos-3",
+              "stem": "En una encuesta a 25 estudiantes, 3 prefieren el fútbol. ¿Qué porcentaje es?",
+              "explanation": "Frecuencia relativa = 3/25 = 0,12 → **12 %**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0.01,
+              "unit": "%"
+            },
+            {
+              "key": "analizar-datos-4",
+              "stem": "Halla la mediana de: 5, 28, 26, 25, 10, 26, 7",
+              "explanation": "Ordenados: 5, 7, 10, 25, 26, 26, 28. El dato central es **25**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 25,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Probabilidad y datos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "probabilidad-y-datos-r1",
+            "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número primo?",
+            "explanation": "Casos favorables: 3 de 6. P = 3/6 = **1/2**.",
+            "difficulty": 3,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1/2",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "2/3"
+              },
+              {
+                "key": "c",
+                "label": "1/6"
+              }
+            ]
+          },
+          {
+            "key": "probabilidad-y-datos-r2",
+            "stem": "En una encuesta a 25 estudiantes, 9 prefieren el fútbol. ¿Qué porcentaje es?",
+            "explanation": "Frecuencia relativa = 9/25 = 0,36 → **36 %**.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 36,
+            "tolerance": 0.01,
+            "unit": "%"
+          },
+          {
+            "key": "probabilidad-y-datos-r3",
+            "stem": "Halla la mediana de: 15, 18, 20, 22, 28, 10, 18",
+            "explanation": "Ordenados: 10, 15, 18, 18, 20, 22, 28. El dato central es **18**.",
+            "difficulty": 4,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 18,
+            "tolerance": 0
+          },
+          {
+            "key": "probabilidad-y-datos-r4",
+            "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número mayor que 4?",
+            "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+            "difficulty": 4,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1/2"
+              },
+              {
+                "key": "b",
+                "label": "1/3",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "2/3"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 8.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Si x = 6, ¿cuánto vale 5x² − 6x?",
+        "explanation": "5(6)² − 6(6) = 180 − (36) = **144**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 144,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Reduce: 2x + 7y + 3x − 2y",
+        "explanation": "Se suman los coeficientes de cada letra: x: 2 + 3 = 5; y: 7 − 2 = 5. Resultado: **5x + 5y**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "9x + 1y"
+          },
+          {
+            "key": "b",
+            "label": "10xy"
+          },
+          {
+            "key": "c",
+            "label": "5x + 5y",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "5x + 6y"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Desarrolla (x + 7)²",
+        "explanation": "(a + b)² = a² + 2ab + b²: **x² + 14x + 49**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "x² − 14x + 49"
+          },
+          {
+            "key": "b",
+            "label": "x² + 14x + 49",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "x² + 7x + 49"
+          },
+          {
+            "key": "d",
+            "label": "x² + 49"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Factoriza: 9x² + 24x",
+        "explanation": "El factor común es 3x: **3x(3x + 8)**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "3x(3x + 8)",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "x(9x + 24x)"
+          },
+          {
+            "key": "c",
+            "label": "9x(x + 8)"
+          },
+          {
+            "key": "d",
+            "label": "3(3x² + 8)"
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Factoriza: x² − 81",
+        "explanation": "Diferencia de cuadrados: a² − b² = (a + b)(a − b). Aquí: **(x + 9)(x − 9)**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "(x + 9)(x − 9)",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "(x − 9)²"
+          },
+          {
+            "key": "c",
+            "label": "(x + 9)²"
+          },
+          {
+            "key": "d",
+            "label": "x(x − 81)"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Resuelve: 2(x + 1) − 3 = −13",
+        "explanation": "2x + 2 − 3 = −13 → 2x = −12 → x = **−6**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": -6,
+        "tolerance": 0
+      },
+      {
+        "key": "final-7",
+        "stem": "Los catetos de un triángulo rectángulo miden 5 y 12 cm. ¿Cuánto mide la hipotenusa?",
+        "explanation": "c² = 5² + 12² = 169 → c = **13 cm**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 13,
+        "tolerance": 0,
+        "unit": "cm"
+      },
+      {
+        "key": "final-8",
+        "stem": "Un tanque tiene forma de prisma rectangular de 9 m × 10 m de base y 13 m de alto. ¿Cuál es su volumen?",
+        "explanation": "V = área de la base × altura = 90 × 13 = **1170 m³**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 1170,
+        "tolerance": 0,
+        "unit": "m³"
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Cuál es el volumen de un cilindro de radio 5 cm y altura 4 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+        "explanation": "V = π·r²·h = 3,14 × 25 × 4 = **314,00 cm³**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 314,
+        "tolerance": 0.01,
+        "unit": "cm³"
+      },
+      {
+        "key": "final-10",
+        "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un múltiplo de 3?",
+        "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "1/2"
+          },
+          {
+            "key": "b",
+            "label": "2/3"
+          },
+          {
+            "key": "c",
+            "label": "1/3",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "Resuelve: 4x + 12 = 12",
+        "explanation": "4x = 12 − 12 = 0 → x = 0 ÷ 4 = **0**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 0,
+        "tolerance": 0
+      },
+      {
+        "key": "final-12",
+        "stem": "En una encuesta a 50 estudiantes, 40 prefieren el fútbol. ¿Qué porcentaje es?",
+        "explanation": "Frecuencia relativa = 40/50 = 0,80 → **80 %**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 80,
+        "tolerance": 0.01,
+        "unit": "%"
+      },
+      {
+        "key": "final-13",
+        "stem": "(x + 3)² = x² + 9",
+        "explanation": "Falta el doble producto: (x + 3)² = x² **+ 6x** + 9.",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-14",
+        "stem": "¿En cuál triángulo se puede aplicar el teorema de Pitágoras?",
+        "explanation": "Pitágoras solo vale en **triángulos rectángulos** (con un ángulo de 90°).",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "En triángulos con un ángulo obtuso"
+          },
+          {
+            "key": "b",
+            "label": "Solo en triángulos equiláteros"
+          },
+          {
+            "key": "c",
+            "label": "En cualquier triángulo"
+          },
+          {
+            "key": "d",
+            "label": "En uno con un ángulo de 90°",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

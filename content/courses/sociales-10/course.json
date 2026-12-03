@@ -1,0 +1,2009 @@
+{
+  "slug": "sociales-10",
+  "title": "Sociales 10.º: Globalización, conflicto y paz",
+  "summary": "Globalización y comercio internacional, ideologías políticas, el conflicto armado colombiano y la construcción de paz, diversidad cultural y análisis de perspectivas para 10.º.",
+  "description": "Un curso para **10.º** que analiza la **globalización**, las grandes **ideologías políticas**, el **conflicto armado** colombiano y el **Acuerdo de Paz** de 2016, y entrena la capacidad de comprender distintas **perspectivas** frente a un problema, como en Saber 11.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **10.º**. Tiene 85 actividades.",
+  "area": "sociales",
+  "grades": [
+    10
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-2"
+  ],
+  "prerequisites": [
+    "sociales-9"
+  ],
+  "objectives": [
+    "Explicar la globalización y sus efectos.",
+    "Diferenciar ideologías políticas.",
+    "Analizar causas y actores del conflicto armado.",
+    "Comprender el Acuerdo de Paz y los derechos de las víctimas.",
+    "Identificar intereses y perspectivas en un conflicto social."
+  ],
+  "glossary": [
+    {
+      "term": "globalización",
+      "definition": "Proceso de creciente interconexión económica, cultural y tecnológica entre países."
+    },
+    {
+      "term": "TLC",
+      "definition": "Tratado de libre comercio: acuerdo para reducir aranceles entre países."
+    },
+    {
+      "term": "justicia transicional",
+      "definition": "Mecanismos para pasar de un conflicto a la paz garantizando verdad, justicia, reparación y no repetición."
+    },
+    {
+      "term": "consulta previa",
+      "definition": "Derecho de los pueblos étnicos a ser consultados sobre medidas que los afectan."
+    }
+  ],
+  "modules": [
+    {
+      "key": "globalizacion",
+      "title": "Globalización",
+      "lessons": [
+        {
+          "key": "que-es-la-globalizacion",
+          "title": "¿Qué es la globalización?",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "que-es-la-globalizacion-1",
+              "stem": "¿Qué es la globalización?",
+              "explanation": "Es la **interdependencia** creciente.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La creciente interconexión entre países",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un tratado de paz"
+                },
+                {
+                  "key": "c",
+                  "label": "El aislamiento de los países"
+                }
+              ]
+            },
+            {
+              "key": "que-es-la-globalizacion-2",
+              "stem": "¿Desde cuándo se aceleró la globalización?",
+              "explanation": "Tras el fin de la Guerra Fría, en los **90**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Desde 2050"
+                },
+                {
+                  "key": "b",
+                  "label": "Desde la Edad Media"
+                },
+                {
+                  "key": "c",
+                  "label": "Desde los años 90",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "que-es-la-globalizacion-3",
+              "stem": "¿Cuáles son dimensiones de la globalización? (marca todas)",
+              "explanation": "El feudalismo es un sistema **medieval**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Feudal"
+                },
+                {
+                  "key": "b",
+                  "label": "Económica",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cultural",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Tecnológica",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "que-es-la-globalizacion-4",
+              "stem": "¿Qué organismo regula el comercio internacional?",
+              "explanation": "La **Organización Mundial del Comercio**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El ICBF"
+                },
+                {
+                  "key": "b",
+                  "label": "La OMC",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La FIFA"
+                }
+              ]
+            },
+            {
+              "key": "que-es-la-globalizacion-5",
+              "stem": "Escuchar música de otros países en plataformas digitales es una expresión de la globalización cultural.",
+              "explanation": "Es circulación **cultural global**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "efectos-de-la-globalizacion",
+          "title": "Oportunidades y riesgos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "efectos-de-la-globalizacion-1",
+              "stem": "¿Qué es un TLC?",
+              "explanation": "Un **tratado de libre comercio**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un impuesto nuevo"
+                },
+                {
+                  "key": "b",
+                  "label": "Un tratado para reducir aranceles entre países",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un canal de televisión"
+                }
+              ]
+            },
+            {
+              "key": "efectos-de-la-globalizacion-2",
+              "stem": "¿Qué riesgo trae la globalización para pequeños productores?",
+              "explanation": "Enfrentan **competencia desigual**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Perder el idioma"
+                },
+                {
+                  "key": "b",
+                  "label": "Competir con importaciones más baratas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No poder sembrar"
+                }
+              ]
+            },
+            {
+              "key": "efectos-de-la-globalizacion-3",
+              "stem": "¿Con qué país firmó Colombia un TLC vigente desde 2012?",
+              "explanation": "Con **Estados Unidos**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Estados Unidos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Rusia"
+                },
+                {
+                  "key": "c",
+                  "label": "Australia"
+                }
+              ]
+            },
+            {
+              "key": "efectos-de-la-globalizacion-4",
+              "stem": "La pandemia de covid-19 mostró que…",
+              "explanation": "Un problema local se volvió **global**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "los problemas pueden volverse globales rápidamente",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "la globalización terminó"
+                },
+                {
+                  "key": "c",
+                  "label": "los países están aislados"
+                }
+              ]
+            },
+            {
+              "key": "efectos-de-la-globalizacion-5",
+              "stem": "La globalización tiene efectos positivos y negativos.",
+              "explanation": "Tiene **oportunidades y riesgos**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Globalización",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "globalizacion-r1",
+            "stem": "¿Qué tipo de empresa opera en muchos países?",
+            "explanation": "Es una **multinacional**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Feudal"
+              },
+              {
+                "key": "b",
+                "label": "Multinacional",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Familiar local"
+              }
+            ]
+          },
+          {
+            "key": "globalizacion-r2",
+            "stem": "¿Qué tecnología impulsó la globalización desde los 90?",
+            "explanation": "**Internet**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La imprenta"
+              },
+              {
+                "key": "b",
+                "label": "La máquina de vapor"
+              },
+              {
+                "key": "c",
+                "label": "Internet",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "globalizacion-r3",
+            "stem": "Los TLC benefician por igual a todos los sectores de la economía.",
+            "explanation": "Benefician a unos y **afectan a otros**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "globalizacion-r4",
+            "stem": "Un riesgo cultural de la globalización es…",
+            "explanation": "Puede **homogeneizar** culturas.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "la desaparición de internet"
+              },
+              {
+                "key": "b",
+                "label": "el aumento de lenguas indígenas"
+              },
+              {
+                "key": "c",
+                "label": "la pérdida de identidades locales",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "ideologias-politicas",
+      "title": "Ideologías políticas",
+      "lessons": [
+        {
+          "key": "grandes-ideologias",
+          "title": "Liberalismo, socialismo y conservadurismo",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "grandes-ideologias-1",
+              "stem": "¿Qué ideología defiende principalmente las libertades individuales y el mercado con un Estado limitado?",
+              "explanation": "Esa idea corresponde al **liberalismo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Conservadurismo"
+                },
+                {
+                  "key": "b",
+                  "label": "Socialdemocracia"
+                },
+                {
+                  "key": "c",
+                  "label": "Liberalismo",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Socialismo"
+                }
+              ]
+            },
+            {
+              "key": "grandes-ideologias-2",
+              "stem": "¿Qué ideología defiende principalmente la igualdad y un fuerte control del Estado sobre la economía?",
+              "explanation": "Esa idea corresponde al **socialismo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Socialdemocracia"
+                },
+                {
+                  "key": "b",
+                  "label": "Anarquismo"
+                },
+                {
+                  "key": "c",
+                  "label": "Socialismo",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Conservadurismo"
+                }
+              ]
+            },
+            {
+              "key": "grandes-ideologias-3",
+              "stem": "¿Qué ideología defiende principalmente la tradición y las instituciones establecidas?",
+              "explanation": "Esa idea corresponde al **conservadurismo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Socialdemocracia"
+                },
+                {
+                  "key": "b",
+                  "label": "Conservadurismo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Anarquismo"
+                },
+                {
+                  "key": "d",
+                  "label": "Liberalismo"
+                }
+              ]
+            },
+            {
+              "key": "grandes-ideologias-4",
+              "stem": "¿Qué ideología defiende principalmente el mercado con un Estado de bienestar fuerte?",
+              "explanation": "Esa idea corresponde al **socialdemocracia**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Socialismo"
+                },
+                {
+                  "key": "b",
+                  "label": "Liberalismo"
+                },
+                {
+                  "key": "c",
+                  "label": "Anarquismo"
+                },
+                {
+                  "key": "d",
+                  "label": "Socialdemocracia",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grandes-ideologias-5",
+              "stem": "¿Qué ideología defiende principalmente la eliminación de toda forma de Estado?",
+              "explanation": "Esa idea corresponde al **anarquismo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Socialismo"
+                },
+                {
+                  "key": "b",
+                  "label": "Liberalismo"
+                },
+                {
+                  "key": "c",
+                  "label": "Conservadurismo"
+                },
+                {
+                  "key": "d",
+                  "label": "Anarquismo",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "izquierda-y-derecha",
+          "title": "Izquierda, derecha y democracia",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "izquierda-y-derecha-1",
+              "stem": "¿Dónde nacieron los términos \"izquierda\" y \"derecha\" en política?",
+              "explanation": "Por la ubicación de los diputados en **1789**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En la Guerra Fría"
+                },
+                {
+                  "key": "b",
+                  "label": "En la antigua Roma"
+                },
+                {
+                  "key": "c",
+                  "label": "En la Asamblea francesa de 1789",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "izquierda-y-derecha-2",
+              "stem": "¿Qué suele priorizar la izquierda?",
+              "explanation": "Prioriza la **igualdad**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La igualdad y la intervención del Estado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La eliminación de impuestos"
+                },
+                {
+                  "key": "c",
+                  "label": "La monarquía"
+                }
+              ]
+            },
+            {
+              "key": "izquierda-y-derecha-3",
+              "stem": "¿Qué es inaceptable en una democracia, sin importar la ideología?",
+              "explanation": "La **violencia** es inaceptable.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Votar"
+                },
+                {
+                  "key": "b",
+                  "label": "Debatir"
+                },
+                {
+                  "key": "c",
+                  "label": "Usar la violencia para imponer ideas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "izquierda-y-derecha-4",
+              "stem": "Las ideologías políticas forman un espectro con posiciones intermedias.",
+              "explanation": "Existe el **centro** y matices.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "izquierda-y-derecha-5",
+              "stem": "Un partido propone bajar impuestos y reducir el tamaño del Estado. ¿Hacia dónde se ubica?",
+              "explanation": "Prioriza la **libertad económica**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hacia el anarquismo puro"
+                },
+                {
+                  "key": "b",
+                  "label": "Hacia la izquierda"
+                },
+                {
+                  "key": "c",
+                  "label": "Hacia la derecha",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ideologías políticas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ideologias-politicas-r1",
+            "stem": "¿Qué ideología combina mercado y Estado de bienestar?",
+            "explanation": "La **socialdemocracia**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Absolutismo"
+              },
+              {
+                "key": "b",
+                "label": "Socialdemocracia",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Anarquismo"
+              }
+            ]
+          },
+          {
+            "key": "ideologias-politicas-r2",
+            "stem": "¿Qué ideología rechaza toda forma de Estado?",
+            "explanation": "El **anarquismo**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Conservadurismo"
+              },
+              {
+                "key": "b",
+                "label": "Anarquismo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Liberalismo"
+              }
+            ]
+          },
+          {
+            "key": "ideologias-politicas-r3",
+            "stem": "En democracia pueden convivir distintas ideologías.",
+            "explanation": "Si respetan **las reglas y los derechos**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "ideologias-politicas-r4",
+            "stem": "¿Qué valor prioriza el liberalismo clásico?",
+            "explanation": "La **libertad individual**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La propiedad colectiva"
+              },
+              {
+                "key": "b",
+                "label": "La libertad individual",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El poder absoluto del rey"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "conflicto-armado",
+      "title": "El conflicto armado colombiano",
+      "lessons": [
+        {
+          "key": "causas-y-actores",
+          "title": "Causas y actores",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "causas-y-actores-1",
+              "stem": "¿Cuáles son causas del conflicto armado colombiano? (marca todas)",
+              "explanation": "Son causas **internas** del país.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Narcotráfico",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Exclusión política",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Desigualdad en la tenencia de la tierra",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La Revolución industrial inglesa"
+                }
+              ]
+            },
+            {
+              "key": "causas-y-actores-2",
+              "stem": "¿Qué hecho victimizante afectó a más personas en Colombia?",
+              "explanation": "El **desplazamiento forzado**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El desplazamiento forzado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los terremotos"
+                },
+                {
+                  "key": "c",
+                  "label": "Las inundaciones"
+                }
+              ]
+            },
+            {
+              "key": "causas-y-actores-3",
+              "stem": "¿Qué grupo armado ilegal se desmovilizó entre 2003 y 2006?",
+              "explanation": "Las **AUC**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El ELN"
+                },
+                {
+                  "key": "b",
+                  "label": "Las AUC (paramilitares)",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El ejército nacional"
+                }
+              ]
+            },
+            {
+              "key": "causas-y-actores-4",
+              "stem": "¿Qué guerrilla firmó la paz en 1990 y participó en la Asamblea Constituyente?",
+              "explanation": "El **M-19**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las FARC"
+                },
+                {
+                  "key": "b",
+                  "label": "El ELN"
+                },
+                {
+                  "key": "c",
+                  "label": "El M-19",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "causas-y-actores-5",
+              "stem": "La población civil fue la principal víctima del conflicto armado.",
+              "explanation": "Hay más de **9 millones** de víctimas registradas.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "acuerdo-de-paz",
+          "title": "El Acuerdo de Paz de 2016",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "acuerdo-de-paz-1",
+              "stem": "¿En qué año se firmó el Acuerdo de Paz con las FARC?",
+              "explanation": "En **2016**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2016",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "1991"
+                },
+                {
+                  "key": "c",
+                  "label": "1958"
+                }
+              ]
+            },
+            {
+              "key": "acuerdo-de-paz-2",
+              "stem": "¿Qué es la JEP?",
+              "explanation": "Es la **Jurisdicción Especial para la Paz**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una empresa"
+                },
+                {
+                  "key": "b",
+                  "label": "La Jurisdicción Especial para la Paz",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un partido político"
+                }
+              ]
+            },
+            {
+              "key": "acuerdo-de-paz-3",
+              "stem": "¿Qué ganó en el plebiscito de 2016?",
+              "explanation": "Ganó el **\"No\"**; luego se renegoció.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El \"Sí\", por amplio margen"
+                },
+                {
+                  "key": "b",
+                  "label": "No hubo plebiscito"
+                },
+                {
+                  "key": "c",
+                  "label": "El \"No\", por estrecho margen",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "acuerdo-de-paz-4",
+              "stem": "¿Qué derechos busca garantizar el sistema para las víctimas? (marca todos)",
+              "explanation": "Son los cuatro **derechos de las víctimas**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Olvido obligatorio"
+                },
+                {
+                  "key": "b",
+                  "label": "No repetición",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Verdad",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Justicia",
+                  "correct": true
+                },
+                {
+                  "key": "e",
+                  "label": "Reparación",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "acuerdo-de-paz-5",
+              "stem": "Ordena estos hechos.",
+              "explanation": "Así avanzó el proceso de **paz**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Negociación en La Habana"
+                },
+                {
+                  "key": "i2",
+                  "label": "Plebiscito (octubre de 2016)"
+                },
+                {
+                  "key": "i3",
+                  "label": "Renegociación y firma del Acuerdo"
+                },
+                {
+                  "key": "i4",
+                  "label": "Implementación"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El conflicto armado colombiano",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "conflicto-armado-r1",
+            "stem": "¿Qué punto del Acuerdo de Paz trata el campo?",
+            "explanation": "La **reforma rural integral**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Política monetaria"
+              },
+              {
+                "key": "b",
+                "label": "Reforma rural integral",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Participación deportiva"
+              }
+            ]
+          },
+          {
+            "key": "conflicto-armado-r2",
+            "stem": "¿Qué entidad busca esclarecer lo ocurrido en el conflicto?",
+            "explanation": "La **Comisión de la Verdad**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La DIAN"
+              },
+              {
+                "key": "b",
+                "label": "La Comisión de la Verdad",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La Federación de Cafeteros"
+              }
+            ]
+          },
+          {
+            "key": "conflicto-armado-r3",
+            "stem": "El narcotráfico financió a varios actores armados.",
+            "explanation": "Fue un **combustible** del conflicto.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "conflicto-armado-r4",
+            "stem": "¿Qué es la justicia transicional?",
+            "explanation": "Así se define.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un tipo de impuesto"
+              },
+              {
+                "key": "b",
+                "label": "Mecanismos para pasar del conflicto a la paz garantizando derechos de las víctimas",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Una justicia solo para delitos de tránsito"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "diversidad-cultural",
+      "title": "Diversidad y derechos étnicos",
+      "lessons": [
+        {
+          "key": "pueblos-etnicos",
+          "title": "Pueblos étnicos de Colombia",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "pueblos-etnicos-1",
+              "stem": "¿Qué ley reconoce territorios colectivos a comunidades negras?",
+              "explanation": "La **Ley 70 de 1993**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El Código de Hammurabi"
+                },
+                {
+                  "key": "b",
+                  "label": "La Ley 70 de 1993",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La Ley de Tránsito"
+                }
+              ]
+            },
+            {
+              "key": "pueblos-etnicos-2",
+              "stem": "¿Qué pueblo es considerado el primer pueblo libre de América?",
+              "explanation": "**San Basilio de Palenque**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cartagena"
+                },
+                {
+                  "key": "b",
+                  "label": "San Basilio de Palenque",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Popayán"
+                }
+              ]
+            },
+            {
+              "key": "pueblos-etnicos-3",
+              "stem": "¿Qué es la consulta previa?",
+              "explanation": "Es un **derecho fundamental colectivo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un examen escolar"
+                },
+                {
+                  "key": "b",
+                  "label": "El derecho de los pueblos étnicos a ser consultados sobre proyectos que los afectan",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Una encuesta comercial"
+                }
+              ]
+            },
+            {
+              "key": "pueblos-etnicos-4",
+              "stem": "¿Cómo se llaman los territorios colectivos indígenas?",
+              "explanation": "**Resguardos**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Encomiendas"
+                },
+                {
+                  "key": "b",
+                  "label": "Resguardos",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Feudos"
+                }
+              ]
+            },
+            {
+              "key": "pueblos-etnicos-5",
+              "stem": "Las lenguas indígenas son oficiales en sus territorios.",
+              "explanation": "Lo establece el **artículo 10** de la Constitución.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "perspectivas-en-conflicto",
+          "title": "Analizar perspectivas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "perspectivas-en-conflicto-1",
+              "stem": "> En un municipio, la alcaldía quiere construir una vía que conecte veredas aisladas con el casco urbano. Los campesinos la apoyan porque podrán sacar sus cosechas. Una comunidad indígena se opone porque la vía atravesaría un territorio sagrado y no fueron consultados. Un grupo ambientalista advierte que la obra afectaría un nacimiento de agua.\n\n¿Qué interés defienden los campesinos?",
+              "explanation": "Buscan **conectividad** para sus productos.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Poder sacar sus cosechas al mercado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Proteger el territorio sagrado"
+                },
+                {
+                  "key": "c",
+                  "label": "Proteger el nacimiento de agua"
+                }
+              ]
+            },
+            {
+              "key": "perspectivas-en-conflicto-2",
+              "stem": "> En un municipio, la alcaldía quiere construir una vía que conecte veredas aisladas con el casco urbano. Los campesinos la apoyan porque podrán sacar sus cosechas. Una comunidad indígena se opone porque la vía atravesaría un territorio sagrado y no fueron consultados. Un grupo ambientalista advierte que la obra afectaría un nacimiento de agua.\n\n¿Qué derecho reclama la comunidad indígena?",
+              "explanation": "No fueron **consultados**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El derecho al voto"
+                },
+                {
+                  "key": "b",
+                  "label": "La consulta previa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La libertad de cultos únicamente"
+                }
+              ]
+            },
+            {
+              "key": "perspectivas-en-conflicto-3",
+              "stem": "> En un municipio, la alcaldía quiere construir una vía que conecte veredas aisladas con el casco urbano. Los campesinos la apoyan porque podrán sacar sus cosechas. Una comunidad indígena se opone porque la vía atravesaría un territorio sagrado y no fueron consultados. Un grupo ambientalista advierte que la obra afectaría un nacimiento de agua.\n\n¿Qué preocupación tiene el grupo ambientalista?",
+              "explanation": "Le preocupa el **agua**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El precio del pasaje"
+                },
+                {
+                  "key": "b",
+                  "label": "El horario escolar"
+                },
+                {
+                  "key": "c",
+                  "label": "La afectación de un nacimiento de agua",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "perspectivas-en-conflicto-4",
+              "stem": "> En un municipio, la alcaldía quiere construir una vía que conecte veredas aisladas con el casco urbano. Los campesinos la apoyan porque podrán sacar sus cosechas. Una comunidad indígena se opone porque la vía atravesaría un territorio sagrado y no fueron consultados. Un grupo ambientalista advierte que la obra afectaría un nacimiento de agua.\n\n¿Cuál sería una solución que busque conciliar intereses?",
+              "explanation": "Busca **equilibrar** derechos e intereses.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hacer la consulta previa y estudiar un trazado alternativo que proteja el agua",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Construir la vía sin consultar a nadie"
+                },
+                {
+                  "key": "c",
+                  "label": "Cancelar todo sin escuchar a los campesinos"
+                }
+              ]
+            },
+            {
+              "key": "perspectivas-en-conflicto-5",
+              "stem": "> En un municipio, la alcaldía quiere construir una vía que conecte veredas aisladas con el casco urbano. Los campesinos la apoyan porque podrán sacar sus cosechas. Una comunidad indígena se opone porque la vía atravesaría un territorio sagrado y no fueron consultados. Un grupo ambientalista advierte que la obra afectaría un nacimiento de agua.\n\nEn este caso, solo uno de los actores tiene argumentos válidos.",
+              "explanation": "Todos tienen **intereses legítimos**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Diversidad y derechos étnicos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "diversidad-cultural-r1",
+            "stem": "¿Qué artículo reconoce las lenguas indígenas como oficiales en sus territorios?",
+            "explanation": "El **artículo 10**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El artículo 10",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El artículo 1"
+              },
+              {
+                "key": "c",
+                "label": "El artículo 103"
+              }
+            ]
+          },
+          {
+            "key": "diversidad-cultural-r2",
+            "stem": "¿Qué lengua se habla en San Basilio de Palenque, además del español?",
+            "explanation": "El **palenquero**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El palenquero",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El wayuunaiki"
+              },
+              {
+                "key": "c",
+                "label": "El creole"
+              }
+            ]
+          },
+          {
+            "key": "diversidad-cultural-r3",
+            "stem": "Analizar un conflicto social implica reconocer los intereses de todos los actores.",
+            "explanation": "Es la base del **análisis de perspectivas**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "diversidad-cultural-r4",
+            "stem": "¿Cuál es el primer paso para analizar un conflicto social?",
+            "explanation": "Identificar a los **actores**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Identificar a los actores",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Ignorar las diferencias"
+              },
+              {
+                "key": "c",
+                "label": "Elegir un culpable"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "ciudadania-global",
+      "title": "Ciudadanía y problemas globales",
+      "lessons": [
+        {
+          "key": "migraciones",
+          "title": "Migraciones",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "migraciones-1",
+              "stem": "¿Cuáles son causas de la migración? (marca todas)",
+              "explanation": "El cambio de horario no causa migraciones.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El cambio de horario"
+                },
+                {
+                  "key": "b",
+                  "label": "Buscar empleo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Desastres ambientales",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Huir de la violencia",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "migraciones-2",
+              "stem": "¿Qué es la xenofobia?",
+              "explanation": "Es el rechazo a los **extranjeros**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El miedo a los aviones"
+                },
+                {
+                  "key": "b",
+                  "label": "El estudio de los idiomas"
+                },
+                {
+                  "key": "c",
+                  "label": "El rechazo o el odio hacia los extranjeros",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "migraciones-3",
+              "stem": "¿Qué medida tomó Colombia en 2021 para migrantes venezolanos?",
+              "explanation": "El **Estatuto Temporal de Protección**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Prohibir la entrada de colombianos"
+                },
+                {
+                  "key": "b",
+                  "label": "Cerrar todas las fronteras para siempre"
+                },
+                {
+                  "key": "c",
+                  "label": "El Estatuto Temporal de Protección",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "migraciones-4",
+              "stem": "¿Cuántos migrantes venezolanos, aproximadamente, ha recibido Colombia?",
+              "explanation": "Cerca de **3 millones**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguno"
+                },
+                {
+                  "key": "b",
+                  "label": "Cerca de 3 millones",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cerca de 300"
+                }
+              ]
+            },
+            {
+              "key": "migraciones-5",
+              "stem": "Colombia es a la vez un país de emigración e inmigración.",
+              "explanation": "Muchos colombianos emigran y muchos venezolanos **llegan**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "cambio-climatico",
+          "title": "Cambio climático y responsabilidad",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "cambio-climatico-1",
+              "stem": "¿Qué acuerdo internacional de 2015 busca limitar el calentamiento global?",
+              "explanation": "El **Acuerdo de París**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El Acuerdo de París",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El Acuerdo de La Habana"
+                },
+                {
+                  "key": "c",
+                  "label": "El Tratado de Versalles"
+                }
+              ]
+            },
+            {
+              "key": "cambio-climatico-2",
+              "stem": "¿Cuál es la principal fuente de emisiones en Colombia?",
+              "explanation": "La **deforestación**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La energía nuclear"
+                },
+                {
+                  "key": "b",
+                  "label": "La deforestación y el uso del suelo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Las fábricas de aviones"
+                }
+              ]
+            },
+            {
+              "key": "cambio-climatico-3",
+              "stem": "¿Qué plantea la justicia climática?",
+              "explanation": "La responsabilidad es **diferenciada**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que solo los pobres deben actuar"
+                },
+                {
+                  "key": "b",
+                  "label": "Que nadie es responsable"
+                },
+                {
+                  "key": "c",
+                  "label": "Que quienes más contaminaron tienen mayor responsabilidad",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "cambio-climatico-4",
+              "stem": "¿Cuáles son gases de efecto invernadero? (marca todos)",
+              "explanation": "El oxígeno no es gas de efecto invernadero.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dióxido de carbono (CO₂)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Oxígeno puro del aire"
+                },
+                {
+                  "key": "c",
+                  "label": "Metano",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "cambio-climatico-5",
+              "stem": "El cambio climático afecta más a las poblaciones vulnerables.",
+              "explanation": "Por eso se habla de **justicia climática**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ciudadanía y problemas globales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ciudadania-global-r1",
+            "stem": "Una persona que deja su país por persecución política es…",
+            "explanation": "Huye de **persecución**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "turista"
+              },
+              {
+                "key": "b",
+                "label": "refugiada o solicitante de asilo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "empresario"
+              }
+            ]
+          },
+          {
+            "key": "ciudadania-global-r2",
+            "stem": "¿Qué meta tiene el Acuerdo de París?",
+            "explanation": "Menos de **2 °C**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Aumentar el uso de carbón"
+              },
+              {
+                "key": "b",
+                "label": "Limitar el calentamiento global a menos de 2 °C",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Eliminar todos los árboles"
+              }
+            ]
+          },
+          {
+            "key": "ciudadania-global-r3",
+            "stem": "La xenofobia es una forma de discriminación.",
+            "explanation": "Rechaza a las personas por ser **extranjeras**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "ciudadania-global-r4",
+            "stem": "¿Qué acción local ayuda contra el cambio climático en Colombia?",
+            "explanation": "**Frenar la deforestación**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Talar más bosques"
+              },
+              {
+                "key": "b",
+                "label": "Frenar la deforestación",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Quemar más carbón"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 10.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué es la globalización?",
+        "explanation": "Es la **interdependencia** global.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El aislamiento económico"
+          },
+          {
+            "key": "b",
+            "label": "Una ideología política"
+          },
+          {
+            "key": "c",
+            "label": "La creciente interdependencia entre países",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué riesgo de la globalización afecta a pequeños campesinos?",
+        "explanation": "Compiten **en desventaja**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El aumento de los aranceles"
+          },
+          {
+            "key": "b",
+            "label": "La competencia con importaciones baratas",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La desaparición de los mercados"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué ideología defiende la propiedad colectiva y la igualdad?",
+        "explanation": "El **socialismo**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Socialismo",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Conservadurismo"
+          },
+          {
+            "key": "c",
+            "label": "Liberalismo"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué ideología defiende la tradición y el orden?",
+        "explanation": "El **conservadurismo**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Socialismo"
+          },
+          {
+            "key": "b",
+            "label": "Anarquismo"
+          },
+          {
+            "key": "c",
+            "label": "Conservadurismo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuál es una causa estructural del conflicto armado colombiano?",
+        "explanation": "La **concentración de la tierra**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La desigualdad en la tenencia de la tierra",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El clima tropical"
+          },
+          {
+            "key": "c",
+            "label": "La música vallenata"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Con qué grupo firmó el Gobierno el Acuerdo de Paz de 2016?",
+        "explanation": "Con las **FARC-EP**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Las AUC"
+          },
+          {
+            "key": "b",
+            "label": "Las FARC-EP",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El M-19"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué entidad juzga los crímenes más graves del conflicto según el Acuerdo?",
+        "explanation": "La **JEP**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Registraduría"
+          },
+          {
+            "key": "b",
+            "label": "La JEP",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El Concejo municipal"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué derecho tienen los pueblos étnicos frente a proyectos en sus territorios?",
+        "explanation": "La **consulta previa**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La consulta previa",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El derecho al olvido"
+          },
+          {
+            "key": "c",
+            "label": "La revocatoria"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "> En un municipio, la alcaldía quiere construir una vía que conecte veredas aisladas con el casco urbano. Los campesinos la apoyan porque podrán sacar sus cosechas. Una comunidad indígena se opone porque la vía atravesaría un territorio sagrado y no fueron consultados. Un grupo ambientalista advierte que la obra afectaría un nacimiento de agua.\n\n¿Qué actores tienen intereses en este conflicto?",
+        "explanation": "Son **cuatro actores** con intereses distintos.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Solo los ambientalistas"
+          },
+          {
+            "key": "b",
+            "label": "Campesinos, comunidad indígena, ambientalistas y alcaldía",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Solo la alcaldía"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué es la xenofobia?",
+        "explanation": "Es **discriminación** contra extranjeros.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Amor por los viajes"
+          },
+          {
+            "key": "b",
+            "label": "Un tipo de migración"
+          },
+          {
+            "key": "c",
+            "label": "Rechazo a los extranjeros",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Qué acuerdo busca limitar el calentamiento global?",
+        "explanation": "El **Acuerdo de París**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Frente Nacional"
+          },
+          {
+            "key": "b",
+            "label": "El Pacto de Varsovia"
+          },
+          {
+            "key": "c",
+            "label": "El Acuerdo de París",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "El Acuerdo de Paz incluyó un punto sobre las víctimas.",
+        "explanation": "El **punto 5**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-13",
+        "stem": "¿Qué derechos tienen las víctimas del conflicto? (marca todos)",
+        "explanation": "Verdad, justicia, reparación y **no repetición**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Verdad",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Venganza"
+          },
+          {
+            "key": "c",
+            "label": "Reparación",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Justicia",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Une cada término con su definición.",
+        "explanation": "Conceptos clave del curso.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "TLC",
+            "right": "tratado para reducir aranceles"
+          },
+          {
+            "key": "p2",
+            "left": "Resguardo",
+            "right": "territorio colectivo indígena"
+          },
+          {
+            "key": "p3",
+            "left": "JEP",
+            "right": "tribunal de justicia transicional"
+          }
+        ]
+      },
+      {
+        "key": "final-15",
+        "stem": "Ordena los pasos para analizar un conflicto social.",
+        "explanation": "Del diagnóstico a la **solución**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Identificar actores"
+          },
+          {
+            "key": "i2",
+            "label": "Reconocer intereses"
+          },
+          {
+            "key": "i3",
+            "label": "Detectar derechos en juego"
+          },
+          {
+            "key": "i4",
+            "label": "Proponer soluciones"
+          }
+        ]
+      }
+    ]
+  }
+}

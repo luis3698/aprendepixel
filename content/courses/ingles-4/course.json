@@ -1,0 +1,1247 @@
+{
+  "slug": "ingles-4",
+  "title": "Inglés 4.º: My day, my town and sports",
+  "summary": "Rutinas diarias con presente simple, decir la hora, lugares del pueblo y la ciudad, deportes y frecuencia en inglés para 4.º.",
+  "description": "Un curso para **4.º** que describe en inglés la **rutina diaria** con el presente simple, aprende a decir la **hora**, nombra los **lugares** del pueblo o la ciudad y habla de **deportes** y gustos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **4.º**. Tiene 50 actividades.",
+  "area": "ingles",
+  "grades": [
+    4
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [
+    "ingles-3"
+  ],
+  "objectives": [
+    "Describir rutinas con el presente simple (I / he / she).",
+    "Preguntar y decir la hora.",
+    "Nombrar lugares de la ciudad y dar ubicaciones sencillas.",
+    "Hablar de deportes y actividades favoritas."
+  ],
+  "glossary": [
+    {
+      "term": "routine",
+      "definition": "Rutina."
+    },
+    {
+      "term": "o'clock",
+      "definition": "En punto (para la hora)."
+    },
+    {
+      "term": "hospital",
+      "definition": "Hospital."
+    },
+    {
+      "term": "play",
+      "definition": "Jugar (deportes o juegos)."
+    }
+  ],
+  "modules": [
+    {
+      "key": "daily-routine",
+      "title": "La rutina diaria",
+      "lessons": [
+        {
+          "key": "present-simple",
+          "title": "Present simple",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "present-simple-1",
+              "stem": "Completa: \"She ___ up at seven.\"",
+              "explanation": "Con **she**, el verbo lleva -s: **gets**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "getting"
+                },
+                {
+                  "key": "b",
+                  "label": "get"
+                },
+                {
+                  "key": "c",
+                  "label": "gets",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "present-simple-2",
+              "stem": "Completa: \"I ___ to school by bike.\"",
+              "explanation": "Con **I** no se agrega -s: **go**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "go",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "goes"
+                },
+                {
+                  "key": "c",
+                  "label": "going"
+                }
+              ]
+            },
+            {
+              "key": "present-simple-3",
+              "stem": "¿Qué significa **I have breakfast**?",
+              "explanation": "**have breakfast** = desayunar.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Almuerzo"
+                },
+                {
+                  "key": "b",
+                  "label": "Me acuesto"
+                },
+                {
+                  "key": "c",
+                  "label": "Desayuno",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reading-a-routine",
+          "title": "Reading: Sara’s day",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "reading-a-routine-1",
+              "stem": "> **Sara's day**\n>\n> Sara lives in Pereira. She gets up at six o'clock. She has breakfast with her family: arepa, eggs and hot chocolate. She goes to school by bus. In the afternoon, she does her homework and plays basketball. She goes to bed at nine o'clock.\n\nWhere does Sara live?",
+              "explanation": "She lives **in Pereira**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In Bogotá"
+                },
+                {
+                  "key": "b",
+                  "label": "In Cali"
+                },
+                {
+                  "key": "c",
+                  "label": "In Pereira",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reading-a-routine-2",
+              "stem": "> **Sara's day**\n>\n> Sara lives in Pereira. She gets up at six o'clock. She has breakfast with her family: arepa, eggs and hot chocolate. She goes to school by bus. In the afternoon, she does her homework and plays basketball. She goes to bed at nine o'clock.\n\nHow does Sara go to school?",
+              "explanation": "She goes to school **by bus**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "By bike"
+                },
+                {
+                  "key": "b",
+                  "label": "By bus",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "On foot"
+                }
+              ]
+            },
+            {
+              "key": "reading-a-routine-3",
+              "stem": "> **Sara's day**\n>\n> Sara lives in Pereira. She gets up at six o'clock. She has breakfast with her family: arepa, eggs and hot chocolate. She goes to school by bus. In the afternoon, she does her homework and plays basketball. She goes to bed at nine o'clock.\n\nSara plays basketball in the morning.",
+              "explanation": "She plays basketball **in the afternoon**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La rutina diaria",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "daily-routine-r1",
+            "stem": "Completa: \"He ___ TV after school.\"",
+            "explanation": "Verbos terminados en -ch llevan **-es**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "watches",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "watch"
+              },
+              {
+                "key": "c",
+                "label": "watching"
+              }
+            ]
+          },
+          {
+            "key": "daily-routine-r2",
+            "stem": "> **Sara's day**\n>\n> Sara lives in Pereira. She gets up at six o'clock. She has breakfast with her family: arepa, eggs and hot chocolate. She goes to school by bus. In the afternoon, she does her homework and plays basketball. She goes to bed at nine o'clock.\n\nWhat time does Sara go to bed?",
+            "explanation": "**At nine o'clock**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "At six o'clock"
+              },
+              {
+                "key": "b",
+                "label": "At nine o'clock",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "At noon"
+              }
+            ]
+          },
+          {
+            "key": "daily-routine-r3",
+            "stem": "Ordena la rutina de un día normal.",
+            "explanation": "Levantarse, desayunar, ir al colegio y acostarse.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "get up"
+              },
+              {
+                "key": "i2",
+                "label": "have breakfast"
+              },
+              {
+                "key": "i3",
+                "label": "go to school"
+              },
+              {
+                "key": "i4",
+                "label": "go to bed"
+              }
+            ]
+          },
+          {
+            "key": "daily-routine-r4",
+            "stem": "En presente simple, con **she** el verbo lleva -s.",
+            "explanation": "Ejemplo: *she plays*.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "telling-the-time",
+      "title": "La hora",
+      "lessons": [
+        {
+          "key": "what-time-is-it",
+          "title": "What time is it?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "what-time-is-it-1",
+              "stem": "¿Cómo se dice 3:00?",
+              "explanation": "En punto: **o'clock**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "It's half past three."
+                },
+                {
+                  "key": "b",
+                  "label": "It's quarter to three."
+                },
+                {
+                  "key": "c",
+                  "label": "It's three o'clock.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "what-time-is-it-2",
+              "stem": "¿Qué hora es **half past ten**?",
+              "explanation": "**half past** = y media: 10:30.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "10:15"
+                },
+                {
+                  "key": "b",
+                  "label": "9:30"
+                },
+                {
+                  "key": "c",
+                  "label": "10:30",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "what-time-is-it-3",
+              "stem": "¿Qué hora es **quarter past four**?",
+              "explanation": "**quarter past** = y cuarto: 4:15.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "3:45"
+                },
+                {
+                  "key": "b",
+                  "label": "4:15",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "4:45"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "schedule",
+          "title": "My schedule",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "schedule-1",
+              "stem": "Según el horario, ¿a qué hora desayuna? **I have breakfast at…**",
+              "explanation": "6:30 = **half past six**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "half past six",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "seven o'clock"
+                },
+                {
+                  "key": "c",
+                  "label": "six o'clock"
+                }
+              ]
+            },
+            {
+              "key": "schedule-2",
+              "stem": "¿Qué significa **have lunch**?",
+              "explanation": "**lunch** = almuerzo.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Desayunar"
+                },
+                {
+                  "key": "b",
+                  "label": "Almorzar",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cenar"
+                }
+              ]
+            },
+            {
+              "key": "schedule-3",
+              "stem": "Une cada hora con su forma en inglés.",
+              "explanation": "Formas de decir la **hora**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "8:00",
+                  "right": "eight o'clock"
+                },
+                {
+                  "key": "p2",
+                  "left": "8:30",
+                  "right": "half past eight"
+                },
+                {
+                  "key": "p3",
+                  "left": "8:15",
+                  "right": "quarter past eight"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La hora",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "telling-the-time-r1",
+            "stem": "¿Cómo preguntas la hora?",
+            "explanation": "**What time is it?**",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "What time is it?",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Where are you?"
+              },
+              {
+                "key": "c",
+                "label": "How old are you?"
+              }
+            ]
+          },
+          {
+            "key": "telling-the-time-r2",
+            "stem": "¿Qué hora es **quarter to nine**?",
+            "explanation": "Un cuarto para las nueve: **8:45**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "9:15"
+              },
+              {
+                "key": "b",
+                "label": "9:45"
+              },
+              {
+                "key": "c",
+                "label": "8:45",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "telling-the-time-r3",
+            "stem": "¿Cómo se dice 12:30?",
+            "explanation": "12:30 = **half past twelve**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "quarter past twelve"
+              },
+              {
+                "key": "b",
+                "label": "half past twelve",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "twelve o'clock"
+              }
+            ]
+          },
+          {
+            "key": "telling-the-time-r4",
+            "stem": "**o'clock** se usa para las horas en punto.",
+            "explanation": "Ejemplo: *five o'clock*.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "places-in-town",
+      "title": "Lugares del pueblo y la ciudad",
+      "lessons": [
+        {
+          "key": "places",
+          "title": "Places in town",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "places-1",
+              "stem": "¿Dónde haces esto? **I borrow books.**",
+              "explanation": "I borrow books. → en la **library**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "library",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "hospital"
+                },
+                {
+                  "key": "c",
+                  "label": "bakery"
+                }
+              ]
+            },
+            {
+              "key": "places-2",
+              "stem": "¿Dónde haces esto? **I buy bread.**",
+              "explanation": "I buy bread. → en la **bakery**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "library"
+                },
+                {
+                  "key": "b",
+                  "label": "bakery",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "hospital"
+                }
+              ]
+            },
+            {
+              "key": "places-3",
+              "stem": "¿Dónde haces esto? **I see a doctor.**",
+              "explanation": "I see a doctor. → en la **hospital**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "bakery"
+                },
+                {
+                  "key": "b",
+                  "label": "library"
+                },
+                {
+                  "key": "c",
+                  "label": "hospital",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "prepositions-of-place",
+          "title": "Where is it?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "prepositions-of-place-1",
+              "stem": "¿Qué significa **next to**?",
+              "explanation": "**next to** = al lado de.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Encima de"
+                },
+                {
+                  "key": "b",
+                  "label": "Al lado de",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Detrás de"
+                }
+              ]
+            },
+            {
+              "key": "prepositions-of-place-2",
+              "stem": "¿Qué significa **behind**?",
+              "explanation": "**behind** = detrás de.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Entre"
+                },
+                {
+                  "key": "b",
+                  "label": "Frente a"
+                },
+                {
+                  "key": "c",
+                  "label": "Detrás de",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "prepositions-of-place-3",
+              "stem": "\"The bakery is ___ the bank and the park.\" (entre)",
+              "explanation": "**between** = entre.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "behind"
+                },
+                {
+                  "key": "b",
+                  "label": "next"
+                },
+                {
+                  "key": "c",
+                  "label": "between",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Lugares del pueblo y la ciudad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "places-in-town-r1",
+            "stem": "¿Cómo se dice **biblioteca** en inglés?",
+            "explanation": "Biblioteca = **library**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "bookstore"
+              },
+              {
+                "key": "b",
+                "label": "bakery"
+              },
+              {
+                "key": "c",
+                "label": "library",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "places-in-town-r2",
+            "stem": "¿Qué significa **in front of**?",
+            "explanation": "**in front of** = frente a.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Lejos de"
+              },
+              {
+                "key": "b",
+                "label": "Detrás de"
+              },
+              {
+                "key": "c",
+                "label": "Frente a",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "places-in-town-r3",
+            "stem": "¿Dónde compras comida? **At the…**",
+            "explanation": "En el **supermarket**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "library"
+              },
+              {
+                "key": "b",
+                "label": "bank"
+              },
+              {
+                "key": "c",
+                "label": "supermarket",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "places-in-town-r4",
+            "stem": "**hospital** se escribe igual en inglés y en español.",
+            "explanation": "Pero se pronuncia **diferente**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "sports-and-free-time",
+      "title": "Deportes y tiempo libre",
+      "lessons": [
+        {
+          "key": "sports",
+          "title": "Sports",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sports-1",
+              "stem": "Completa: \"I ___ soccer with my friends.\"",
+              "explanation": "Deportes con balón: **play**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "play",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "go"
+                },
+                {
+                  "key": "c",
+                  "label": "do"
+                }
+              ]
+            },
+            {
+              "key": "sports-2",
+              "stem": "Completa: \"We ___ swimming on Saturdays.\"",
+              "explanation": "Actividades con -ing: **go**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "play"
+                },
+                {
+                  "key": "b",
+                  "label": "have"
+                },
+                {
+                  "key": "c",
+                  "label": "go",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sports-3",
+              "stem": "¿Qué deporte practica Egan Bernal?",
+              "explanation": "Egan Bernal es **ciclista**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cycling",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Tennis"
+                },
+                {
+                  "key": "c",
+                  "label": "Swimming"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "how-often",
+          "title": "How often?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "how-often-1",
+              "stem": "¿Qué significa **never**?",
+              "explanation": "**never** = nunca.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Nunca",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Siempre"
+                },
+                {
+                  "key": "c",
+                  "label": "A veces"
+                }
+              ]
+            },
+            {
+              "key": "how-often-2",
+              "stem": "Ordena de más frecuente a menos frecuente.",
+              "explanation": "De 100 % a 0 %.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "always"
+                },
+                {
+                  "key": "i2",
+                  "label": "usually"
+                },
+                {
+                  "key": "i3",
+                  "label": "sometimes"
+                },
+                {
+                  "key": "i4",
+                  "label": "never"
+                }
+              ]
+            },
+            {
+              "key": "how-often-3",
+              "stem": "¿Cuál oración está bien?",
+              "explanation": "El adverbio va **antes del verbo**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sometimes I tennis play."
+                },
+                {
+                  "key": "b",
+                  "label": "I sometimes play tennis.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "I play sometimes tennis."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Deportes y tiempo libre",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "sports-and-free-time-r1",
+            "stem": "¿Qué significa **always**?",
+            "explanation": "**always** = siempre.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Siempre",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "A veces"
+              },
+              {
+                "key": "c",
+                "label": "Nunca"
+              }
+            ]
+          },
+          {
+            "key": "sports-and-free-time-r2",
+            "stem": "Completa: \"They ___ cycling every weekend.\"",
+            "explanation": "**go cycling**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "go",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "are"
+              },
+              {
+                "key": "c",
+                "label": "play"
+              }
+            ]
+          },
+          {
+            "key": "sports-and-free-time-r3",
+            "stem": "¿Qué deportista colombiana es campeona de BMX?",
+            "explanation": "**Mariana Pajón**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Mariana Pajón",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Shakira"
+              },
+              {
+                "key": "c",
+                "label": "Sofía Vergara"
+              }
+            ]
+          },
+          {
+            "key": "sports-and-free-time-r4",
+            "stem": "**sometimes** significa \"a veces\".",
+            "explanation": "**sometimes** = a veces.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 4.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Completa: \"My brother ___ to school at seven.\"",
+        "explanation": "Con **he**: **goes**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "go"
+          },
+          {
+            "key": "b",
+            "label": "going"
+          },
+          {
+            "key": "c",
+            "label": "goes",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> **Sara's day**\n>\n> Sara lives in Pereira. She gets up at six o'clock. She has breakfast with her family: arepa, eggs and hot chocolate. She goes to school by bus. In the afternoon, she does her homework and plays basketball. She goes to bed at nine o'clock.\n\nWhat does Sara have for breakfast?",
+        "explanation": "She has **arepa, eggs and hot chocolate**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Rice and chicken"
+          },
+          {
+            "key": "b",
+            "label": "Arepa, eggs and hot chocolate",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Bread and milk"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué hora es **half past two**?",
+        "explanation": "**half past two** = 2:30.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "2:30",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "1:30"
+          },
+          {
+            "key": "c",
+            "label": "2:15"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Cómo se dice 6:00?",
+        "explanation": "En punto: **o'clock**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "It's quarter to six."
+          },
+          {
+            "key": "b",
+            "label": "It's half past six."
+          },
+          {
+            "key": "c",
+            "label": "It's six o'clock.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Dónde ves a un médico?",
+        "explanation": "En el **hospital**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "At the hospital",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "At the bakery"
+          },
+          {
+            "key": "c",
+            "label": "At the park"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué significa **between**?",
+        "explanation": "**between** = entre.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Debajo"
+          },
+          {
+            "key": "b",
+            "label": "Entre",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Detrás"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Completa: \"She ___ basketball after school.\"",
+        "explanation": "Con **she**: **plays**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "go"
+          },
+          {
+            "key": "b",
+            "label": "plays",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "play"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuál oración está bien escrita?",
+        "explanation": "El adverbio va **antes del verbo**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "I never eat onions.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "I eat never onions."
+          },
+          {
+            "key": "c",
+            "label": "Never I onions eat."
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Cuáles son lugares de la ciudad? (marca todos)",
+        "explanation": "Breakfast es comida y Monday es un **día**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "breakfast"
+          },
+          {
+            "key": "b",
+            "label": "Monday"
+          },
+          {
+            "key": "c",
+            "label": "library",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "bank",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "park",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "Escribe en inglés la pregunta \"¿Qué hora es?\" (sin signos)",
+        "explanation": "**What time is it?**",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "short_text",
+        "accepted": [
+          "what time is it",
+          "What time is it?",
+          "What time is it"
+        ]
+      }
+    ]
+  }
+}

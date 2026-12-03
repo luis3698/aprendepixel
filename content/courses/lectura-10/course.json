@@ -1,0 +1,1955 @@
+{
+  "slug": "lectura-10",
+  "title": "Lectura 10.º: Clásicos, filosofía y discurso",
+  "summary": "Tragedia griega, el Quijote, textos filosóficos, divulgación científica, análisis del discurso y las tres competencias de lectura crítica para 10.º.",
+  "description": "Un curso para **10.º** que lee **clásicos universales** (Sófocles, Cervantes), se adentra en **textos filosóficos** y de divulgación científica, analiza cómo los discursos construyen sentido y practica las tres competencias que evalúa la prueba de Lectura Crítica.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **10.º**. Tiene 85 actividades.",
+  "area": "lectura",
+  "grades": [
+    10
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-2"
+  ],
+  "prerequisites": [
+    "lectura-9"
+  ],
+  "objectives": [
+    "Analizar el conflicto trágico en obras clásicas.",
+    "Interpretar el Quijote y su crítica a los libros de caballerías.",
+    "Comprender textos filosóficos y sus problemas.",
+    "Evaluar textos de divulgación científica.",
+    "Aplicar las competencias de lectura crítica: contenidos locales, sentido global y reflexión."
+  ],
+  "glossary": [
+    {
+      "term": "tragedia",
+      "definition": "Obra dramática con un conflicto grave que termina en desgracia."
+    },
+    {
+      "term": "alegoría",
+      "definition": "Relato que representa ideas abstractas por medio de imágenes o personajes."
+    },
+    {
+      "term": "divulgación científica",
+      "definition": "Texto que explica conocimientos científicos para el público general."
+    },
+    {
+      "term": "enunciador",
+      "definition": "Quien produce un discurso, con una intención y una perspectiva."
+    }
+  ],
+  "modules": [
+    {
+      "key": "clasicos-universales",
+      "title": "Clásicos universales",
+      "lessons": [
+        {
+          "key": "tragedia-griega",
+          "title": "La tragedia griega",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "tragedia-griega-1",
+              "stem": "> **Antígona** (Sófocles, siglo V a. C., resumen)\n>\n> Tras la guerra civil de Tebas, el rey Creonte prohíbe enterrar a Polinices, a quien considera traidor. Su hermana, Antígona, desobedece: afirma que las leyes no escritas de los dioses —que ordenan honrar a los muertos— están por encima de las órdenes del rey. Creonte la condena. Cuando por fin cambia de opinión, ya es tarde: Antígona, su hijo Hemón y su esposa han muerto.\n\n¿Cuál es el conflicto central de la obra?",
+              "explanation": "Antígona opone las **leyes divinas** a la orden del rey.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un amor no correspondido."
+                },
+                {
+                  "key": "b",
+                  "label": "La ley del rey frente a las leyes no escritas de los dioses.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Una pelea por dinero."
+                }
+              ]
+            },
+            {
+              "key": "tragedia-griega-2",
+              "stem": "> **Antígona** (Sófocles, siglo V a. C., resumen)\n>\n> Tras la guerra civil de Tebas, el rey Creonte prohíbe enterrar a Polinices, a quien considera traidor. Su hermana, Antígona, desobedece: afirma que las leyes no escritas de los dioses —que ordenan honrar a los muertos— están por encima de las órdenes del rey. Creonte la condena. Cuando por fin cambia de opinión, ya es tarde: Antígona, su hijo Hemón y su esposa han muerto.\n\n¿Por qué desobedece Antígona?",
+              "explanation": "Lo dice el texto: las **leyes no escritas** están por encima.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Quiere ser reina."
+                },
+                {
+                  "key": "b",
+                  "label": "Odia a su hermano."
+                },
+                {
+                  "key": "c",
+                  "label": "Cree que honrar a los muertos está por encima de la orden del rey.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tragedia-griega-3",
+              "stem": "> **Antígona** (Sófocles, siglo V a. C., resumen)\n>\n> Tras la guerra civil de Tebas, el rey Creonte prohíbe enterrar a Polinices, a quien considera traidor. Su hermana, Antígona, desobedece: afirma que las leyes no escritas de los dioses —que ordenan honrar a los muertos— están por encima de las órdenes del rey. Creonte la condena. Cuando por fin cambia de opinión, ya es tarde: Antígona, su hijo Hemón y su esposa han muerto.\n\n¿Qué enseña el final de Creonte?",
+              "explanation": "Cambia de opinión **cuando ya es tarde**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que los reyes siempre tienen razón."
+                },
+                {
+                  "key": "b",
+                  "label": "Que la guerra termina bien."
+                },
+                {
+                  "key": "c",
+                  "label": "Que la obstinación puede traer consecuencias irreparables.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tragedia-griega-4",
+              "stem": "La tragedia griega pertenece al género dramático.",
+              "explanation": "Se escribía para ser **representada**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "tragedia-griega-5",
+              "stem": "¿Qué debate actual se relaciona con *Antígona*?",
+              "explanation": "La obra plantea la **desobediencia civil**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los resultados deportivos."
+                },
+                {
+                  "key": "b",
+                  "label": "La desobediencia civil ante leyes consideradas injustas.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El precio de la gasolina."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "el-quijote",
+          "title": "Don Quijote de la Mancha",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "el-quijote-1",
+              "stem": "> En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. […] Él se enfrascó tanto en su lectura [de libros de caballerías], que se le pasaban las noches leyendo de claro en claro, y los días de turbio en turbio; y así, del poco dormir y del mucho leer, se le secó el cerebro, de manera que vino a perder el juicio.\n>\n> *Miguel de Cervantes, Don Quijote de la Mancha (1605)*\n\n¿Qué le pasó al hidalgo por leer tanto?",
+              "explanation": "\"Se le secó el cerebro… **vino a perder el juicio**\".",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se hizo profesor."
+                },
+                {
+                  "key": "b",
+                  "label": "Perdió el juicio.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Se volvió rico."
+                }
+              ]
+            },
+            {
+              "key": "el-quijote-2",
+              "stem": "¿Qué tipo de libros parodia Cervantes en el *Quijote*?",
+              "explanation": "Parodia los **libros de caballerías**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Libros de caballerías",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Libros de ciencia"
+                },
+                {
+                  "key": "c",
+                  "label": "Libros de cocina"
+                }
+              ]
+            },
+            {
+              "key": "el-quijote-3",
+              "stem": "> En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. […] Él se enfrascó tanto en su lectura [de libros de caballerías], que se le pasaban las noches leyendo de claro en claro, y los días de turbio en turbio; y así, del poco dormir y del mucho leer, se le secó el cerebro, de manera que vino a perder el juicio.\n>\n> *Miguel de Cervantes, Don Quijote de la Mancha (1605)*\n\n\"De cuyo nombre no quiero acordarme\" muestra que el narrador…",
+              "explanation": "Es una **decisión** del narrador (\"no quiero\").",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "decide no dar el nombre del lugar.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "olvidó el nombre por accidente."
+                },
+                {
+                  "key": "c",
+                  "label": "no sabe escribir."
+                }
+              ]
+            },
+            {
+              "key": "el-quijote-4",
+              "stem": "Une cada personaje con lo que representa.",
+              "explanation": "Ambos se complementan.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Don Quijote",
+                  "right": "el idealismo"
+                },
+                {
+                  "key": "p2",
+                  "left": "Sancho Panza",
+                  "right": "el sentido práctico"
+                }
+              ]
+            },
+            {
+              "key": "el-quijote-5",
+              "stem": "El *Quijote* es considerado la primera novela moderna.",
+              "explanation": "Es una de las obras más influyentes de la literatura universal.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Clásicos universales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "clasicos-universales-r1",
+            "stem": "¿Quién escribió *Antígona*?",
+            "explanation": "**Sófocles**, trágico griego.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cervantes"
+              },
+              {
+                "key": "b",
+                "label": "Sófocles",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Platón"
+              }
+            ]
+          },
+          {
+            "key": "clasicos-universales-r2",
+            "stem": "¿Qué caracteriza a la tragedia?",
+            "explanation": "Así se define la **tragedia**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un conflicto grave que termina en desgracia.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Ser un texto instructivo."
+              },
+              {
+                "key": "c",
+                "label": "Un final siempre feliz."
+              }
+            ]
+          },
+          {
+            "key": "clasicos-universales-r3",
+            "stem": "¿Qué confundía Don Quijote con gigantes?",
+            "explanation": "Los **molinos de viento**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Molinos de viento",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Árboles"
+              },
+              {
+                "key": "c",
+                "label": "Barcos"
+              }
+            ]
+          },
+          {
+            "key": "clasicos-universales-r4",
+            "stem": "Una parodia imita un tipo de texto para burlarse o criticarlo.",
+            "explanation": "El *Quijote* **parodia** las novelas de caballerías.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-filosoficos",
+      "title": "Textos filosóficos",
+      "lessons": [
+        {
+          "key": "alegoria-de-la-caverna",
+          "title": "La alegoría de la caverna",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "alegoria-de-la-caverna-1",
+              "stem": "> Platón imaginó a unos prisioneros encadenados desde niños en el fondo de una caverna. Solo ven sombras proyectadas en la pared por objetos que pasan frente a un fuego, y creen que esas sombras son la realidad. Si uno de ellos fuera liberado y saliera al exterior, la luz del sol lo cegaría al principio; luego comprendería que había vivido entre apariencias. Al volver para contarlo, los demás se burlarían de él e incluso querrían matarlo.\n\n¿Qué representan las sombras?",
+              "explanation": "Las sombras son **apariencias** tomadas por realidad.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los animales de la caverna."
+                },
+                {
+                  "key": "b",
+                  "label": "Las apariencias que se confunden con la realidad.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La noche."
+                }
+              ]
+            },
+            {
+              "key": "alegoria-de-la-caverna-2",
+              "stem": "> Platón imaginó a unos prisioneros encadenados desde niños en el fondo de una caverna. Solo ven sombras proyectadas en la pared por objetos que pasan frente a un fuego, y creen que esas sombras son la realidad. Si uno de ellos fuera liberado y saliera al exterior, la luz del sol lo cegaría al principio; luego comprendería que había vivido entre apariencias. Al volver para contarlo, los demás se burlarían de él e incluso querrían matarlo.\n\n¿Qué representa la salida al exterior?",
+              "explanation": "Salir a la luz es **conocer la verdad**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El fin de la vida."
+                },
+                {
+                  "key": "b",
+                  "label": "El camino hacia el conocimiento.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un viaje turístico."
+                }
+              ]
+            },
+            {
+              "key": "alegoria-de-la-caverna-3",
+              "stem": "> Platón imaginó a unos prisioneros encadenados desde niños en el fondo de una caverna. Solo ven sombras proyectadas en la pared por objetos que pasan frente a un fuego, y creen que esas sombras son la realidad. Si uno de ellos fuera liberado y saliera al exterior, la luz del sol lo cegaría al principio; luego comprendería que había vivido entre apariencias. Al volver para contarlo, los demás se burlarían de él e incluso querrían matarlo.\n\n¿Por qué los prisioneros se burlarían del liberado?",
+              "explanation": "Representa la **resistencia a cambiar de creencias**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque se resisten a aceptar algo distinto de lo que siempre creyeron.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque él mintió."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque estaba ciego para siempre."
+                }
+              ]
+            },
+            {
+              "key": "alegoria-de-la-caverna-4",
+              "stem": "Una alegoría representa ideas abstractas por medio de imágenes concretas.",
+              "explanation": "Así funciona la **alegoría**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "alegoria-de-la-caverna-5",
+              "stem": "> Platón imaginó a unos prisioneros encadenados desde niños en el fondo de una caverna. Solo ven sombras proyectadas en la pared por objetos que pasan frente a un fuego, y creen que esas sombras son la realidad. Si uno de ellos fuera liberado y saliera al exterior, la luz del sol lo cegaría al principio; luego comprendería que había vivido entre apariencias. Al volver para contarlo, los demás se burlarían de él e incluso querrían matarlo.\n\n¿Qué problema filosófico plantea el texto?",
+              "explanation": "El problema del **conocimiento**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cómo hacer fuego."
+                },
+                {
+                  "key": "b",
+                  "label": "La diferencia entre apariencia y realidad.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cómo construir cavernas."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leer-filosofia",
+          "title": "Cómo leer filosofía",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "leer-filosofia-1",
+              "stem": "¿A qué rama de la filosofía pertenece la pregunta \"¿Qué acciones son justas?\"?",
+              "explanation": "\"¿Qué acciones son justas?\" es una pregunta de **ética**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ética",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Estética"
+                },
+                {
+                  "key": "c",
+                  "label": "Epistemología"
+                }
+              ]
+            },
+            {
+              "key": "leer-filosofia-2",
+              "stem": "¿A qué rama de la filosofía pertenece la pregunta \"¿Podemos conocer la realidad tal como es?\"?",
+              "explanation": "\"¿Podemos conocer la realidad tal como es?\" es una pregunta de **epistemología**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Estética"
+                },
+                {
+                  "key": "b",
+                  "label": "Epistemología",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ética"
+                }
+              ]
+            },
+            {
+              "key": "leer-filosofia-3",
+              "stem": "¿A qué rama de la filosofía pertenece la pregunta \"¿Qué hace que una obra sea bella?\"?",
+              "explanation": "\"¿Qué hace que una obra sea bella?\" es una pregunta de **estética**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Epistemología"
+                },
+                {
+                  "key": "b",
+                  "label": "Ética"
+                },
+                {
+                  "key": "c",
+                  "label": "Estética",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "leer-filosofia-4",
+              "stem": "Ordena los pasos para leer un texto filosófico.",
+              "explanation": "Esa es una estrategia útil.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Identificar el problema"
+                },
+                {
+                  "key": "i2",
+                  "label": "Identificar la tesis"
+                },
+                {
+                  "key": "i3",
+                  "label": "Analizar los argumentos"
+                },
+                {
+                  "key": "i4",
+                  "label": "Dialogar con otras posturas"
+                }
+              ]
+            },
+            {
+              "key": "leer-filosofia-5",
+              "stem": "Leer filosofía implica identificar la pregunta que el autor intenta responder.",
+              "explanation": "Todo texto filosófico parte de un **problema**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos filosóficos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-filosoficos-r1",
+            "stem": "¿Quién propuso la alegoría de la caverna?",
+            "explanation": "**Platón**, en *La República*.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cervantes"
+              },
+              {
+                "key": "b",
+                "label": "Platón",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Sófocles"
+              }
+            ]
+          },
+          {
+            "key": "textos-filosoficos-r2",
+            "stem": "¿Qué rama estudia el conocimiento?",
+            "explanation": "La **epistemología**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Estética"
+              },
+              {
+                "key": "b",
+                "label": "Epistemología",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Ética"
+              }
+            ]
+          },
+          {
+            "key": "textos-filosoficos-r3",
+            "stem": "¿Qué es lo primero que hay que identificar en un texto filosófico?",
+            "explanation": "El **problema**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La cantidad de párrafos"
+              },
+              {
+                "key": "b",
+                "label": "El problema que plantea",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La editorial"
+              }
+            ]
+          },
+          {
+            "key": "textos-filosoficos-r4",
+            "stem": "En la alegoría, el prisionero liberado al principio queda cegado por la luz.",
+            "explanation": "Así representa Platón la **dificultad** de conocer.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "divulgacion-cientifica",
+      "title": "Divulgación científica",
+      "lessons": [
+        {
+          "key": "leer-ciencia",
+          "title": "Explicar la ciencia",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "leer-ciencia-1",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿Qué explica el texto sobre la melatonina en la adolescencia?",
+              "explanation": "Se libera **unas dos horas más tarde**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se libera solo en la mañana."
+                },
+                {
+                  "key": "b",
+                  "label": "Se libera unas dos horas más tarde que en la infancia.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Desaparece por completo."
+                }
+              ]
+            },
+            {
+              "key": "leer-ciencia-2",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿Qué efecto tendría retrasar la hora de entrada al colegio, según los estudios?",
+              "explanation": "Los estudios encontraron que **mejora la atención y el rendimiento**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Eliminar las pantallas."
+                },
+                {
+                  "key": "b",
+                  "label": "Mejorar la atención y el rendimiento.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Empeorar las notas."
+                }
+              ]
+            },
+            {
+              "key": "leer-ciencia-3",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿Qué matiz introducen los investigadores al final?",
+              "explanation": "Advierten que **no todo se explica por la biología**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los adolescentes duermen demasiado."
+                },
+                {
+                  "key": "b",
+                  "label": "La melatonina no existe."
+                },
+                {
+                  "key": "c",
+                  "label": "Las pantallas también retrasan el sueño; no todo es biología.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "leer-ciencia-4",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿Qué función cumple \"Sin embargo\" en el texto?",
+              "explanation": "Opone la necesidad de sueño al **horario de entrada**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Contrasta el ritmo biológico con el horario escolar.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Concluye el texto."
+                },
+                {
+                  "key": "c",
+                  "label": "Da un ejemplo."
+                }
+              ]
+            },
+            {
+              "key": "leer-ciencia-5",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\nEl texto afirma que la única causa del sueño tardío es la melatonina.",
+              "explanation": "También menciona **las pantallas**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "causalidad-y-evidencia",
+          "title": "Causa, correlación y evidencia",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "causalidad-y-evidencia-1",
+              "stem": "Un estudio encuentra que los estudiantes que desayunan sacan mejores notas. ¿Qué se puede afirmar con cuidado?",
+              "explanation": "Es una **correlación**; puede haber otras variables.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Desayunar garantiza buenas notas."
+                },
+                {
+                  "key": "b",
+                  "label": "Desayunar se asocia con mejores notas, pero puede haber otros factores.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Las notas causan el desayuno."
+                }
+              ]
+            },
+            {
+              "key": "causalidad-y-evidencia-2",
+              "stem": "¿Cuál expresión es propia de un texto científico cauteloso?",
+              "explanation": "**\"Los datos sugieren\"** muestra prudencia.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "\"Prueba definitiva\""
+                },
+                {
+                  "key": "b",
+                  "label": "\"Los datos sugieren\"",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "\"Cura milagrosa\""
+                }
+              ]
+            },
+            {
+              "key": "causalidad-y-evidencia-3",
+              "stem": "Helados y ahogamientos aumentan en verano. ¿Qué explica ambos?",
+              "explanation": "Una **tercera variable**: el calor.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El calor",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los salvavidas"
+                },
+                {
+                  "key": "c",
+                  "label": "El helado"
+                }
+              ]
+            },
+            {
+              "key": "causalidad-y-evidencia-4",
+              "stem": "Correlación y causalidad significan lo mismo.",
+              "explanation": "Que ocurran juntos **no prueba** que uno cause al otro.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "causalidad-y-evidencia-5",
+              "stem": "¿Qué expresiones deberían generar desconfianza en un texto que habla de ciencia? (marca todas)",
+              "explanation": "Las exageraciones son **señal de alerta**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "\"Se necesitan más estudios\""
+                },
+                {
+                  "key": "b",
+                  "label": "\"Cura milagrosa\"",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "\"Funciona siempre, para todos\"",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "\"Los resultados sugieren\""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Divulgación científica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "divulgacion-cientifica-r1",
+            "stem": "¿Qué busca un texto de divulgación científica?",
+            "explanation": "Busca **divulgar** la ciencia.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Vender productos."
+              },
+              {
+                "key": "b",
+                "label": "Explicar conocimientos científicos al público general.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Narrar una leyenda."
+              }
+            ]
+          },
+          {
+            "key": "divulgacion-cientifica-r2",
+            "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿A qué hora empiezan muchos colegios, según el texto?",
+            "explanation": "**Antes de las 7**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Al mediodía"
+              },
+              {
+                "key": "b",
+                "label": "Antes de las 7 de la mañana",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "A las 10 de la mañana"
+              }
+            ]
+          },
+          {
+            "key": "divulgacion-cientifica-r3",
+            "stem": "Una tercera variable puede explicar por qué dos fenómenos ocurren juntos.",
+            "explanation": "Es un error común confundirlo con causalidad.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "divulgacion-cientifica-r4",
+            "stem": "¿Qué distingue un hecho de una hipótesis?",
+            "explanation": "Así se distinguen.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "No hay diferencia."
+              },
+              {
+                "key": "b",
+                "label": "La hipótesis siempre es falsa."
+              },
+              {
+                "key": "c",
+                "label": "El hecho está comprobado; la hipótesis es una explicación por probar.",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "analisis-del-discurso",
+      "title": "Análisis del discurso",
+      "lessons": [
+        {
+          "key": "enunciador-y-proposito",
+          "title": "Quién habla y para qué",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "enunciador-y-proposito-1",
+              "stem": "\"El 70 % de los usuarios está satisfecho\" y \"Uno de cada tres usuarios no está satisfecho\" presentan datos similares. ¿Qué cambia?",
+              "explanation": "Se elige qué **destacar** según el propósito.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La cantidad de usuarios."
+                },
+                {
+                  "key": "b",
+                  "label": "La fecha."
+                },
+                {
+                  "key": "c",
+                  "label": "El énfasis según el propósito del enunciador.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "enunciador-y-proposito-2",
+              "stem": "Un comunicado de una empresa minera sobre su impacto ambiental debe leerse considerando…",
+              "explanation": "El **enunciador** tiene intereses que influyen en el mensaje.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "el color del logo."
+                },
+                {
+                  "key": "b",
+                  "label": "los intereses del enunciador.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "solo su ortografía."
+                }
+              ]
+            },
+            {
+              "key": "enunciador-y-proposito-3",
+              "stem": "Une cada elemento con su definición.",
+              "explanation": "Elementos de la situación comunicativa.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Enunciador",
+                  "right": "quien produce el discurso"
+                },
+                {
+                  "key": "p2",
+                  "left": "Destinatario",
+                  "right": "a quien se dirige"
+                },
+                {
+                  "key": "p3",
+                  "left": "Propósito",
+                  "right": "lo que busca el discurso"
+                }
+              ]
+            },
+            {
+              "key": "enunciador-y-proposito-4",
+              "stem": "Un discurso de campaña política tiene como propósito principal…",
+              "explanation": "Busca **persuadir**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "narrar un cuento."
+                },
+                {
+                  "key": "b",
+                  "label": "persuadir a los votantes.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "dar instrucciones técnicas."
+                }
+              ]
+            },
+            {
+              "key": "enunciador-y-proposito-5",
+              "stem": "El contexto en que se produce un discurso afecta su sentido.",
+              "explanation": "El mismo enunciado puede significar cosas distintas en **contextos distintos**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "estrategias-discursivas",
+          "title": "Estrategias del discurso",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "estrategias-discursivas-1",
+              "stem": "¿Qué estrategia usa: \"Como ingeniera que ha diseñado puentes por 25 años, les aseguro que esta obra es segura\"?",
+              "explanation": "Es una estrategia de **ethos**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Logos"
+                },
+                {
+                  "key": "b",
+                  "label": "Eufemismo"
+                },
+                {
+                  "key": "c",
+                  "label": "Pathos"
+                },
+                {
+                  "key": "d",
+                  "label": "Ethos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "estrategias-discursivas-2",
+              "stem": "¿Qué estrategia usa: \"Imaginen el dolor de una madre que pierde su hogar\"?",
+              "explanation": "Es una estrategia de **pathos**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Generalización"
+                },
+                {
+                  "key": "b",
+                  "label": "Eufemismo"
+                },
+                {
+                  "key": "c",
+                  "label": "Pathos",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Logos"
+                }
+              ]
+            },
+            {
+              "key": "estrategias-discursivas-3",
+              "stem": "¿Qué estrategia usa: \"El 45 % de las vías del departamento no está pavimentado\"?",
+              "explanation": "Es una estrategia de **logos**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Generalización"
+                },
+                {
+                  "key": "b",
+                  "label": "Ethos"
+                },
+                {
+                  "key": "c",
+                  "label": "Logos",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Eufemismo"
+                }
+              ]
+            },
+            {
+              "key": "estrategias-discursivas-4",
+              "stem": "¿Qué estrategia usa: \"La empresa realizó un \"ajuste de su planta laboral\"\"?",
+              "explanation": "Es una estrategia de **eufemismo**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Eufemismo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Pathos"
+                },
+                {
+                  "key": "c",
+                  "label": "Ethos"
+                },
+                {
+                  "key": "d",
+                  "label": "Generalización"
+                }
+              ]
+            },
+            {
+              "key": "estrategias-discursivas-5",
+              "stem": "¿Qué estrategia usa: \"Todo el mundo sabe que esta reforma es mala\"?",
+              "explanation": "Es una estrategia de **generalización**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Pathos"
+                },
+                {
+                  "key": "b",
+                  "label": "Logos"
+                },
+                {
+                  "key": "c",
+                  "label": "Generalización",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Ethos"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Análisis del discurso",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "analisis-del-discurso-r1",
+            "stem": "Apelar a la credibilidad de quien habla es…",
+            "explanation": "Es el **ethos**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "ethos",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "pathos"
+              },
+              {
+                "key": "c",
+                "label": "logos"
+              }
+            ]
+          },
+          {
+            "key": "analisis-del-discurso-r2",
+            "stem": "\"Daños colaterales\" en vez de \"víctimas civiles\" es un…",
+            "explanation": "Suaviza algo grave: **eufemismo**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "eufemismo",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "argumento de autoridad"
+              },
+              {
+                "key": "c",
+                "label": "dato"
+              }
+            ]
+          },
+          {
+            "key": "analisis-del-discurso-r3",
+            "stem": "Leer críticamente un discurso implica preguntarse por los intereses del enunciador.",
+            "explanation": "Es clave para **evaluarlo**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "analisis-del-discurso-r4",
+            "stem": "Apelar a las emociones del público es…",
+            "explanation": "Es el **pathos**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "ethos"
+              },
+              {
+                "key": "b",
+                "label": "logos"
+              },
+              {
+                "key": "c",
+                "label": "pathos",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "competencias-lectoras",
+      "title": "Las tres competencias de lectura crítica",
+      "lessons": [
+        {
+          "key": "local-y-global",
+          "title": "Contenidos locales y sentido global",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "local-y-global-1",
+              "stem": "> En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. […] Él se enfrascó tanto en su lectura [de libros de caballerías], que se le pasaban las noches leyendo de claro en claro, y los días de turbio en turbio; y así, del poco dormir y del mucho leer, se le secó el cerebro, de manera que vino a perder el juicio.\n>\n> *Miguel de Cervantes, Don Quijote de la Mancha (1605)*\n\nEn el texto, \"se enfrascó tanto en su lectura\" significa que…",
+              "explanation": "En contexto, **enfrascarse** es concentrarse de lleno.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "guardó los libros en frascos."
+                },
+                {
+                  "key": "b",
+                  "label": "se concentró por completo en leer.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "dejó de leer."
+                }
+              ]
+            },
+            {
+              "key": "local-y-global-2",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿Qué función cumple la última oración del texto?",
+              "explanation": "Introduce las **pantallas** como otro factor.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Matizar la explicación biológica con otro factor.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Dar una receta."
+                },
+                {
+                  "key": "c",
+                  "label": "Presentar el tema por primera vez."
+                }
+              ]
+            },
+            {
+              "key": "local-y-global-3",
+              "stem": "> **Antígona** (Sófocles, siglo V a. C., resumen)\n>\n> Tras la guerra civil de Tebas, el rey Creonte prohíbe enterrar a Polinices, a quien considera traidor. Su hermana, Antígona, desobedece: afirma que las leyes no escritas de los dioses —que ordenan honrar a los muertos— están por encima de las órdenes del rey. Creonte la condena. Cuando por fin cambia de opinión, ya es tarde: Antígona, su hijo Hemón y su esposa han muerto.\n\n¿Qué relación hay entre la decisión de Creonte y el final?",
+              "explanation": "La decisión **provoca** el desenlace.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguna relación."
+                },
+                {
+                  "key": "b",
+                  "label": "Causa–consecuencia: su obstinación lleva a la tragedia.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Comparación entre ciudades."
+                }
+              ]
+            },
+            {
+              "key": "local-y-global-4",
+              "stem": "¿Qué competencia evalúa la pregunta \"¿Qué supuesto tiene el autor al afirmar…?\"",
+              "explanation": "Indagar supuestos es **reflexión y evaluación**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Contar palabras"
+                },
+                {
+                  "key": "b",
+                  "label": "Identificar contenidos locales"
+                },
+                {
+                  "key": "c",
+                  "label": "Reflexionar y evaluar el contenido",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "local-y-global-5",
+              "stem": "Para responder preguntas de sentido global hay que relacionar distintas partes del texto.",
+              "explanation": "No basta con un fragmento aislado.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "reflexionar-y-evaluar",
+          "title": "Reflexionar y evaluar",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "reflexionar-y-evaluar-1",
+              "stem": "> Platón imaginó a unos prisioneros encadenados desde niños en el fondo de una caverna. Solo ven sombras proyectadas en la pared por objetos que pasan frente a un fuego, y creen que esas sombras son la realidad. Si uno de ellos fuera liberado y saliera al exterior, la luz del sol lo cegaría al principio; luego comprendería que había vivido entre apariencias. Al volver para contarlo, los demás se burlarían de él e incluso querrían matarlo.\n\n¿Qué supuesto tiene el texto?",
+              "explanation": "La alegoría supone que **sí se puede** salir de las apariencias.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que las cavernas son peligrosas."
+                },
+                {
+                  "key": "b",
+                  "label": "Que el fuego no existe."
+                },
+                {
+                  "key": "c",
+                  "label": "Que es posible distinguir apariencia de realidad.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reflexionar-y-evaluar-2",
+              "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\nUn lector dice: \"Entonces basta con cambiar el horario y todos dormirán bien\". ¿Es válida su conclusión?",
+              "explanation": "El texto aclara que **no todo se explica por la biología**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No, porque el texto menciona también el efecto de las pantallas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Sí, el texto lo afirma."
+                },
+                {
+                  "key": "c",
+                  "label": "Sí, porque la melatonina lo explica todo."
+                }
+              ]
+            },
+            {
+              "key": "reflexionar-y-evaluar-3",
+              "stem": "> **Antígona** (Sófocles, siglo V a. C., resumen)\n>\n> Tras la guerra civil de Tebas, el rey Creonte prohíbe enterrar a Polinices, a quien considera traidor. Su hermana, Antígona, desobedece: afirma que las leyes no escritas de los dioses —que ordenan honrar a los muertos— están por encima de las órdenes del rey. Creonte la condena. Cuando por fin cambia de opinión, ya es tarde: Antígona, su hijo Hemón y su esposa han muerto.\n\n¿Qué perspectiva sobre la ley defiende Antígona?",
+              "explanation": "Defiende las **leyes no escritas**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hay principios morales por encima de las leyes del gobernante.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Las leyes no importan."
+                },
+                {
+                  "key": "c",
+                  "label": "Toda ley del rey debe cumplirse sin discusión."
+                }
+              ]
+            },
+            {
+              "key": "reflexionar-y-evaluar-4",
+              "stem": "Al responder una pregunta de lectura crítica, ¿cuál es la mejor estrategia?",
+              "explanation": "La respuesta debe **apoyarse en el texto**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Contrastar cada opción con lo que dice el texto.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Elegir la que coincide con mi opinión."
+                },
+                {
+                  "key": "c",
+                  "label": "Elegir la opción más larga."
+                }
+              ]
+            },
+            {
+              "key": "reflexionar-y-evaluar-5",
+              "stem": "Una opción puede ser cierta en general pero incorrecta si el texto no la sustenta.",
+              "explanation": "En lectura crítica, **manda el texto**.",
+              "difficulty": 4,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Las tres competencias de lectura crítica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "competencias-lectoras-r1",
+            "stem": "¿Qué competencia tiene más peso en la prueba de Lectura Crítica?",
+            "explanation": "Cerca del **42 %** de las preguntas.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Comprender cómo se articulan las partes del texto",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Escribir un ensayo"
+              },
+              {
+                "key": "c",
+                "label": "Identificar contenidos locales"
+              }
+            ]
+          },
+          {
+            "key": "competencias-lectoras-r2",
+            "stem": "Preguntar por el significado de una palabra en un párrafo evalúa…",
+            "explanation": "Es **contenido local**.",
+            "difficulty": 4,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "contenidos locales",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "reflexión"
+              },
+              {
+                "key": "c",
+                "label": "escritura"
+              }
+            ]
+          },
+          {
+            "key": "competencias-lectoras-r3",
+            "stem": "Preguntar si un argumento es válido evalúa…",
+            "explanation": "Es **reflexión y evaluación**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "contenidos locales"
+              },
+              {
+                "key": "b",
+                "label": "reflexión y evaluación",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "ortografía"
+              }
+            ]
+          },
+          {
+            "key": "competencias-lectoras-r4",
+            "stem": "Los distractores suelen ser opciones que suenan bien pero no se apoyan en el texto.",
+            "explanation": "Por eso hay que **verificar en el texto**.",
+            "difficulty": 5,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 10.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué conflicto plantea *Antígona*?",
+        "explanation": "Es el conflicto central de la tragedia.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Amor frente a dinero"
+          },
+          {
+            "key": "b",
+            "label": "Campo frente a ciudad"
+          },
+          {
+            "key": "c",
+            "label": "Ley del Estado frente a ley moral",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. […] Él se enfrascó tanto en su lectura [de libros de caballerías], que se le pasaban las noches leyendo de claro en claro, y los días de turbio en turbio; y así, del poco dormir y del mucho leer, se le secó el cerebro, de manera que vino a perder el juicio.\n>\n> *Miguel de Cervantes, Don Quijote de la Mancha (1605)*\n\n¿Qué causó la locura del hidalgo según el narrador?",
+        "explanation": "\"Del poco dormir y **del mucho leer**\".",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un golpe"
+          },
+          {
+            "key": "b",
+            "label": "El poco dormir y el mucho leer",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Una enfermedad contagiosa"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué representa la caverna en la alegoría de Platón?",
+        "explanation": "Representa **las apariencias**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El mundo de las apariencias",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Una mina"
+          },
+          {
+            "key": "c",
+            "label": "Una cárcel real de Atenas"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "La pregunta \"¿Es correcto mentir para proteger a alguien?\" pertenece a…",
+        "explanation": "Es una pregunta **ética**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "la geometría"
+          },
+          {
+            "key": "b",
+            "label": "la estética"
+          },
+          {
+            "key": "c",
+            "label": "la ética",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "> **¿Por qué los adolescentes se duermen tarde?**\n>\n> Durante la adolescencia, el cerebro libera la melatonina —hormona que induce el sueño— unas dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las 11 de la noche. Sin embargo, la mayoría de los colegios empiezan clases antes de las 7 de la mañana. Diversos estudios han encontrado que retrasar la hora de entrada mejora la atención y el rendimiento académico. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, por lo que no todo se explica por la biología.\n\n¿Qué tipo de relación establece el texto entre melatonina y sueño tardío?",
+        "explanation": "Explica una **causa** y luego la matiza.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Causal, con matices",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Ninguna"
+          },
+          {
+            "key": "c",
+            "label": "De oposición total"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Una noticia afirma: \"Este suplemento cura el cáncer, comprobado al 100 %\". ¿Qué debe hacer un lector crítico?",
+        "explanation": "Las afirmaciones absolutas son **señal de alerta**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Compartirlo sin leer."
+          },
+          {
+            "key": "b",
+            "label": "Desconfiar y buscar estudios y fuentes confiables.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Comprarlo de inmediato."
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "\"Como premio Nobel de Medicina, afirmo que…\" es una apelación al…",
+        "explanation": "Apela a la **credibilidad**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "logos"
+          },
+          {
+            "key": "b",
+            "label": "ethos",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "pathos"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "\"Reubicación de comunidades\" en lugar de \"desplazamiento forzado\" es un…",
+        "explanation": "Suaviza un hecho grave: **eufemismo**.",
+        "difficulty": 4,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "eufemismo",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "dato estadístico"
+          },
+          {
+            "key": "c",
+            "label": "contraargumento"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué competencia evalúa \"¿Qué función cumple el segundo párrafo en el texto?\"",
+        "explanation": "Relaciona partes: **sentido global**.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Ortografía"
+          },
+          {
+            "key": "b",
+            "label": "Articulación de las partes (sentido global)",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Contenidos locales"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "Dos fenómenos que ocurren juntos…",
+        "explanation": "Correlación **no es** causalidad.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "siempre se causan entre sí."
+          },
+          {
+            "key": "b",
+            "label": "son el mismo fenómeno."
+          },
+          {
+            "key": "c",
+            "label": "no necesariamente tienen relación causal.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Qué elementos forman la situación comunicativa? (marca todos)",
+        "explanation": "Junto con el **contexto**, son sus elementos.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Destinatario",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Propósito",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Número de páginas"
+          },
+          {
+            "key": "d",
+            "label": "Enunciador",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Une cada obra con su autor.",
+        "explanation": "Tres clásicos del pensamiento y la literatura.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Antígona",
+            "right": "Sófocles"
+          },
+          {
+            "key": "p2",
+            "left": "Don Quijote de la Mancha",
+            "right": "Miguel de Cervantes"
+          },
+          {
+            "key": "p3",
+            "left": "La República",
+            "right": "Platón"
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "El *Quijote* parodia los libros de caballerías.",
+        "explanation": "Esa fue la intención declarada de Cervantes.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-14",
+        "stem": "En lectura crítica, una respuesta debe apoyarse en lo que dice el texto.",
+        "explanation": "Es la regla de oro.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-15",
+        "stem": "Ordena una estrategia para responder preguntas de lectura crítica.",
+        "explanation": "Una estrategia ordenada mejora los resultados.",
+        "difficulty": 5,
+        "competency": "LC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Leer la pregunta con atención"
+          },
+          {
+            "key": "i2",
+            "label": "Volver al texto y ubicar la información"
+          },
+          {
+            "key": "i3",
+            "label": "Descartar opciones que no se apoyan en el texto"
+          },
+          {
+            "key": "i4",
+            "label": "Elegir la respuesta mejor sustentada"
+          }
+        ]
+      }
+    ]
+  }
+}

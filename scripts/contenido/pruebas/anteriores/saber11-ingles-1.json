@@ -1,0 +1,228 @@
+{
+  "key": "saber11-ingles-1",
+  "type": "mock_exam",
+  "title": "Simulacro por área: Inglés · N.º 1",
+  "description": "8 preguntas de **Inglés** con **20 minutos**: comprensión de lectura, gramática y comunicación.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 1200,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "i1-saturday",
+      "type": "single_choice",
+      "stem": "**Read the text and answer questions 1 to 4.**\n\n> Maria lives in Medellín. Every Saturday she volunteers at an animal shelter. She feeds the dogs, cleans their cages and takes photos of them for the shelter's website. Last month, thanks to her photos, twelve dogs found new families. Next year she wants to study veterinary medicine.\n\n**1.** What does Maria do every Saturday?",
+      "options": [
+        {
+          "key": "a",
+          "label": "She volunteers at an animal shelter.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "She studies veterinary medicine."
+        },
+        {
+          "key": "c",
+          "label": "She adopts dogs."
+        },
+        {
+          "key": "d",
+          "label": "She sells photos."
+        }
+      ],
+      "explanation": "«Every Saturday she volunteers at an animal shelter».",
+      "difficulty": 1,
+      "competency": "ING-1"
+    },
+    {
+      "key": "i2-families",
+      "type": "single_choice",
+      "stem": "**2.** Why did twelve dogs find new families?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Thanks to Maria's photos.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Because the shelter closed."
+        },
+        {
+          "key": "c",
+          "label": "Because Maria adopted them."
+        },
+        {
+          "key": "d",
+          "label": "Because their cages were clean."
+        }
+      ],
+      "explanation": "«Last month, thanks to her photos, twelve dogs found new families».",
+      "difficulty": 2,
+      "competency": "ING-1"
+    },
+    {
+      "key": "i3-next-year",
+      "type": "single_choice",
+      "stem": "**3.** What does Maria want to do next year?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Study veterinary medicine.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Move to Bogotá."
+        },
+        {
+          "key": "c",
+          "label": "Open her own shelter."
+        },
+        {
+          "key": "d",
+          "label": "Buy a new camera."
+        }
+      ],
+      "explanation": "«Next year she wants to study veterinary medicine».",
+      "difficulty": 1,
+      "competency": "ING-1"
+    },
+    {
+      "key": "i4-found",
+      "type": "single_choice",
+      "stem": "**4.** Complete: «Last month, twelve dogs ___ new families.»",
+      "options": [
+        {
+          "key": "a",
+          "label": "found",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "find"
+        },
+        {
+          "key": "c",
+          "label": "finds"
+        },
+        {
+          "key": "d",
+          "label": "finding"
+        }
+      ],
+      "explanation": "«Last month» refers to the past: past simple of find = **found**.",
+      "difficulty": 2,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i5-sign",
+      "type": "single_choice",
+      "stem": "**5.** Where would you see a sign that says «NO PARKING»?",
+      "options": [
+        {
+          "key": "a",
+          "label": "On a street, to tell drivers not to leave their cars there.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "In a library."
+        },
+        {
+          "key": "c",
+          "label": "In a swimming pool."
+        },
+        {
+          "key": "d",
+          "label": "On a restaurant menu."
+        }
+      ],
+      "explanation": "Parking means leaving a car; the sign is for drivers.",
+      "difficulty": 1,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i6-welcome",
+      "type": "single_choice",
+      "stem": "**6.** A: «Thank you for your help!» B: «___»",
+      "options": [
+        {
+          "key": "a",
+          "label": "You're welcome.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Yes, please."
+        },
+        {
+          "key": "c",
+          "label": "I'm sorry."
+        },
+        {
+          "key": "d",
+          "label": "Nice to meet you."
+        }
+      ],
+      "explanation": "«You're welcome» is the usual answer to «thank you».",
+      "difficulty": 1,
+      "competency": "ING-3"
+    },
+    {
+      "key": "i7-any",
+      "type": "single_choice",
+      "stem": "**7.** Complete: «There aren't ___ apples left.»",
+      "options": [
+        {
+          "key": "a",
+          "label": "any",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "some"
+        },
+        {
+          "key": "c",
+          "label": "a"
+        },
+        {
+          "key": "d",
+          "label": "much"
+        }
+      ],
+      "explanation": "In negative sentences with countable plural nouns we use **any**.",
+      "difficulty": 3,
+      "competency": "ING-2"
+    },
+    {
+      "key": "i8-how-long",
+      "type": "single_choice",
+      "stem": "**8.** A: «How long have you lived here?» B: «___»",
+      "options": [
+        {
+          "key": "a",
+          "label": "For five years.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Five kilometers."
+        },
+        {
+          "key": "c",
+          "label": "Yes, I have."
+        },
+        {
+          "key": "d",
+          "label": "Next week."
+        }
+      ],
+      "explanation": "«How long» asks about duration: «for + period of time».",
+      "difficulty": 3,
+      "competency": "ING-3"
+    }
+  ]
+}

@@ -1,0 +1,1482 @@
+{
+  "slug": "ingles-6",
+  "title": "Inglés 6.º: All about me and my school",
+  "summary": "Información personal y preguntas con wh-, materias y preguntas con do/does, alimentos contables e incontables, y lectura de avisos y mensajes cortos en inglés para 6.º (A1).",
+  "description": "Un curso para **6.º** (nivel **A1** del Marco Común Europeo) que presenta información personal, hace **preguntas** en presente simple, habla de las **materias** del colegio, usa **some/any, much/many** con alimentos y practica la **lectura** de avisos y mensajes cortos, como en las primeras partes de la prueba de inglés.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **6.º**. Tiene 60 actividades.",
+  "area": "ingles",
+  "grades": [
+    6
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-1"
+  ],
+  "prerequisites": [
+    "ingles-5"
+  ],
+  "objectives": [
+    "Dar y pedir información personal con wh- questions.",
+    "Hacer preguntas y respuestas cortas con do / does.",
+    "Diferenciar sustantivos contables e incontables.",
+    "Comprender avisos y mensajes cortos."
+  ],
+  "glossary": [
+    {
+      "term": "subject",
+      "definition": "Materia o asignatura."
+    },
+    {
+      "term": "countable",
+      "definition": "Contable (se puede contar: one apple, two apples)."
+    },
+    {
+      "term": "notice",
+      "definition": "Aviso."
+    },
+    {
+      "term": "hobby",
+      "definition": "Pasatiempo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "personal-information",
+      "title": "Información personal",
+      "lessons": [
+        {
+          "key": "wh-questions",
+          "title": "Wh- questions",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "wh-questions-1",
+              "stem": "Pregunta para saber la edad:",
+              "explanation": "**How old** = qué edad.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "What is your name?"
+                },
+                {
+                  "key": "b",
+                  "label": "Where are you from?"
+                },
+                {
+                  "key": "c",
+                  "label": "How old are you?",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "wh-questions-2",
+              "stem": "**Where are you from?** — Respuesta correcta:",
+              "explanation": "Where = dónde: **I'm from Cali.**",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I'm from Cali.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "My name is Luis."
+                },
+                {
+                  "key": "c",
+                  "label": "I'm 12."
+                }
+              ]
+            },
+            {
+              "key": "wh-questions-3",
+              "stem": "Une cada palabra interrogativa con su significado.",
+              "explanation": "Palabras **wh-**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Who",
+                  "right": "quién"
+                },
+                {
+                  "key": "p2",
+                  "left": "When",
+                  "right": "cuándo"
+                },
+                {
+                  "key": "p3",
+                  "left": "Where",
+                  "right": "dónde"
+                }
+              ]
+            },
+            {
+              "key": "wh-questions-4",
+              "stem": "¿Qué palabra completa? \"___ is your birthday? — It's in July.\"",
+              "explanation": "Fecha: **When**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Where"
+                },
+                {
+                  "key": "b",
+                  "label": "Who"
+                },
+                {
+                  "key": "c",
+                  "label": "When",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "a-profile",
+          "title": "Reading: a profile",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "a-profile-1",
+              "stem": "> **New student profile**\n>\n> Name: Valeria Rojas · Age: 12 · From: Ibagué, Tolima\n> Favorite subject: Science · Doesn't like: History\n> Hobbies: playing the guitar, reading comics\n> Pet: a turtle called Speedy\n\nWhere is Valeria from?",
+              "explanation": "She is from **Ibagué**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ibagué",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Santa Marta"
+                },
+                {
+                  "key": "c",
+                  "label": "Bogotá"
+                }
+              ]
+            },
+            {
+              "key": "a-profile-2",
+              "stem": "> **New student profile**\n>\n> Name: Valeria Rojas · Age: 12 · From: Ibagué, Tolima\n> Favorite subject: Science · Doesn't like: History\n> Hobbies: playing the guitar, reading comics\n> Pet: a turtle called Speedy\n\nWhat is her favorite subject?",
+              "explanation": "Her favorite subject is **science**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Math"
+                },
+                {
+                  "key": "b",
+                  "label": "History"
+                },
+                {
+                  "key": "c",
+                  "label": "Science",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "a-profile-3",
+              "stem": "> **New student profile**\n>\n> Name: Valeria Rojas · Age: 12 · From: Ibagué, Tolima\n> Favorite subject: Science · Doesn't like: History\n> Hobbies: playing the guitar, reading comics\n> Pet: a turtle called Speedy\n\nWhat pet does she have?",
+              "explanation": "She has **a turtle** called Speedy.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "A cat"
+                },
+                {
+                  "key": "b",
+                  "label": "A dog"
+                },
+                {
+                  "key": "c",
+                  "label": "A turtle",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "a-profile-4",
+              "stem": "> **New student profile**\n>\n> Name: Valeria Rojas · Age: 12 · From: Ibagué, Tolima\n> Favorite subject: Science · Doesn't like: History\n> Hobbies: playing the guitar, reading comics\n> Pet: a turtle called Speedy\n\nValeria plays the guitar.",
+              "explanation": "Her hobbies include **playing the guitar**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Información personal",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "personal-information-r1",
+            "stem": "¿Qué pregunta usas para saber el nombre de alguien?",
+            "explanation": "**What is your name?**",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "What is your name?",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Who are you from?"
+              },
+              {
+                "key": "c",
+                "label": "How are you?"
+              }
+            ]
+          },
+          {
+            "key": "personal-information-r2",
+            "stem": "> **New student profile**\n>\n> Name: Valeria Rojas · Age: 12 · From: Ibagué, Tolima\n> Favorite subject: Science · Doesn't like: History\n> Hobbies: playing the guitar, reading comics\n> Pet: a turtle called Speedy\n\nWhat doesn't Valeria like?",
+            "explanation": "She **doesn't like history**.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Comics"
+              },
+              {
+                "key": "b",
+                "label": "History",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Science"
+              }
+            ]
+          },
+          {
+            "key": "personal-information-r3",
+            "stem": "**Who is your teacher?** — Respuesta:",
+            "explanation": "Who = quién: una **persona**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Mrs. Gómez.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "In Medellín."
+              },
+              {
+                "key": "c",
+                "label": "At 7 o'clock."
+              }
+            ]
+          },
+          {
+            "key": "personal-information-r4",
+            "stem": "**How old** se usa para preguntar la edad.",
+            "explanation": "How old = qué edad.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "school-subjects",
+      "title": "Materias y preguntas con do / does",
+      "lessons": [
+        {
+          "key": "subjects",
+          "title": "School subjects",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "subjects-1",
+              "stem": "¿Qué materia es **P.E.**?",
+              "explanation": "**P.E.** = educación física.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Educación física",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ciencias"
+                },
+                {
+                  "key": "c",
+                  "label": "Matemáticas"
+                },
+                {
+                  "key": "d",
+                  "label": "Artes"
+                }
+              ]
+            },
+            {
+              "key": "subjects-2",
+              "stem": "¿Qué materia es **Math**?",
+              "explanation": "**Math** = matemáticas.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Educación física"
+                },
+                {
+                  "key": "b",
+                  "label": "Matemáticas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ciencias"
+                },
+                {
+                  "key": "d",
+                  "label": "Artes"
+                }
+              ]
+            },
+            {
+              "key": "subjects-3",
+              "stem": "¿Qué materia es **Art**?",
+              "explanation": "**Art** = artes.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Educación física"
+                },
+                {
+                  "key": "b",
+                  "label": "Ciencias"
+                },
+                {
+                  "key": "c",
+                  "label": "Artes",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Matemáticas"
+                }
+              ]
+            },
+            {
+              "key": "subjects-4",
+              "stem": "¿Qué materia es **Science**?",
+              "explanation": "**Science** = ciencias.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ciencias",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Matemáticas"
+                },
+                {
+                  "key": "c",
+                  "label": "Artes"
+                },
+                {
+                  "key": "d",
+                  "label": "Educación física"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "do-does",
+          "title": "Do you…? Does she…?",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "do-does-1",
+              "stem": "Completa: \"___ your brother like soccer?\"",
+              "explanation": "Con he/she: **Does**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Does",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Do"
+                },
+                {
+                  "key": "c",
+                  "label": "Is"
+                }
+              ]
+            },
+            {
+              "key": "do-does-2",
+              "stem": "Completa: \"___ you have English on Mondays?\"",
+              "explanation": "Con you: **Do**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Do",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Are"
+                },
+                {
+                  "key": "c",
+                  "label": "Does"
+                }
+              ]
+            },
+            {
+              "key": "do-does-3",
+              "stem": "¿Cuál pregunta está bien?",
+              "explanation": "Con does, el verbo va **sin -s**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Do she speak French?"
+                },
+                {
+                  "key": "b",
+                  "label": "Does she speak French?",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Does she speaks French?"
+                }
+              ]
+            },
+            {
+              "key": "do-does-4",
+              "stem": "**Does Valeria like history?** — Respuesta corta negativa:",
+              "explanation": "**No, she doesn't.**",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No, she doesn't.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "No, she don't."
+                },
+                {
+                  "key": "c",
+                  "label": "No, she isn't."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Materias y preguntas con do / does",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "school-subjects-r1",
+            "stem": "¿Qué significa **Social Studies**?",
+            "explanation": "**Social Studies** = sociales.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ciencias"
+              },
+              {
+                "key": "b",
+                "label": "Artes"
+              },
+              {
+                "key": "c",
+                "label": "Sociales",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "school-subjects-r2",
+            "stem": "Completa: \"My friends ___ like math.\"",
+            "explanation": "Con they (my friends): **don't**.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "don't",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "isn't"
+              },
+              {
+                "key": "c",
+                "label": "doesn't"
+              }
+            ]
+          },
+          {
+            "key": "school-subjects-r3",
+            "stem": "Completa: \"He ___ study on Sundays.\"",
+            "explanation": "Con he: **doesn't**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "don't"
+              },
+              {
+                "key": "b",
+                "label": "doesn't",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "not"
+              }
+            ]
+          },
+          {
+            "key": "school-subjects-r4",
+            "stem": "\"Do you like music?\" se puede responder \"Yes, I do.\"",
+            "explanation": "Respuesta corta **afirmativa**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "food-countable",
+      "title": "Alimentos contables e incontables",
+      "lessons": [
+        {
+          "key": "countable-uncountable",
+          "title": "Countable and uncountable",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "countable-uncountable-1",
+              "stem": "¿Cuáles sustantivos son incontables? (marca todos)",
+              "explanation": "Apple y egg se pueden **contar**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "egg"
+                },
+                {
+                  "key": "b",
+                  "label": "rice",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "water",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "apple"
+                },
+                {
+                  "key": "e",
+                  "label": "sugar",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "countable-uncountable-2",
+              "stem": "Completa: \"There isn't ___ milk in the fridge.\"",
+              "explanation": "Negativo: **any**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "some"
+                },
+                {
+                  "key": "b",
+                  "label": "any",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "a"
+                }
+              ]
+            },
+            {
+              "key": "countable-uncountable-3",
+              "stem": "Completa: \"I'd like ___ water, please.\"",
+              "explanation": "Ofrecimiento/afirmativo: **some**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "some",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "many"
+                },
+                {
+                  "key": "c",
+                  "label": "any"
+                }
+              ]
+            },
+            {
+              "key": "countable-uncountable-4",
+              "stem": "¿Cuál expresión es correcta?",
+              "explanation": "Incontable con medida: **a glass of water**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "two waters of glass"
+                },
+                {
+                  "key": "b",
+                  "label": "a glass of water",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "a water"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "much-many",
+          "title": "How much? How many?",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "much-many-1",
+              "stem": "Completa: \"How ___ eggs do you need?\"",
+              "explanation": "Eggs es contable: **many**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "many",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "much"
+                },
+                {
+                  "key": "c",
+                  "label": "any"
+                }
+              ]
+            },
+            {
+              "key": "much-many-2",
+              "stem": "Completa: \"How ___ sugar do you put in your coffee?\"",
+              "explanation": "Sugar es incontable: **much**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "a"
+                },
+                {
+                  "key": "b",
+                  "label": "much",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "many"
+                }
+              ]
+            },
+            {
+              "key": "much-many-3",
+              "stem": "¿Qué preguntas con **How much is this hat?**",
+              "explanation": "Pregunta el **precio**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "De qué color es"
+                },
+                {
+                  "key": "b",
+                  "label": "Cuántos sombreros hay"
+                },
+                {
+                  "key": "c",
+                  "label": "El precio del sombrero",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "much-many-4",
+              "stem": "**a lot of** se puede usar con contables e incontables.",
+              "explanation": "*a lot of friends / a lot of water*.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Alimentos contables e incontables",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "food-countable-r1",
+            "stem": "Completa: \"Are there ___ bananas?\"",
+            "explanation": "Pregunta: **any**.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "much"
+              },
+              {
+                "key": "b",
+                "label": "any",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "some"
+              }
+            ]
+          },
+          {
+            "key": "food-countable-r2",
+            "stem": "Completa: \"How ___ students are in your class?\"",
+            "explanation": "Students es contable: **many**.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "many",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "lot"
+              },
+              {
+                "key": "c",
+                "label": "much"
+              }
+            ]
+          },
+          {
+            "key": "food-countable-r3",
+            "stem": "¿Cuál es incontable?",
+            "explanation": "**bread** es incontable.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "orange"
+              },
+              {
+                "key": "b",
+                "label": "sandwich"
+              },
+              {
+                "key": "c",
+                "label": "bread",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "food-countable-r4",
+            "stem": "\"How much is it?\" sirve para preguntar el precio.",
+            "explanation": "Pregunta **cuánto cuesta**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "notices-and-messages",
+      "title": "Avisos y mensajes",
+      "lessons": [
+        {
+          "key": "notices",
+          "title": "Where can you see this notice?",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "notices-1",
+              "stem": "Notice: **\"Please return your books before Friday.\"** Where can you see it?",
+              "explanation": "Devolver libros: **library**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "At a swimming pool"
+                },
+                {
+                  "key": "b",
+                  "label": "In a hospital"
+                },
+                {
+                  "key": "c",
+                  "label": "In a library",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "notices-2",
+              "stem": "Notice: **\"No swimming. Dangerous currents.\"** Where can you see it?",
+              "explanation": "Habla de corrientes: **río o playa**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In a classroom"
+                },
+                {
+                  "key": "b",
+                  "label": "In a supermarket"
+                },
+                {
+                  "key": "c",
+                  "label": "At a river or beach",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "notices-3",
+              "stem": "Notice: **\"Keep off the grass.\"** What does it mean?",
+              "explanation": "No pisar el **césped**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cut the grass."
+                },
+                {
+                  "key": "b",
+                  "label": "Don't walk on the grass.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Sit on the grass."
+                }
+              ]
+            },
+            {
+              "key": "notices-4",
+              "stem": "Notice: **\"Turn off your phone. Exam in progress.\"** Where can you see it?",
+              "explanation": "Examen: **school**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In a school",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "In a park"
+                },
+                {
+                  "key": "c",
+                  "label": "At a party"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "short-messages",
+          "title": "Reading: an email",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "short-messages-1",
+              "stem": "> Hi Daniel,\n>\n> How are you? I'm in Santa Marta with my family. The beach is beautiful and the water is warm. Every morning we swim, and in the afternoon we visit different places. Tomorrow we're going to Tayrona Park! I'm sending you some photos.\n>\n> See you on Monday,\n> Camila\n\nWhere is Camila?",
+              "explanation": "She is **in Santa Marta**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In Bogotá"
+                },
+                {
+                  "key": "b",
+                  "label": "In Santa Marta",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "In Tayrona Park now"
+                }
+              ]
+            },
+            {
+              "key": "short-messages-2",
+              "stem": "> Hi Daniel,\n>\n> How are you? I'm in Santa Marta with my family. The beach is beautiful and the water is warm. Every morning we swim, and in the afternoon we visit different places. Tomorrow we're going to Tayrona Park! I'm sending you some photos.\n>\n> See you on Monday,\n> Camila\n\nWhat does Camila do every morning?",
+              "explanation": "Every morning **we swim**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "She swims",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "She sleeps late"
+                },
+                {
+                  "key": "c",
+                  "label": "She visits museums"
+                }
+              ]
+            },
+            {
+              "key": "short-messages-3",
+              "stem": "> Hi Daniel,\n>\n> How are you? I'm in Santa Marta with my family. The beach is beautiful and the water is warm. Every morning we swim, and in the afternoon we visit different places. Tomorrow we're going to Tayrona Park! I'm sending you some photos.\n>\n> See you on Monday,\n> Camila\n\nWhere is she going tomorrow?",
+              "explanation": "Tomorrow they are going **to Tayrona Park**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "To Bogotá"
+                },
+                {
+                  "key": "b",
+                  "label": "To school"
+                },
+                {
+                  "key": "c",
+                  "label": "To Tayrona Park",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "short-messages-4",
+              "stem": "> Hi Daniel,\n>\n> How are you? I'm in Santa Marta with my family. The beach is beautiful and the water is warm. Every morning we swim, and in the afternoon we visit different places. Tomorrow we're going to Tayrona Park! I'm sending you some photos.\n>\n> See you on Monday,\n> Camila\n\nThe water at the beach is cold.",
+              "explanation": "The water is **warm**.",
+              "difficulty": 3,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Avisos y mensajes",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "notices-and-messages-r1",
+            "stem": "Notice: **\"Wash your hands before eating.\"** Where can you see it?",
+            "explanation": "Antes de comer: **cafeteria**.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "In a library"
+              },
+              {
+                "key": "b",
+                "label": "In a school cafeteria",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "On a bus"
+              }
+            ]
+          },
+          {
+            "key": "notices-and-messages-r2",
+            "stem": "> Hi Daniel,\n>\n> How are you? I'm in Santa Marta with my family. The beach is beautiful and the water is warm. Every morning we swim, and in the afternoon we visit different places. Tomorrow we're going to Tayrona Park! I'm sending you some photos.\n>\n> See you on Monday,\n> Camila\n\nWho is the email for?",
+            "explanation": "Hi **Daniel**.",
+            "difficulty": 3,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Her family"
+              },
+              {
+                "key": "b",
+                "label": "Camila"
+              },
+              {
+                "key": "c",
+                "label": "Daniel",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "notices-and-messages-r3",
+            "stem": "> Hi Daniel,\n>\n> How are you? I'm in Santa Marta with my family. The beach is beautiful and the water is warm. Every morning we swim, and in the afternoon we visit different places. Tomorrow we're going to Tayrona Park! I'm sending you some photos.\n>\n> See you on Monday,\n> Camila\n\nWhen will Camila see Daniel?",
+            "explanation": "\"See you **on Monday**\".",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "On Monday",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Tomorrow"
+              },
+              {
+                "key": "c",
+                "label": "Next year"
+              }
+            ]
+          },
+          {
+            "key": "notices-and-messages-r4",
+            "stem": "Para entender un aviso conviene pensar dónde lo verías.",
+            "explanation": "Es la estrategia de la **parte 2** de la prueba.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 6.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué pregunta corresponde a la respuesta \"I'm from Neiva\"?",
+        "explanation": "**Where are you from?**",
+        "difficulty": 3,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "How old are you?"
+          },
+          {
+            "key": "b",
+            "label": "What is your name?"
+          },
+          {
+            "key": "c",
+            "label": "Where are you from?",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "Completa: \"___ is your favorite singer? — Karol G.\"",
+        "explanation": "Una persona: **Who**.",
+        "difficulty": 3,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Where"
+          },
+          {
+            "key": "b",
+            "label": "Who",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "When"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Completa: \"___ your sister study in the morning?\"",
+        "explanation": "Con she: **Does**.",
+        "difficulty": 3,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Does",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Is"
+          },
+          {
+            "key": "c",
+            "label": "Do"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa: \"I ___ like math. It's difficult for me.\"",
+        "explanation": "Con I: **don't**.",
+        "difficulty": 3,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "not"
+          },
+          {
+            "key": "b",
+            "label": "doesn't"
+          },
+          {
+            "key": "c",
+            "label": "don't",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué materia es **Technology**?",
+        "explanation": "**Technology** = tecnología.",
+        "difficulty": 3,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Tecnología",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Música"
+          },
+          {
+            "key": "c",
+            "label": "Inglés"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Completa: \"There is ___ bread on the table.\"",
+        "explanation": "Afirmativo: **some**.",
+        "difficulty": 3,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "many"
+          },
+          {
+            "key": "b",
+            "label": "some",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "any"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Completa: \"How ___ water do you drink every day?\"",
+        "explanation": "Water es incontable: **much**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "any"
+          },
+          {
+            "key": "b",
+            "label": "much",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "many"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"How ___ brothers do you have?\"",
+        "explanation": "Brothers es contable: **many**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "many",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "much"
+          },
+          {
+            "key": "c",
+            "label": "some"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Notice: **\"Fasten your seatbelt.\"** Where can you see it?",
+        "explanation": "Cinturón: **plane or bus**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "In a garden"
+          },
+          {
+            "key": "b",
+            "label": "On a plane or bus",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "In a kitchen"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> **New student profile**\n>\n> Name: Valeria Rojas · Age: 12 · From: Ibagué, Tolima\n> Favorite subject: Science · Doesn't like: History\n> Hobbies: playing the guitar, reading comics\n> Pet: a turtle called Speedy\n\nHow old is Valeria?",
+        "explanation": "She is **12**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "21"
+          },
+          {
+            "key": "b",
+            "label": "10"
+          },
+          {
+            "key": "c",
+            "label": "12",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Cuáles son contables? (marca todos)",
+        "explanation": "Milk y rice son **incontables**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "egg",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "banana",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "milk"
+          },
+          {
+            "key": "d",
+            "label": "rice"
+          },
+          {
+            "key": "e",
+            "label": "apple",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Ordena las palabras para formar una pregunta.",
+        "explanation": "**Does he play soccer?**",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Does"
+          },
+          {
+            "key": "i2",
+            "label": "he"
+          },
+          {
+            "key": "i3",
+            "label": "play"
+          },
+          {
+            "key": "i4",
+            "label": "soccer?"
+          }
+        ]
+      }
+    ]
+  }
+}

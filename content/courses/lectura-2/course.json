@@ -1,0 +1,859 @@
+{
+  "slug": "lectura-2",
+  "title": "Lectura 2.º: Cuentos, recetas y palabras",
+  "summary": "Partes del cuento, textos que dan instrucciones, sustantivos y adjetivos, y uso de mayúsculas para 2.º.",
+  "description": "Un curso para **2.º** que lee cuentos con inicio, nudo y desenlace, sigue instrucciones de recetas y avisos, y empieza a reconocer las clases de palabras: **sustantivos** (nombres) y **adjetivos** (cualidades).\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **2.º**. Tiene 35 actividades.",
+  "area": "lectura",
+  "grades": [
+    2
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-1"
+  ],
+  "prerequisites": [
+    "lectura-1"
+  ],
+  "objectives": [
+    "Identificar inicio, nudo y desenlace en un cuento.",
+    "Seguir los pasos de un texto instructivo.",
+    "Reconocer sustantivos y adjetivos.",
+    "Usar mayúscula en nombres propios y al inicio de una oración."
+  ],
+  "glossary": [
+    {
+      "term": "nudo",
+      "definition": "Parte del cuento donde aparece el problema."
+    },
+    {
+      "term": "sustantivo",
+      "definition": "Palabra que nombra personas, animales, cosas o lugares."
+    },
+    {
+      "term": "adjetivo",
+      "definition": "Palabra que dice cómo es algo: grande, rojo, alegre."
+    }
+  ],
+  "modules": [
+    {
+      "key": "partes-del-cuento",
+      "title": "Partes del cuento",
+      "lessons": [
+        {
+          "key": "inicio-nudo-desenlace",
+          "title": "Inicio, nudo y desenlace",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "inicio-nudo-desenlace-1",
+              "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\n¿Qué quería Lola?",
+              "explanation": "Lola miraba a las garzas y quería **volar**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Volar",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Comer pescado"
+                },
+                {
+                  "key": "c",
+                  "label": "Nadar más rápido"
+                }
+              ]
+            },
+            {
+              "key": "inicio-nudo-desenlace-2",
+              "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\nOrdena lo que pasó.",
+              "explanation": "Ese es el orden del cuento: deseo, vuelo y caída.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Lola miraba volar a las garzas."
+                },
+                {
+                  "key": "i2",
+                  "label": "Las garzas la llevaron con un palo."
+                },
+                {
+                  "key": "i3",
+                  "label": "Lola abrió la boca y cayó al agua."
+                }
+              ]
+            },
+            {
+              "key": "inicio-nudo-desenlace-3",
+              "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\n¿Qué pasa en el **nudo** del cuento?",
+              "explanation": "El **nudo** es el momento del problema: vuela y suelta el palo.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Lola vive en la laguna."
+                },
+                {
+                  "key": "b",
+                  "label": "Lola vuela y abre la boca para gritar.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Lola aprende una lección."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "lo-que-aprendemos",
+          "title": "¿Qué nos enseña?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "lo-que-aprendemos-1",
+              "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\n¿Qué aprendió Lola?",
+              "explanation": "El final lo dice: **hay momentos para hablar y momentos para guardar silencio**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que hay momentos para hablar y para guardar silencio.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que volar es aburrido."
+                },
+                {
+                  "key": "c",
+                  "label": "Que las garzas son malas."
+                }
+              ]
+            },
+            {
+              "key": "lo-que-aprendemos-2",
+              "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\n¿Cómo se sentía Lola mientras volaba?",
+              "explanation": "El cuento dice que \"estaba **tan feliz** que quiso gritar\".",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Feliz",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Aburrida"
+                },
+                {
+                  "key": "c",
+                  "label": "Asustada"
+                }
+              ]
+            },
+            {
+              "key": "lo-que-aprendemos-3",
+              "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\nLas garzas querían hacerle daño a Lola.",
+              "explanation": "Las garzas le **ofrecieron ayuda**; Lola cayó porque abrió la boca.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Partes del cuento",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "partes-del-cuento-r1",
+            "stem": "¿En qué parte del cuento se presenta a los personajes?",
+            "explanation": "Los personajes se presentan en el **inicio**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Desenlace"
+              },
+              {
+                "key": "b",
+                "label": "Nudo"
+              },
+              {
+                "key": "c",
+                "label": "Inicio",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "partes-del-cuento-r2",
+            "stem": "¿En qué parte del cuento se resuelve el problema?",
+            "explanation": "El problema se resuelve en el **desenlace**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Inicio"
+              },
+              {
+                "key": "b",
+                "label": "Título"
+              },
+              {
+                "key": "c",
+                "label": "Desenlace",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "partes-del-cuento-r3",
+            "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\n¿Dónde vivía Lola?",
+            "explanation": "Vivía **en la orilla de una laguna**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "En el mar"
+              },
+              {
+                "key": "b",
+                "label": "En la orilla de una laguna",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "En una casa"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-que-ensenan",
+      "title": "Textos que enseñan a hacer",
+      "lessons": [
+        {
+          "key": "recetas",
+          "title": "Leemos una receta",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "recetas-1",
+              "stem": "> **Limonada de panela**\n>\n> Necesitas: 1 litro de agua, 1 pedazo de panela, 2 limones.\n>\n> 1. Disuelve la panela en el agua.\n> 2. Exprime los limones.\n> 3. Mezcla y sirve con hielo.\n\n¿Cuántos limones se necesitan?",
+              "explanation": "Los ingredientes dicen **2 limones**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1"
+                },
+                {
+                  "key": "b",
+                  "label": "2",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "3"
+                }
+              ]
+            },
+            {
+              "key": "recetas-2",
+              "stem": "> **Limonada de panela**\n>\n> Necesitas: 1 litro de agua, 1 pedazo de panela, 2 limones.\n>\n> 1. Disuelve la panela en el agua.\n> 2. Exprime los limones.\n> 3. Mezcla y sirve con hielo.\n\nOrdena los pasos.",
+              "explanation": "Los pasos van en ese orden: 1, 2 y 3.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Disolver la panela en el agua."
+                },
+                {
+                  "key": "i2",
+                  "label": "Exprimir los limones."
+                },
+                {
+                  "key": "i3",
+                  "label": "Mezclar y servir con hielo."
+                }
+              ]
+            },
+            {
+              "key": "recetas-3",
+              "stem": "> **Limonada de panela**\n>\n> Necesitas: 1 litro de agua, 1 pedazo de panela, 2 limones.\n>\n> 1. Disuelve la panela en el agua.\n> 2. Exprime los limones.\n> 3. Mezcla y sirve con hielo.\n\n¿Para qué sirve este texto?",
+              "explanation": "Es un **texto instructivo**: enseña a preparar limonada de panela.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para enseñar a preparar algo.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Para contar una historia."
+                },
+                {
+                  "key": "c",
+                  "label": "Para vender limones."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "avisos",
+          "title": "Avisos y carteles",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "avisos-1",
+              "stem": "Un aviso dice: \"**Lávate las manos antes de comer**\". ¿Dónde es más probable verlo?",
+              "explanation": "El aviso habla de comer: es útil en el **comedor**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En la cancha de fútbol"
+                },
+                {
+                  "key": "b",
+                  "label": "En un bus"
+                },
+                {
+                  "key": "c",
+                  "label": "En el comedor del colegio",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "avisos-2",
+              "stem": "Une cada aviso con lo que pide.",
+              "explanation": "Cada aviso pide algo distinto con pocas palabras.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Silencio",
+                  "right": "no hacer ruido"
+                },
+                {
+                  "key": "p2",
+                  "left": "No pisar el césped",
+                  "right": "caminar por el sendero"
+                },
+                {
+                  "key": "p3",
+                  "left": "Cierre la llave",
+                  "right": "cuidar el agua"
+                }
+              ]
+            },
+            {
+              "key": "avisos-3",
+              "stem": "Los avisos suelen ser textos muy largos.",
+              "explanation": "Los avisos usan **pocas palabras** para que se lean rápido.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos que enseñan a hacer",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-que-ensenan-r1",
+            "stem": "¿Qué parte de una receta dice lo que se necesita?",
+            "explanation": "Los **ingredientes** dicen lo que se necesita.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El título"
+              },
+              {
+                "key": "b",
+                "label": "Los ingredientes",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El final"
+              }
+            ]
+          },
+          {
+            "key": "textos-que-ensenan-r2",
+            "stem": "Un cartel dice \"**Cuidado: piso mojado**\". ¿Qué debes hacer?",
+            "explanation": "El aviso advierte que puedes resbalar: **camina con cuidado**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Correr"
+              },
+              {
+                "key": "b",
+                "label": "Mojar el piso"
+              },
+              {
+                "key": "c",
+                "label": "Caminar con cuidado",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-que-ensenan-r3",
+            "stem": "Los pasos de una receta van en orden.",
+            "explanation": "Sí: los pasos se siguen **en orden**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "clases-de-palabras",
+      "title": "Clases de palabras",
+      "lessons": [
+        {
+          "key": "sustantivos-y-adjetivos",
+          "title": "Nombres y cualidades",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "sustantivos-y-adjetivos-1",
+              "stem": "En la oración \"La flor amarilla huele rico\", ¿cuál palabra es un **adjetivo**?",
+              "explanation": "**Amarilla** dice cómo es la flor: es un adjetivo.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "huele"
+                },
+                {
+                  "key": "b",
+                  "label": "amarilla",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "flor"
+                }
+              ]
+            },
+            {
+              "key": "sustantivos-y-adjetivos-2",
+              "stem": "¿Cuáles palabras son **sustantivos**? (marca todas)",
+              "explanation": "Mesa, gato y escuela **nombran** cosas, animales y lugares.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "mesa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "rápido"
+                },
+                {
+                  "key": "c",
+                  "label": "gato",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "bonito"
+                },
+                {
+                  "key": "e",
+                  "label": "escuela",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sustantivos-y-adjetivos-3",
+              "stem": "Une cada sustantivo con un adjetivo que lo describa.",
+              "explanation": "Los adjetivos dicen cómo son los sustantivos.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "el sol",
+                  "right": "brillante"
+                },
+                {
+                  "key": "p2",
+                  "left": "el hielo",
+                  "right": "frío"
+                },
+                {
+                  "key": "p3",
+                  "left": "el elefante",
+                  "right": "grande"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mayusculas",
+          "title": "¿Cuándo uso mayúscula?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "mayusculas-1",
+              "stem": "¿Cuál está bien escrita?",
+              "explanation": "\"Mi\" va con mayúscula por ser el inicio, y **Cali** por ser un nombre de lugar.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mi Prima vive en cali."
+                },
+                {
+                  "key": "b",
+                  "label": "mi prima vive en cali."
+                },
+                {
+                  "key": "c",
+                  "label": "Mi prima vive en Cali.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mayusculas-2",
+              "stem": "Escribe correctamente el nombre de nuestro país: colombia",
+              "explanation": "Es un nombre propio: **Colombia**, con mayúscula.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "short_text",
+              "accepted": [
+                "Colombia"
+              ]
+            },
+            {
+              "key": "mayusculas-3",
+              "stem": "La palabra \"perro\" siempre se escribe con mayúscula.",
+              "explanation": "\"Perro\" es un nombre común: va en **minúscula**, salvo al inicio de una oración.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Clases de palabras",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "clases-de-palabras-r1",
+            "stem": "¿Cuál palabra es un adjetivo?",
+            "explanation": "**Feliz** dice cómo es alguien: es un adjetivo.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "feliz",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "casa"
+              },
+              {
+                "key": "c",
+                "label": "Pedro"
+              }
+            ]
+          },
+          {
+            "key": "clases-de-palabras-r2",
+            "stem": "¿Cuál nombre necesita mayúscula?",
+            "explanation": "**Medellín** es el nombre de una ciudad: Medellín.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "medellín",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "silla"
+              },
+              {
+                "key": "c",
+                "label": "árbol"
+              }
+            ]
+          },
+          {
+            "key": "clases-de-palabras-r3",
+            "stem": "Une cada palabra con su clase.",
+            "explanation": "**Montaña** nombra un lugar; **alta** dice cómo es.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "montaña",
+                "right": "sustantivo"
+              },
+              {
+                "key": "p2",
+                "left": "alta",
+                "right": "adjetivo"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 2.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué parte del cuento tiene el problema?",
+        "explanation": "El problema aparece en el **nudo**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El inicio"
+          },
+          {
+            "key": "b",
+            "label": "El desenlace"
+          },
+          {
+            "key": "c",
+            "label": "El nudo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> **La tortuga que quería volar**\n>\n> En la orilla de una laguna vivía Lola, una tortuga muy curiosa. Todos los días miraba a las garzas volar y suspiraba. Un día, dos garzas le ofrecieron ayuda: Lola mordería un palo y ellas lo llevarían en el pico. Así volaron sobre los árboles. Lola estaba tan feliz que quiso gritar \"¡Estoy volando!\", pero al abrir la boca soltó el palo y cayó en el agua. Desde entonces, Lola aprendió que hay momentos para hablar y momentos para guardar silencio.\n\n¿Por qué cayó Lola al agua?",
+        "explanation": "Al abrir la boca **soltó el palo**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque las garzas la soltaron."
+          },
+          {
+            "key": "b",
+            "label": "Porque abrió la boca para gritar.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Porque se rompió el palo."
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> **Limonada de panela**\n>\n> Necesitas: 1 litro de agua, 1 pedazo de panela, 2 limones.\n>\n> 1. Disuelve la panela en el agua.\n> 2. Exprime los limones.\n> 3. Mezcla y sirve con hielo.\n\n¿Qué se hace después de disolver la panela?",
+        "explanation": "El paso 2 es **exprimir los limones**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Exprimir los limones",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Comprar panela"
+          },
+          {
+            "key": "c",
+            "label": "Servir con hielo"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué tipo de texto da pasos para hacer algo?",
+        "explanation": "Los textos que dan pasos son **instructivos**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Poema"
+          },
+          {
+            "key": "b",
+            "label": "Cuento"
+          },
+          {
+            "key": "c",
+            "label": "Instructivo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "En \"El niño alegre canta\", ¿cuál es el sustantivo?",
+        "explanation": "**Niño** nombra a una persona.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "niño",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "alegre"
+          },
+          {
+            "key": "c",
+            "label": "canta"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "\"Barranquilla\" se escribe con mayúscula porque es el nombre de una ciudad.",
+        "explanation": "Los nombres de lugares van con **mayúscula**.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-7",
+        "stem": "Ordena para formar la oración.",
+        "explanation": "**Las garzas vuelan alto.**",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Las"
+          },
+          {
+            "key": "i2",
+            "label": "garzas"
+          },
+          {
+            "key": "i3",
+            "label": "vuelan"
+          },
+          {
+            "key": "i4",
+            "label": "alto."
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Escribe un adjetivo que describa al sol (por ejemplo: brillante, caliente, amarillo).",
+        "explanation": "Cualquier palabra que diga **cómo es** el sol es un adjetivo.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "short_text",
+        "accepted": [
+          "brillante",
+          "caliente",
+          "amarillo",
+          "grande",
+          "radiante",
+          "luminoso",
+          "redondo",
+          "fuerte"
+        ]
+      }
+    ]
+  }
+}

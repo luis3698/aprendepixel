@@ -1,228 +1,1344 @@
 {
-  "key": "saber11-sociales-1",
-  "type": "mock_exam",
-  "title": "Simulacro por área: Sociales y Ciudadanas · N.º 1",
-  "description": "8 preguntas de **Sociales y Ciudadanas** con **20 minutos**: Constitución, participación, economía y perspectivas.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
-  "minGrade": 10,
-  "maxGrade": 11,
-  "timeLimitSeconds": 1200,
-  "passingScorePct": 0,
-  "questions": [
+ "key": "saber11-sociales-1",
+ "type": "mock_exam",
+ "title": "Simulacro Saber 11 · Sociales y Ciudadanas",
+ "description": "50 preguntas, **la misma cantidad que la prueba de Sociales y Ciudadanas del examen real**, con 115 minutos (el ritmo aproximado del examen: unos 2 minutos por pregunta). Incluye casos con varios actores, fuentes históricas y preguntas sobre la Constitución y la organización del Estado.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y la explicación de cada pregunta.",
+ "minGrade": 10,
+ "maxGrade": 11,
+ "timeLimitSeconds": 6900,
+ "passingScorePct": 0,
+ "questions": [
+  {
+   "key": "s1-procuraduria",
+   "type": "single_choice",
+   "stem": "¿Qué entidad vigila la conducta de los servidores públicos y puede sancionarlos disciplinariamente?",
+   "options": [
     {
-      "key": "s1-procuraduria",
-      "type": "single_choice",
-      "stem": "**1.** ¿Qué entidad vigila la conducta de los servidores públicos y puede sancionarlos disciplinariamente?",
-      "options": [
-        {
-          "key": "a",
-          "label": "La Procuraduría General de la Nación.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "La Registraduría Nacional."
-        },
-        {
-          "key": "c",
-          "label": "El Congreso de la República."
-        },
-        {
-          "key": "d",
-          "label": "El Banco de la República."
-        }
-      ],
-      "explanation": "La Procuraduría es un organismo de control encargado de la vigilancia disciplinaria.",
-      "difficulty": 2,
-      "competency": "SC-1"
+     "key": "a",
+     "label": "La Procuraduría General de la Nación.",
+     "correct": true
     },
     {
-      "key": "s2-revocatoria",
-      "type": "single_choice",
-      "stem": "**2.** Los ciudadanos de un municipio están inconformes porque el alcalde incumplió su programa de gobierno. ¿Qué mecanismo de participación pueden usar?",
-      "options": [
-        {
-          "key": "a",
-          "label": "La revocatoria del mandato.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "La acción de tutela."
-        },
-        {
-          "key": "c",
-          "label": "El habeas corpus."
-        },
-        {
-          "key": "d",
-          "label": "La acción de cumplimiento."
-        }
-      ],
-      "explanation": "La revocatoria permite dar por terminado el mandato de alcaldes y gobernadores elegidos por voto popular.",
-      "difficulty": 2,
-      "competency": "SC-1"
+     "key": "b",
+     "label": "La Registraduría Nacional."
     },
     {
-      "key": "s3-camaras",
-      "type": "single_choice",
-      "stem": "**3.** Un colegio quiere instalar cámaras dentro de los baños para evitar el vandalismo. ¿Qué derecho entra en tensión con esta medida?",
-      "options": [
-        {
-          "key": "a",
-          "label": "El derecho a la intimidad.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "El derecho al voto."
-        },
-        {
-          "key": "c",
-          "label": "La libertad de culto."
-        },
-        {
-          "key": "d",
-          "label": "El derecho a la propiedad."
-        }
-      ],
-      "explanation": "Un baño es un espacio íntimo; vigilarlo afecta gravemente la intimidad de los estudiantes.",
-      "difficulty": 3,
-      "competency": "SC-2"
+     "key": "c",
+     "label": "El Congreso de la República."
     },
     {
-      "key": "s4-tasas",
-      "type": "single_choice",
-      "stem": "**4.** Si el Banco de la República sube las tasas de interés, ¿qué efecto se espera?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Los créditos se encarecen, tiende a bajar el consumo y eso ayuda a controlar la inflación.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Los créditos se abaratan."
-        },
-        {
-          "key": "c",
-          "label": "Los precios suben de inmediato."
-        },
-        {
-          "key": "d",
-          "label": "Desaparece el desempleo."
-        }
-      ],
-      "explanation": "Pedir prestado sale más caro; con menos gasto, los precios suben más despacio.",
-      "difficulty": 4,
-      "competency": "SC-3"
-    },
-    {
-      "key": "s5-playa",
-      "type": "single_choice",
-      "stem": "**5.** Un hotel quiere cerrar el acceso a una playa que los pescadores usan para trabajar. ¿Qué argumento constitucional favorece a los pescadores?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Las playas son bienes de uso público y no pueden apropiarse para uso privado.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Los hoteles generan más dinero."
-        },
-        {
-          "key": "c",
-          "label": "Los pescadores son menos personas."
-        },
-        {
-          "key": "d",
-          "label": "El turismo es más moderno que la pesca."
-        }
-      ],
-      "explanation": "Según la Constitución, los bienes de uso público son inalienables: nadie puede apropiarse de ellos.",
-      "difficulty": 3,
-      "competency": "SC-2"
-    },
-    {
-      "key": "s6-andina",
-      "type": "single_choice",
-      "stem": "**6.** ¿En qué región natural de Colombia vive la mayor parte de la población?",
-      "options": [
-        {
-          "key": "a",
-          "label": "En la región Andina.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "En la Orinoquía."
-        },
-        {
-          "key": "c",
-          "label": "En la Amazonía."
-        },
-        {
-          "key": "d",
-          "label": "En la región Insular."
-        }
-      ],
-      "explanation": "La mayoría de las ciudades grandes (Bogotá, Medellín, Cali, entre otras) están en la región Andina.",
-      "difficulty": 1,
-      "competency": "SC-1"
-    },
-    {
-      "key": "s7-desplazamiento",
-      "type": "single_choice",
-      "stem": "**7.** El desplazamiento forzado en Colombia se explica mejor como un fenómeno:",
-      "options": [
-        {
-          "key": "a",
-          "label": "con varias causas, como el conflicto armado, la disputa por la tierra y las economías ilegales.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "causado solo por el clima."
-        },
-        {
-          "key": "c",
-          "label": "de migración voluntaria."
-        },
-        {
-          "key": "d",
-          "label": "causado solo por la falta de carreteras."
-        }
-      ],
-      "explanation": "Los fenómenos sociales complejos suelen tener **múltiples causas** relacionadas entre sí.",
-      "difficulty": 3,
-      "competency": "SC-3"
-    },
-    {
-      "key": "s8-ley",
-      "type": "single_choice",
-      "stem": "**8.** Una publicación anónima en redes asegura que una nueva ley «prohíbe salir de noche». ¿Qué debería hacer primero un ciudadano?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Consultar el texto de la ley en una fuente oficial.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Compartirla para avisar a todos."
-        },
-        {
-          "key": "c",
-          "label": "Creerla si tiene muchos comentarios."
-        },
-        {
-          "key": "d",
-          "label": "Preguntar en el mismo grupo."
-        }
-      ],
-      "explanation": "Verificar en fuentes oficiales evita difundir información falsa.",
-      "difficulty": 2,
-      "competency": "SC-2"
+     "key": "d",
+     "label": "El Banco de la República."
     }
-  ]
+   ],
+   "explanation": "La Procuraduría es un organismo de control encargado de la vigilancia disciplinaria.",
+   "difficulty": 2,
+   "competency": "SC-1"
+  },
+  {
+   "key": "s2-revocatoria",
+   "type": "single_choice",
+   "stem": "Los ciudadanos de un municipio están inconformes porque el alcalde incumplió su programa de gobierno. ¿Qué mecanismo de participación pueden usar?",
+   "options": [
+    {
+     "key": "a",
+     "label": "La revocatoria del mandato.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La acción de tutela."
+    },
+    {
+     "key": "c",
+     "label": "El habeas corpus."
+    },
+    {
+     "key": "d",
+     "label": "La acción de cumplimiento."
+    }
+   ],
+   "explanation": "La revocatoria permite dar por terminado el mandato de alcaldes y gobernadores elegidos por voto popular.",
+   "difficulty": 2,
+   "competency": "SC-1"
+  },
+  {
+   "key": "s3-camaras",
+   "type": "single_choice",
+   "stem": "Un colegio quiere instalar cámaras dentro de los baños para evitar el vandalismo. ¿Qué derecho entra en tensión con esta medida?",
+   "options": [
+    {
+     "key": "a",
+     "label": "El derecho a la intimidad.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El derecho al voto."
+    },
+    {
+     "key": "c",
+     "label": "La libertad de culto."
+    },
+    {
+     "key": "d",
+     "label": "El derecho a la propiedad."
+    }
+   ],
+   "explanation": "Un baño es un espacio íntimo; vigilarlo afecta gravemente la intimidad de los estudiantes.",
+   "difficulty": 3,
+   "competency": "SC-2"
+  },
+  {
+   "key": "s4-tasas",
+   "type": "single_choice",
+   "stem": "Si el Banco de la República sube las tasas de interés, ¿qué efecto se espera?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Los créditos se encarecen, tiende a bajar el consumo y eso ayuda a controlar la inflación.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los créditos se abaratan."
+    },
+    {
+     "key": "c",
+     "label": "Los precios suben de inmediato."
+    },
+    {
+     "key": "d",
+     "label": "Desaparece el desempleo."
+    }
+   ],
+   "explanation": "Pedir prestado sale más caro; con menos gasto, los precios suben más despacio.",
+   "difficulty": 4,
+   "competency": "SC-3"
+  },
+  {
+   "key": "s5-playa",
+   "type": "single_choice",
+   "stem": "Un hotel quiere cerrar el acceso a una playa que los pescadores usan para trabajar. ¿Qué argumento constitucional favorece a los pescadores?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las playas son bienes de uso público y no pueden apropiarse para uso privado.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los hoteles generan más dinero."
+    },
+    {
+     "key": "c",
+     "label": "Los pescadores son menos personas."
+    },
+    {
+     "key": "d",
+     "label": "El turismo es más moderno que la pesca."
+    }
+   ],
+   "explanation": "Según la Constitución, los bienes de uso público son inalienables: nadie puede apropiarse de ellos.",
+   "difficulty": 3,
+   "competency": "SC-2"
+  },
+  {
+   "key": "s6-andina",
+   "type": "single_choice",
+   "stem": "¿En qué región natural de Colombia vive la mayor parte de la población?",
+   "options": [
+    {
+     "key": "a",
+     "label": "En la región Andina.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "En la Orinoquía."
+    },
+    {
+     "key": "c",
+     "label": "En la Amazonía."
+    },
+    {
+     "key": "d",
+     "label": "En la región Insular."
+    }
+   ],
+   "explanation": "La mayoría de las ciudades grandes (Bogotá, Medellín, Cali, entre otras) están en la región Andina.",
+   "difficulty": 1,
+   "competency": "SC-1"
+  },
+  {
+   "key": "s7-desplazamiento",
+   "type": "single_choice",
+   "stem": "El desplazamiento forzado en Colombia se explica mejor como un fenómeno:",
+   "options": [
+    {
+     "key": "a",
+     "label": "con varias causas, como el conflicto armado, la disputa por la tierra y las economías ilegales.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "causado solo por el clima."
+    },
+    {
+     "key": "c",
+     "label": "de migración voluntaria."
+    },
+    {
+     "key": "d",
+     "label": "causado solo por la falta de carreteras."
+    }
+   ],
+   "explanation": "Los fenómenos sociales complejos suelen tener **múltiples causas** relacionadas entre sí.",
+   "difficulty": 3,
+   "competency": "SC-3"
+  },
+  {
+   "key": "s8-ley",
+   "type": "single_choice",
+   "stem": "Una publicación anónima en redes asegura que una nueva ley «prohíbe salir de noche». ¿Qué debería hacer primero un ciudadano?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Consultar el texto de la ley en una fuente oficial.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Compartirla para avisar a todos."
+    },
+    {
+     "key": "c",
+     "label": "Creerla si tiene muchos comentarios."
+    },
+    {
+     "key": "d",
+     "label": "Preguntar en el mismo grupo."
+    }
+   ],
+   "explanation": "Verificar en fuentes oficiales evita difundir información falsa.",
+   "difficulty": 2,
+   "competency": "SC-2"
+  },
+  {
+   "key": "sca-caso1-01",
+   "stem": "**Responda las preguntas 9 a 14 de acuerdo con la siguiente información.**\n\n> En un municipio cafetero, una empresa propone construir una pequeña central hidroeléctrica en el río que abastece el acueducto. La alcaldía apoya el proyecto porque generará empleo e impuestos. Los caficultores temen que en verano el caudal no alcance para el riego. Un resguardo indígena aguas abajo afirma que no ha sido consultado. Un grupo de jóvenes propone que la empresa financie un sistema de recolección de agua lluvia para las veredas.\n\n¿Qué interés defienden principalmente los caficultores?",
+   "explanation": "Temen que el caudal **no alcance para el riego**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Construir más hidroeléctricas"
+    },
+    {
+     "key": "b",
+     "label": "Garantizar agua suficiente para el riego",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Aumentar los impuestos del municipio"
+    },
+    {
+     "key": "d",
+     "label": "Proteger el territorio sagrado"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso1-02",
+   "stem": "¿Qué derecho reclama el resguardo indígena?",
+   "explanation": "Afirma que **no ha sido consultado**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La consulta previa",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El derecho de petición"
+    },
+    {
+     "key": "c",
+     "label": "La revocatoria del mandato"
+    },
+    {
+     "key": "d",
+     "label": "La libertad de cultos"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso1-03",
+   "stem": "¿Qué dimensiones del problema se ven afectadas?",
+   "explanation": "Empleo (económica), agua (ambiental) y territorio indígena (cultural).",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Solo la religiosa"
+    },
+    {
+     "key": "b",
+     "label": "Solo la deportiva"
+    },
+    {
+     "key": "c",
+     "label": "Económica, ambiental y cultural",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Solo la económica"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso1-04",
+   "stem": "¿Qué tiene en común la propuesta de los jóvenes con la preocupación de los caficultores?",
+   "explanation": "La recolección de agua lluvia responde al **riesgo de escasez**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ambas buscan asegurar el acceso al agua",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Ambas rechazan cualquier empresa"
+    },
+    {
+     "key": "c",
+     "label": "Ninguna relación"
+    },
+    {
+     "key": "d",
+     "label": "Ambas apoyan aumentar impuestos"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso1-05",
+   "stem": "Si el proyecto se aprueba sin consultar al resguardo, ¿qué consecuencia es más probable?",
+   "explanation": "La falta de consulta previa puede llevar a que **un juez suspenda** la obra.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Una acción legal que podría suspender el proyecto",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Que los caficultores ganen más"
+    },
+    {
+     "key": "c",
+     "label": "La desaparición del municipio"
+    },
+    {
+     "key": "d",
+     "label": "Un aumento inmediato de las lluvias"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso1-06",
+   "stem": "¿Qué actor ve el proyecto sobre todo como una oportunidad económica?",
+   "explanation": "Destaca **empleo e impuestos**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La alcaldía",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los caficultores"
+    },
+    {
+     "key": "c",
+     "label": "El resguardo indígena"
+    },
+    {
+     "key": "d",
+     "label": "Ninguno"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso2-01",
+   "stem": "**Responda las preguntas 15 a 19 de acuerdo con la siguiente información.**\n\n> El concejo de una ciudad aprobó prohibir la venta ambulante en el centro histórico para \"recuperar el espacio público\". Los vendedores informales, la mayoría mujeres cabeza de hogar y migrantes, protestaron porque es su única fuente de ingresos. Los comerciantes formales apoyaron la medida. Una organización de derechos humanos recordó que la Corte Constitucional ha exigido ofrecer alternativas antes de desalojar.\n\n¿Qué tensión de derechos plantea el caso?",
+   "explanation": "Es la tensión clásica que ha estudiado la **Corte Constitucional**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Espacio público frente a derecho al trabajo y al mínimo vital",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Derecho al voto frente a salud"
+    },
+    {
+     "key": "c",
+     "label": "Propiedad intelectual frente a deporte"
+    },
+    {
+     "key": "d",
+     "label": "Libertad de cultos frente a educación"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso2-02",
+   "stem": "¿Por qué los comerciantes formales apoyan la medida?",
+   "explanation": "Tienen un **interés económico**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque compiten con los vendedores informales",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque son vendedores ambulantes"
+    },
+    {
+     "key": "c",
+     "label": "Porque la Corte lo ordenó"
+    },
+    {
+     "key": "d",
+     "label": "Porque son migrantes"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso2-03",
+   "stem": "Según la organización de derechos humanos, ¿qué debería hacer la ciudad antes del desalojo?",
+   "explanation": "La Corte exige **alternativas** (principio de confianza legítima).",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Cerrar los comercios formales"
+    },
+    {
+     "key": "b",
+     "label": "Aumentar la policía"
+    },
+    {
+     "key": "c",
+     "label": "Ofrecer alternativas a los vendedores",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Desalojar de inmediato"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso2-04",
+   "stem": "¿Qué grupos resultan más vulnerables con la medida?",
+   "explanation": "Su **única fuente de ingresos** está en riesgo.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Mujeres cabeza de hogar y migrantes",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Comerciantes formales"
+    },
+    {
+     "key": "c",
+     "label": "Concejales"
+    },
+    {
+     "key": "d",
+     "label": "Turistas"
+    }
+   ]
+  },
+  {
+   "key": "sca-caso2-05",
+   "stem": "¿Qué medida conciliaría mejor los intereses en juego?",
+   "explanation": "Protege el espacio público y **el ingreso** de los vendedores.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Prohibir toda venta en la ciudad"
+    },
+    {
+     "key": "b",
+     "label": "Expulsar a los migrantes"
+    },
+    {
+     "key": "c",
+     "label": "Permitir la venta sin ninguna regla"
+    },
+    {
+     "key": "d",
+     "label": "Reubicar a los vendedores en zonas organizadas con apoyo para formalizarse",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "sca-fuente-01",
+   "stem": "**Responda las preguntas 20 a 23 de acuerdo con la siguiente información.**\n\n> \"El indio no tiene propiedad sobre la tierra que habita, sino el uso que le concede la Corona, a cambio del tributo y del trabajo en las encomiendas.\"\n>\n> *Fragmento adaptado de un documento colonial del siglo XVI*\n\n¿Qué tipo de fuente es el fragmento?",
+   "explanation": "Es un documento de **la época colonial**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Una noticia actual"
+    },
+    {
+     "key": "b",
+     "label": "Primaria",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Secundaria"
+    },
+    {
+     "key": "d",
+     "label": "Una novela"
+    }
+   ]
+  },
+  {
+   "key": "sca-fuente-02",
+   "stem": "¿Qué institución colonial menciona?",
+   "explanation": "Menciona la **encomienda**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El Frente Nacional"
+    },
+    {
+     "key": "b",
+     "label": "El cabildo abierto"
+    },
+    {
+     "key": "c",
+     "label": "La encomienda",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La tutela"
+    }
+   ]
+  },
+  {
+   "key": "sca-fuente-03",
+   "stem": "¿Qué revela el documento sobre la sociedad colonial?",
+   "explanation": "Muestra la **subordinación** indígena.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Todos tenían los mismos derechos"
+    },
+    {
+     "key": "b",
+     "label": "Los indígenas eran dueños de las tierras"
+    },
+    {
+     "key": "c",
+     "label": "Los indígenas no tenían propiedad sobre la tierra y debían pagar tributo y trabajar",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "No existían tributos"
+    }
+   ]
+  },
+  {
+   "key": "sca-fuente-04",
+   "stem": "¿Qué proceso histórico posterior se relaciona con el problema que muestra el documento?",
+   "explanation": "La **tenencia de la tierra** es un problema de larga duración.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La lucha por la tierra y el reconocimiento de los resguardos",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La invención de la imprenta"
+    },
+    {
+     "key": "c",
+     "label": "La carrera espacial"
+    },
+    {
+     "key": "d",
+     "label": "La Revolución industrial inglesa"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-01",
+   "stem": "¿Qué rama del poder público expide las leyes?",
+   "explanation": "El **Congreso**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La judicial"
+    },
+    {
+     "key": "b",
+     "label": "El Ministerio Público"
+    },
+    {
+     "key": "c",
+     "label": "La ejecutiva"
+    },
+    {
+     "key": "d",
+     "label": "La legislativa",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-02",
+   "stem": "¿Cuál es la función principal de la Corte Constitucional?",
+   "explanation": "Es la **guardiana de la Constitución**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Guardar la integridad y supremacía de la Constitución",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Recaudar impuestos"
+    },
+    {
+     "key": "c",
+     "label": "Elegir al presidente"
+    },
+    {
+     "key": "d",
+     "label": "Dirigir la Policía"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-03",
+   "stem": "¿Qué mecanismo permite a los ciudadanos presentar proyectos de ley al Congreso?",
+   "explanation": "Es la **iniciativa popular**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La acción de grupo"
+    },
+    {
+     "key": "b",
+     "label": "La tutela"
+    },
+    {
+     "key": "c",
+     "label": "La iniciativa popular legislativa",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La moción de censura"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-04",
+   "stem": "Un estudiante es sancionado sin que se le permita explicar su versión. ¿Qué derecho se vulnera?",
+   "explanation": "Ser escuchado es parte del **debido proceso**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La propiedad privada"
+    },
+    {
+     "key": "b",
+     "label": "El derecho al voto"
+    },
+    {
+     "key": "c",
+     "label": "La libertad de cultos"
+    },
+    {
+     "key": "d",
+     "label": "El debido proceso",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-05",
+   "stem": "¿Qué caracterizó al Frente Nacional (1958–1974)?",
+   "explanation": "Alternancia y **reparto paritario** de cargos.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La abolición de la esclavitud"
+    },
+    {
+     "key": "b",
+     "label": "La creación de la Gran Colombia"
+    },
+    {
+     "key": "c",
+     "label": "La alternancia de liberales y conservadores en la presidencia",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La independencia de Panamá"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-06",
+   "stem": "¿Qué consecuencia tuvo la exclusión política del Frente Nacional?",
+   "explanation": "La falta de espacios favoreció la **oposición armada**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Contribuyó al surgimiento de movimientos armados y de oposición",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Unió a Colombia con Venezuela"
+    },
+    {
+     "key": "c",
+     "label": "Creó la Constitución de 1886"
+    },
+    {
+     "key": "d",
+     "label": "Eliminó toda forma de conflicto"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-07",
+   "stem": "¿Qué fenómeno explica que la mayoría de la población colombiana viva en ciudades?",
+   "explanation": "Urbanización por **migración** (incluido el desplazamiento).",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El aumento de la natalidad rural"
+    },
+    {
+     "key": "b",
+     "label": "La migración del campo a la ciudad durante el siglo XX",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La desaparición de los municipios rurales"
+    },
+    {
+     "key": "d",
+     "label": "La llegada de colonos europeos en 2000"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-08",
+   "stem": "Una empresa minera contamina un río con mercurio. ¿Qué dimensiones del problema intervienen?",
+   "explanation": "Afecta el agua, la salud y la pesca.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ambiental, de salud pública y económica",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Ninguna"
+    },
+    {
+     "key": "c",
+     "label": "Solo deportiva"
+    },
+    {
+     "key": "d",
+     "label": "Solo estética"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-09",
+   "stem": "Un comentarista afirma: \"Los jóvenes no participan en política porque son perezosos\". ¿Qué hay detrás de esta afirmación?",
+   "explanation": "Atribuye una característica a todo un grupo: **estereotipo**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Una generalización basada en un estereotipo",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Una ley vigente"
+    },
+    {
+     "key": "c",
+     "label": "Un dato verificado del DANE"
+    },
+    {
+     "key": "d",
+     "label": "Un argumento de autoridad legítimo"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-10",
+   "stem": "¿Qué institución vigila el uso de los recursos públicos?",
+   "explanation": "La **Contraloría General**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El Senado"
+    },
+    {
+     "key": "b",
+     "label": "La Contraloría",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La Registraduría"
+    },
+    {
+     "key": "d",
+     "label": "La Fiscalía"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-11",
+   "stem": "¿Qué significa que Colombia sea un Estado laico?",
+   "explanation": "La Constitución de 1991 garantiza la **libertad de cultos**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No tiene religión oficial y garantiza la libertad de cultos",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Tiene una religión obligatoria"
+    },
+    {
+     "key": "c",
+     "label": "Solo permite una iglesia"
+    },
+    {
+     "key": "d",
+     "label": "Prohíbe todas las religiones"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-12",
+   "stem": "Una ciudad sube las tarifas del transporte público para reducir su déficit. ¿Qué consecuencia no buscada podría producirse?",
+   "explanation": "Es una **consecuencia no prevista**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Más personas usarían moto o carro, aumentando el tráfico",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Disminuiría el uso de carros"
+    },
+    {
+     "key": "c",
+     "label": "Bajaría la contaminación"
+    },
+    {
+     "key": "d",
+     "label": "Ninguna"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-13",
+   "stem": "Un periódico titula: \"Vándalos bloquean la vía\" y otro: \"Campesinos protestan por el abandono estatal\". ¿Qué muestran estos titulares?",
+   "explanation": "Las palabras revelan una **postura**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Hechos diferentes"
+    },
+    {
+     "key": "b",
+     "label": "Que no hubo protesta"
+    },
+    {
+     "key": "c",
+     "label": "Que uno de los periódicos miente sobre la fecha"
+    },
+    {
+     "key": "d",
+     "label": "Distintas perspectivas sobre el mismo hecho",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-14",
+   "stem": "¿Qué organismo internacional aprobó la Declaración Universal de los Derechos Humanos en 1948?",
+   "explanation": "La **ONU**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La ONU",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La FIFA"
+    },
+    {
+     "key": "c",
+     "label": "La OEA"
+    },
+    {
+     "key": "d",
+     "label": "La OMC"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-15",
+   "stem": "Un municipio quiere reducir la deforestación. ¿Qué medida atiende causas económicas del problema?",
+   "explanation": "Los **pagos por servicios ambientales** dan alternativas de ingreso.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Prohibir hablar del bosque"
+    },
+    {
+     "key": "b",
+     "label": "Pagar a los campesinos por conservar el bosque",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Aumentar la ganadería"
+    },
+    {
+     "key": "d",
+     "label": "Cerrar las escuelas rurales"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-16",
+   "stem": "¿Qué derecho protege la acción de tutela?",
+   "explanation": "La tutela protege **derechos fundamentales**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Los impuestos"
+    },
+    {
+     "key": "b",
+     "label": "Solo los derechos colectivos"
+    },
+    {
+     "key": "c",
+     "label": "Los derechos fundamentales",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Los contratos comerciales"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-17",
+   "stem": "Ante la llegada de migrantes, un alcalde dice: \"Traen inseguridad\". Un investigador responde que las cifras no muestran esa relación. ¿Qué hace el investigador?",
+   "explanation": "Usa **evidencia** para evaluar la afirmación.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Apoya un prejuicio"
+    },
+    {
+     "key": "b",
+     "label": "Ataca al alcalde personalmente"
+    },
+    {
+     "key": "c",
+     "label": "Contrasta una afirmación con evidencia",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Cambia de tema"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-18",
+   "stem": "¿Qué efecto tiene, en general, que el Banco de la República baje las tasas de interés?",
+   "explanation": "Tasas bajas → **crédito más barato**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Se encarece el crédito"
+    },
+    {
+     "key": "b",
+     "label": "Se abaratan los créditos y se estimula el consumo",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Desaparece la inflación"
+    },
+    {
+     "key": "d",
+     "label": "Se cierran los bancos"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-19",
+   "stem": "La Constitución de 1991 reconoce a Colombia como un país pluriétnico y multicultural.",
+   "explanation": "Así lo establece en su **artículo 7**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "true_false",
+   "answer": true
+  },
+  {
+   "key": "sca-sueltas-20",
+   "stem": "Una asociación de campesinos pide que la reforma agraria priorice a las mujeres rurales. ¿Qué argumento apoyaría su petición?",
+   "explanation": "Busca corregir una **desigualdad histórica**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las mujeres rurales han tenido menos acceso a la propiedad de la tierra",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La reforma agraria es ilegal"
+    },
+    {
+     "key": "c",
+     "label": "Las mujeres no trabajan en el campo"
+    },
+    {
+     "key": "d",
+     "label": "Los hombres no necesitan tierra"
+    }
+   ]
+  },
+  {
+   "key": "sca-sueltas-21",
+   "stem": "¿Qué institución organiza las elecciones en Colombia?",
+   "explanation": "La **Registraduría**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La Defensoría"
+    },
+    {
+     "key": "b",
+     "label": "La Registraduría Nacional del Estado Civil",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La Procuraduría"
+    },
+    {
+     "key": "d",
+     "label": "El Consejo de Estado"
+    }
+   ]
+  },
+  {
+   "key": "sca-perspectivas-01",
+   "stem": "Un ganadero dice que necesita talar para alimentar a su familia; un ambientalista, que la tala destruye el agua de todos. ¿Qué tienen en común sus preocupaciones?",
+   "explanation": "Las dos hablan de **bienestar**, desde perspectivas distintas.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ambas buscan más tala"
+    },
+    {
+     "key": "b",
+     "label": "Ninguna tiene base"
+    },
+    {
+     "key": "c",
+     "label": "Ambas se relacionan con el sustento y el bienestar de las personas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Ambas rechazan el agua"
+    }
+   ]
+  },
+  {
+   "key": "sca-perspectivas-02",
+   "stem": "Un sindicato pide aumentar el salario mínimo un 15 %; los gremios empresariales proponen 5 %. ¿Qué explica la diferencia?",
+   "explanation": "Son **intereses distintos**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Uno de los dos no sabe sumar"
+    },
+    {
+     "key": "b",
+     "label": "Ambos quieren lo mismo"
+    },
+    {
+     "key": "c",
+     "label": "El salario mínimo no existe"
+    },
+    {
+     "key": "d",
+     "label": "Cada actor defiende sus intereses: ingresos de los trabajadores frente a costos de las empresas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "sca-perspectivas-03",
+   "stem": "\"Las mujeres no deben ser ingenieras porque es una carrera de hombres\". ¿Qué tipo de afirmación es?",
+   "explanation": "Asigna roles por sexo: **estereotipo**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Un estereotipo de género",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Una norma constitucional"
+    },
+    {
+     "key": "c",
+     "label": "Un argumento económico válido"
+    },
+    {
+     "key": "d",
+     "label": "Un dato científico"
+    }
+   ]
+  },
+  {
+   "key": "sca-perspectivas-04",
+   "stem": "Una comunidad indígena se opone a una carretera que atraviesa un sitio sagrado. Para un funcionario es \"solo un bosque\". ¿Qué explica el desacuerdo?",
+   "explanation": "Son **cosmovisiones** distintas.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que el funcionario sabe más del bosque"
+    },
+    {
+     "key": "b",
+     "label": "Que los indígenas no quieren desarrollo"
+    },
+    {
+     "key": "c",
+     "label": "Un error de medición"
+    },
+    {
+     "key": "d",
+     "label": "Distintas formas de valorar el territorio según la cultura",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "sca-perspectivas-05",
+   "stem": "En un debate sobre la legalización de un cultivo, ¿qué postura sería más difícil de rebatir?",
+   "explanation": "Se apoya en **evidencia** y reconoce matices.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La que ataca a quien opina distinto"
+    },
+    {
+     "key": "b",
+     "label": "La que no da razones"
+    },
+    {
+     "key": "c",
+     "label": "La que se apoya en evidencia de distintos países y reconoce riesgos",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La que solo dice \"todos lo saben\""
+    }
+   ]
+  },
+  {
+   "key": "sca-perspectivas-06",
+   "stem": "Un artículo sobre un paro solo entrevista a los transportadores. ¿Qué perspectiva falta?",
+   "explanation": "Un análisis completo incluye **varias voces**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguna"
+    },
+    {
+     "key": "b",
+     "label": "La de los usuarios y comerciantes afectados",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La de los periodistas"
+    },
+    {
+     "key": "d",
+     "label": "La de los transportadores"
+    }
+   ]
+  }
+ ]
 }

@@ -1,228 +1,1512 @@
 {
-  "key": "saber11-ciencias-1",
-  "type": "mock_exam",
-  "title": "Simulacro por área: Ciencias Naturales · N.º 1",
-  "description": "8 preguntas de **Ciencias Naturales** con **20 minutos**: biología, física, química e indagación.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
-  "minGrade": 10,
-  "maxGrade": 11,
-  "timeLimitSeconds": 1200,
-  "passingScorePct": 0,
-  "questions": [
+ "key": "saber11-ciencias-1",
+ "type": "mock_exam",
+ "title": "Simulacro Saber 11 · Ciencias Naturales",
+ "description": "58 preguntas, **la misma cantidad que la prueba de Ciencias Naturales del examen real**, con 130 minutos (el ritmo aproximado del examen: unos 2 minutos por pregunta). Incluye experimentos con tablas de datos (indagación), y preguntas de biología, química, física y ciencia, tecnología y sociedad.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y la explicación de cada pregunta.",
+ "minGrade": 10,
+ "maxGrade": 11,
+ "timeLimitSeconds": 7800,
+ "passingScorePct": 0,
+ "questions": [
+  {
+   "key": "c1-mitocondria",
+   "type": "single_choice",
+   "stem": "¿Qué organelo realiza la respiración celular, que obtiene energía de la glucosa?",
+   "options": [
     {
-      "key": "c1-mitocondria",
-      "type": "single_choice",
-      "stem": "**1.** ¿Qué organelo realiza la respiración celular, que obtiene energía de la glucosa?",
-      "options": [
-        {
-          "key": "a",
-          "label": "La mitocondria.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "El ribosoma."
-        },
-        {
-          "key": "c",
-          "label": "El cloroplasto."
-        },
-        {
-          "key": "d",
-          "label": "El aparato de Golgi."
-        }
-      ],
-      "explanation": "La mitocondria produce la energía (ATP) de la célula. El cloroplasto hace fotosíntesis.",
-      "difficulty": 1,
-      "competency": "CN-1"
+     "key": "a",
+     "label": "La mitocondria.",
+     "correct": true
     },
     {
-      "key": "c2-newton",
-      "type": "single_choice",
-      "stem": "**2.** Si se duplica la masa de un objeto y se le aplica la misma fuerza, su aceleración:",
-      "options": [
-        {
-          "key": "a",
-          "label": "se reduce a la mitad.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "se duplica."
-        },
-        {
-          "key": "c",
-          "label": "no cambia."
-        },
-        {
-          "key": "d",
-          "label": "se cuadruplica."
-        }
-      ],
-      "explanation": "Segunda ley de Newton: a = F ÷ m. Con el doble de masa y la misma fuerza, la aceleración es la mitad.",
-      "difficulty": 3,
-      "competency": "CN-2"
+     "key": "b",
+     "label": "El ribosoma."
     },
     {
-      "key": "c3-agua-mar",
-      "type": "single_choice",
-      "stem": "**3.** ¿Por qué el agua de mar no se congela a 0 °C?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Porque las sales disueltas bajan su punto de congelación.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Porque siempre está caliente."
-        },
-        {
-          "key": "c",
-          "label": "Porque se mueve con las olas."
-        },
-        {
-          "key": "d",
-          "label": "Porque tiene menos oxígeno."
-        }
-      ],
-      "explanation": "Los solutos disueltos hacen que el agua necesite una temperatura más baja para congelarse.",
-      "difficulty": 3,
-      "competency": "CN-2"
+     "key": "c",
+     "label": "El cloroplasto."
     },
     {
-      "key": "c4-control",
-      "type": "single_choice",
-      "stem": "**4.** Para probar si un fertilizante aumenta el crecimiento de unas plantas, ¿qué grupo de control se necesita?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Plantas iguales en las mismas condiciones, pero sin fertilizante.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Plantas con el doble de fertilizante."
-        },
-        {
-          "key": "c",
-          "label": "Plantas de otra especie."
-        },
-        {
-          "key": "d",
-          "label": "No se necesita grupo de control."
-        }
-      ],
-      "explanation": "El grupo de control permite comparar: la única diferencia debe ser el fertilizante.",
-      "difficulty": 3,
-      "competency": "CN-3"
-    },
-    {
-      "key": "c5-grupos",
-      "type": "single_choice",
-      "stem": "**5.** Los elementos de un mismo grupo (columna) de la tabla periódica tienen:",
-      "options": [
-        {
-          "key": "a",
-          "label": "propiedades químicas parecidas, porque tienen el mismo número de electrones de valencia.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "la misma masa."
-        },
-        {
-          "key": "c",
-          "label": "el mismo número de neutrones."
-        },
-        {
-          "key": "d",
-          "label": "el mismo estado a temperatura ambiente."
-        }
-      ],
-      "explanation": "Los electrones de valencia determinan cómo reacciona un elemento.",
-      "difficulty": 3,
-      "competency": "CN-1"
-    },
-    {
-      "key": "c6-serie",
-      "type": "single_choice",
-      "stem": "**6.** En un circuito **en serie** con tres bombillas, una se funde. ¿Qué pasa con las otras dos?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Se apagan, porque se interrumpe el circuito.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Brillan más."
-        },
-        {
-          "key": "c",
-          "label": "Siguen igual."
-        },
-        {
-          "key": "d",
-          "label": "También se funden."
-        }
-      ],
-      "explanation": "En serie hay un solo camino para la corriente: si se abre en un punto, deja de circular por todo el circuito.",
-      "difficulty": 2,
-      "competency": "CN-2"
-    },
-    {
-      "key": "c7-solubilidad",
-      "type": "single_choice",
-      "stem": "**7.** La tabla muestra la solubilidad de una sal en agua:\n\n| Temperatura | Solubilidad (g en 100 g de agua) |\n|---|---|\n| 20 °C | 32 |\n| 40 °C | 64 |\n| 60 °C | 110 |\n\n¿Qué conclusión es válida?",
-      "options": [
-        {
-          "key": "a",
-          "label": "La solubilidad de la sal aumenta con la temperatura.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "La solubilidad disminuye con la temperatura."
-        },
-        {
-          "key": "c",
-          "label": "La solubilidad no cambia."
-        },
-        {
-          "key": "d",
-          "label": "La solubilidad se duplica exactamente cada 20 °C."
-        }
-      ],
-      "explanation": "Aumenta en cada medición. Se duplica de 20 a 40 °C, pero de 40 a 60 °C no (64 → 110), así que la última opción no se cumple.",
-      "difficulty": 4,
-      "competency": "CN-3"
-    },
-    {
-      "key": "c8-resistencia",
-      "type": "single_choice",
-      "stem": "**8.** ¿Cómo se explica que algunas bacterias se vuelvan resistentes a un antibiótico?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Las bacterias resistentes sobreviven y se reproducen, y su proporción en la población aumenta.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Cada bacteria aprende a resistir."
-        },
-        {
-          "key": "c",
-          "label": "El antibiótico fortalece a cada bacteria."
-        },
-        {
-          "key": "d",
-          "label": "Todas las bacterias mutan a propósito."
-        }
-      ],
-      "explanation": "Es **selección natural**: el antibiótico elimina a las sensibles y deja a las que ya tenían resistencia.",
-      "difficulty": 4,
-      "competency": "CN-1"
+     "key": "d",
+     "label": "El aparato de Golgi."
     }
-  ]
+   ],
+   "explanation": "La mitocondria produce la energía (ATP) de la célula. El cloroplasto hace fotosíntesis.",
+   "difficulty": 1,
+   "competency": "CN-1"
+  },
+  {
+   "key": "c2-newton",
+   "type": "single_choice",
+   "stem": "Si se duplica la masa de un objeto y se le aplica la misma fuerza, su aceleración:",
+   "options": [
+    {
+     "key": "a",
+     "label": "se reduce a la mitad.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "se duplica."
+    },
+    {
+     "key": "c",
+     "label": "no cambia."
+    },
+    {
+     "key": "d",
+     "label": "se cuadruplica."
+    }
+   ],
+   "explanation": "Segunda ley de Newton: a = F ÷ m. Con el doble de masa y la misma fuerza, la aceleración es la mitad.",
+   "difficulty": 3,
+   "competency": "CN-2"
+  },
+  {
+   "key": "c3-agua-mar",
+   "type": "single_choice",
+   "stem": "¿Por qué el agua de mar no se congela a 0 °C?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque las sales disueltas bajan su punto de congelación.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque siempre está caliente."
+    },
+    {
+     "key": "c",
+     "label": "Porque se mueve con las olas."
+    },
+    {
+     "key": "d",
+     "label": "Porque tiene menos oxígeno."
+    }
+   ],
+   "explanation": "Los solutos disueltos hacen que el agua necesite una temperatura más baja para congelarse.",
+   "difficulty": 3,
+   "competency": "CN-2"
+  },
+  {
+   "key": "c4-control",
+   "type": "single_choice",
+   "stem": "Para probar si un fertilizante aumenta el crecimiento de unas plantas, ¿qué grupo de control se necesita?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Plantas iguales en las mismas condiciones, pero sin fertilizante.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Plantas con el doble de fertilizante."
+    },
+    {
+     "key": "c",
+     "label": "Plantas de otra especie."
+    },
+    {
+     "key": "d",
+     "label": "No se necesita grupo de control."
+    }
+   ],
+   "explanation": "El grupo de control permite comparar: la única diferencia debe ser el fertilizante.",
+   "difficulty": 3,
+   "competency": "CN-3"
+  },
+  {
+   "key": "c5-grupos",
+   "type": "single_choice",
+   "stem": "Los elementos de un mismo grupo (columna) de la tabla periódica tienen:",
+   "options": [
+    {
+     "key": "a",
+     "label": "propiedades químicas parecidas, porque tienen el mismo número de electrones de valencia.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "la misma masa."
+    },
+    {
+     "key": "c",
+     "label": "el mismo número de neutrones."
+    },
+    {
+     "key": "d",
+     "label": "el mismo estado a temperatura ambiente."
+    }
+   ],
+   "explanation": "Los electrones de valencia determinan cómo reacciona un elemento.",
+   "difficulty": 3,
+   "competency": "CN-1"
+  },
+  {
+   "key": "c6-serie",
+   "type": "single_choice",
+   "stem": "En un circuito **en serie** con tres bombillas, una se funde. ¿Qué pasa con las otras dos?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Se apagan, porque se interrumpe el circuito.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Brillan más."
+    },
+    {
+     "key": "c",
+     "label": "Siguen igual."
+    },
+    {
+     "key": "d",
+     "label": "También se funden."
+    }
+   ],
+   "explanation": "En serie hay un solo camino para la corriente: si se abre en un punto, deja de circular por todo el circuito.",
+   "difficulty": 2,
+   "competency": "CN-2"
+  },
+  {
+   "key": "c7-solubilidad",
+   "type": "single_choice",
+   "stem": "La tabla muestra la solubilidad de una sal en agua:\n\n| Temperatura | Solubilidad (g en 100 g de agua) |\n|---|---|\n| 20 °C | 32 |\n| 40 °C | 64 |\n| 60 °C | 110 |\n\n¿Qué conclusión es válida?",
+   "options": [
+    {
+     "key": "a",
+     "label": "La solubilidad de la sal aumenta con la temperatura.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La solubilidad disminuye con la temperatura."
+    },
+    {
+     "key": "c",
+     "label": "La solubilidad no cambia."
+    },
+    {
+     "key": "d",
+     "label": "La solubilidad se duplica exactamente cada 20 °C."
+    }
+   ],
+   "explanation": "Aumenta en cada medición. Se duplica de 20 a 40 °C, pero de 40 a 60 °C no (64 → 110), así que la última opción no se cumple.",
+   "difficulty": 4,
+   "competency": "CN-3"
+  },
+  {
+   "key": "c8-resistencia",
+   "type": "single_choice",
+   "stem": "¿Cómo se explica que algunas bacterias se vuelvan resistentes a un antibiótico?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las bacterias resistentes sobreviven y se reproducen, y su proporción en la población aumenta.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Cada bacteria aprende a resistir."
+    },
+    {
+     "key": "c",
+     "label": "El antibiótico fortalece a cada bacteria."
+    },
+    {
+     "key": "d",
+     "label": "Todas las bacterias mutan a propósito."
+    }
+   ],
+   "explanation": "Es **selección natural**: el antibiótico elimina a las sensibles y deja a las que ya tenían resistencia.",
+   "difficulty": 4,
+   "competency": "CN-1"
+  },
+  {
+   "key": "cna-germ-01",
+   "stem": "**Responda las preguntas 9 a 13 de acuerdo con la siguiente información.**\n\n> Unos estudiantes pusieron a germinar 20 semillas de fríjol en cada uno de cuatro recipientes iguales, con la misma cantidad de agua y algodón, a distintas temperaturas. A los 7 días contaron las semillas germinadas:\n>\n> | Temperatura (°C) | 5 | 15 | 25 | 35 |\n> |---|---|---|---|---|\n> | Semillas germinadas | 1 | 12 | 19 | 8 |\n\n¿Cuál es la variable independiente del experimento?",
+   "explanation": "Es lo que los estudiantes **cambian a propósito**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La temperatura",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El tipo de recipiente"
+    },
+    {
+     "key": "c",
+     "label": "El número de semillas germinadas"
+    },
+    {
+     "key": "d",
+     "label": "La cantidad de agua"
+    }
+   ]
+  },
+  {
+   "key": "cna-germ-02",
+   "stem": "¿Por qué usaron la misma cantidad de agua y algodón en todos los recipientes?",
+   "explanation": "Son **variables controladas**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Por estética"
+    },
+    {
+     "key": "b",
+     "label": "Para que solo la temperatura influyera en el resultado",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Para que germinaran todas"
+    },
+    {
+     "key": "d",
+     "label": "Porque no tenían más agua"
+    }
+   ]
+  },
+  {
+   "key": "cna-germ-03",
+   "stem": "¿Qué conclusión se apoya en los datos?",
+   "explanation": "Máximo a 25 °C y luego baja a 35 °C.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "A mayor temperatura, siempre germinan más semillas"
+    },
+    {
+     "key": "b",
+     "label": "Las semillas solo germinan a 5 °C"
+    },
+    {
+     "key": "c",
+     "label": "La germinación aumenta hasta cierta temperatura y luego disminuye",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La temperatura no influye"
+    }
+   ]
+  },
+  {
+   "key": "cna-germ-04",
+   "stem": "¿Qué porcentaje de semillas germinó a 15 °C?",
+   "explanation": "12/20 = **60 %**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "60 %",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "12 %"
+    },
+    {
+     "key": "c",
+     "label": "75 %"
+    },
+    {
+     "key": "d",
+     "label": "40 %"
+    }
+   ]
+  },
+  {
+   "key": "cna-germ-05",
+   "stem": "¿Qué experimento adicional permitiría saber con más precisión la temperatura óptima?",
+   "explanation": "Afinar el **rango** con repeticiones.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Cambiar de semilla en cada recipiente"
+    },
+    {
+     "key": "b",
+     "label": "Usar menos agua a 25 °C"
+    },
+    {
+     "key": "c",
+     "label": "Probar temperaturas entre 20 y 30 °C, con varias repeticiones",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Repetir solo a 5 °C"
+    }
+   ]
+  },
+  {
+   "key": "cna-pend-01",
+   "stem": "**Responda las preguntas 14 a 18 de acuerdo con la siguiente información.**\n\n> Para estudiar el periodo de un péndulo (el tiempo de una oscilación completa), un grupo cambió la longitud de la cuerda manteniendo la misma masa y el mismo ángulo inicial:\n>\n> | Longitud (m) | 0,25 | 0,50 | 1,00 | 2,00 |\n> |---|---|---|---|---|\n> | Periodo (s) | 1,0 | 1,4 | 2,0 | 2,8 |\n\nSegún los datos, ¿qué pasa con el periodo cuando aumenta la longitud?",
+   "explanation": "De 1,0 s a 2,8 s.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Se vuelve cero"
+    },
+    {
+     "key": "b",
+     "label": "Aumenta",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Disminuye"
+    },
+    {
+     "key": "d",
+     "label": "No cambia"
+    }
+   ]
+  },
+  {
+   "key": "cna-pend-02",
+   "stem": "Cuando la longitud se multiplica por 4 (de 0,25 m a 1,00 m), el periodo:",
+   "explanation": "De 1,0 a 2,0 s: **se duplica** (T ∝ √L).",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "se cuadruplica"
+    },
+    {
+     "key": "b",
+     "label": "se duplica",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "no cambia"
+    },
+    {
+     "key": "d",
+     "label": "se reduce a la mitad"
+    }
+   ]
+  },
+  {
+   "key": "cna-pend-03",
+   "stem": "¿Por qué mantuvieron la misma masa y el mismo ángulo?",
+   "explanation": "Así solo cambia una **variable**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque la masa no existe"
+    },
+    {
+     "key": "b",
+     "label": "Para que el péndulo no se moviera"
+    },
+    {
+     "key": "c",
+     "label": "Para aislar el efecto de la longitud",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Para que el periodo fuera 1 s"
+    }
+   ]
+  },
+  {
+   "key": "cna-pend-04",
+   "stem": "¿Qué periodo se esperaría, aproximadamente, para una longitud de 4 m?",
+   "explanation": "Si L se multiplica por 4 (de 1 a 4 m), T se duplica: 2 × 2,0 = **4,0 s**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "8,0 s"
+    },
+    {
+     "key": "b",
+     "label": "2,8 s"
+    },
+    {
+     "key": "c",
+     "label": "5,6 s"
+    },
+    {
+     "key": "d",
+     "label": "4,0 s",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-pend-05",
+   "stem": "¿Qué fuerza hace que el péndulo regrese hacia el centro?",
+   "explanation": "La **gravedad** lo hace oscilar.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La fuerza eléctrica"
+    },
+    {
+     "key": "b",
+     "label": "El rozamiento únicamente"
+    },
+    {
+     "key": "c",
+     "label": "La gravedad",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La fuerza magnética"
+    }
+   ]
+  },
+  {
+   "key": "cna-reac-01",
+   "stem": "**Responda las preguntas 19 a 23 de acuerdo con la siguiente información.**\n\n> Al mezclar bicarbonato de sodio con vinagre se produce dióxido de carbono (burbujas). Un estudiante midió el tiempo que tardó en terminar la reacción usando vinagre a distintas temperaturas y siempre las mismas cantidades:\n>\n> | Temperatura del vinagre (°C) | 10 | 20 | 30 | 40 |\n> |---|---|---|---|---|\n> | Tiempo de reacción (s) | 80 | 50 | 30 | 18 |\n\n¿Qué relación muestran los datos?",
+   "explanation": "El tiempo baja de 80 s a 18 s.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "A mayor temperatura, la reacción es más rápida",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "A mayor temperatura, la reacción es más lenta"
+    },
+    {
+     "key": "c",
+     "label": "La reacción no ocurre a 40 °C"
+    },
+    {
+     "key": "d",
+     "label": "La temperatura no influye"
+    }
+   ]
+  },
+  {
+   "key": "cna-reac-02",
+   "stem": "¿Cómo se explica este resultado a nivel de partículas?",
+   "explanation": "Es la **teoría de colisiones**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El frío acelera las partículas"
+    },
+    {
+     "key": "b",
+     "label": "Las partículas dejan de moverse"
+    },
+    {
+     "key": "c",
+     "label": "Con más temperatura, las partículas se mueven más rápido y chocan más",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El calor destruye el bicarbonato"
+    }
+   ]
+  },
+  {
+   "key": "cna-reac-03",
+   "stem": "¿Qué gas se produce en la reacción?",
+   "explanation": "Las burbujas son **CO₂**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Nitrógeno"
+    },
+    {
+     "key": "b",
+     "label": "Dióxido de carbono",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Oxígeno"
+    },
+    {
+     "key": "d",
+     "label": "Hidrógeno"
+    }
+   ]
+  },
+  {
+   "key": "cna-reac-04",
+   "stem": "¿Qué tipo de cambio ocurre al mezclar bicarbonato y vinagre?",
+   "explanation": "Se forma gas y otras sustancias: **cambio químico**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Físico, porque solo cambia de estado"
+    },
+    {
+     "key": "b",
+     "label": "Químico, porque se forman sustancias nuevas",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Ninguno"
+    },
+    {
+     "key": "d",
+     "label": "Nuclear"
+    }
+   ]
+  },
+  {
+   "key": "cna-reac-05",
+   "stem": "Si el estudiante quisiera estudiar el efecto de la cantidad de bicarbonato, ¿qué debería mantener constante?",
+   "explanation": "Debe cambiar **solo** el bicarbonato.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La temperatura y la cantidad de vinagre",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Nada"
+    },
+    {
+     "key": "c",
+     "label": "El tiempo de reacción"
+    },
+    {
+     "key": "d",
+     "label": "Solo la cantidad de bicarbonato"
+    }
+   ]
+  },
+  {
+   "key": "cna-cts-01",
+   "stem": "**Responda las preguntas 24 a 27 de acuerdo con la siguiente información.**\n\n> Los microplásticos son fragmentos de plástico de menos de 5 mm. Se han encontrado en el agua de ríos, en peces y hasta en la sal de mesa. Se forman cuando los plásticos se degradan por el sol y el agua, y también provienen de fibras sintéticas que se desprenden al lavar la ropa. Aún se investiga cuál es su efecto en la salud humana.\n\nSegún el texto, ¿de dónde provienen los microplásticos?",
+   "explanation": "Lo dice el texto.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "De la degradación de plásticos y de fibras sintéticas de la ropa",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "De las plantas"
+    },
+    {
+     "key": "c",
+     "label": "Solo de los volcanes"
+    },
+    {
+     "key": "d",
+     "label": "Del oxígeno del aire"
+    }
+   ]
+  },
+  {
+   "key": "cna-cts-02",
+   "stem": "¿Qué medida reduciría la llegada de microplásticos a los ríos?",
+   "explanation": "Menos plástico, **menos fragmentos**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Aumentar el consumo de plástico"
+    },
+    {
+     "key": "b",
+     "label": "Lavar más la ropa sintética"
+    },
+    {
+     "key": "c",
+     "label": "Quemar plásticos al aire libre"
+    },
+    {
+     "key": "d",
+     "label": "Reducir el uso de plásticos de un solo uso",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-cts-03",
+   "stem": "¿Qué afirmación es coherente con el texto?",
+   "explanation": "El texto dice que **aún se investiga**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Los microplásticos miden más de 5 cm"
+    },
+    {
+     "key": "b",
+     "label": "Solo están en el mar"
+    },
+    {
+     "key": "c",
+     "label": "Está demostrado que los microplásticos no hacen daño"
+    },
+    {
+     "key": "d",
+     "label": "Aún no se conoce con certeza el efecto de los microplásticos en la salud humana",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-cts-04",
+   "stem": "¿Cómo llegarían los microplásticos a los seres humanos según el texto?",
+   "explanation": "Se encontraron en **peces y sal**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No pueden llegar"
+    },
+    {
+     "key": "b",
+     "label": "Por la luz del sol"
+    },
+    {
+     "key": "c",
+     "label": "Solo por el aire"
+    },
+    {
+     "key": "d",
+     "label": "A través de alimentos como el pescado y la sal",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-01",
+   "stem": "¿Qué organelo realiza la fotosíntesis?",
+   "explanation": "El **cloroplasto**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La mitocondria"
+    },
+    {
+     "key": "b",
+     "label": "El ribosoma"
+    },
+    {
+     "key": "c",
+     "label": "El cloroplasto",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El núcleo"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-02",
+   "stem": "En un cruce Aa × aa, ¿qué proporción de descendientes muestra el carácter recesivo?",
+   "explanation": "Aa × aa → 50 % aa.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "0"
+    },
+    {
+     "key": "b",
+     "label": "1/4"
+    },
+    {
+     "key": "c",
+     "label": "1/2",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "3/4"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-03",
+   "stem": "¿Por qué los peces mueren cuando el agua de un río se calienta mucho?",
+   "explanation": "El agua caliente **retiene menos oxígeno**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El agua se vuelve salada"
+    },
+    {
+     "key": "b",
+     "label": "Disminuye el oxígeno disuelto en el agua",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Aumenta la luz"
+    },
+    {
+     "key": "d",
+     "label": "Los peces no toleran el sol"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-04",
+   "stem": "Un carro parte del reposo y alcanza 20 m/s en 4 s. ¿Cuál es su aceleración?",
+   "explanation": "a = 20/4 = **5 m/s²**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "numeric",
+   "value": 5,
+   "tolerance": 0,
+   "unit": "m/s²"
+  },
+  {
+   "key": "cna-sueltas-05",
+   "stem": "¿Por qué un clavo de hierro se oxida más rápido en un lugar húmedo?",
+   "explanation": "La humedad **favorece la oxidación**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La humedad enfría el clavo"
+    },
+    {
+     "key": "b",
+     "label": "El hierro absorbe la luz"
+    },
+    {
+     "key": "c",
+     "label": "El agua es un metal"
+    },
+    {
+     "key": "d",
+     "label": "El agua facilita la reacción del hierro con el oxígeno",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-06",
+   "stem": "¿Qué tipo de enlace hay en la sal de cocina (NaCl)?",
+   "explanation": "Metal + no metal: **iónico**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Metálico"
+    },
+    {
+     "key": "b",
+     "label": "Covalente"
+    },
+    {
+     "key": "c",
+     "label": "Iónico",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "De hidrógeno"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-07",
+   "stem": "¿Qué pasa con la energía en una cadena alimentaria?",
+   "explanation": "Solo pasa cerca del **10 %**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Desaparece en los productores"
+    },
+    {
+     "key": "b",
+     "label": "Aumenta en cada nivel"
+    },
+    {
+     "key": "c",
+     "label": "Se mantiene igual"
+    },
+    {
+     "key": "d",
+     "label": "Disminuye en cada nivel, porque gran parte se pierde como calor",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-08",
+   "stem": "Una resistencia de 20 Ω se conecta a 120 V. ¿Qué corriente circula?",
+   "explanation": "I = 120/20 = **6 A**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "numeric",
+   "value": 6,
+   "tolerance": 0,
+   "unit": "A"
+  },
+  {
+   "key": "cna-sueltas-09",
+   "stem": "¿Por qué en Bogotá el agua hierve a menos de 100 °C?",
+   "explanation": "Menor presión → **menor punto de ebullición**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque el agua es diferente"
+    },
+    {
+     "key": "b",
+     "label": "Porque la presión atmosférica es menor por la altura",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Porque hay más oxígeno"
+    },
+    {
+     "key": "d",
+     "label": "Porque hace frío"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-10",
+   "stem": "¿Qué tipo de reproducción genera mayor variabilidad genética?",
+   "explanation": "La **sexual** combina genes de dos progenitores.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Fragmentación"
+    },
+    {
+     "key": "b",
+     "label": "Asexual por gemación"
+    },
+    {
+     "key": "c",
+     "label": "Bipartición"
+    },
+    {
+     "key": "d",
+     "label": "Sexual",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-11",
+   "stem": "Un estudiante afirma que las plantas solo respiran de noche. ¿Qué es correcto?",
+   "explanation": "La respiración celular es **continua**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las plantas respiran todo el tiempo; de día también hacen fotosíntesis",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Respiran solo cuando llueve"
+    },
+    {
+     "key": "c",
+     "label": "Las plantas no respiran"
+    },
+    {
+     "key": "d",
+     "label": "Solo respiran de día"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-12",
+   "stem": "¿Qué propiedad permite separar una mezcla de agua y aceite por decantación?",
+   "explanation": "El aceite, **menos denso**, flota.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El olor"
+    },
+    {
+     "key": "b",
+     "label": "La temperatura de fusión"
+    },
+    {
+     "key": "c",
+     "label": "La diferencia de densidad",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El color"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-13",
+   "stem": "Para saber si un nuevo jabón elimina más bacterias que uno común, ¿cuál diseño es mejor?",
+   "explanation": "Comparación controlada con **repeticiones**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Preguntar a la gente cuál prefiere"
+    },
+    {
+     "key": "b",
+     "label": "Probar solo el nuevo jabón una vez"
+    },
+    {
+     "key": "c",
+     "label": "Comparar ambos jabones en las mismas condiciones y repetir varias veces",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Usar distintas cantidades de agua en cada prueba"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-14",
+   "stem": "¿Qué sucede con el volumen de un globo inflado si se lleva a la cima de una montaña?",
+   "explanation": "Menor presión externa → **se expande**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No cambia"
+    },
+    {
+     "key": "b",
+     "label": "Aumenta, porque la presión exterior es menor",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Disminuye"
+    },
+    {
+     "key": "d",
+     "label": "Explota siempre"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-15",
+   "stem": "¿Qué molécula lleva la información genética de padres a hijos?",
+   "explanation": "El **ADN**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El almidón"
+    },
+    {
+     "key": "b",
+     "label": "El ADN",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La hemoglobina"
+    },
+    {
+     "key": "d",
+     "label": "La glucosa"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-16",
+   "stem": "Un estudiante coloca una planta en la oscuridad y otra al sol, pero riega solo la que está al sol. ¿Qué error tiene el diseño?",
+   "explanation": "No se puede saber qué causó el efecto.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No midió la temperatura de la Luna"
+    },
+    {
+     "key": "b",
+     "label": "Usó dos plantas"
+    },
+    {
+     "key": "c",
+     "label": "Cambió dos variables a la vez (luz y agua)",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Ninguno"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-17",
+   "stem": "¿Cuál es la masa molar del agua (H = 1, O = 16)?",
+   "explanation": "2(1) + 16 = **18 g/mol**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "numeric",
+   "value": 18,
+   "tolerance": 0,
+   "unit": "g/mol"
+  },
+  {
+   "key": "cna-sueltas-18",
+   "stem": "¿Por qué los astronautas en órbita parecen flotar?",
+   "explanation": "Caen junto con la nave: **caída libre**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No hay gravedad en el espacio"
+    },
+    {
+     "key": "b",
+     "label": "Pesan más que en la Tierra"
+    },
+    {
+     "key": "c",
+     "label": "Usan imanes"
+    },
+    {
+     "key": "d",
+     "label": "Están en caída libre continua alrededor de la Tierra",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-19",
+   "stem": "¿Qué tipo de onda es el sonido?",
+   "explanation": "El sonido es una **onda mecánica**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Electromagnética"
+    },
+    {
+     "key": "b",
+     "label": "Mecánica, necesita un medio",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Nuclear"
+    },
+    {
+     "key": "d",
+     "label": "Gravitacional"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-20",
+   "stem": "En un experimento, se observa que las plantas regadas con agua salada crecen menos. ¿Qué hipótesis explica mejor el resultado?",
+   "explanation": "La sal afecta la **absorción de agua** (ósmosis).",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las plantas prefieren la sal"
+    },
+    {
+     "key": "b",
+     "label": "El agua salada tiene más oxígeno"
+    },
+    {
+     "key": "c",
+     "label": "El exceso de sal dificulta que la planta absorba agua",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La sal hace la fotosíntesis"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-21",
+   "stem": "¿Qué sucede en la meiosis?",
+   "explanation": "Forma **gametos**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Se duplica el número de cromosomas"
+    },
+    {
+     "key": "b",
+     "label": "Se forman dos células idénticas"
+    },
+    {
+     "key": "c",
+     "label": "Se forman células con la mitad de cromosomas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Se produce fotosíntesis"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-22",
+   "stem": "Un grupo quiere saber si la música influye en el crecimiento de las plantas. ¿Qué necesita?",
+   "explanation": "Necesita un **grupo control**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Solo plantas con música"
+    },
+    {
+     "key": "b",
+     "label": "Un grupo de plantas con música y otro sin música, en igualdad de condiciones",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Música a distintos volúmenes sin control"
+    },
+    {
+     "key": "d",
+     "label": "Plantas de distintas especies"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-23",
+   "stem": "¿Qué fenómeno causa el arcoíris?",
+   "explanation": "La luz se **separa** en colores.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La evaporación del agua"
+    },
+    {
+     "key": "b",
+     "label": "La refracción y dispersión de la luz en gotas de agua",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "El viento"
+    },
+    {
+     "key": "d",
+     "label": "La reflexión del sonido"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-24",
+   "stem": "Un estudiante concluye: \"Como los días con más ventas de helado tienen más ahogamientos, el helado causa ahogamientos\". ¿Qué error comete?",
+   "explanation": "Ambos aumentan por el **calor**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguno"
+    },
+    {
+     "key": "b",
+     "label": "Mide mal las ventas"
+    },
+    {
+     "key": "c",
+     "label": "Confunde correlación con causalidad",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Usa demasiados datos"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-25",
+   "stem": "¿Qué ley explica que un cohete suba al expulsar gases hacia abajo?",
+   "explanation": "**Acción y reacción**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La tercera ley de Newton (acción y reacción)",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La primera ley de Mendel"
+    },
+    {
+     "key": "c",
+     "label": "La ley de Ohm"
+    },
+    {
+     "key": "d",
+     "label": "La ley de Boyle"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-26",
+   "stem": "¿Por qué es importante la capa de ozono?",
+   "explanation": "Protege de la **radiación UV**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Filtra la radiación ultravioleta del Sol",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Genera la lluvia"
+    },
+    {
+     "key": "c",
+     "label": "Produce oxígeno para respirar"
+    },
+    {
+     "key": "d",
+     "label": "Calienta el planeta"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-27",
+   "stem": "Un científico mide la frecuencia cardíaca de 10 personas antes y después de hacer ejercicio. ¿Cuál es la variable dependiente?",
+   "explanation": "Es lo que **se mide**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La edad del científico"
+    },
+    {
+     "key": "b",
+     "label": "El número de personas"
+    },
+    {
+     "key": "c",
+     "label": "La frecuencia cardíaca",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El ejercicio"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-28",
+   "stem": "¿Qué sustancia tiene pH mayor que 7?",
+   "explanation": "El jabón es **básico**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El vinagre"
+    },
+    {
+     "key": "b",
+     "label": "El jugo de limón"
+    },
+    {
+     "key": "c",
+     "label": "El jabón",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El jugo gástrico"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-29",
+   "stem": "La deforestación puede alterar el ciclo del agua de una región.",
+   "explanation": "Los árboles liberan **vapor de agua** (evapotranspiración).",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "true_false",
+   "answer": true
+  },
+  {
+   "key": "cna-sueltas-30",
+   "stem": "Se quiere comprobar si el abono A produce más maíz que el B. ¿Qué es lo más importante del diseño?",
+   "explanation": "Control de variables y **repeticiones**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Medir solo una planta"
+    },
+    {
+     "key": "b",
+     "label": "Regar más el abono A"
+    },
+    {
+     "key": "c",
+     "label": "Sembrar en suelos, riego y semillas iguales y repetir en varias parcelas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Usar distinto maíz para cada abono"
+    }
+   ]
+  },
+  {
+   "key": "cna-sueltas-31",
+   "stem": "¿Qué transformación de energía ocurre en un panel solar?",
+   "explanation": "La luz se convierte en **electricidad**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Química en luminosa"
+    },
+    {
+     "key": "b",
+     "label": "Eléctrica en química"
+    },
+    {
+     "key": "c",
+     "label": "Sonora en eléctrica"
+    },
+    {
+     "key": "d",
+     "label": "Luminosa en eléctrica",
+     "correct": true
+    }
+   ]
+  }
+ ]
 }

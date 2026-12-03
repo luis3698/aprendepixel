@@ -1,0 +1,791 @@
+{
+  "slug": "matematicas-3",
+  "title": "Matemáticas 3.º: Tablas completas y fracciones",
+  "summary": "Números hasta 9.999, todas las tablas, multiplicación y división de dos cifras, fracciones, perímetro y gráficas de barras.",
+  "description": "Un curso para **3.º** que completa las tablas de multiplicar hasta el 10, multiplica y divide números más grandes, presenta las primeras **fracciones** y enseña a leer y construir gráficas de barras.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **3.º**. Tiene 41 actividades.",
+  "area": "matematicas",
+  "grades": [
+    3
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 79,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-2"
+  ],
+  "objectives": [
+    "Usar números hasta 9.999.",
+    "Dominar las tablas del 2 al 10.",
+    "Multiplicar y dividir números de dos cifras entre una cifra.",
+    "Reconocer fracciones como partes de un todo.",
+    "Calcular perímetros y leer gráficas de barras."
+  ],
+  "glossary": [
+    {
+      "term": "fracción",
+      "definition": "Partes iguales que se toman de un todo; 3/4 son 3 de 4 partes iguales."
+    },
+    {
+      "term": "numerador",
+      "definition": "Número de arriba de una fracción: cuántas partes se toman."
+    },
+    {
+      "term": "denominador",
+      "definition": "Número de abajo: en cuántas partes iguales se divide el todo."
+    },
+    {
+      "term": "perímetro",
+      "definition": "Medida del borde de una figura: la suma de sus lados."
+    }
+  ],
+  "modules": [
+    {
+      "key": "miles-y-tablas",
+      "title": "Miles y tablas",
+      "lessons": [
+        {
+          "key": "unidades-de-mil",
+          "title": "Unidades de mil",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "unidades-de-mil-1",
+              "stem": "¿Cuánto vale la cifra 3 en el número 3.216? (está en las unidades de mil)",
+              "explanation": "En 3.216, el 3 está en las unidades de mil: vale **3.000**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 3000,
+              "tolerance": 0
+            },
+            {
+              "key": "unidades-de-mil-2",
+              "stem": "¿Qué símbolo va en el espacio?  7.622 __ 9.401",
+              "explanation": "7.622 < 9.401. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "="
+                },
+                {
+                  "key": "b",
+                  "label": ">"
+                },
+                {
+                  "key": "c",
+                  "label": "<",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "unidades-de-mil-3",
+              "stem": "¿Cuánto vale la cifra 5 en el número 5.898? (está en las unidades de mil)",
+              "explanation": "En 5.898, el 5 está en las unidades de mil: vale **5.000**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 5000,
+              "tolerance": 0
+            },
+            {
+              "key": "unidades-de-mil-4",
+              "stem": "¿Qué símbolo va en el espacio?  4.959 __ 5.129",
+              "explanation": "4.959 < 5.129. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "="
+                },
+                {
+                  "key": "b",
+                  "label": ">"
+                },
+                {
+                  "key": "c",
+                  "label": "<",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tablas-6-a-9",
+          "title": "Tablas del 6 al 9",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "tablas-6-a-9-1",
+              "stem": "Resuelve: 6 × 9",
+              "explanation": "6 × 9 = **54**. Puedes contar de 9 en 9, 6 veces.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 54,
+              "tolerance": 0
+            },
+            {
+              "key": "tablas-6-a-9-2",
+              "stem": "Si 7 × 7 = 49, ¿cuál de estas divisiones también es correcta?",
+              "explanation": "La división es la operación inversa de la multiplicación: 49 ÷ 7 = **7**.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "49 ÷ 7 = 7",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "7 ÷ 7 = 49"
+                },
+                {
+                  "key": "c",
+                  "label": "49 ÷ 7 = 8"
+                }
+              ]
+            },
+            {
+              "key": "tablas-6-a-9-3",
+              "stem": "Resuelve: 2 × 7",
+              "explanation": "2 × 7 = **14**. Puedes contar de 7 en 7, 2 veces.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 14,
+              "tolerance": 0
+            },
+            {
+              "key": "tablas-6-a-9-4",
+              "stem": "Si 8 × 7 = 56, ¿cuál de estas divisiones también es correcta?",
+              "explanation": "La división es la operación inversa de la multiplicación: 56 ÷ 7 = **8**.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "56 ÷ 7 = 8",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "56 ÷ 8 = 8"
+                },
+                {
+                  "key": "c",
+                  "label": "8 ÷ 7 = 56"
+                },
+                {
+                  "key": "d",
+                  "label": "56 ÷ 7 = 9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Miles y tablas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "miles-y-tablas-r1",
+            "stem": "¿Cuánto vale la cifra 8 en el número 6.848? (está en las centenas)",
+            "explanation": "En 6.848, el 8 está en las centenas: vale **800**.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 800,
+            "tolerance": 0
+          },
+          {
+            "key": "miles-y-tablas-r2",
+            "stem": "Resuelve: 8 × 3",
+            "explanation": "8 × 3 = **24**. Puedes contar de 3 en 3, 8 veces.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 24,
+            "tolerance": 0
+          },
+          {
+            "key": "miles-y-tablas-r3",
+            "stem": "¿Qué símbolo va en el espacio?  1.023 __ 1.023",
+            "explanation": "1.023 = 1.023. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": ">"
+              },
+              {
+                "key": "b",
+                "label": "=",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "<"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "operaciones-grandes",
+      "title": "Multiplicar y dividir números grandes",
+      "lessons": [
+        {
+          "key": "multiplicar-por-una-cifra",
+          "title": "Multiplicar por una cifra",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "multiplicar-por-una-cifra-1",
+              "stem": "Resuelve: 21 × 9",
+              "explanation": "21 × 9 = **189**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 189,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-por-una-cifra-2",
+              "stem": "Una caja trae 60 cuadernos. ¿Cuántos hay en 2 cajas?",
+              "explanation": "60 × 2 = **120**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 120,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-por-una-cifra-3",
+              "stem": "Una caja trae 41 colores. ¿Cuántos hay en 9 cajas?",
+              "explanation": "41 × 9 = **369**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 369,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-por-una-cifra-4",
+              "stem": "Una caja trae 51 bananos. ¿Cuántos hay en 8 cajas?",
+              "explanation": "51 × 8 = **408**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 408,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "dividir-entre-una-cifra",
+          "title": "Dividir entre una cifra",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "dividir-entre-una-cifra-1",
+              "stem": "Resuelve: 30 ÷ 5",
+              "explanation": "30 ÷ 5 = **6**. Comprueba: 6 × 5 = 30.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            },
+            {
+              "key": "dividir-entre-una-cifra-2",
+              "stem": "Mariana reparte 80 libros en partes iguales entre 10 amigos. ¿Cuántos le tocan a cada uno?",
+              "explanation": "80 ÷ 10 = **8**, porque 8 × 10 = 80. Dividir es repartir en partes iguales.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0
+            },
+            {
+              "key": "dividir-entre-una-cifra-3",
+              "stem": "Resuelve: 78 ÷ 6",
+              "explanation": "78 ÷ 6 = **13**. Comprueba: 13 × 6 = 78.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 13,
+              "tolerance": 0
+            },
+            {
+              "key": "dividir-entre-una-cifra-4",
+              "stem": "Jerónimo reparte 36 buñuelos en partes iguales entre 6 amigos. ¿Cuántos le tocan a cada uno?",
+              "explanation": "36 ÷ 6 = **6**, porque 6 × 6 = 36. Dividir es repartir en partes iguales.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Multiplicar y dividir números grandes",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "operaciones-grandes-r1",
+            "stem": "Una caja trae 21 mangos. ¿Cuántos hay en 9 cajas?",
+            "explanation": "21 × 9 = **189**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 189,
+            "tolerance": 0
+          },
+          {
+            "key": "operaciones-grandes-r2",
+            "stem": "Resuelve: 63 ÷ 7",
+            "explanation": "63 ÷ 7 = **9**. Comprueba: 9 × 7 = 63.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 9,
+            "tolerance": 0
+          },
+          {
+            "key": "operaciones-grandes-r3",
+            "stem": "Una caja trae 612 cuadernos. ¿Cuántos hay en 8 cajas?",
+            "explanation": "612 × 8 = **4.896**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 4896,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "fracciones-medidas-datos",
+      "title": "Fracciones, perímetro y gráficas",
+      "lessons": [
+        {
+          "key": "mitades-tercios-cuartos",
+          "title": "Mitades, tercios y cuartos",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "mitades-tercios-cuartos-1",
+              "stem": "¿Qué fracción de la figura está sombreada?",
+              "explanation": "Hay 4 partes iguales y 1 sombreadas: **1/4**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "fraction",
+                "shape": "bar",
+                "parts": 4,
+                "shaded": 1
+              },
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/4",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "4/1"
+                },
+                {
+                  "key": "c",
+                  "label": "3/4"
+                },
+                {
+                  "key": "d",
+                  "label": "1/5"
+                }
+              ]
+            },
+            {
+              "key": "mitades-tercios-cuartos-2",
+              "stem": "Sombrea 1/3 de la figura.",
+              "explanation": "El denominador (3) dice en cuántas partes iguales se divide; el numerador dice cuántas se sombrean: **1**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "fraction",
+                "shape": "circle",
+                "parts": 3
+              },
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "mitades-tercios-cuartos-3",
+              "stem": "¿Cuánto es 3/4 de 12?",
+              "explanation": "12 ÷ 4 = 3 (una parte); 3 partes: 3 × 3 = **9**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 9,
+              "tolerance": 0
+            },
+            {
+              "key": "mitades-tercios-cuartos-4",
+              "stem": "¿Qué fracción de la figura está sombreada?",
+              "explanation": "Hay 6 partes iguales y 2 sombreadas: **2/6**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "fraction",
+                "shape": "bar",
+                "parts": 6,
+                "shaded": 2
+              },
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2/7"
+                },
+                {
+                  "key": "b",
+                  "label": "4/6"
+                },
+                {
+                  "key": "c",
+                  "label": "2/6",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "6/2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "perimetro-y-graficas",
+          "title": "Perímetro y gráficas de barras",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "perimetro-y-graficas-1",
+              "stem": "Un rectángulo mide 9 cm de largo y 17 cm de ancho. ¿Cuál es su perímetro?",
+              "explanation": "Perímetro = suma de todos los lados: 9 + 17 + 9 + 17 = **52 cm**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 52,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            {
+              "key": "perimetro-y-graficas-2",
+              "stem": "La gráfica muestra la fruta favorita de un curso. ¿Cuál fue la más votada?",
+              "explanation": "La barra más alta es la de **Lulo**, con 10 votos.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "bar_chart",
+                "title": "Fruta favorita",
+                "unit": "votos",
+                "max": 10,
+                "step": 1,
+                "bars": [
+                  {
+                    "label": "Fresa",
+                    "value": 7
+                  },
+                  {
+                    "label": "Lulo",
+                    "value": 10
+                  },
+                  {
+                    "label": "Mango",
+                    "value": 9
+                  },
+                  {
+                    "label": "Mora",
+                    "value": 2
+                  }
+                ]
+              },
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Lulo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Mora"
+                },
+                {
+                  "key": "c",
+                  "label": "Mango"
+                },
+                {
+                  "key": "d",
+                  "label": "Fresa"
+                }
+              ]
+            },
+            {
+              "key": "perimetro-y-graficas-3",
+              "stem": "La biblioteca prestó 5 libros el jueves. Construye esa barra en la gráfica.",
+              "explanation": "La barra del jueves debe llegar hasta **5**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "bar_chart",
+                "title": "Libros prestados",
+                "unit": "libros",
+                "max": 10,
+                "step": 1,
+                "bars": [
+                  {
+                    "label": "Lunes",
+                    "value": 9
+                  },
+                  {
+                    "label": "Martes",
+                    "value": 5
+                  },
+                  {
+                    "label": "Miércoles",
+                    "value": 7
+                  },
+                  {
+                    "label": "Jueves"
+                  }
+                ],
+                "ask": 3
+              },
+              "type": "numeric",
+              "value": 5,
+              "tolerance": 0
+            },
+            {
+              "key": "perimetro-y-graficas-4",
+              "stem": "Un rectángulo mide 13 cm de largo y 17 cm de ancho. ¿Cuál es su perímetro?",
+              "explanation": "Perímetro = suma de todos los lados: 13 + 17 + 13 + 17 = **60 cm**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 60,
+              "tolerance": 0,
+              "unit": "cm"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fracciones, perímetro y gráficas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fracciones-medidas-datos-r1",
+            "stem": "¿Cuánto es 1/2 de 6?",
+            "explanation": "6 ÷ 2 = 3 (una parte); 1 partes: 3 × 1 = **3**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 3,
+            "tolerance": 0
+          },
+          {
+            "key": "fracciones-medidas-datos-r2",
+            "stem": "Un rectángulo mide 12 cm de largo y 28 cm de ancho. ¿Cuál es su perímetro?",
+            "explanation": "Perímetro = suma de todos los lados: 12 + 28 + 12 + 28 = **80 cm**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 80,
+            "tolerance": 0,
+            "unit": "cm"
+          },
+          {
+            "key": "fracciones-medidas-datos-r3",
+            "stem": "La gráfica muestra la fruta favorita de un curso. ¿Cuál fue la más votada?",
+            "explanation": "La barra más alta es la de **Mango**, con 9 votos.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "widget": {
+              "kind": "bar_chart",
+              "title": "Fruta favorita",
+              "unit": "votos",
+              "max": 10,
+              "step": 1,
+              "bars": [
+                {
+                  "label": "Lulo",
+                  "value": 6
+                },
+                {
+                  "label": "Mora",
+                  "value": 3
+                },
+                {
+                  "label": "Mango",
+                  "value": 9
+                },
+                {
+                  "label": "Fresa",
+                  "value": 8
+                }
+              ]
+            },
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Fresa"
+              },
+              {
+                "key": "b",
+                "label": "Mango",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Lulo"
+              },
+              {
+                "key": "d",
+                "label": "Mora"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 3.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Cuánto vale la cifra 5 en el número 3.115? (está en las unidades)",
+        "explanation": "En 3.115, el 5 está en las unidades: vale **5**.",
+        "difficulty": 2,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 5,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Resuelve: 10 × 2",
+        "explanation": "10 × 2 = **20**. Puedes contar de 2 en 2, 10 veces.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 20,
+        "tolerance": 0
+      },
+      {
+        "key": "final-3",
+        "stem": "Una caja trae 46 colores. ¿Cuántos hay en 5 cajas?",
+        "explanation": "46 × 5 = **230**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 230,
+        "tolerance": 0
+      },
+      {
+        "key": "final-4",
+        "stem": "Resuelve: 12 ÷ 4",
+        "explanation": "12 ÷ 4 = **3**. Comprueba: 3 × 4 = 12.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 3,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuánto es 3/4 de 8?",
+        "explanation": "8 ÷ 4 = 2 (una parte); 3 partes: 2 × 3 = **6**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 6,
+        "tolerance": 0
+      },
+      {
+        "key": "final-6",
+        "stem": "Un rectángulo mide 18 cm de largo y 13 cm de ancho. ¿Cuál es su perímetro?",
+        "explanation": "Perímetro = suma de todos los lados: 18 + 13 + 18 + 13 = **62 cm**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 62,
+        "tolerance": 0,
+        "unit": "cm"
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Cuál de estas situaciones se resuelve con una **división**?",
+        "explanation": "Repartir en partes iguales es **dividir**: 24 ÷ 6 = 4.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Comprar 6 cajas de 24 lápices."
+          },
+          {
+            "key": "b",
+            "label": "Repartir 24 lápices entre 6 niños en partes iguales.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Juntar 24 lápices con 6 más."
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Si una torta se corta en 4 pedazos de distinto tamaño, cada pedazo es 1/4 de la torta.",
+        "explanation": "Para hablar de cuartos, las 4 partes deben ser **iguales**.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": false
+      }
+    ]
+  }
+}

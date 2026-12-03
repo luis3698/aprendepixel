@@ -1,0 +1,253 @@
+{
+  "key": "saber11-matematicas-1",
+  "type": "mock_exam",
+  "title": "Simulacro por área: Matemáticas · N.º 1",
+  "description": "8 preguntas de **Matemáticas** con **20 minutos**: interés, funciones, geometría, estadística y probabilidad.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
+  "minGrade": 10,
+  "maxGrade": 11,
+  "timeLimitSeconds": 1200,
+  "passingScorePct": 0,
+  "questions": [
+    {
+      "key": "m1-interes",
+      "type": "single_choice",
+      "stem": "**1.** Se invierten $2.000.000 con un interés simple del 1 % mensual durante 6 meses. ¿Cuánto interés se gana?",
+      "options": [
+        {
+          "key": "a",
+          "label": "$120.000",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "$12.000"
+        },
+        {
+          "key": "c",
+          "label": "$200.000"
+        },
+        {
+          "key": "d",
+          "label": "$1.200.000"
+        }
+      ],
+      "explanation": "Cada mes: 1 % de 2.000.000 = 20.000. En 6 meses: 6 × 20.000 = **120.000**.",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m2-pendiente",
+      "type": "single_choice",
+      "stem": "**2.** Una recta pasa por los puntos (0, 3) y (2, 7). ¿Cuál es su pendiente?",
+      "options": [
+        {
+          "key": "a",
+          "label": "2",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "3"
+        },
+        {
+          "key": "c",
+          "label": "4"
+        },
+        {
+          "key": "d",
+          "label": "7/2"
+        }
+      ],
+      "explanation": "Pendiente = (7 − 3) ÷ (2 − 0) = 4 ÷ 2 = **2**. El 3 es el corte con el eje y.",
+      "difficulty": 3,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m3-circulo",
+      "type": "single_choice",
+      "stem": "**3.** ¿Cuál es el área de un círculo de radio 3 cm? (Use π ≈ 3,14).",
+      "options": [
+        {
+          "key": "a",
+          "label": "28,26 cm²",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "18,84 cm²"
+        },
+        {
+          "key": "c",
+          "label": "9,42 cm²"
+        },
+        {
+          "key": "d",
+          "label": "113,04 cm²"
+        }
+      ],
+      "explanation": "Área = π × r² = 3,14 × 9 = **28,26 cm²**. 18,84 es el perímetro (2πr).",
+      "difficulty": 2,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m4-obreros",
+      "type": "single_choice",
+      "stem": "**4.** Alguien afirma: «Si 3 obreros construyen un muro en 12 días, 6 obreros lo construyen en 24 días». ¿Es correcto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "No: a más obreros, menos días; 6 obreros tardarían 6 días.",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "Sí, porque es una proporción directa."
+        },
+        {
+          "key": "c",
+          "label": "No: tardarían los mismos 12 días."
+        },
+        {
+          "key": "d",
+          "label": "No: tardarían 3 días."
+        }
+      ],
+      "explanation": "Es proporcionalidad **inversa**: el doble de obreros hace el trabajo en la mitad del tiempo, 12 ÷ 2 = 6 días.",
+      "difficulty": 3,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m5-estrato",
+      "type": "single_choice",
+      "stem": "**5.** Según la gráfica, ¿qué porcentaje de los hogares es de estrato 2?",
+      "widget": {
+        "kind": "bar_chart",
+        "title": "Estrato de 50 hogares encuestados",
+        "unit": "hogares",
+        "max": 25,
+        "step": 5,
+        "bars": [
+          {
+            "label": "Estrato 1",
+            "value": 10
+          },
+          {
+            "label": "Estrato 2",
+            "value": 20
+          },
+          {
+            "label": "Estrato 3",
+            "value": 12
+          },
+          {
+            "label": "Estrato 4",
+            "value": 8
+          }
+        ]
+      },
+      "options": [
+        {
+          "key": "a",
+          "label": "40 %",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "20 %"
+        },
+        {
+          "key": "c",
+          "label": "50 %"
+        },
+        {
+          "key": "d",
+          "label": "30 %"
+        }
+      ],
+      "explanation": "20 de 50 hogares: 20 ÷ 50 = 0,4 = **40 %**. 20 es la cantidad, no el porcentaje.",
+      "difficulty": 2,
+      "competency": "MAT-1"
+    },
+    {
+      "key": "m6-cine",
+      "type": "single_choice",
+      "stem": "**6.** Las boletas de cine cuestan $12.000 para adultos y $8.000 para niños. Se vendieron 50 boletas por $480.000. ¿Cuántas fueron de adulto?",
+      "options": [
+        {
+          "key": "a",
+          "label": "20",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "30"
+        },
+        {
+          "key": "c",
+          "label": "25"
+        },
+        {
+          "key": "d",
+          "label": "40"
+        }
+      ],
+      "explanation": "Si a son adultos: 12.000a + 8.000(50 − a) = 480.000 → 4.000a + 400.000 = 480.000 → a = **20**.",
+      "difficulty": 4,
+      "competency": "MAT-2"
+    },
+    {
+      "key": "m7-azar",
+      "type": "single_choice",
+      "stem": "**7.** Una prueba tiene preguntas de 4 opciones con una sola correcta. Si alguien responde al azar 2 preguntas, ¿cuál es la probabilidad de acertar ambas?",
+      "options": [
+        {
+          "key": "a",
+          "label": "1/16",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "1/8"
+        },
+        {
+          "key": "c",
+          "label": "1/4"
+        },
+        {
+          "key": "d",
+          "label": "1/2"
+        }
+      ],
+      "explanation": "Los eventos son independientes: 1/4 × 1/4 = **1/16**. Sumar (1/4 + 1/4) da otra cosa.",
+      "difficulty": 3,
+      "competency": "MAT-3"
+    },
+    {
+      "key": "m8-escala",
+      "type": "single_choice",
+      "stem": "**8.** En un mapa a escala 1:50.000, ¿qué distancia real representan 4 cm?",
+      "options": [
+        {
+          "key": "a",
+          "label": "2 km",
+          "correct": true
+        },
+        {
+          "key": "b",
+          "label": "20 km"
+        },
+        {
+          "key": "c",
+          "label": "200 m"
+        },
+        {
+          "key": "d",
+          "label": "50 km"
+        }
+      ],
+      "explanation": "4 cm × 50.000 = 200.000 cm = 2.000 m = **2 km**.",
+      "difficulty": 3,
+      "competency": "MAT-1"
+    }
+  ]
+}

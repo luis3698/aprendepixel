@@ -1,0 +1,1283 @@
+{
+  "slug": "ciencias-5",
+  "title": "Ciencias Naturales 5.º: Célula, sistemas y energía",
+  "summary": "La célula, los sistemas circulatorio, nervioso y locomotor, las máquinas simples y las formas y transformaciones de la energía para 5.º.",
+  "description": "Un curso para **5.º** que descubre que todo ser vivo está hecho de **células**, explica cómo la sangre recorre el cuerpo y cómo el sistema nervioso lo coordina, y cómo las **máquinas simples** y las distintas formas de **energía** facilitan la vida.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **5.º**. Tiene 54 actividades.",
+  "area": "ciencias",
+  "grades": [
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-4"
+  ],
+  "objectives": [
+    "Reconocer la célula como unidad de los seres vivos.",
+    "Describir los sistemas circulatorio, nervioso y locomotor.",
+    "Explicar cómo funcionan las máquinas simples.",
+    "Identificar formas de energía y sus transformaciones.",
+    "Diferenciar fuentes de energía renovables y no renovables."
+  ],
+  "glossary": [
+    {
+      "term": "célula",
+      "definition": "Unidad más pequeña de un ser vivo."
+    },
+    {
+      "term": "neurona",
+      "definition": "Célula del sistema nervioso que transmite mensajes."
+    },
+    {
+      "term": "palanca",
+      "definition": "Barra rígida que gira sobre un punto de apoyo para mover cargas con menos esfuerzo."
+    },
+    {
+      "term": "energía renovable",
+      "definition": "Energía de fuentes que no se agotan, como el sol y el viento."
+    }
+  ],
+  "modules": [
+    {
+      "key": "la-celula",
+      "title": "La célula",
+      "lessons": [
+        {
+          "key": "unidad-de-la-vida",
+          "title": "La unidad de la vida",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "unidad-de-la-vida-1",
+              "stem": "¿Qué instrumento se necesita para ver las células?",
+              "explanation": "El **microscopio**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La brújula"
+                },
+                {
+                  "key": "b",
+                  "label": "El telescopio"
+                },
+                {
+                  "key": "c",
+                  "label": "El microscopio",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "unidad-de-la-vida-2",
+              "stem": "¿Qué parte de la célula guarda la información genética?",
+              "explanation": "El **núcleo**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La membrana"
+                },
+                {
+                  "key": "b",
+                  "label": "El núcleo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El citoplasma"
+                }
+              ]
+            },
+            {
+              "key": "unidad-de-la-vida-3",
+              "stem": "¿Qué ser vivo es unicelular?",
+              "explanation": "La **bacteria** tiene una sola célula.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un árbol"
+                },
+                {
+                  "key": "b",
+                  "label": "Un perro"
+                },
+                {
+                  "key": "c",
+                  "label": "Una bacteria",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "unidad-de-la-vida-4",
+              "stem": "Las personas estamos formadas por millones de células.",
+              "explanation": "Somos **pluricelulares**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "celula-animal-y-vegetal",
+          "title": "Célula animal y vegetal",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "celula-animal-y-vegetal-1",
+              "stem": "¿Qué estructura tiene la célula vegetal y no la animal?",
+              "explanation": "Los **cloroplastos** hacen la fotosíntesis.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Núcleo"
+                },
+                {
+                  "key": "b",
+                  "label": "Cloroplastos",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Membrana"
+                }
+              ]
+            },
+            {
+              "key": "celula-animal-y-vegetal-2",
+              "stem": "Ordena los niveles de organización.",
+              "explanation": "De lo más simple a lo más complejo.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Célula"
+                },
+                {
+                  "key": "i2",
+                  "label": "Tejido"
+                },
+                {
+                  "key": "i3",
+                  "label": "Órgano"
+                },
+                {
+                  "key": "i4",
+                  "label": "Sistema"
+                },
+                {
+                  "key": "i5",
+                  "label": "Organismo"
+                }
+              ]
+            },
+            {
+              "key": "celula-animal-y-vegetal-3",
+              "stem": "¿Qué tienen en común la célula animal y la vegetal? (marca todas)",
+              "explanation": "La pared celular solo está en la **vegetal**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Pared celular"
+                },
+                {
+                  "key": "b",
+                  "label": "Núcleo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Citoplasma",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Membrana",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "celula-animal-y-vegetal-4",
+              "stem": "La pared celular le da rigidez a la célula vegetal.",
+              "explanation": "Por eso las plantas se **sostienen**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La célula",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "la-celula-r1",
+            "stem": "¿Cuál es la unidad más pequeña de un ser vivo?",
+            "explanation": "La **célula**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El tejido"
+              },
+              {
+                "key": "b",
+                "label": "El órgano"
+              },
+              {
+                "key": "c",
+                "label": "La célula",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "la-celula-r2",
+            "stem": "¿Qué controla lo que entra y sale de la célula?",
+            "explanation": "La **membrana**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La pared"
+              },
+              {
+                "key": "b",
+                "label": "El núcleo"
+              },
+              {
+                "key": "c",
+                "label": "La membrana",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "la-celula-r3",
+            "stem": "Un grupo de células parecidas que cumplen una función forma un tejido.",
+            "explanation": "Así se forman los **tejidos**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "sistemas-del-cuerpo",
+      "title": "Sistemas del cuerpo",
+      "lessons": [
+        {
+          "key": "sistema-circulatorio",
+          "title": "El sistema circulatorio",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sistema-circulatorio-1",
+              "stem": "¿Qué órgano bombea la sangre?",
+              "explanation": "El **corazón**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El corazón",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El pulmón"
+                },
+                {
+                  "key": "c",
+                  "label": "El hígado"
+                }
+              ]
+            },
+            {
+              "key": "sistema-circulatorio-2",
+              "stem": "¿Qué vasos llevan la sangre desde el corazón al cuerpo?",
+              "explanation": "Las **arterias**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los nervios"
+                },
+                {
+                  "key": "b",
+                  "label": "Las arterias",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Las venas"
+                }
+              ]
+            },
+            {
+              "key": "sistema-circulatorio-3",
+              "stem": "¿Qué células de la sangre nos defienden de las infecciones?",
+              "explanation": "Los **glóbulos blancos**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los glóbulos blancos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Las plaquetas"
+                },
+                {
+                  "key": "c",
+                  "label": "Los glóbulos rojos"
+                }
+              ]
+            },
+            {
+              "key": "sistema-circulatorio-4",
+              "stem": "La sangre transporta oxígeno y nutrientes.",
+              "explanation": "Y recoge los **desechos**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "nervioso-y-locomotor",
+          "title": "Sistemas nervioso y locomotor",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "nervioso-y-locomotor-1",
+              "stem": "¿Qué hueso protege el cerebro?",
+              "explanation": "El **cráneo**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El cráneo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El fémur"
+                },
+                {
+                  "key": "c",
+                  "label": "La costilla"
+                }
+              ]
+            },
+            {
+              "key": "nervioso-y-locomotor-2",
+              "stem": "¿Cómo se llaman las células del sistema nervioso?",
+              "explanation": "Las **neuronas**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cloroplastos"
+                },
+                {
+                  "key": "b",
+                  "label": "Neuronas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Glóbulos rojos"
+                }
+              ]
+            },
+            {
+              "key": "nervioso-y-locomotor-3",
+              "stem": "Une cada estructura con su función.",
+              "explanation": "Cada estructura tiene su **función**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Músculos",
+                  "right": "mueven los huesos"
+                },
+                {
+                  "key": "p2",
+                  "left": "Articulaciones",
+                  "right": "unen los huesos"
+                },
+                {
+                  "key": "p3",
+                  "left": "Nervios",
+                  "right": "llevan mensajes"
+                }
+              ]
+            },
+            {
+              "key": "nervioso-y-locomotor-4",
+              "stem": "Retirar la mano de algo caliente es un acto reflejo.",
+              "explanation": "Lo coordina la **médula espinal**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Sistemas del cuerpo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "sistemas-del-cuerpo-r1",
+            "stem": "¿Qué vasos regresan la sangre al corazón?",
+            "explanation": "Las **venas**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Las venas",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Las arterias"
+              },
+              {
+                "key": "c",
+                "label": "Los tendones"
+              }
+            ]
+          },
+          {
+            "key": "sistemas-del-cuerpo-r2",
+            "stem": "¿Cuántos huesos tiene aproximadamente un adulto?",
+            "explanation": "Unos **206**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "50"
+              },
+              {
+                "key": "b",
+                "label": "206",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "1.000"
+              }
+            ]
+          },
+          {
+            "key": "sistemas-del-cuerpo-r3",
+            "stem": "El cerebro forma parte del sistema nervioso.",
+            "explanation": "Es su **centro de control**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "maquinas-simples",
+      "title": "Fuerzas y máquinas simples",
+      "lessons": [
+        {
+          "key": "palancas",
+          "title": "La palanca",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "palancas-1",
+              "stem": "¿Cuáles son partes de una palanca? (marca todas)",
+              "explanation": "Las palancas tienen **apoyo, resistencia y potencia**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Punto de apoyo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Resistencia",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Potencia",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Rueda dentada"
+                }
+              ]
+            },
+            {
+              "key": "palancas-2",
+              "stem": "¿Dónde está el punto de apoyo de un balancín?",
+              "explanation": "En el **centro**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En un extremo"
+                },
+                {
+                  "key": "b",
+                  "label": "No tiene"
+                },
+                {
+                  "key": "c",
+                  "label": "En el centro",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "palancas-3",
+              "stem": "Para levantar una roca con una barra, ¿cómo haces menos esfuerzo?",
+              "explanation": "Más distancia al apoyo = **menos esfuerzo**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sin apoyo"
+                },
+                {
+                  "key": "b",
+                  "label": "Empujando muy cerca del apoyo"
+                },
+                {
+                  "key": "c",
+                  "label": "Empujando lejos del punto de apoyo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "palancas-4",
+              "stem": "Las tijeras funcionan como una palanca.",
+              "explanation": "Su punto de apoyo es el **tornillo** central.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "otras-maquinas",
+          "title": "Polea, plano inclinado y rueda",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "otras-maquinas-1",
+              "stem": "¿Qué máquina simple es una rampa para subir una silla de ruedas?",
+              "explanation": "Es un ejemplo de **plano inclinado**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Rueda y eje"
+                },
+                {
+                  "key": "b",
+                  "label": "Cuña"
+                },
+                {
+                  "key": "c",
+                  "label": "Polea"
+                },
+                {
+                  "key": "d",
+                  "label": "Plano inclinado",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "otras-maquinas-2",
+              "stem": "¿Qué máquina simple es el sistema para sacar el balde de un aljibe?",
+              "explanation": "Es un ejemplo de **polea**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cuña"
+                },
+                {
+                  "key": "b",
+                  "label": "Rueda y eje"
+                },
+                {
+                  "key": "c",
+                  "label": "Polea",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Plano inclinado"
+                }
+              ]
+            },
+            {
+              "key": "otras-maquinas-3",
+              "stem": "¿Qué máquina simple es el filo de un hacha?",
+              "explanation": "Es un ejemplo de **cuña**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Rueda y eje"
+                },
+                {
+                  "key": "b",
+                  "label": "Plano inclinado"
+                },
+                {
+                  "key": "c",
+                  "label": "Polea"
+                },
+                {
+                  "key": "d",
+                  "label": "Cuña",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "otras-maquinas-4",
+              "stem": "¿Qué máquina simple es la rueda de una carretilla?",
+              "explanation": "Es un ejemplo de **rueda y eje**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Plano inclinado"
+                },
+                {
+                  "key": "b",
+                  "label": "Polea"
+                },
+                {
+                  "key": "c",
+                  "label": "Cuña"
+                },
+                {
+                  "key": "d",
+                  "label": "Rueda y eje",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fuerzas y máquinas simples",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "maquinas-simples-r1",
+            "stem": "¿Qué máquina simple permite subir cargas tirando hacia abajo de una cuerda?",
+            "explanation": "La **polea** cambia la dirección de la fuerza.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El tornillo"
+              },
+              {
+                "key": "b",
+                "label": "La polea",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La cuña"
+              }
+            ]
+          },
+          {
+            "key": "maquinas-simples-r2",
+            "stem": "Una rampa es un…",
+            "explanation": "**Plano inclinado**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "imán"
+              },
+              {
+                "key": "b",
+                "label": "tornillo"
+              },
+              {
+                "key": "c",
+                "label": "plano inclinado",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "maquinas-simples-r3",
+            "stem": "Las máquinas simples facilitan el trabajo.",
+            "explanation": "Permiten hacer **menos esfuerzo**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "energia",
+      "title": "La energía",
+      "lessons": [
+        {
+          "key": "formas-de-energia",
+          "title": "Formas y transformaciones",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "formas-de-energia-1",
+              "stem": "¿Qué transformación hace un panel solar?",
+              "explanation": "Convierte la **luz** en **electricidad**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Luminosa → eléctrica",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Química → luminosa"
+                },
+                {
+                  "key": "c",
+                  "label": "Eléctrica → sonora"
+                }
+              ]
+            },
+            {
+              "key": "formas-de-energia-2",
+              "stem": "¿Qué tipo de energía tienen los alimentos?",
+              "explanation": "Energía **química**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sonora"
+                },
+                {
+                  "key": "b",
+                  "label": "Química",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Magnética"
+                }
+              ]
+            },
+            {
+              "key": "formas-de-energia-3",
+              "stem": "¿Qué transformación ocurre en un parlante?",
+              "explanation": "La electricidad se vuelve **sonido**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Calórica → luminosa"
+                },
+                {
+                  "key": "b",
+                  "label": "Sonora → química"
+                },
+                {
+                  "key": "c",
+                  "label": "Eléctrica → sonora",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "formas-de-energia-4",
+              "stem": "La energía no se crea ni se destruye, solo se transforma.",
+              "explanation": "Es el principio de **conservación de la energía**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "fuentes-de-energia",
+          "title": "Fuentes renovables y no renovables",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "fuentes-de-energia-1",
+              "stem": "¿Cuál es una fuente de energía renovable?",
+              "explanation": "El **viento** (energía eólica).",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El viento",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El carbón"
+                },
+                {
+                  "key": "c",
+                  "label": "El petróleo"
+                }
+              ]
+            },
+            {
+              "key": "fuentes-de-energia-2",
+              "stem": "¿De dónde viene la mayor parte de la electricidad en Colombia?",
+              "explanation": "De las **hidroeléctricas**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "De quemar leña"
+                },
+                {
+                  "key": "b",
+                  "label": "De energía nuclear"
+                },
+                {
+                  "key": "c",
+                  "label": "De hidroeléctricas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "fuentes-de-energia-3",
+              "stem": "¿Cuáles son fuentes no renovables? (marca todas)",
+              "explanation": "Los combustibles fósiles **se agotan**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Energía solar"
+                },
+                {
+                  "key": "b",
+                  "label": "Petróleo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Carbón",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Gas natural",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "fuentes-de-energia-4",
+              "stem": "Apagar las luces que no se usan ayuda a ahorrar energía.",
+              "explanation": "Es una forma de **consumo responsable**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La energía",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "energia-r1",
+            "stem": "¿Qué transformación ocurre en un bombillo?",
+            "explanation": "Da **luz y calor**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Eléctrica → luminosa y calórica",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Sonora → eléctrica"
+              },
+              {
+                "key": "c",
+                "label": "Luminosa → química"
+              }
+            ]
+          },
+          {
+            "key": "energia-r2",
+            "stem": "¿Qué departamento tiene parques eólicos?",
+            "explanation": "En **La Guajira** hay mucho viento.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Vaupés"
+              },
+              {
+                "key": "b",
+                "label": "Amazonas"
+              },
+              {
+                "key": "c",
+                "label": "La Guajira",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "energia-r3",
+            "stem": "El petróleo es una fuente de energía renovable.",
+            "explanation": "El petróleo **se agota**: es no renovable.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 5.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué organelo realiza la fotosíntesis en la célula vegetal?",
+        "explanation": "El **cloroplasto**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El núcleo"
+          },
+          {
+            "key": "b",
+            "label": "La membrana"
+          },
+          {
+            "key": "c",
+            "label": "El cloroplasto",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué nivel de organización está formado por varios órganos?",
+        "explanation": "El **sistema**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Célula"
+          },
+          {
+            "key": "b",
+            "label": "Sistema",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Tejido"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué transporta la sangre?",
+        "explanation": "Oxígeno, **nutrientes** y defensas.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Oxígeno y nutrientes",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Solo aire"
+          },
+          {
+            "key": "c",
+            "label": "Solo agua"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué sistema coordina las funciones del cuerpo?",
+        "explanation": "El **nervioso**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El locomotor"
+          },
+          {
+            "key": "b",
+            "label": "El digestivo"
+          },
+          {
+            "key": "c",
+            "label": "El nervioso",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué máquina simple es una carretilla?",
+        "explanation": "Combina **palanca** y **rueda**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una palanca con rueda",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Una polea"
+          },
+          {
+            "key": "c",
+            "label": "Un tornillo"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué máquina simple sirve para partir madera?",
+        "explanation": "La **cuña** (hacha).",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La rueda"
+          },
+          {
+            "key": "b",
+            "label": "La cuña",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La polea"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué tipo de energía tiene un carro en movimiento?",
+        "explanation": "Energía de movimiento: **mecánica**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Sonora únicamente"
+          },
+          {
+            "key": "b",
+            "label": "Mecánica",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Química únicamente"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuál es una fuente de energía no renovable?",
+        "explanation": "El **carbón**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El carbón",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El sol"
+          },
+          {
+            "key": "c",
+            "label": "El viento"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Los músculos mueven los huesos.",
+        "explanation": "Trabajan junto con las **articulaciones**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Cuáles son fuentes de energía renovable? (marca todas)",
+        "explanation": "Sol, viento y agua **no se agotan**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Eólica",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Hidráulica",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Petróleo"
+          },
+          {
+            "key": "d",
+            "label": "Solar",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1997 @@
+{
+  "slug": "ingles-10",
+  "title": "Inglés 10.º: Hypotheses, processes and culture",
+  "summary": "Segundo condicional, voz pasiva, estilo indirecto, conectores, lectura inferencial y cultura en inglés para 10.º (B1).",
+  "description": "Un curso para **10.º** (nivel **B1**) que imagina situaciones hipotéticas con el **segundo condicional**, describe procesos con la **voz pasiva**, reporta lo que otros dijeron, usa **conectores** para argumentar y lee textos más largos para hacer **inferencias** sobre cultura y sociedad.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **10.º**. Tiene 85 actividades.",
+  "area": "ingles",
+  "grades": [
+    10
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-1"
+  ],
+  "prerequisites": [
+    "ingles-9"
+  ],
+  "objectives": [
+    "Usar el segundo condicional para situaciones hipotéticas.",
+    "Describir procesos y hechos con la voz pasiva.",
+    "Reportar afirmaciones y preguntas en estilo indirecto.",
+    "Usar conectores de contraste, causa y consecuencia.",
+    "Hacer inferencias y reconocer la intención del autor."
+  ],
+  "glossary": [
+    {
+      "term": "would",
+      "definition": "Auxiliar del condicional: haría."
+    },
+    {
+      "term": "passive voice",
+      "definition": "Voz pasiva: el objeto se vuelve sujeto (The cake was made…)."
+    },
+    {
+      "term": "although",
+      "definition": "Aunque."
+    },
+    {
+      "term": "heritage",
+      "definition": "Patrimonio."
+    }
+  ],
+  "modules": [
+    {
+      "key": "second-conditional",
+      "title": "Segundo condicional",
+      "lessons": [
+        {
+          "key": "if-i-were",
+          "title": "If I were…",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "if-i-were-1",
+              "stem": "Completa: \"If I ___ a superpower, I would fly.\"",
+              "explanation": "Segundo condicional: **had**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "have"
+                },
+                {
+                  "key": "b",
+                  "label": "had",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "will have"
+                }
+              ]
+            },
+            {
+              "key": "if-i-were-2",
+              "stem": "Completa: \"If I were you, I ___ apologize.\"",
+              "explanation": "**would** + verbo.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "will"
+                },
+                {
+                  "key": "b",
+                  "label": "would",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "am"
+                }
+              ]
+            },
+            {
+              "key": "if-i-were-3",
+              "stem": "¿Cuál expresa una situación imaginaria?",
+              "explanation": "Situación improbable: **segundo condicional**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I live in Cali."
+                },
+                {
+                  "key": "b",
+                  "label": "If it rains, I will take an umbrella."
+                },
+                {
+                  "key": "c",
+                  "label": "If I lived on the Moon, I would see the Earth.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "if-i-were-4",
+              "stem": "Completa: \"If she ___ more time, she would learn to play the guitar.\"",
+              "explanation": "Después de if: **pasado**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "had",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "has"
+                },
+                {
+                  "key": "c",
+                  "label": "would have"
+                }
+              ]
+            },
+            {
+              "key": "if-i-were-5",
+              "stem": "\"If I were you\" es correcto aunque el sujeto sea I.",
+              "explanation": "En el condicional se usa **were** para todas las personas.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "giving-advice-hypotheses",
+          "title": "Advice and dilemmas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "giving-advice-hypotheses-1",
+              "stem": "Tu amigo no entiende una tarea. ¿Qué consejo le das?",
+              "explanation": "**If I were you, I would…**",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "If I were you, I would ask the teacher.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "If I am you, I will ask."
+                },
+                {
+                  "key": "c",
+                  "label": "I were you ask the teacher."
+                }
+              ]
+            },
+            {
+              "key": "giving-advice-hypotheses-2",
+              "stem": "¿Qué significa **I'd travel**?",
+              "explanation": "**I'd** = I would: viajaría.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Yo viajaría",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Yo viajo"
+                },
+                {
+                  "key": "c",
+                  "label": "Yo viajé"
+                }
+              ]
+            },
+            {
+              "key": "giving-advice-hypotheses-3",
+              "stem": "Completa: \"I wish I ___ taller.\"",
+              "explanation": "Deseo irreal: **were**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "were",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "will be"
+                },
+                {
+                  "key": "c",
+                  "label": "am"
+                }
+              ]
+            },
+            {
+              "key": "giving-advice-hypotheses-4",
+              "stem": "Une cada inicio con el final más lógico.",
+              "explanation": "Situaciones **hipotéticas**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "If I won the lottery,",
+                  "right": "I would buy a house for my parents."
+                },
+                {
+                  "key": "p2",
+                  "left": "If I were the president,",
+                  "right": "I would improve public schools."
+                },
+                {
+                  "key": "p3",
+                  "left": "If I could speak to animals,",
+                  "right": "I would ask my dog what he thinks."
+                }
+              ]
+            },
+            {
+              "key": "giving-advice-hypotheses-5",
+              "stem": "\"Wouldn't\" es la forma corta de \"would not\".",
+              "explanation": "wouldn't = would not.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Segundo condicional",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "second-conditional-r1",
+            "stem": "Completa: \"If I ___ in Bogotá, I would visit the Gold Museum every week.\"",
+            "explanation": "Segundo condicional: **lived**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "live"
+              },
+              {
+                "key": "b",
+                "label": "lived",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "will live"
+              }
+            ]
+          },
+          {
+            "key": "second-conditional-r2",
+            "stem": "Completa: \"What ___ you do if you met your favorite singer?\"",
+            "explanation": "**would**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "would",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "did"
+              },
+              {
+                "key": "c",
+                "label": "will"
+              }
+            ]
+          },
+          {
+            "key": "second-conditional-r3",
+            "stem": "¿Qué tipo de condicional es \"If it rains, we will cancel the trip\"?",
+            "explanation": "Situación **posible**: primer condicional.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ninguno"
+              },
+              {
+                "key": "b",
+                "label": "Primero (posible)",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Segundo (imaginario)"
+              }
+            ]
+          },
+          {
+            "key": "second-conditional-r4",
+            "stem": "El segundo condicional habla de situaciones reales y muy probables.",
+            "explanation": "Habla de situaciones **imaginarias o improbables**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "passive-voice",
+      "title": "Voz pasiva",
+      "lessons": [
+        {
+          "key": "passive-present-past",
+          "title": "Is made / was built",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "passive-present-past-1",
+              "stem": "Completa: \"Coffee ___ in many regions of Colombia.\"",
+              "explanation": "Pasiva presente: **is grown**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "grows by"
+                },
+                {
+                  "key": "b",
+                  "label": "is grown",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "is grow"
+                }
+              ]
+            },
+            {
+              "key": "passive-present-past-2",
+              "stem": "Completa: \"Cartagena ___ in 1533.\"",
+              "explanation": "Pasiva pasado: **was founded**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "founded"
+                },
+                {
+                  "key": "b",
+                  "label": "was founded",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "is founded"
+                }
+              ]
+            },
+            {
+              "key": "passive-present-past-3",
+              "stem": "Completa: \"The telephone was invented ___ Alexander Graham Bell.\"",
+              "explanation": "Quién lo hizo: **by**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "of"
+                },
+                {
+                  "key": "b",
+                  "label": "for"
+                },
+                {
+                  "key": "c",
+                  "label": "by",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "passive-present-past-4",
+              "stem": "¿Cuál es la pasiva de \"People speak Spanish in Colombia\"?",
+              "explanation": "**is spoken**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Spanish was speaking in Colombia."
+                },
+                {
+                  "key": "b",
+                  "label": "Spanish is spoken in Colombia.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Spanish speaks in Colombia."
+                }
+              ]
+            },
+            {
+              "key": "passive-present-past-5",
+              "stem": "En la voz pasiva se usa el verbo be + participio.",
+              "explanation": "Ejemplo: *was built*.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "describing-processes",
+          "title": "Describing a process",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "describing-processes-1",
+              "stem": "Ordena el proceso del chocolate.",
+              "explanation": "Así se hace el **chocolate**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "The beans are harvested"
+                },
+                {
+                  "key": "i2",
+                  "label": "They are fermented and dried"
+                },
+                {
+                  "key": "i3",
+                  "label": "They are roasted"
+                },
+                {
+                  "key": "i4",
+                  "label": "Sugar and milk are added"
+                }
+              ]
+            },
+            {
+              "key": "describing-processes-2",
+              "stem": "Completa: \"After that, the beans ___ in big ovens.\"",
+              "explanation": "Pasiva: **are roasted**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are roasted",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "is roasting"
+                },
+                {
+                  "key": "c",
+                  "label": "roast"
+                }
+              ]
+            },
+            {
+              "key": "describing-processes-3",
+              "stem": "¿Por qué se usa la voz pasiva para describir procesos?",
+              "explanation": "El foco está en **la acción**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque es más antigua"
+                },
+                {
+                  "key": "b",
+                  "label": "Porque importa la acción más que quién la hace",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Porque es más corta"
+                }
+              ]
+            },
+            {
+              "key": "describing-processes-4",
+              "stem": "Completa: \"Paper ___ from trees.\"",
+              "explanation": "**is made**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "is make"
+                },
+                {
+                  "key": "b",
+                  "label": "makes"
+                },
+                {
+                  "key": "c",
+                  "label": "is made",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "describing-processes-5",
+              "stem": "\"First, then, finally\" son conectores de secuencia.",
+              "explanation": "Ordenan los **pasos** de un proceso.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Voz pasiva",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "passive-voice-r1",
+            "stem": "Completa: \"The Gold Museum ___ by thousands of tourists every year.\"",
+            "explanation": "**is visited**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "is visit"
+              },
+              {
+                "key": "b",
+                "label": "visits"
+              },
+              {
+                "key": "c",
+                "label": "is visited",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "passive-voice-r2",
+            "stem": "Completa: \"These photos ___ last summer.\"",
+            "explanation": "Plural pasado: **were taken**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "was taken"
+              },
+              {
+                "key": "b",
+                "label": "were taken",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "took"
+              }
+            ]
+          },
+          {
+            "key": "passive-voice-r3",
+            "stem": "¿Quién escribió *Cien años de soledad*? \"It was written ___ García Márquez.\"",
+            "explanation": "**by**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "from"
+              },
+              {
+                "key": "b",
+                "label": "with"
+              },
+              {
+                "key": "c",
+                "label": "by",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "passive-voice-r4",
+            "stem": "\"The house built in 1990\" es una oración pasiva correcta.",
+            "explanation": "Falta el verbo be: *The house **was** built in 1990.*",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "reported-speech",
+      "title": "Estilo indirecto",
+      "lessons": [
+        {
+          "key": "reporting-statements",
+          "title": "He said that…",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "reporting-statements-1",
+              "stem": "\"I am happy,\" said Ana. → Ana said she ___ happy.",
+              "explanation": "am → **was**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "is"
+                },
+                {
+                  "key": "b",
+                  "label": "was",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "were"
+                }
+              ]
+            },
+            {
+              "key": "reporting-statements-2",
+              "stem": "\"I will help you,\" said Juan. → Juan said he ___ help me.",
+              "explanation": "will → **would**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "can"
+                },
+                {
+                  "key": "b",
+                  "label": "will"
+                },
+                {
+                  "key": "c",
+                  "label": "would",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reporting-statements-3",
+              "stem": "\"I can dance,\" said Luis. → Luis said he ___ dance.",
+              "explanation": "can → **could**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "could",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "would can"
+                },
+                {
+                  "key": "c",
+                  "label": "can"
+                }
+              ]
+            },
+            {
+              "key": "reporting-statements-4",
+              "stem": "\"I live in Cúcuta,\" she said. → She said she ___ in Cúcuta.",
+              "explanation": "live → **lived**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "lives"
+                },
+                {
+                  "key": "b",
+                  "label": "is living"
+                },
+                {
+                  "key": "c",
+                  "label": "lived",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reporting-statements-5",
+              "stem": "En estilo indirecto, \"tomorrow\" suele cambiar a \"the next day\".",
+              "explanation": "Cambian las **expresiones de tiempo**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "reporting-questions",
+          "title": "She asked if…",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "reporting-questions-1",
+              "stem": "\"Do you like music?\" → She asked me ___ I liked music.",
+              "explanation": "Pregunta sí/no: **if**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "if",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "that"
+                },
+                {
+                  "key": "c",
+                  "label": "what"
+                }
+              ]
+            },
+            {
+              "key": "reporting-questions-2",
+              "stem": "\"Where do you study?\" → He asked me where ___ .",
+              "explanation": "Orden de afirmación: **I studied**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "did I study"
+                },
+                {
+                  "key": "b",
+                  "label": "I studied",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "do I study"
+                }
+              ]
+            },
+            {
+              "key": "reporting-questions-3",
+              "stem": "\"Sit down.\" → The teacher told us ___ down.",
+              "explanation": "Órdenes: **told + to**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "to sit",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "sit"
+                },
+                {
+                  "key": "c",
+                  "label": "sitting"
+                }
+              ]
+            },
+            {
+              "key": "reporting-questions-4",
+              "stem": "\"What time is it?\" → She asked what time ___ .",
+              "explanation": "Orden de afirmación: **it was**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "was it"
+                },
+                {
+                  "key": "b",
+                  "label": "it was",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "is it"
+                }
+              ]
+            },
+            {
+              "key": "reporting-questions-5",
+              "stem": "Al reportar una pregunta, no se usa signo de interrogación.",
+              "explanation": "Se vuelve una **oración afirmativa**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Estilo indirecto",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "reported-speech-r1",
+            "stem": "\"I don't know,\" he said. → He said he ___ know.",
+            "explanation": "don't → **didn't**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "didn't",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "don't"
+              },
+              {
+                "key": "c",
+                "label": "doesn't"
+              }
+            ]
+          },
+          {
+            "key": "reported-speech-r2",
+            "stem": "\"Are you hungry?\" → She asked ___ I was hungry.",
+            "explanation": "**whether** (= if).",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "that"
+              },
+              {
+                "key": "b",
+                "label": "whether",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "what"
+              }
+            ]
+          },
+          {
+            "key": "reported-speech-r3",
+            "stem": "\"Don't be late.\" → My mom told me ___ late.",
+            "explanation": "Orden negativa: **not to be**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "don't be"
+              },
+              {
+                "key": "b",
+                "label": "not be"
+              },
+              {
+                "key": "c",
+                "label": "not to be",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "reported-speech-r4",
+            "stem": "En estilo indirecto, \"will\" cambia a \"would\".",
+            "explanation": "Retrocede un **tiempo**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "linking-words",
+      "title": "Conectores",
+      "lessons": [
+        {
+          "key": "contrast-cause-effect",
+          "title": "Although, because, so, however",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "contrast-cause-effect-1",
+              "stem": "¿Qué relación expresa **however**?",
+              "explanation": "**however** expresa contraste.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Adición"
+                },
+                {
+                  "key": "b",
+                  "label": "Contraste",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Consecuencia"
+                },
+                {
+                  "key": "d",
+                  "label": "Causa"
+                }
+              ]
+            },
+            {
+              "key": "contrast-cause-effect-2",
+              "stem": "¿Qué relación expresa **therefore**?",
+              "explanation": "**therefore** expresa consecuencia.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Adición"
+                },
+                {
+                  "key": "b",
+                  "label": "Causa"
+                },
+                {
+                  "key": "c",
+                  "label": "Consecuencia",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Ejemplo"
+                }
+              ]
+            },
+            {
+              "key": "contrast-cause-effect-3",
+              "stem": "¿Qué relación expresa **because**?",
+              "explanation": "**because** expresa causa.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Causa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ejemplo"
+                },
+                {
+                  "key": "c",
+                  "label": "Contraste"
+                },
+                {
+                  "key": "d",
+                  "label": "Adición"
+                }
+              ]
+            },
+            {
+              "key": "contrast-cause-effect-4",
+              "stem": "¿Qué relación expresa **moreover**?",
+              "explanation": "**moreover** expresa adición.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Adición",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Consecuencia"
+                },
+                {
+                  "key": "c",
+                  "label": "Ejemplo"
+                },
+                {
+                  "key": "d",
+                  "label": "Contraste"
+                }
+              ]
+            },
+            {
+              "key": "contrast-cause-effect-5",
+              "stem": "¿Qué relación expresa **for example**?",
+              "explanation": "**for example** expresa ejemplo.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ejemplo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Consecuencia"
+                },
+                {
+                  "key": "c",
+                  "label": "Causa"
+                },
+                {
+                  "key": "d",
+                  "label": "Contraste"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reading-opinion",
+          "title": "Reading: an opinion",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "reading-opinion-1",
+              "stem": "> Many teenagers believe that social media helps them stay connected with friends. Although this is partly true, spending too much time online can increase feelings of anxiety and loneliness. Instead of banning social media, schools should teach students how to use it responsibly.\n\nWhat is the author's opinion?",
+              "explanation": "Propone **enseñar a usarla responsablemente**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Social media has no risks."
+                },
+                {
+                  "key": "b",
+                  "label": "Social media should be banned."
+                },
+                {
+                  "key": "c",
+                  "label": "Schools should teach responsible use of social media.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reading-opinion-2",
+              "stem": "> Many teenagers believe that social media helps them stay connected with friends. Although this is partly true, spending too much time online can increase feelings of anxiety and loneliness. Instead of banning social media, schools should teach students how to use it responsibly.\n\nWhat does \"Although this is partly true\" do?",
+              "explanation": "Es una **concesión**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "It gives an example."
+                },
+                {
+                  "key": "b",
+                  "label": "It ends the text."
+                },
+                {
+                  "key": "c",
+                  "label": "It accepts part of the other view before disagreeing.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reading-opinion-3",
+              "stem": "> Many teenagers believe that social media helps them stay connected with friends. Although this is partly true, spending too much time online can increase feelings of anxiety and loneliness. Instead of banning social media, schools should teach students how to use it responsibly.\n\nAccording to the text, what can too much time online cause?",
+              "explanation": "**Anxiety and loneliness**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "More sleep"
+                },
+                {
+                  "key": "b",
+                  "label": "Anxiety and loneliness",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Better grades"
+                }
+              ]
+            },
+            {
+              "key": "reading-opinion-4",
+              "stem": "Completa: \"I was tired; ___, I finished my homework.\"",
+              "explanation": "Contraste: **however**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "however",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "so"
+                },
+                {
+                  "key": "c",
+                  "label": "because"
+                }
+              ]
+            },
+            {
+              "key": "reading-opinion-5",
+              "stem": "> Many teenagers believe that social media helps them stay connected with friends. Although this is partly true, spending too much time online can increase feelings of anxiety and loneliness. Instead of banning social media, schools should teach students how to use it responsibly.\n\nThe author wants to ban social media in schools.",
+              "explanation": "Dice \"**instead of banning**\".",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Conectores",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "linking-words-r1",
+            "stem": "Completa: \"___ it was cold, we went swimming.\"",
+            "explanation": "Contraste: **Although**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Because"
+              },
+              {
+                "key": "b",
+                "label": "So"
+              },
+              {
+                "key": "c",
+                "label": "Although",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "linking-words-r2",
+            "stem": "Completa: \"He didn't study, ___ he failed the test.\"",
+            "explanation": "Consecuencia: **so**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "although"
+              },
+              {
+                "key": "b",
+                "label": "so",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "however"
+              }
+            ]
+          },
+          {
+            "key": "linking-words-r3",
+            "stem": "Completa: \"The game was cancelled ___ the rain.\"",
+            "explanation": "+ sustantivo: **because of**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "so"
+              },
+              {
+                "key": "b",
+                "label": "because of",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "because"
+              }
+            ]
+          },
+          {
+            "key": "linking-words-r4",
+            "stem": "\"In addition\" sirve para agregar una idea.",
+            "explanation": "Expresa **adición**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "reading-inference",
+      "title": "Lectura inferencial",
+      "lessons": [
+        {
+          "key": "literal-and-inferential",
+          "title": "Reading between the lines",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "literal-and-inferential-1",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhen is the Flower Festival?",
+              "explanation": "**Every August**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In August",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "In April"
+                },
+                {
+                  "key": "c",
+                  "label": "In December"
+                }
+              ]
+            },
+            {
+              "key": "literal-and-inferential-2",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhat were silletas originally used for?",
+              "explanation": "To carry **people and goods**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "To sell flowers abroad"
+                },
+                {
+                  "key": "b",
+                  "label": "To carry people and goods",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "To decorate churches"
+                }
+              ]
+            },
+            {
+              "key": "literal-and-inferential-3",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhat can we infer about the silleteros?",
+              "explanation": "Cargar más de 70 kg exige **fuerza y práctica** (inferencia).",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "They are all young tourists."
+                },
+                {
+                  "key": "b",
+                  "label": "They need great strength and practice.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "They live in Bogotá."
+                }
+              ]
+            },
+            {
+              "key": "literal-and-inferential-4",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhat is the main purpose of the text?",
+              "explanation": "Su intención es **informar**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "To sell flowers"
+                },
+                {
+                  "key": "b",
+                  "label": "To criticize the festival"
+                },
+                {
+                  "key": "c",
+                  "label": "To inform about a cultural tradition",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "literal-and-inferential-5",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nThe tradition is passed down from generation to generation.",
+              "explanation": "\"Passed down from grandparents to grandchildren\".",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "vocabulary-from-context",
+          "title": "Guessing words from context",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "vocabulary-from-context-1",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhat does \"steep\" mean in \"steep mountain paths\"?",
+              "explanation": "Caminos de montaña difíciles: **empinados**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Empinado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Plano"
+                },
+                {
+                  "key": "c",
+                  "label": "Mojado"
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-from-context-2",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhat does \"heritage\" mean?",
+              "explanation": "\"Cultural **heritage** of the nation\" = patrimonio.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Patrimonio",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Mercado"
+                },
+                {
+                  "key": "c",
+                  "label": "Problema"
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-from-context-3",
+              "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nIn the text, \"huge\" is closest in meaning to…",
+              "explanation": "**huge** = muy grande.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "very small"
+                },
+                {
+                  "key": "b",
+                  "label": "very old"
+                },
+                {
+                  "key": "c",
+                  "label": "very big",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-from-context-4",
+              "stem": "\"The road was so narrow that two cars couldn't pass.\" What does \"narrow\" mean?",
+              "explanation": "Si dos carros no caben, es **estrecho**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Largo"
+                },
+                {
+                  "key": "b",
+                  "label": "Ancho"
+                },
+                {
+                  "key": "c",
+                  "label": "Estrecho",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-from-context-5",
+              "stem": "El contexto puede ayudar a entender palabras desconocidas.",
+              "explanation": "Es una estrategia clave de **lectura**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Lectura inferencial",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "reading-inference-r1",
+            "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhere do the farmers who make silletas come from?",
+            "explanation": "From **Santa Elena**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Pasto"
+              },
+              {
+                "key": "b",
+                "label": "Santa Elena",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Cartagena"
+              }
+            ]
+          },
+          {
+            "key": "reading-inference-r2",
+            "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nWhy does the parade attract tourists?",
+            "explanation": "Es un **patrimonio cultural**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "It is free food."
+              },
+              {
+                "key": "b",
+                "label": "It is an important cultural tradition.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "It is a sports event."
+              }
+            ]
+          },
+          {
+            "key": "reading-inference-r3",
+            "stem": "¿Qué tipo de pregunta es \"What can we infer…?\"",
+            "explanation": "Pide **deducir**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Literal"
+              },
+              {
+                "key": "b",
+                "label": "Inferencial",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Gramatical"
+              }
+            ]
+          },
+          {
+            "key": "reading-inference-r4",
+            "stem": "Una inferencia debe apoyarse en información del texto.",
+            "explanation": "No es una **suposición** sin base.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 10.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Completa: \"If I ___ rich, I would build a library in my town.\"",
+        "explanation": "Segundo condicional: **were**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "am"
+          },
+          {
+            "key": "b",
+            "label": "will be"
+          },
+          {
+            "key": "c",
+            "label": "were",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "Completa: \"What would you do if you ___ a million pesos on the street?\"",
+        "explanation": "Después de if: **found**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "find"
+          },
+          {
+            "key": "b",
+            "label": "found",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "will find"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Completa: \"Emeralds ___ in Boyacá.\"",
+        "explanation": "Pasiva: **are mined**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "are mined",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "are mine"
+          },
+          {
+            "key": "c",
+            "label": "mine"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa: \"___ in the 18th century?\" (this church / build)",
+        "explanation": "Pregunta en voz pasiva: **Was this church built…?**",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "This church built"
+          },
+          {
+            "key": "b",
+            "label": "Did this church built"
+          },
+          {
+            "key": "c",
+            "label": "Was this church built",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "\"I am studying,\" she said. → She said she ___ studying.",
+        "explanation": "am → **was**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "was",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "is"
+          },
+          {
+            "key": "c",
+            "label": "were"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "\"Can you help me?\" he asked. → He asked if I ___ help him.",
+        "explanation": "can → **could**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "will"
+          },
+          {
+            "key": "b",
+            "label": "could",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "can"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Completa: \"She is very smart; ___, she is very humble.\"",
+        "explanation": "Adición: **moreover**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "so"
+          },
+          {
+            "key": "b",
+            "label": "moreover",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "because"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"We stayed at home ___ it was raining.\"",
+        "explanation": "Causa: **because**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "because",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "although"
+          },
+          {
+            "key": "c",
+            "label": "however"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "> **The silletas of Medellín**\n>\n> Every August, during the Flower Festival in Medellín, farmers from Santa Elena carry huge wooden structures full of flowers on their backs. These structures, called *silletas*, can weigh more than 70 kilograms. Originally, silletas were used to carry people and goods along the steep mountain paths. Today, the Parade of the Silleteros is considered a cultural heritage of the nation, and it attracts thousands of tourists every year. For many families, making a silleta is a tradition that has been passed down from grandparents to grandchildren.\n\nHow heavy can a silleta be?",
+        "explanation": "**More than 70 kg**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Exactly 20 kilograms"
+          },
+          {
+            "key": "b",
+            "label": "More than 70 kilograms",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Less than 5 kilograms"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> Many teenagers believe that social media helps them stay connected with friends. Although this is partly true, spending too much time online can increase feelings of anxiety and loneliness. Instead of banning social media, schools should teach students how to use it responsibly.\n\nWhich word introduces the author's proposal?",
+        "explanation": "\"Schools **should** teach…\"",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "although"
+          },
+          {
+            "key": "b",
+            "label": "many"
+          },
+          {
+            "key": "c",
+            "label": "should",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Qué expresa \"If I were you, I wouldn't do that\"?",
+        "explanation": "Es un **consejo**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una orden militar"
+          },
+          {
+            "key": "b",
+            "label": "Un hecho pasado"
+          },
+          {
+            "key": "c",
+            "label": "Un consejo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuál es la voz pasiva de \"They built this bridge in 1950\"?",
+        "explanation": "**was built**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "This bridge built in 1950."
+          },
+          {
+            "key": "b",
+            "label": "This bridge is building in 1950."
+          },
+          {
+            "key": "c",
+            "label": "This bridge was built in 1950.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "¿Cuáles son conectores de contraste? (marca todos)",
+        "explanation": "Therefore es consecuencia y because, **causa**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "although",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "however",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "because"
+          },
+          {
+            "key": "d",
+            "label": "therefore"
+          },
+          {
+            "key": "e",
+            "label": "but",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Une cada estructura con su uso.",
+        "explanation": "Estructuras clave del **curso**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "If + past, would",
+            "right": "situación imaginaria"
+          },
+          {
+            "key": "p2",
+            "left": "be + participle",
+            "right": "voz pasiva"
+          },
+          {
+            "key": "p3",
+            "left": "said that + past",
+            "right": "estilo indirecto"
+          }
+        ]
+      },
+      {
+        "key": "final-15",
+        "stem": "Ordena las palabras para formar una oración pasiva.",
+        "explanation": "**The cake was made by my grandmother.**",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "The"
+          },
+          {
+            "key": "i2",
+            "label": "cake"
+          },
+          {
+            "key": "i3",
+            "label": "was"
+          },
+          {
+            "key": "i4",
+            "label": "made"
+          },
+          {
+            "key": "i5",
+            "label": "by"
+          },
+          {
+            "key": "i6",
+            "label": "my"
+          },
+          {
+            "key": "i7",
+            "label": "grandmother"
+          }
+        ]
+      }
+    ]
+  }
+}

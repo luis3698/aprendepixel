@@ -1,0 +1,2144 @@
+{
+  "slug": "sociales-11",
+  "title": "Sociales 11.º: Sociales y Ciudadanas para Saber 11",
+  "summary": "Organización del Estado, mecanismos de protección, análisis de perspectivas, pensamiento sistémico, fuentes históricas y problemas contemporáneos, como en la prueba de Sociales y Ciudadanas.",
+  "description": "Un curso para **11.º** que entrena las tres competencias de la prueba de **Sociales y Ciudadanas** de Saber 11: **pensamiento social** (conceptos de historia, geografía y Constitución), **interpretación y análisis de perspectivas**, y **pensamiento reflexivo y sistémico** (dimensiones de un problema y consecuencias de las decisiones).\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **11.º**. Tiene 91 actividades.",
+  "area": "sociales",
+  "grades": [
+    11
+  ],
+  "difficulty": 5,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-3"
+  ],
+  "prerequisites": [
+    "sociales-10"
+  ],
+  "objectives": [
+    "Aplicar conocimientos sobre la organización del Estado y la Constitución.",
+    "Usar los mecanismos de protección de derechos en situaciones concretas.",
+    "Analizar perspectivas e intereses de distintos actores.",
+    "Identificar dimensiones y consecuencias de problemas sociales.",
+    "Evaluar fuentes históricas y su contexto."
+  ],
+  "glossary": [
+    {
+      "term": "pensamiento sistémico",
+      "definition": "Capacidad de ver un problema como un conjunto de dimensiones relacionadas (económica, política, ambiental, cultural)."
+    },
+    {
+      "term": "fuente primaria",
+      "definition": "Documento producido en la época que se estudia."
+    },
+    {
+      "term": "sesgo",
+      "definition": "Inclinación que distorsiona la interpretación."
+    },
+    {
+      "term": "control político",
+      "definition": "Función del Congreso de vigilar al Gobierno (debates, moción de censura)."
+    }
+  ],
+  "modules": [
+    {
+      "key": "organizacion-del-estado",
+      "title": "Organización del Estado",
+      "lessons": [
+        {
+          "key": "ramas-y-organos",
+          "title": "Ramas, órganos de control y organización electoral",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "ramas-y-organos-1",
+              "stem": "¿Qué institución se encarga de vigilar el uso de los recursos públicos?",
+              "explanation": "La Contraloría se encarga de vigilar el uso de los recursos públicos.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Corte Constitucional"
+                },
+                {
+                  "key": "b",
+                  "label": "La Contraloría",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La Fiscalía"
+                },
+                {
+                  "key": "d",
+                  "label": "La Procuraduría"
+                }
+              ]
+            },
+            {
+              "key": "ramas-y-organos-2",
+              "stem": "¿Qué institución se encarga de investigar a un alcalde por mala conducta como servidor público (disciplinariamente)?",
+              "explanation": "La Procuraduría se encarga de investigar a un alcalde por mala conducta como servidor público (disciplinariamente).",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Fiscalía"
+                },
+                {
+                  "key": "b",
+                  "label": "La Corte Constitucional"
+                },
+                {
+                  "key": "c",
+                  "label": "La Procuraduría",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La Registraduría"
+                }
+              ]
+            },
+            {
+              "key": "ramas-y-organos-3",
+              "stem": "¿Qué institución se encarga de decidir si una ley es contraria a la Constitución?",
+              "explanation": "La Corte Constitucional se encarga de decidir si una ley es contraria a la Constitución.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Fiscalía"
+                },
+                {
+                  "key": "b",
+                  "label": "La Registraduría"
+                },
+                {
+                  "key": "c",
+                  "label": "La Corte Constitucional",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La Contraloría"
+                }
+              ]
+            },
+            {
+              "key": "ramas-y-organos-4",
+              "stem": "¿Qué institución se encarga de investigar delitos y acusar ante los jueces?",
+              "explanation": "La Fiscalía se encarga de investigar delitos y acusar ante los jueces.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Registraduría"
+                },
+                {
+                  "key": "b",
+                  "label": "La Contraloría"
+                },
+                {
+                  "key": "c",
+                  "label": "La Procuraduría"
+                },
+                {
+                  "key": "d",
+                  "label": "La Fiscalía",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "ramas-y-organos-5",
+              "stem": "¿Qué institución se encarga de organizar las elecciones?",
+              "explanation": "La Registraduría se encarga de organizar las elecciones.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Corte Constitucional"
+                },
+                {
+                  "key": "b",
+                  "label": "La Procuraduría"
+                },
+                {
+                  "key": "c",
+                  "label": "La Registraduría",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La Contraloría"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pesos-y-contrapesos",
+          "title": "Pesos y contrapesos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "pesos-y-contrapesos-1",
+              "stem": "Un ministro hace una mala gestión. ¿Qué herramienta tiene el Congreso?",
+              "explanation": "Es un instrumento de **control político**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La acción de tutela"
+                },
+                {
+                  "key": "b",
+                  "label": "La moción de censura",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El derecho de petición"
+                }
+              ]
+            },
+            {
+              "key": "pesos-y-contrapesos-2",
+              "stem": "¿Qué puede hacer la Corte Constitucional con una ley contraria a la Constitución?",
+              "explanation": "La declara **inexequible** (sin efecto).",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aprobarla de nuevo"
+                },
+                {
+                  "key": "b",
+                  "label": "Convertirla en decreto"
+                },
+                {
+                  "key": "c",
+                  "label": "Declararla inexequible",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "pesos-y-contrapesos-3",
+              "stem": "¿Para qué sirve el sistema de pesos y contrapesos?",
+              "explanation": "Las ramas **se controlan** mutuamente.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para que una rama mande sobre las demás"
+                },
+                {
+                  "key": "b",
+                  "label": "Para eliminar las elecciones"
+                },
+                {
+                  "key": "c",
+                  "label": "Para evitar abusos de poder",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "pesos-y-contrapesos-4",
+              "stem": "La descentralización da autonomía a departamentos y municipios.",
+              "explanation": "Pueden administrar sus **propios asuntos**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "pesos-y-contrapesos-5",
+              "stem": "Un presidente quiere aprobar una ley sin pasar por el Congreso. ¿Qué principio vulnera?",
+              "explanation": "Las leyes las hace el **Congreso**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La separación de poderes",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La libertad de cultos"
+                },
+                {
+                  "key": "c",
+                  "label": "La consulta previa"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Organización del Estado",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "organizacion-del-estado-r1",
+            "stem": "¿Qué institución vigila la conducta de los servidores públicos?",
+            "explanation": "La **Procuraduría**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Procuraduría",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La Contraloría"
+              },
+              {
+                "key": "c",
+                "label": "La Registraduría"
+              }
+            ]
+          },
+          {
+            "key": "organizacion-del-estado-r2",
+            "stem": "¿Qué institución vigila el uso del dinero público?",
+            "explanation": "La **Contraloría**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El Congreso"
+              },
+              {
+                "key": "b",
+                "label": "La Fiscalía"
+              },
+              {
+                "key": "c",
+                "label": "La Contraloría",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "organizacion-del-estado-r3",
+            "stem": "¿Quién investiga los delitos?",
+            "explanation": "La **Fiscalía**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Defensoría"
+              },
+              {
+                "key": "b",
+                "label": "El Concejo"
+              },
+              {
+                "key": "c",
+                "label": "La Fiscalía",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "organizacion-del-estado-r4",
+            "stem": "La Corte Constitucional protege la integridad de la Constitución.",
+            "explanation": "Es su **función principal**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "organizacion-del-estado-r5",
+            "stem": "¿Qué principio permite que un municipio decida sobre asuntos locales?",
+            "explanation": "La **descentralización**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El centralismo absoluto"
+              },
+              {
+                "key": "b",
+                "label": "La descentralización",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El absolutismo"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "proteccion-de-derechos",
+      "title": "Protección de derechos",
+      "lessons": [
+        {
+          "key": "mecanismo-adecuado",
+          "title": "Elegir el mecanismo adecuado",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "mecanismo-adecuado-1",
+              "stem": "Una EPS niega una cirugía urgente a una paciente. ¿Qué mecanismo es el más adecuado?",
+              "explanation": "Corresponde la **acción de tutela**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Acción de tutela",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Derecho de petición"
+                },
+                {
+                  "key": "c",
+                  "label": "Acción de cumplimiento"
+                },
+                {
+                  "key": "d",
+                  "label": "Acción popular"
+                }
+              ]
+            },
+            {
+              "key": "mecanismo-adecuado-2",
+              "stem": "Una curtiembre contamina el río del que se abastece todo el municipio. ¿Qué mecanismo es el más adecuado?",
+              "explanation": "Corresponde la **acción popular**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Acción de cumplimiento"
+                },
+                {
+                  "key": "b",
+                  "label": "Acción de grupo"
+                },
+                {
+                  "key": "c",
+                  "label": "Derecho de petición"
+                },
+                {
+                  "key": "d",
+                  "label": "Acción popular",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mecanismo-adecuado-3",
+              "stem": "La alcaldía no responde una solicitud de información después de varias semanas. ¿Qué mecanismo es el más adecuado?",
+              "explanation": "Corresponde la **derecho de petición**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Acción de tutela"
+                },
+                {
+                  "key": "b",
+                  "label": "Acción de grupo"
+                },
+                {
+                  "key": "c",
+                  "label": "Acción de cumplimiento"
+                },
+                {
+                  "key": "d",
+                  "label": "Derecho de petición",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mecanismo-adecuado-4",
+              "stem": "Una autoridad se niega a aplicar una ley vigente que la obliga a actuar. ¿Qué mecanismo es el más adecuado?",
+              "explanation": "Corresponde la **acción de cumplimiento**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Acción popular"
+                },
+                {
+                  "key": "b",
+                  "label": "Acción de cumplimiento",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Acción de grupo"
+                },
+                {
+                  "key": "d",
+                  "label": "Acción de tutela"
+                }
+              ]
+            },
+            {
+              "key": "mecanismo-adecuado-5",
+              "stem": "Cien familias sufrieron daños por la misma inundación causada por una obra y piden indemnización. ¿Qué mecanismo es el más adecuado?",
+              "explanation": "Corresponde la **acción de grupo**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Acción de tutela"
+                },
+                {
+                  "key": "b",
+                  "label": "Derecho de petición"
+                },
+                {
+                  "key": "c",
+                  "label": "Acción de grupo",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Acción popular"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "derechos-en-tension",
+          "title": "Derechos en tensión",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "derechos-en-tension-1",
+              "stem": "Un colegio sanciona a un estudiante por su corte de cabello. ¿Qué derecho podría invocar?",
+              "explanation": "La Corte ha protegido el **libre desarrollo de la personalidad**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La libertad de cultos"
+                },
+                {
+                  "key": "b",
+                  "label": "El libre desarrollo de la personalidad",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El derecho al voto"
+                }
+              ]
+            },
+            {
+              "key": "derechos-en-tension-2",
+              "stem": "Una persona publica en redes que su vecino es ladrón, sin pruebas. ¿Qué derecho del vecino se afecta?",
+              "explanation": "Se afecta su **buen nombre**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El derecho al trabajo"
+                },
+                {
+                  "key": "b",
+                  "label": "El derecho a la educación"
+                },
+                {
+                  "key": "c",
+                  "label": "El buen nombre y la honra",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "derechos-en-tension-3",
+              "stem": "La alcaldía desaloja a vendedores informales del espacio público. ¿Qué tensión hay?",
+              "explanation": "El **mínimo vital** y el **espacio público**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Derecho al trabajo vs. espacio público",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Derecho al voto vs. salud"
+                },
+                {
+                  "key": "c",
+                  "label": "Libertad de cultos vs. educación"
+                }
+              ]
+            },
+            {
+              "key": "derechos-en-tension-4",
+              "stem": "Cuando dos derechos chocan, se busca una solución que no anule completamente ninguno.",
+              "explanation": "Se hace una **ponderación**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "derechos-en-tension-5",
+              "stem": "¿Qué debería hacer la alcaldía para equilibrar los derechos de los vendedores?",
+              "explanation": "La jurisprudencia exige **alternativas** (confianza legítima).",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ofrecer alternativas de reubicación antes del desalojo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Prohibir toda venta en la ciudad"
+                },
+                {
+                  "key": "c",
+                  "label": "Desalojar sin aviso"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Protección de derechos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "proteccion-de-derechos-r1",
+            "stem": "¿Qué mecanismo protege derechos colectivos como el ambiente?",
+            "explanation": "La **acción popular**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Acción de tutela"
+              },
+              {
+                "key": "b",
+                "label": "Acción popular",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Plebiscito"
+              }
+            ]
+          },
+          {
+            "key": "proteccion-de-derechos-r2",
+            "stem": "¿Cuándo procede la tutela?",
+            "explanation": "Es un mecanismo **subsidiario**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Solo para asuntos de dinero"
+              },
+              {
+                "key": "b",
+                "label": "Cuando no hay otro medio eficaz o hay un perjuicio irremediable",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Siempre, para cualquier asunto"
+              }
+            ]
+          },
+          {
+            "key": "proteccion-de-derechos-r3",
+            "stem": "La libertad de expresión no tiene ningún límite.",
+            "explanation": "Tiene límites en los **derechos de los demás** (buen nombre, honra).",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "proteccion-de-derechos-r4",
+            "stem": "¿Qué derecho se invoca para pedir un tratamiento médico negado?",
+            "explanation": "La salud es **derecho fundamental**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El derecho a la recreación"
+              },
+              {
+                "key": "b",
+                "label": "El derecho a la propiedad"
+              },
+              {
+                "key": "c",
+                "label": "El derecho a la salud",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "proteccion-de-derechos-r5",
+            "stem": "¿Qué es ponderar derechos?",
+            "explanation": "Es **equilibrarlos**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Equilibrar dos derechos en conflicto",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Votar por uno"
+              },
+              {
+                "key": "c",
+                "label": "Eliminar uno de ellos"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "analisis-de-perspectivas",
+      "title": "Análisis de perspectivas",
+      "lessons": [
+        {
+          "key": "intereses-y-argumentos",
+          "title": "Intereses y argumentos de cada actor",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "intereses-y-argumentos-1",
+              "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿Por qué se oponen los hoteleros?",
+              "explanation": "Tienen un **interés económico**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No les gusta el turismo"
+                },
+                {
+                  "key": "b",
+                  "label": "Quieren proteger la laguna"
+                },
+                {
+                  "key": "c",
+                  "label": "Temen que bajen los visitantes y sus ingresos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "intereses-y-argumentos-2",
+              "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿Por qué apoyan la medida los pescadores?",
+              "explanation": "Su sustento depende de una **laguna sana**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Quieren cobrar la tarifa ellos"
+                },
+                {
+                  "key": "b",
+                  "label": "La contaminación ha reducido la pesca",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No pescan en la laguna"
+                }
+              ]
+            },
+            {
+              "key": "intereses-y-argumentos-3",
+              "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿Qué busca la propuesta de los jóvenes?",
+              "explanation": "Busca una **tarifa diferenciada**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Eliminar la tarifa"
+                },
+                {
+                  "key": "b",
+                  "label": "Cerrar la laguna"
+                },
+                {
+                  "key": "c",
+                  "label": "Que la medida no afecte tanto a los habitantes de la región",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "intereses-y-argumentos-4",
+              "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿En qué podrían coincidir hoteleros y pescadores?",
+              "explanation": "Ambos se benefician de una **laguna sana** a largo plazo.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En que no se debe hacer nada"
+                },
+                {
+                  "key": "b",
+                  "label": "En que una laguna conservada atrae turistas y mantiene la pesca",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "En que hay que contaminar más"
+                }
+              ]
+            },
+            {
+              "key": "intereses-y-argumentos-5",
+              "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\nLos intereses de los actores son todos económicos.",
+              "explanation": "También hay intereses **ambientales y de equidad**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "prejuicios-y-estereotipos",
+          "title": "Prejuicios y estereotipos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "prejuicios-y-estereotipos-1",
+              "stem": "\"No contrates a esa persona porque las personas de su región son perezosas.\" ¿Qué hay detrás de esta afirmación?",
+              "explanation": "Generaliza sobre un grupo: **estereotipo**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un argumento científico"
+                },
+                {
+                  "key": "b",
+                  "label": "Un estereotipo que lleva a discriminar",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un dato verificable"
+                }
+              ]
+            },
+            {
+              "key": "prejuicios-y-estereotipos-2",
+              "stem": "¿Qué artículo de la Constitución consagra la igualdad?",
+              "explanation": "El **artículo 13**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El 103"
+                },
+                {
+                  "key": "b",
+                  "label": "El 13",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El 79"
+                }
+              ]
+            },
+            {
+              "key": "prejuicios-y-estereotipos-3",
+              "stem": "> \"Las mujeres colombianas no tienen derecho al voto porque su función natural está en el hogar; la política las alejaría de sus deberes.\"\n>\n> *Fragmento de un discurso en el Congreso, 1946*\n\n¿En qué se basa el argumento del discurso?",
+              "explanation": "Asigna a las mujeres un \"**rol natural**\": estereotipo de género.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En un estereotipo sobre el papel de las mujeres",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En la Constitución de 1991"
+                },
+                {
+                  "key": "c",
+                  "label": "En datos estadísticos"
+                }
+              ]
+            },
+            {
+              "key": "prejuicios-y-estereotipos-4",
+              "stem": "¿Cuáles son motivos de discriminación prohibidos por la Constitución? (marca todos)",
+              "explanation": "El artículo 13 los **prohíbe**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Origen nacional",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Religión",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ninguno, todo está permitido"
+                },
+                {
+                  "key": "d",
+                  "label": "Sexo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "prejuicios-y-estereotipos-5",
+              "stem": "Un argumento basado en un estereotipo es válido si mucha gente lo cree.",
+              "explanation": "La popularidad no lo **valida**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Análisis de perspectivas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "analisis-de-perspectivas-r1",
+            "stem": "¿Qué competencia tiene más peso en la prueba de Sociales y Ciudadanas?",
+            "explanation": "Cerca del **40 %**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Interpretación y análisis de perspectivas",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Pensamiento reflexivo y sistémico"
+              },
+              {
+                "key": "c",
+                "label": "Pensamiento social"
+              }
+            ]
+          },
+          {
+            "key": "analisis-de-perspectivas-r2",
+            "stem": "¿Qué es un estereotipo?",
+            "explanation": "Así se define.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una ley"
+              },
+              {
+                "key": "b",
+                "label": "Una idea simplificada y generalizada sobre un grupo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un dato oficial"
+              }
+            ]
+          },
+          {
+            "key": "analisis-de-perspectivas-r3",
+            "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿Qué actor defiende sobre todo un interés ambiental y de sustento?",
+            "explanation": "Los **pescadores**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Los pescadores",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Los hoteleros"
+              },
+              {
+                "key": "c",
+                "label": "Ninguno"
+              }
+            ]
+          },
+          {
+            "key": "analisis-de-perspectivas-r4",
+            "stem": "Reconocer los intereses de un actor ayuda a entender su postura.",
+            "explanation": "Es clave en el **análisis de perspectivas**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "analisis-de-perspectivas-r5",
+            "stem": "¿Qué puede producir un prejuicio?",
+            "explanation": "Lleva a **discriminar**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Justicia"
+              },
+              {
+                "key": "b",
+                "label": "Igualdad"
+              },
+              {
+                "key": "c",
+                "label": "Discriminación",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "pensamiento-sistemico",
+      "title": "Pensamiento reflexivo y sistémico",
+      "lessons": [
+        {
+          "key": "dimensiones-de-un-problema",
+          "title": "Las dimensiones de un problema",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "dimensiones-de-un-problema-1",
+              "stem": "La minería ilegal contamina los ríos con mercurio. ¿Qué dimensión del problema es esta?",
+              "explanation": "Afecta los **recursos naturales**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ambiental",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cultural"
+                },
+                {
+                  "key": "c",
+                  "label": "Deportiva"
+                }
+              ]
+            },
+            {
+              "key": "dimensiones-de-un-problema-2",
+              "stem": "Una medida busca reducir el desempleo juvenil. ¿Qué dimensión atiende principalmente?",
+              "explanation": "El empleo es **económico**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Económica",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Religiosa"
+                },
+                {
+                  "key": "c",
+                  "label": "Ambiental"
+                }
+              ]
+            },
+            {
+              "key": "dimensiones-de-un-problema-3",
+              "stem": "¿Qué dimensiones tiene el problema de la deforestación en la Amazonía? (marca todas)",
+              "explanation": "Involucra ganadería, tierras, grupos armados y **ecosistemas**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Económica",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ambiental",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ninguna, es solo un tema de árboles"
+                },
+                {
+                  "key": "d",
+                  "label": "Política",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "dimensiones-de-un-problema-4",
+              "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿Qué dimensiones involucra la tarifa a turistas?",
+              "explanation": "Ingresos del turismo y **conservación**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Solo deportiva"
+                },
+                {
+                  "key": "b",
+                  "label": "Solo religiosa"
+                },
+                {
+                  "key": "c",
+                  "label": "Económica y ambiental",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "dimensiones-de-un-problema-5",
+              "stem": "Un problema social suele tener varias dimensiones relacionadas.",
+              "explanation": "Por eso se habla de pensamiento **sistémico**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "consecuencias-de-decisiones",
+          "title": "Consecuencias de las decisiones",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "consecuencias-de-decisiones-1",
+              "stem": "Una ciudad sube mucho el precio del transporte público. ¿Qué consecuencia es probable?",
+              "explanation": "Las personas buscan **alternativas** más baratas.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Disminuye el tráfico de carros"
+                },
+                {
+                  "key": "b",
+                  "label": "Más personas usan moto o carro particular",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No pasa nada"
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-de-decisiones-2",
+              "stem": "Se prohíbe la pesca en una ciénaga para recuperar especies. ¿Qué actor se vería más afectado a corto plazo?",
+              "explanation": "Pierden su **sustento** inmediato.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los pescadores artesanales",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los estudiantes de otra ciudad"
+                },
+                {
+                  "key": "c",
+                  "label": "Los turistas"
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-de-decisiones-3",
+              "stem": "Un municipio ofrece becas a jóvenes rurales. ¿Qué efecto de largo plazo se esperaría?",
+              "explanation": "Aumenta el **acceso a la educación**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Menos colegios"
+                },
+                {
+                  "key": "b",
+                  "label": "Más jóvenes con educación superior",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Más deforestación"
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-de-decisiones-4",
+              "stem": "¿Qué es una consecuencia no prevista?",
+              "explanation": "Es un efecto **no buscado**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un efecto que no se buscaba con la decisión",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un dato falso"
+                },
+                {
+                  "key": "c",
+                  "label": "El objetivo principal de la medida"
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-de-decisiones-5",
+              "stem": "Una misma decisión puede beneficiar a unos actores y perjudicar a otros.",
+              "explanation": "Por eso se analizan **todos los actores**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Pensamiento reflexivo y sistémico",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "pensamiento-sistemico-r1",
+            "stem": "¿Qué evalúa el pensamiento sistémico?",
+            "explanation": "Evalúa **dimensiones y relaciones**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La ortografía"
+              },
+              {
+                "key": "b",
+                "label": "Las dimensiones y relaciones de un problema",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La memoria de fechas"
+              }
+            ]
+          },
+          {
+            "key": "pensamiento-sistemico-r2",
+            "stem": "La construcción de una represa desplaza comunidades. ¿Qué dimensión es esta?",
+            "explanation": "Afecta a las **personas**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Matemática"
+              },
+              {
+                "key": "b",
+                "label": "Social",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Deportiva"
+              }
+            ]
+          },
+          {
+            "key": "pensamiento-sistemico-r3",
+            "stem": "Prohibir el plástico de un solo uso podría afectar a…",
+            "explanation": "Toda medida tiene **actores afectados**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "fabricantes de plástico y comerciantes",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "solo a los peces"
+              },
+              {
+                "key": "c",
+                "label": "nadie"
+              }
+            ]
+          },
+          {
+            "key": "pensamiento-sistemico-r4",
+            "stem": "Las decisiones públicas solo tienen consecuencias previstas.",
+            "explanation": "También tienen **consecuencias no previstas**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "pensamiento-sistemico-r5",
+            "stem": "¿Qué pregunta es típica del pensamiento reflexivo?",
+            "explanation": "Pregunta por **efectos**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "¿Cuál es la capital de Francia?"
+              },
+              {
+                "key": "b",
+                "label": "¿Qué efecto tendría esta medida sobre los campesinos?",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "¿En qué año nació Bolívar?"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "fuentes-y-contexto",
+      "title": "Fuentes y contexto histórico",
+      "lessons": [
+        {
+          "key": "evaluar-fuentes",
+          "title": "Evaluar fuentes",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "evaluar-fuentes-1",
+              "stem": "> \"Las mujeres colombianas no tienen derecho al voto porque su función natural está en el hogar; la política las alejaría de sus deberes.\"\n>\n> *Fragmento de un discurso en el Congreso, 1946*\n\n¿Qué tipo de fuente es?",
+              "explanation": "Es un discurso de **la época**: primaria.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ficción"
+                },
+                {
+                  "key": "b",
+                  "label": "Secundaria"
+                },
+                {
+                  "key": "c",
+                  "label": "Primaria",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "evaluar-fuentes-2",
+              "stem": "> \"Las mujeres colombianas no tienen derecho al voto porque su función natural está en el hogar; la política las alejaría de sus deberes.\"\n>\n> *Fragmento de un discurso en el Congreso, 1946*\n\n¿Qué refleja este discurso sobre su contexto?",
+              "explanation": "Muestra las **ideas de la época**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que las mujeres votaban desde 1810"
+                },
+                {
+                  "key": "b",
+                  "label": "La Constitución de 1991"
+                },
+                {
+                  "key": "c",
+                  "label": "Las ideas que restringían los derechos políticos de las mujeres en los años cuarenta",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "evaluar-fuentes-3",
+              "stem": "> \"Las mujeres colombianas no tienen derecho al voto porque su función natural está en el hogar; la política las alejaría de sus deberes.\"\n>\n> *Fragmento de un discurso en el Congreso, 1946*\n\n¿Qué cambió en 1954 respecto a lo que defiende el discurso?",
+              "explanation": "Se reconoció el **voto femenino** (ejercido en 1957).",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se prohibió votar a los hombres"
+                },
+                {
+                  "key": "b",
+                  "label": "Se reconoció el voto femenino",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Se eliminó el Congreso"
+                }
+              ]
+            },
+            {
+              "key": "evaluar-fuentes-4",
+              "stem": "Un libro escrito en 2020 que analiza la Independencia es una fuente…",
+              "explanation": "Analiza hechos pasados: **secundaria**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "secundaria",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "oral directa"
+                },
+                {
+                  "key": "c",
+                  "label": "primaria"
+                }
+              ]
+            },
+            {
+              "key": "evaluar-fuentes-5",
+              "stem": "Toda fuente primaria es objetiva por haber sido escrita en la época.",
+              "explanation": "También tiene **intereses y sesgos** de su autor.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "procesos-historicos",
+          "title": "Relacionar procesos históricos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "procesos-historicos-1",
+              "stem": "¿Qué problema histórico conecta la Colonia con el punto 1 del Acuerdo de Paz?",
+              "explanation": "La **tenencia de la tierra**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La música"
+                },
+                {
+                  "key": "b",
+                  "label": "El clima"
+                },
+                {
+                  "key": "c",
+                  "label": "La concentración de la tierra",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "procesos-historicos-2",
+              "stem": "Ordena estos avances en los derechos de las mujeres en Colombia.",
+              "explanation": "Así avanzaron sus **derechos políticos**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Reconocimiento del voto femenino (1954)"
+                },
+                {
+                  "key": "i2",
+                  "label": "Igualdad en la Constitución (1991)"
+                },
+                {
+                  "key": "i3",
+                  "label": "Ley de cuotas en cargos públicos (2000)"
+                }
+              ]
+            },
+            {
+              "key": "procesos-historicos-3",
+              "stem": "¿Qué relación hay entre el Frente Nacional y la Constitución de 1991?",
+              "explanation": "Amplió la **participación política**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguna"
+                },
+                {
+                  "key": "b",
+                  "label": "La de 1991 abrió espacios políticos que el Frente Nacional había cerrado",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La de 1991 restableció el Frente Nacional"
+                }
+              ]
+            },
+            {
+              "key": "procesos-historicos-4",
+              "stem": "Analizar qué permanece igual a lo largo del tiempo es estudiar…",
+              "explanation": "Son las **continuidades** históricas.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "las continuidades",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "las coincidencias"
+                },
+                {
+                  "key": "c",
+                  "label": "las fantasías"
+                }
+              ]
+            },
+            {
+              "key": "procesos-historicos-5",
+              "stem": "Muchos problemas actuales tienen raíces en procesos históricos.",
+              "explanation": "Por eso la historia ayuda a **comprender el presente**.",
+              "difficulty": 4,
+              "competency": "SC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fuentes y contexto histórico",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fuentes-y-contexto-r1",
+            "stem": "¿Qué es una fuente primaria?",
+            "explanation": "Es de **la época**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un resumen de internet"
+              },
+              {
+                "key": "b",
+                "label": "Un documento producido en la época estudiada",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Una opinión actual"
+              }
+            ]
+          },
+          {
+            "key": "fuentes-y-contexto-r2",
+            "stem": "¿Qué pregunta ayuda a evaluar una fuente?",
+            "explanation": "El **autor y su interés**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "¿Cuántas páginas tiene?"
+              },
+              {
+                "key": "b",
+                "label": "¿Quién la produjo y con qué interés?",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "¿Qué color tiene?"
+              }
+            ]
+          },
+          {
+            "key": "fuentes-y-contexto-r3",
+            "stem": "La ley de cuotas busca mayor participación de las mujeres en cargos públicos.",
+            "explanation": "Es la **Ley 581 de 2000**.",
+            "difficulty": 4,
+            "competency": "SC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "fuentes-y-contexto-r4",
+            "stem": "¿Qué competencia evalúa relacionar hechos históricos con conceptos?",
+            "explanation": "Es el **pensamiento social**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Análisis de perspectivas"
+              },
+              {
+                "key": "b",
+                "label": "Lectura literal"
+              },
+              {
+                "key": "c",
+                "label": "Pensamiento social",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "fuentes-y-contexto-r5",
+            "stem": "Un diario personal de un soldado de la Guerra de los Mil Días es una fuente…",
+            "explanation": "Es de **la época**.",
+            "difficulty": 5,
+            "competency": "SC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "secundaria"
+              },
+              {
+                "key": "b",
+                "label": "ficticia"
+              },
+              {
+                "key": "c",
+                "label": "primaria",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 11.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué institución puede declarar inexequible una ley?",
+        "explanation": "La **Corte Constitucional**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Procuraduría"
+          },
+          {
+            "key": "b",
+            "label": "La Registraduría"
+          },
+          {
+            "key": "c",
+            "label": "La Corte Constitucional",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué institución vigila el gasto de los recursos públicos?",
+        "explanation": "La **Contraloría**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Fiscalía"
+          },
+          {
+            "key": "b",
+            "label": "La Contraloría",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La Defensoría"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Un hospital se niega a atender a un niño en una urgencia. ¿Qué mecanismo procede?",
+        "explanation": "Protege el derecho **fundamental** a la salud.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La acción de tutela",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El referendo"
+          },
+          {
+            "key": "c",
+            "label": "El cabildo abierto"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Una empresa contamina el aire de todo un barrio. ¿Qué acción protege el derecho colectivo?",
+        "explanation": "Es un derecho **colectivo**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La revocatoria"
+          },
+          {
+            "key": "b",
+            "label": "El derecho de petición"
+          },
+          {
+            "key": "c",
+            "label": "La acción popular",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "> El concejo de un municipio aprobó cobrar una tarifa a los turistas que visitan una laguna para financiar su conservación. Los hoteleros dicen que la medida espantará a los visitantes y reducirá sus ingresos. Los pescadores la apoyan, porque la contaminación ha disminuido la pesca. Un grupo de jóvenes propone que la tarifa sea menor para los habitantes del departamento.\n\n¿Qué medida podría equilibrar los intereses de hoteleros y pescadores?",
+        "explanation": "Une **conservación y turismo**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Destinar la tarifa a recuperar la laguna y promocionarla como destino ecológico",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Eliminar la tarifa y permitir la contaminación"
+          },
+          {
+            "key": "c",
+            "label": "Prohibir el turismo y la pesca"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "\"Los migrantes vienen a quitarnos el trabajo\" es una afirmación basada en…",
+        "explanation": "Generaliza sobre un grupo: **prejuicio**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "la Constitución"
+          },
+          {
+            "key": "b",
+            "label": "un prejuicio generalizador",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "un dato del DANE"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "La deforestación afecta el clima, la economía campesina y la presencia de grupos armados. Esto muestra que el problema es…",
+        "explanation": "Tiene **varias dimensiones**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "solo cultural"
+          },
+          {
+            "key": "b",
+            "label": "multidimensional",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "solo económico"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Se construye una autopista que reduce los tiempos de viaje pero divide una vereda. ¿Qué tipo de consecuencia es la división?",
+        "explanation": "Es un efecto **no buscado**.",
+        "difficulty": 4,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una consecuencia no prevista o negativa",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El objetivo principal"
+          },
+          {
+            "key": "c",
+            "label": "Un beneficio económico"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "> \"Las mujeres colombianas no tienen derecho al voto porque su función natural está en el hogar; la política las alejaría de sus deberes.\"\n>\n> *Fragmento de un discurso en el Congreso, 1946*\n\n¿Por qué el argumento del discurso no es válido hoy?",
+        "explanation": "Contradice la **igualdad** del artículo 13.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque lo dijo un congresista"
+          },
+          {
+            "key": "b",
+            "label": "Se basa en un estereotipo de género contrario al principio de igualdad",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Porque es muy corto"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "Una carta de Bolívar es una fuente…",
+        "explanation": "Es de **la época**.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "secundaria"
+          },
+          {
+            "key": "b",
+            "label": "audiovisual"
+          },
+          {
+            "key": "c",
+            "label": "primaria",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Qué competencia evalúa preguntar por los intereses de los actores de un conflicto?",
+        "explanation": "Es el **análisis de perspectivas**.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pensamiento social"
+          },
+          {
+            "key": "b",
+            "label": "Ortografía"
+          },
+          {
+            "key": "c",
+            "label": "Interpretación y análisis de perspectivas",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Qué competencia evalúa preguntar por las consecuencias de una medida?",
+        "explanation": "Es el **pensamiento sistémico**.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Contenidos locales"
+          },
+          {
+            "key": "b",
+            "label": "Cálculo"
+          },
+          {
+            "key": "c",
+            "label": "Pensamiento reflexivo y sistémico",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "El Congreso puede hacer control político a los ministros.",
+        "explanation": "Incluso con **moción de censura**.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-14",
+        "stem": "¿Cuáles son órganos de control? (marca todos)",
+        "explanation": "Los órganos de control son **autónomos** frente a las ramas.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Presidencia"
+          },
+          {
+            "key": "b",
+            "label": "Congreso"
+          },
+          {
+            "key": "c",
+            "label": "Contraloría",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Procuraduría",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-15",
+        "stem": "Une cada competencia de Sociales y Ciudadanas con lo que evalúa.",
+        "explanation": "Así se describen las tres competencias en la Guía de orientación Saber 11.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Pensamiento social",
+            "right": "usar conceptos de historia, geografía y Constitución"
+          },
+          {
+            "key": "p2",
+            "left": "Interpretación y análisis de perspectivas",
+            "right": "reconocer intereses y posturas de los actores"
+          },
+          {
+            "key": "p3",
+            "left": "Pensamiento reflexivo y sistémico",
+            "right": "identificar dimensiones y consecuencias de un problema"
+          }
+        ]
+      },
+      {
+        "key": "final-16",
+        "stem": "Ordena el análisis de un problema social.",
+        "explanation": "Del diagnóstico a la **propuesta**.",
+        "difficulty": 5,
+        "competency": "SC-3",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Identificar actores e intereses"
+          },
+          {
+            "key": "i2",
+            "label": "Reconocer las dimensiones"
+          },
+          {
+            "key": "i3",
+            "label": "Prever consecuencias"
+          },
+          {
+            "key": "i4",
+            "label": "Proponer una solución"
+          }
+        ]
+      }
+    ]
+  }
+}

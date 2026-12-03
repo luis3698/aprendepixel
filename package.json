@@ -20,6 +20,8 @@
     "test": "vitest run",
     "db:seed:content": "tsx server/database/seeds/content.ts",
     "content:check": "tsx server/database/seeds/check-content.ts",
+    "content:generar": "node scripts/contenido/generar.mjs",
+    "content:revisar": "tsx scripts/contenido/revisar.ts",
     "gamification:sync": "tsx server/database/seeds/sync-gamification.ts",
     "db:seed:demo": "tsx server/database/seeds/demo-students.ts",
     "user:role": "tsx server/database/seeds/grant-role.ts",

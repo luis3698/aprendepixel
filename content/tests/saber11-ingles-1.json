@@ -1,228 +1,1369 @@
 {
-  "key": "saber11-ingles-1",
-  "type": "mock_exam",
-  "title": "Simulacro por área: Inglés · N.º 1",
-  "description": "8 preguntas de **Inglés** con **20 minutos**: comprensión de lectura, gramática y comunicación.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
-  "minGrade": 10,
-  "maxGrade": 11,
-  "timeLimitSeconds": 1200,
-  "passingScorePct": 0,
-  "questions": [
+ "key": "saber11-ingles-1",
+ "type": "mock_exam",
+ "title": "Simulacro Saber 11 · Inglés",
+ "description": "55 preguntas, **la misma cantidad que la prueba de Inglés del examen real**, con 125 minutos (el ritmo aproximado del examen: unos 2 minutos por pregunta). Sigue las 7 partes de la prueba: definiciones, avisos, conversaciones, textos para completar y comprensión de lectura.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y la explicación de cada pregunta.",
+ "minGrade": 10,
+ "maxGrade": 11,
+ "timeLimitSeconds": 7500,
+ "passingScorePct": 0,
+ "questions": [
+  {
+   "key": "i1-saturday",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 1 a 4 de acuerdo con la siguiente información.**\n\n> Maria lives in Medellín. Every Saturday she volunteers at an animal shelter. She feeds the dogs, cleans their cages and takes photos of them for the shelter's website. Last month, thanks to her photos, twelve dogs found new families. Next year she wants to study veterinary medicine.\n\nWhat does Maria do every Saturday?",
+   "options": [
     {
-      "key": "i1-saturday",
-      "type": "single_choice",
-      "stem": "**Read the text and answer questions 1 to 4.**\n\n> Maria lives in Medellín. Every Saturday she volunteers at an animal shelter. She feeds the dogs, cleans their cages and takes photos of them for the shelter's website. Last month, thanks to her photos, twelve dogs found new families. Next year she wants to study veterinary medicine.\n\n**1.** What does Maria do every Saturday?",
-      "options": [
-        {
-          "key": "a",
-          "label": "She volunteers at an animal shelter.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "She studies veterinary medicine."
-        },
-        {
-          "key": "c",
-          "label": "She adopts dogs."
-        },
-        {
-          "key": "d",
-          "label": "She sells photos."
-        }
-      ],
-      "explanation": "«Every Saturday she volunteers at an animal shelter».",
-      "difficulty": 1,
-      "competency": "ING-1"
+     "key": "a",
+     "label": "She volunteers at an animal shelter.",
+     "correct": true
     },
     {
-      "key": "i2-families",
-      "type": "single_choice",
-      "stem": "**2.** Why did twelve dogs find new families?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Thanks to Maria's photos.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Because the shelter closed."
-        },
-        {
-          "key": "c",
-          "label": "Because Maria adopted them."
-        },
-        {
-          "key": "d",
-          "label": "Because their cages were clean."
-        }
-      ],
-      "explanation": "«Last month, thanks to her photos, twelve dogs found new families».",
-      "difficulty": 2,
-      "competency": "ING-1"
+     "key": "b",
+     "label": "She studies veterinary medicine."
     },
     {
-      "key": "i3-next-year",
-      "type": "single_choice",
-      "stem": "**3.** What does Maria want to do next year?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Study veterinary medicine.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Move to Bogotá."
-        },
-        {
-          "key": "c",
-          "label": "Open her own shelter."
-        },
-        {
-          "key": "d",
-          "label": "Buy a new camera."
-        }
-      ],
-      "explanation": "«Next year she wants to study veterinary medicine».",
-      "difficulty": 1,
-      "competency": "ING-1"
+     "key": "c",
+     "label": "She adopts dogs."
     },
     {
-      "key": "i4-found",
-      "type": "single_choice",
-      "stem": "**4.** Complete: «Last month, twelve dogs ___ new families.»",
-      "options": [
-        {
-          "key": "a",
-          "label": "found",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "find"
-        },
-        {
-          "key": "c",
-          "label": "finds"
-        },
-        {
-          "key": "d",
-          "label": "finding"
-        }
-      ],
-      "explanation": "«Last month» refers to the past: past simple of find = **found**.",
-      "difficulty": 2,
-      "competency": "ING-2"
-    },
-    {
-      "key": "i5-sign",
-      "type": "single_choice",
-      "stem": "**5.** Where would you see a sign that says «NO PARKING»?",
-      "options": [
-        {
-          "key": "a",
-          "label": "On a street, to tell drivers not to leave their cars there.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "In a library."
-        },
-        {
-          "key": "c",
-          "label": "In a swimming pool."
-        },
-        {
-          "key": "d",
-          "label": "On a restaurant menu."
-        }
-      ],
-      "explanation": "Parking means leaving a car; the sign is for drivers.",
-      "difficulty": 1,
-      "competency": "ING-2"
-    },
-    {
-      "key": "i6-welcome",
-      "type": "single_choice",
-      "stem": "**6.** A: «Thank you for your help!» B: «___»",
-      "options": [
-        {
-          "key": "a",
-          "label": "You're welcome.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Yes, please."
-        },
-        {
-          "key": "c",
-          "label": "I'm sorry."
-        },
-        {
-          "key": "d",
-          "label": "Nice to meet you."
-        }
-      ],
-      "explanation": "«You're welcome» is the usual answer to «thank you».",
-      "difficulty": 1,
-      "competency": "ING-3"
-    },
-    {
-      "key": "i7-any",
-      "type": "single_choice",
-      "stem": "**7.** Complete: «There aren't ___ apples left.»",
-      "options": [
-        {
-          "key": "a",
-          "label": "any",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "some"
-        },
-        {
-          "key": "c",
-          "label": "a"
-        },
-        {
-          "key": "d",
-          "label": "much"
-        }
-      ],
-      "explanation": "In negative sentences with countable plural nouns we use **any**.",
-      "difficulty": 3,
-      "competency": "ING-2"
-    },
-    {
-      "key": "i8-how-long",
-      "type": "single_choice",
-      "stem": "**8.** A: «How long have you lived here?» B: «___»",
-      "options": [
-        {
-          "key": "a",
-          "label": "For five years.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Five kilometers."
-        },
-        {
-          "key": "c",
-          "label": "Yes, I have."
-        },
-        {
-          "key": "d",
-          "label": "Next week."
-        }
-      ],
-      "explanation": "«How long» asks about duration: «for + period of time».",
-      "difficulty": 3,
-      "competency": "ING-3"
+     "key": "d",
+     "label": "She sells photos."
     }
-  ]
+   ],
+   "explanation": "«Every Saturday she volunteers at an animal shelter».",
+   "difficulty": 1,
+   "competency": "ING-1"
+  },
+  {
+   "key": "i2-families",
+   "type": "single_choice",
+   "stem": "Why did twelve dogs find new families?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Thanks to Maria's photos.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Because the shelter closed."
+    },
+    {
+     "key": "c",
+     "label": "Because Maria adopted them."
+    },
+    {
+     "key": "d",
+     "label": "Because their cages were clean."
+    }
+   ],
+   "explanation": "«Last month, thanks to her photos, twelve dogs found new families».",
+   "difficulty": 2,
+   "competency": "ING-1"
+  },
+  {
+   "key": "i3-next-year",
+   "type": "single_choice",
+   "stem": "What does Maria want to do next year?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Study veterinary medicine.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Move to Bogotá."
+    },
+    {
+     "key": "c",
+     "label": "Open her own shelter."
+    },
+    {
+     "key": "d",
+     "label": "Buy a new camera."
+    }
+   ],
+   "explanation": "«Next year she wants to study veterinary medicine».",
+   "difficulty": 1,
+   "competency": "ING-1"
+  },
+  {
+   "key": "i4-found",
+   "type": "single_choice",
+   "stem": "Complete: «Last month, twelve dogs ___ new families.»",
+   "options": [
+    {
+     "key": "a",
+     "label": "found",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "find"
+    },
+    {
+     "key": "c",
+     "label": "finds"
+    },
+    {
+     "key": "d",
+     "label": "finding"
+    }
+   ],
+   "explanation": "«Last month» refers to the past: past simple of find = **found**.",
+   "difficulty": 2,
+   "competency": "ING-2"
+  },
+  {
+   "key": "i5-sign",
+   "type": "single_choice",
+   "stem": "Where would you see a sign that says «NO PARKING»?",
+   "options": [
+    {
+     "key": "a",
+     "label": "On a street, to tell drivers not to leave their cars there.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "In a library."
+    },
+    {
+     "key": "c",
+     "label": "In a swimming pool."
+    },
+    {
+     "key": "d",
+     "label": "On a restaurant menu."
+    }
+   ],
+   "explanation": "Parking means leaving a car; the sign is for drivers.",
+   "difficulty": 1,
+   "competency": "ING-2"
+  },
+  {
+   "key": "i6-welcome",
+   "type": "single_choice",
+   "stem": "A: «Thank you for your help!» B: «___»",
+   "options": [
+    {
+     "key": "a",
+     "label": "You're welcome.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Yes, please."
+    },
+    {
+     "key": "c",
+     "label": "I'm sorry."
+    },
+    {
+     "key": "d",
+     "label": "Nice to meet you."
+    }
+   ],
+   "explanation": "«You're welcome» is the usual answer to «thank you».",
+   "difficulty": 1,
+   "competency": "ING-3"
+  },
+  {
+   "key": "i7-any",
+   "type": "single_choice",
+   "stem": "Complete: «There aren't ___ apples left.»",
+   "options": [
+    {
+     "key": "a",
+     "label": "any",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "some"
+    },
+    {
+     "key": "c",
+     "label": "a"
+    },
+    {
+     "key": "d",
+     "label": "much"
+    }
+   ],
+   "explanation": "In negative sentences with countable plural nouns we use **any**.",
+   "difficulty": 3,
+   "competency": "ING-2"
+  },
+  {
+   "key": "i8-how-long",
+   "type": "single_choice",
+   "stem": "A: «How long have you lived here?» B: «___»",
+   "options": [
+    {
+     "key": "a",
+     "label": "For five years.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Five kilometers."
+    },
+    {
+     "key": "c",
+     "label": "Yes, I have."
+    },
+    {
+     "key": "d",
+     "label": "Next week."
+    }
+   ],
+   "explanation": "«How long» asks about duration: «for + period of time».",
+   "difficulty": 3,
+   "competency": "ING-3"
+  },
+  {
+   "key": "ina-p1-01",
+   "stem": "Which word matches this description? **\"A person who writes news for a newspaper.\"**",
+   "explanation": "\"A person who writes news for a newspaper.\" → **journalist**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "journalist",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "museum"
+    },
+    {
+     "key": "c",
+     "label": "pilot"
+    },
+    {
+     "key": "d",
+     "label": "scissors"
+    }
+   ]
+  },
+  {
+   "key": "ina-p1-02",
+   "stem": "Which word matches this description? **\"A place where you can see old and valuable objects.\"**",
+   "explanation": "\"A place where you can see old and valuable objects.\" → **museum**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "scissors"
+    },
+    {
+     "key": "b",
+     "label": "museum",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "pilot"
+    },
+    {
+     "key": "d",
+     "label": "fridge"
+    }
+   ]
+  },
+  {
+   "key": "ina-p1-03",
+   "stem": "Which word matches this description? **\"You use it to cut paper.\"**",
+   "explanation": "\"You use it to cut paper.\" → **scissors**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "journalist"
+    },
+    {
+     "key": "b",
+     "label": "fridge"
+    },
+    {
+     "key": "c",
+     "label": "scissors",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "pilot"
+    }
+   ]
+  },
+  {
+   "key": "ina-p1-04",
+   "stem": "Which word matches this description? **\"A person who flies a plane.\"**",
+   "explanation": "\"A person who flies a plane.\" → **pilot**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "journalist"
+    },
+    {
+     "key": "b",
+     "label": "pilot",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "fridge"
+    },
+    {
+     "key": "d",
+     "label": "museum"
+    }
+   ]
+  },
+  {
+   "key": "ina-p1-05",
+   "stem": "Which word matches this description? **\"A machine that keeps food cold.\"**",
+   "explanation": "\"A machine that keeps food cold.\" → **fridge**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "museum"
+    },
+    {
+     "key": "b",
+     "label": "fridge",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "scissors"
+    },
+    {
+     "key": "d",
+     "label": "journalist"
+    }
+   ]
+  },
+  {
+   "key": "ina-p2-01",
+   "stem": "**\"Please turn off your mobile phone during the performance.\"** Where can you see this notice?",
+   "explanation": "*Performance* → **theater**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "In a supermarket"
+    },
+    {
+     "key": "b",
+     "label": "In a theater",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "At a bus stop"
+    }
+   ]
+  },
+  {
+   "key": "ina-p2-02",
+   "stem": "**\"Children under 12 must be accompanied by an adult.\"** Where can you see this notice?",
+   "explanation": "Supervisión de niños → **swimming pool**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "In a library book"
+    },
+    {
+     "key": "b",
+     "label": "In a bakery"
+    },
+    {
+     "key": "c",
+     "label": "At a swimming pool",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p2-03",
+   "stem": "**\"Keep out of reach of children.\"** Where can you see this notice?",
+   "explanation": "Advertencia de **medicamentos**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "On a medicine box",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "On a bus"
+    },
+    {
+     "key": "c",
+     "label": "On a school door"
+    }
+   ]
+  },
+  {
+   "key": "ina-p2-04",
+   "stem": "**\"Platform 3: train to the airport.\"** Where can you see this notice?",
+   "explanation": "*Platform, train* → **station**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "At a hospital"
+    },
+    {
+     "key": "b",
+     "label": "In a park"
+    },
+    {
+     "key": "c",
+     "label": "At a train station",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p2-05",
+   "stem": "**\"Do not disturb.\"** Where can you see this notice?",
+   "explanation": "Típico de **hoteles**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "On a beach"
+    },
+    {
+     "key": "b",
+     "label": "On a classroom board"
+    },
+    {
+     "key": "c",
+     "label": "On a hotel room door",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p2-06",
+   "stem": "**\"Sale! 50 % off all shoes this week.\"** What does it mean?",
+   "explanation": "*50 % off* = **mitad de precio**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Shoes are free"
+    },
+    {
+     "key": "b",
+     "label": "The shop is closed"
+    },
+    {
+     "key": "c",
+     "label": "Shoes are more expensive"
+    },
+    {
+     "key": "d",
+     "label": "Shoes cost half price this week",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-01",
+   "stem": "**\"I'm really sorry, I broke your pencil.\"**",
+   "explanation": "A una disculpa: **Don't worry**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "You're welcome."
+    },
+    {
+     "key": "b",
+     "label": "Don't worry about it.",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Congratulations!"
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-02",
+   "stem": "**\"Could you help me carry these boxes?\"**",
+   "explanation": "Aceptar ayudar: **Sure, no problem**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "I'm 17."
+    },
+    {
+     "key": "b",
+     "label": "Yes, I could boxes."
+    },
+    {
+     "key": "c",
+     "label": "Sure, no problem.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-03",
+   "stem": "**\"How often do you go to the gym?\"**",
+   "explanation": "*How often* = frecuencia.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "At the gym."
+    },
+    {
+     "key": "b",
+     "label": "Three times a week.",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "For two years."
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-04",
+   "stem": "**\"What a beautiful dress!\"**",
+   "explanation": "Ante un cumplido: **Thank you**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Thank you! It was a gift.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "You're welcome."
+    },
+    {
+     "key": "c",
+     "label": "Yes, I dress."
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-05",
+   "stem": "**\"Shall we take a taxi or the bus?\"**",
+   "explanation": "Responde la **elección**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "I took a taxi yesterday."
+    },
+    {
+     "key": "b",
+     "label": "Let's take the bus. It's cheaper.",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Yes, we shall."
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-06",
+   "stem": "**\"I've got an exam tomorrow.\"**",
+   "explanation": "Antes de un examen: **Good luck!**",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Congratulations!"
+    },
+    {
+     "key": "b",
+     "label": "Good luck!",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Happy birthday!"
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-07",
+   "stem": "**\"Is it OK if I open the window?\"**",
+   "explanation": "Dar permiso: **Of course, go ahead**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Of course, go ahead.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "No, I'm fine."
+    },
+    {
+     "key": "c",
+     "label": "Yes, it is a window."
+    }
+   ]
+  },
+  {
+   "key": "ina-p3-08",
+   "stem": "**\"Where did you buy that bag?\"**",
+   "explanation": "*Where* pregunta el **lugar**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Because I needed it."
+    },
+    {
+     "key": "b",
+     "label": "At the shopping center near my house.",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Last week."
+    }
+   ]
+  },
+  {
+   "key": "ina-p4-01",
+   "stem": "**Responda las preguntas 28 a 33 de acuerdo con la siguiente información.**\n\n> **A town that recycles everything**\n>\n> In Kamikatsu, a small town in Japan, people separate their garbage into more than 40 categories. The town (1) ___ this system in 2003 because it did not want to burn its waste. Today, about 80 % of the garbage is recycled or (2) ___. Residents wash and (3) ___ every bottle before taking it to the recycling center. At first, many people (4) ___ about the extra work, but now they are proud of their town. Visitors from other countries come to (5) ___ how the system works. The town's goal is to (6) ___ zero waste.\n\nWhich word goes in (1)?",
+   "explanation": "*Start a system*.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "started",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "opened"
+    },
+    {
+     "key": "c",
+     "label": "did"
+    }
+   ]
+  },
+  {
+   "key": "ina-p4-02",
+   "stem": "Which word goes in (2)?",
+   "explanation": "Junto a *recycled*: **reused**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "burned"
+    },
+    {
+     "key": "b",
+     "label": "reused",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "bought"
+    }
+   ]
+  },
+  {
+   "key": "ina-p4-03",
+   "stem": "Which word goes in (3)?",
+   "explanation": "Lavar y **limpiar** cada botella.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "clean",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "drink"
+    },
+    {
+     "key": "c",
+     "label": "throw"
+    }
+   ]
+  },
+  {
+   "key": "ina-p4-04",
+   "stem": "Which word goes in (4)?",
+   "explanation": "Se quejaron del **trabajo extra**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "complained",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "enjoyed"
+    },
+    {
+     "key": "c",
+     "label": "decided"
+    }
+   ]
+  },
+  {
+   "key": "ina-p4-05",
+   "stem": "Which word goes in (5)?",
+   "explanation": "Vienen a **aprender** cómo funciona.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "forget"
+    },
+    {
+     "key": "b",
+     "label": "stop"
+    },
+    {
+     "key": "c",
+     "label": "learn",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p4-06",
+   "stem": "Which word goes in (6)?",
+   "explanation": "*Reach zero waste*.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "arrive"
+    },
+    {
+     "key": "b",
+     "label": "get to it"
+    },
+    {
+     "key": "c",
+     "label": "reach",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-01",
+   "stem": "**Responda las preguntas 34 a 40 de acuerdo con la siguiente información.**\n\n> **The girl who counts birds**\n>\n> Every Saturday at 5 a.m., fifteen-year-old Laura leaves her house in Mocoa with binoculars and a notebook. She is part of a group of young people who count the birds in the forests around the town. The data they collect is sent to a university in Bogotá, where scientists use it to study how birds respond to climate change. \"At the beginning, I only knew five or six species,\" Laura says. \"Now I can identify more than a hundred by their songs.\" Last year, her group discovered a bird that had never been recorded in the region. Laura wants to study biology, but she says the most important thing she has learned is patience: \"Birds don't appear when you want them to. You have to wait in silence.\"\n\nWhere does Laura live?",
+   "explanation": "She leaves her house **in Mocoa**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "In Medellín"
+    },
+    {
+     "key": "b",
+     "label": "In Mocoa",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "In Bogotá"
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-02",
+   "stem": "What time does Laura leave her house on Saturdays?",
+   "explanation": "**At 5 a.m.**",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "At noon"
+    },
+    {
+     "key": "b",
+     "label": "At 5 p.m."
+    },
+    {
+     "key": "c",
+     "label": "At 5 a.m.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-03",
+   "stem": "What happens to the data the group collects?",
+   "explanation": "It is sent **to a university in Bogotá**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "It is sold to tourists"
+    },
+    {
+     "key": "b",
+     "label": "It is published in a newspaper"
+    },
+    {
+     "key": "c",
+     "label": "It is thrown away"
+    },
+    {
+     "key": "d",
+     "label": "It is sent to a university in Bogotá",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-04",
+   "stem": "How many species can Laura identify now?",
+   "explanation": "\"**More than a hundred** by their songs\".",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Five or six"
+    },
+    {
+     "key": "b",
+     "label": "Fifteen"
+    },
+    {
+     "key": "c",
+     "label": "Exactly fifty"
+    },
+    {
+     "key": "d",
+     "label": "More than a hundred",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-05",
+   "stem": "What did Laura's group discover last year?",
+   "explanation": "A bird that had **never been recorded** there.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "A new forest"
+    },
+    {
+     "key": "b",
+     "label": "A new university"
+    },
+    {
+     "key": "c",
+     "label": "A lost notebook"
+    },
+    {
+     "key": "d",
+     "label": "A bird never recorded in the region",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-06",
+   "stem": "What does Laura want to study?",
+   "explanation": "She wants to study **biology**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Medicine"
+    },
+    {
+     "key": "b",
+     "label": "Music"
+    },
+    {
+     "key": "c",
+     "label": "Biology",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p5-07",
+   "stem": "According to Laura, what is the most important thing she has learned?",
+   "explanation": "\"The most important thing… is **patience**\".",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Mathematics"
+    },
+    {
+     "key": "b",
+     "label": "Speed"
+    },
+    {
+     "key": "c",
+     "label": "Patience",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p6-01",
+   "stem": "**Responda las preguntas 41 a 46 de acuerdo con la siguiente información.**\n\n> **Should students wear uniforms?**\n>\n> Supporters of school uniforms argue that they reduce bullying, because students cannot be judged by the brand of their clothes. They also say uniforms save time in the morning. However, critics point out that uniforms can be expensive for families with several children, and that they limit students' self-expression. Interestingly, studies have not found clear evidence that uniforms improve academic results. Perhaps the debate is less about clothes and more about what kind of school community we want to build.\n\nWhat is the main purpose of the text?",
+   "explanation": "Presenta **ambas posturas**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "To sell uniforms"
+    },
+    {
+     "key": "b",
+     "label": "To present arguments for and against school uniforms",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "To describe a school in Japan"
+    },
+    {
+     "key": "d",
+     "label": "To prove that uniforms improve grades"
+    }
+   ]
+  },
+  {
+   "key": "ina-p6-02",
+   "stem": "What does \"However\" introduce in the text?",
+   "explanation": "Introduce las **críticas**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "A new topic"
+    },
+    {
+     "key": "b",
+     "label": "An example of bullying"
+    },
+    {
+     "key": "c",
+     "label": "The critics' arguments",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "A conclusion"
+    }
+   ]
+  },
+  {
+   "key": "ina-p6-03",
+   "stem": "What can we infer about the studies mentioned?",
+   "explanation": "\"Have not found clear evidence\".",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "They prove uniforms improve grades"
+    },
+    {
+     "key": "b",
+     "label": "They were done by uniform companies"
+    },
+    {
+     "key": "c",
+     "label": "They do not support the idea that uniforms improve academic results",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "They show uniforms are cheap"
+    }
+   ]
+  },
+  {
+   "key": "ina-p6-04",
+   "stem": "What does \"self-expression\" mean in the text?",
+   "explanation": "Expresar **quién eres**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Saving money"
+    },
+    {
+     "key": "b",
+     "label": "Showing your personality",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Wearing the same clothes"
+    },
+    {
+     "key": "d",
+     "label": "Getting good grades"
+    }
+   ]
+  },
+  {
+   "key": "ina-p6-05",
+   "stem": "What does the author suggest in the last sentence?",
+   "explanation": "Lleva el debate a otro **nivel**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Uniforms are the most important topic"
+    },
+    {
+     "key": "b",
+     "label": "Uniforms should be banned"
+    },
+    {
+     "key": "c",
+     "label": "The debate is really about the kind of school community people want",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Students should choose their schools"
+    }
+   ]
+  },
+  {
+   "key": "ina-p6-06",
+   "stem": "What is the author's attitude?",
+   "explanation": "Presenta ambas posturas y **reflexiona**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Angry"
+    },
+    {
+     "key": "b",
+     "label": "Completely in favor of uniforms"
+    },
+    {
+     "key": "c",
+     "label": "Balanced and reflective",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Completely against uniforms"
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-01",
+   "stem": "**Responda las preguntas 47 a 55 de acuerdo con la siguiente información.**\n\n> **My first job**\n>\n> Last summer I (1) ___ my first job at a bakery in my neighborhood. I (2) ___ every morning at 5 a.m., which was really hard for me. The owner, Don Jorge, (3) ___ me how to make bread and pandebonos. By the end of the summer, I (4) ___ how to prepare five different products. If I (5) ___ the chance, I would work there again next year. Now I understand (6) ___ my parents always say that work teaches responsibility. Since that summer, I (7) ___ saving money for university. I hope I (8) ___ study gastronomy one day. It was (9) ___ experience I have ever had.\n\nWhich word goes in (1)?",
+   "explanation": "Pasado: **got**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "get"
+    },
+    {
+     "key": "b",
+     "label": "have got"
+    },
+    {
+     "key": "c",
+     "label": "got",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-02",
+   "stem": "Which word goes in (2)?",
+   "explanation": "Obligación en pasado: **had to**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "must woke up"
+    },
+    {
+     "key": "b",
+     "label": "had to wake up",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "have to wake up"
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-03",
+   "stem": "Which word goes in (3)?",
+   "explanation": "Pasado irregular: **taught**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "teached"
+    },
+    {
+     "key": "b",
+     "label": "teaches"
+    },
+    {
+     "key": "c",
+     "label": "taught",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-04",
+   "stem": "Which word goes in (4)?",
+   "explanation": "Pasado: **knew**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "knows"
+    },
+    {
+     "key": "b",
+     "label": "knew",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "know"
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-05",
+   "stem": "Which word goes in (5)?",
+   "explanation": "Segundo condicional: **had**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "will have"
+    },
+    {
+     "key": "b",
+     "label": "had",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "have"
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-06",
+   "stem": "Which word goes in (6)?",
+   "explanation": "*Understand **why***.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "why",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "who"
+    },
+    {
+     "key": "c",
+     "label": "what"
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-07",
+   "stem": "Which word goes in (7)?",
+   "explanation": "Presente perfecto continuo con *since*: **have been**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "was"
+    },
+    {
+     "key": "b",
+     "label": "am"
+    },
+    {
+     "key": "c",
+     "label": "have been",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-08",
+   "stem": "Which word goes in (8)?",
+   "explanation": "*I hope I **can** study*.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "could to"
+    },
+    {
+     "key": "b",
+     "label": "can",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "will can"
+    }
+   ]
+  },
+  {
+   "key": "ina-p7-09",
+   "stem": "Which word goes in (9)?",
+   "explanation": "Superlativo con *ever*: **the best**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "the best",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "best"
+    },
+    {
+     "key": "c",
+     "label": "the better"
+    }
+   ]
+  }
+ ]
 }

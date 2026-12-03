@@ -116,7 +116,7 @@ const fmt = (d: string) => new Date(d).toLocaleString('es-CO', { dateStyle: 'med
       </div>
       <div class="adm-field">
         <label for="n-body">Mensaje <span class="adm-muted">({{ form.body.length }}/240)</span></label>
-        <textarea id="n-body" v-model="form.body" maxlength="240" rows="3" required placeholder="Ya puedes estudiar los cursos de inglés para 6.º a 8.º." />
+        <textarea id="n-body" v-model="form.body" maxlength="240" rows="3" required placeholder="Ya puedes estudiar el curso de Inglés 7.º." />
       </div>
       <div class="adm-field">
         <label for="n-link">Abrir al tocar (opcional)</label>

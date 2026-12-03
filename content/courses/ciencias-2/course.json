@@ -1,0 +1,858 @@
+{
+  "slug": "ciencias-2",
+  "title": "Ciencias Naturales 2.º: Ciclos, hábitats, agua y fuerzas",
+  "summary": "Ciclo de vida, hábitats y alimentación de los animales, estados del agua, luz y sombra, fuerzas y cuidado de la salud para 2.º.",
+  "description": "Un curso para **2.º** que observa cómo **cambian** los seres vivos a lo largo de su vida, dónde viven y qué comen los animales, los **estados del agua**, cómo se forman las sombras y cómo empujar o halar mueve los objetos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **2.º**. Tiene 35 actividades.",
+  "area": "ciencias",
+  "grades": [
+    2
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-1"
+  ],
+  "objectives": [
+    "Describir el ciclo de vida de plantas y animales.",
+    "Relacionar animales con su hábitat y alimentación.",
+    "Reconocer los estados del agua y sus cambios.",
+    "Explicar cómo se forman las sombras.",
+    "Identificar fuerzas de empujar y halar."
+  ],
+  "glossary": [
+    {
+      "term": "hábitat",
+      "definition": "Lugar donde vive un ser vivo."
+    },
+    {
+      "term": "herbívoro",
+      "definition": "Animal que come plantas."
+    },
+    {
+      "term": "carnívoro",
+      "definition": "Animal que come otros animales."
+    },
+    {
+      "term": "fuerza",
+      "definition": "Empujón o halón que puede mover, detener o deformar un objeto."
+    }
+  ],
+  "modules": [
+    {
+      "key": "ciclos-de-vida",
+      "title": "Ciclos de vida",
+      "lessons": [
+        {
+          "key": "ciclo-de-las-plantas",
+          "title": "De semilla a planta",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "ciclo-de-las-plantas-1",
+              "stem": "Ordena el ciclo de vida de una planta.",
+              "explanation": "Así es el **ciclo de una planta**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Semilla"
+                },
+                {
+                  "key": "i2",
+                  "label": "Germinación"
+                },
+                {
+                  "key": "i3",
+                  "label": "Planta adulta con flores"
+                },
+                {
+                  "key": "i4",
+                  "label": "Fruto con semillas"
+                }
+              ]
+            },
+            {
+              "key": "ciclo-de-las-plantas-2",
+              "stem": "¿Qué necesita una planta para crecer? (marca todos)",
+              "explanation": "Las plantas necesitan **agua, luz, aire y suelo**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aire",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Luz del sol",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Dulces"
+                },
+                {
+                  "key": "d",
+                  "label": "Agua",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "ciclo-de-las-plantas-3",
+              "stem": "¿Qué contiene el fruto de una planta?",
+              "explanation": "En el fruto están las **semillas**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Piedras"
+                },
+                {
+                  "key": "b",
+                  "label": "Raíces"
+                },
+                {
+                  "key": "c",
+                  "label": "Semillas",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "ciclo-de-los-animales",
+          "title": "Animales que cambian",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "ciclo-de-los-animales-1",
+              "stem": "Ordena el ciclo de vida de la mariposa.",
+              "explanation": "Ese cambio se llama **metamorfosis**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Huevo"
+                },
+                {
+                  "key": "i2",
+                  "label": "Oruga"
+                },
+                {
+                  "key": "i3",
+                  "label": "Crisálida"
+                },
+                {
+                  "key": "i4",
+                  "label": "Mariposa"
+                }
+              ]
+            },
+            {
+              "key": "ciclo-de-los-animales-2",
+              "stem": "¿Cómo se llama la rana cuando es pequeña y vive en el agua?",
+              "explanation": "Es un **renacuajo**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Oruga"
+                },
+                {
+                  "key": "b",
+                  "label": "Renacuajo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Pollito"
+                }
+              ]
+            },
+            {
+              "key": "ciclo-de-los-animales-3",
+              "stem": "Los perros nacen muy parecidos a sus padres.",
+              "explanation": "Los perros no tienen **metamorfosis**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ciclos de vida",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ciclos-de-vida-r1",
+            "stem": "¿Qué sale primero cuando germina una semilla?",
+            "explanation": "Primero sale la **raíz**.",
+            "difficulty": 1,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La flor"
+              },
+              {
+                "key": "b",
+                "label": "El fruto"
+              },
+              {
+                "key": "c",
+                "label": "La raíz",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "ciclos-de-vida-r2",
+            "stem": "¿Qué animal pasa por la etapa de oruga?",
+            "explanation": "La **mariposa**.",
+            "difficulty": 1,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El perro"
+              },
+              {
+                "key": "b",
+                "label": "La vaca"
+              },
+              {
+                "key": "c",
+                "label": "La mariposa",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "ciclos-de-vida-r3",
+            "stem": "La metamorfosis es un cambio grande en el cuerpo de un animal mientras crece.",
+            "explanation": "Como en la **rana** y la **mariposa**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "habitats-y-alimentacion",
+      "title": "Hábitats y alimentación",
+      "lessons": [
+        {
+          "key": "habitats",
+          "title": "¿Dónde viven?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "habitats-1",
+              "stem": "¿Cuál es el hábitat del **oso de anteojos**?",
+              "explanation": "El oso de anteojos vive en: **páramo y bosque andino**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Selva"
+                },
+                {
+                  "key": "b",
+                  "label": "Mar"
+                },
+                {
+                  "key": "c",
+                  "label": "Páramo y bosque andino",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "habitats-2",
+              "stem": "¿Cuál es el hábitat del **delfín**?",
+              "explanation": "El delfín vive en: **mar**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Selva"
+                },
+                {
+                  "key": "b",
+                  "label": "Páramo y bosque andino"
+                },
+                {
+                  "key": "c",
+                  "label": "Mar",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "habitats-3",
+              "stem": "¿Cuál es el hábitat del **mono aullador**?",
+              "explanation": "El mono aullador vive en: **selva**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Selva",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Páramo y bosque andino"
+                },
+                {
+                  "key": "c",
+                  "label": "Mar"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "que-comen",
+          "title": "¿Qué comen?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "que-comen-1",
+              "stem": "Une cada animal con lo que come.",
+              "explanation": "Así se clasifican por su **alimentación**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Vaca",
+                  "right": "herbívoro"
+                },
+                {
+                  "key": "p2",
+                  "left": "Jaguar",
+                  "right": "carnívoro"
+                },
+                {
+                  "key": "p3",
+                  "left": "Oso",
+                  "right": "omnívoro"
+                }
+              ]
+            },
+            {
+              "key": "que-comen-2",
+              "stem": "¿Qué come un animal herbívoro?",
+              "explanation": "Los herbívoros comen **plantas**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Piedras"
+                },
+                {
+                  "key": "b",
+                  "label": "Carne"
+                },
+                {
+                  "key": "c",
+                  "label": "Plantas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "que-comen-3",
+              "stem": "Los carnívoros tienen colmillos para desgarrar.",
+              "explanation": "Les sirven para comer **carne**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Hábitats y alimentación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "habitats-y-alimentacion-r1",
+            "stem": "¿Qué es un hábitat?",
+            "explanation": "Es su **casa natural**.",
+            "difficulty": 1,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un juguete"
+              },
+              {
+                "key": "b",
+                "label": "El lugar donde vive un ser vivo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un tipo de comida"
+              }
+            ]
+          },
+          {
+            "key": "habitats-y-alimentacion-r2",
+            "stem": "¿Qué tipo de animal es el ser humano según su alimentación?",
+            "explanation": "Comemos **plantas y animales**.",
+            "difficulty": 1,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Herbívoro"
+              },
+              {
+                "key": "b",
+                "label": "Omnívoro",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Carnívoro"
+              }
+            ]
+          },
+          {
+            "key": "habitats-y-alimentacion-r3",
+            "stem": "El chigüiro es un animal carnívoro.",
+            "explanation": "El chigüiro come **plantas**: es herbívoro.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "agua-luz-fuerzas",
+      "title": "El agua, la luz y las fuerzas",
+      "lessons": [
+        {
+          "key": "estados-del-agua",
+          "title": "Sólido, líquido y gaseoso",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "estados-del-agua-1",
+              "stem": "¿En qué estado está el hielo?",
+              "explanation": "El hielo es agua **sólida**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sólido",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Líquido"
+                },
+                {
+                  "key": "c",
+                  "label": "Gaseoso"
+                }
+              ]
+            },
+            {
+              "key": "estados-del-agua-2",
+              "stem": "¿Qué le pasa al agua cuando hierve en la olla?",
+              "explanation": "Con calor se **evapora**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se evapora",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Se vuelve piedra"
+                },
+                {
+                  "key": "c",
+                  "label": "Se congela"
+                }
+              ]
+            },
+            {
+              "key": "estados-del-agua-3",
+              "stem": "Si dejamos un cubo de hielo al sol, se derrite.",
+              "explanation": "El calor lo vuelve **líquido**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "sombras-y-fuerzas",
+          "title": "Sombras y fuerzas",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "sombras-y-fuerzas-1",
+              "stem": "¿Qué se necesita para que haya una sombra?",
+              "explanation": "La luz es **bloqueada** por un objeto opaco.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Solo agua"
+                },
+                {
+                  "key": "b",
+                  "label": "Solo viento"
+                },
+                {
+                  "key": "c",
+                  "label": "Luz y un objeto que la bloquee",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sombras-y-fuerzas-2",
+              "stem": "Abres un cajón tirando hacia ti. ¿Qué fuerza haces?",
+              "explanation": "Tiras hacia ti: **halas**.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguna"
+                },
+                {
+                  "key": "b",
+                  "label": "Halar",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Empujar"
+                }
+              ]
+            },
+            {
+              "key": "sombras-y-fuerzas-3",
+              "stem": "Al aplastar plastilina, la fuerza cambia su forma.",
+              "explanation": "Una fuerza puede **deformar** un objeto.",
+              "difficulty": 1,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El agua, la luz y las fuerzas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "agua-luz-fuerzas-r1",
+            "stem": "Ordena lo que pasa al calentar un cubo de hielo.",
+            "explanation": "Con calor: **sólido → líquido → gas**.",
+            "difficulty": 1,
+            "competency": "CN-2",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "Hielo (sólido)"
+              },
+              {
+                "key": "i2",
+                "label": "Agua (líquido)"
+              },
+              {
+                "key": "i3",
+                "label": "Vapor (gas)"
+              }
+            ]
+          },
+          {
+            "key": "agua-luz-fuerzas-r2",
+            "stem": "¿Cuándo son más cortas las sombras?",
+            "explanation": "Con el Sol **arriba**, al mediodía.",
+            "difficulty": 1,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Al amanecer"
+              },
+              {
+                "key": "b",
+                "label": "Al mediodía",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Al atardecer"
+              }
+            ]
+          },
+          {
+            "key": "agua-luz-fuerzas-r3",
+            "stem": "Patear un balón es un ejemplo de…",
+            "explanation": "Lo **empujas** con el pie.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "halar"
+              },
+              {
+                "key": "b",
+                "label": "congelar"
+              },
+              {
+                "key": "c",
+                "label": "empujar",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 2.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Ordena el ciclo de vida de la rana.",
+        "explanation": "La rana tiene **metamorfosis**.",
+        "difficulty": 1,
+        "competency": "CN-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Huevo"
+          },
+          {
+            "key": "i2",
+            "label": "Renacuajo"
+          },
+          {
+            "key": "i3",
+            "label": "Rana adulta"
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué parte de la planta forma las semillas?",
+        "explanation": "Las semillas se forman en la **flor** y quedan en el **fruto**.",
+        "difficulty": 1,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La raíz"
+          },
+          {
+            "key": "b",
+            "label": "La flor y el fruto",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El tallo"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Dónde vive la ballena?",
+        "explanation": "En el **mar**.",
+        "difficulty": 1,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "En el mar",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "En el páramo"
+          },
+          {
+            "key": "c",
+            "label": "En el desierto"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué come un carnívoro?",
+        "explanation": "Come **otros animales**.",
+        "difficulty": 1,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Solo frutas"
+          },
+          {
+            "key": "b",
+            "label": "Solo hierba"
+          },
+          {
+            "key": "c",
+            "label": "Otros animales",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿En qué estado está el vapor de agua?",
+        "explanation": "Es **gas**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gaseoso",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Sólido"
+          },
+          {
+            "key": "c",
+            "label": "Líquido"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué le pasa al agua en el congelador?",
+        "explanation": "Con frío se **congela**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Desaparece"
+          },
+          {
+            "key": "b",
+            "label": "Se congela",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Se evapora"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Una fuerza puede detener un objeto en movimiento.",
+        "explanation": "Como cuando **atrapas** un balón.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuáles son animales herbívoros? (marca todos)",
+        "explanation": "El tiburón y el jaguar son **carnívoros**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Conejo",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Jaguar"
+          },
+          {
+            "key": "c",
+            "label": "Vaca",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Tiburón"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -114,6 +114,8 @@ export async function importStandaloneTest(db: Db, t: StandaloneTest, competency
       maxGrade: t.maxGrade,
       timeLimitSeconds: t.timeLimitSeconds ?? null,
       passingScorePct: t.passingScorePct,
+      // Si el archivo existe, la prueba está publicada (vuelve a publicarse si antes se retiró su archivo).
+      isPublished: true,
     }
     // Sin curso: se busca por la clave (única gracias a la columna generada standalone_key).
     const [existing] = await tx.select({ id: s.assessments.id }).from(s.assessments).where(and(isNull(s.assessments.courseId), eq(s.assessments.key, t.key)))

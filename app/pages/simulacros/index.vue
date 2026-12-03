@@ -21,14 +21,14 @@ const groups = computed(() => {
     { id: 'basica', title: 'Primaria y secundaria básica', intro: 'Práctica para los grados que presentan Saber 3.º, 5.º y 9.º (y un puente para 4.º).', tests: tests.filter((t) => (t.maxGrade ?? 11) <= 9) },
     {
       id: 'media',
-      title: 'Saber 11 · Simulacros completos',
-      intro: 'Las cinco pruebas de Saber 11 en un solo simulacro: Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés.',
+      title: 'Saber 11 · Simulacro completo',
+      intro: 'Como el examen real: 254 preguntas de las cinco pruebas en dos sesiones de 4 h 30 min (120 y 134 preguntas). Puedes presentarlas en días distintos.',
       tests: tests.filter((t) => (t.maxGrade ?? 11) > 9 && !t.key.startsWith('saber11-')),
     },
     {
       id: 'areas',
       title: 'Saber 11 · Simulacros por área',
-      intro: 'Pruebas cortas de una sola área (20 minutos) para reforzar donde más lo necesitas.',
+      intro: 'Cada prueba con la misma cantidad de preguntas que en el examen real: Lectura Crítica 41, Matemáticas 50, Sociales y Ciudadanas 50, Ciencias Naturales 58 e Inglés 55.',
       tests: tests.filter((t) => t.key.startsWith('saber11-')),
     },
   ].filter((g) => g.tests.length)

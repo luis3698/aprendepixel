@@ -1,0 +1,1237 @@
+{
+  "slug": "matematicas-10",
+  "title": "Matemáticas 10.º: Trigonometría, cónicas y estadística",
+  "summary": "Razones trigonométricas, ángulos en radianes, problemas de alturas, circunferencia, medidas de dispersión y técnicas de conteo.",
+  "description": "Un curso para **10.º** que introduce la **trigonometría** para resolver triángulos y problemas de alturas y distancias, estudia la circunferencia en el plano y profundiza en estadística (dispersión) y conteo (permutaciones y combinaciones).\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **10.º**. Tiene 85 actividades.",
+  "area": "matematicas",
+  "grades": [
+    10
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-9"
+  ],
+  "objectives": [
+    "Calcular seno, coseno y tangente en triángulos rectángulos.",
+    "Convertir entre grados y radianes.",
+    "Resolver problemas de alturas y distancias.",
+    "Reconocer la ecuación de la circunferencia.",
+    "Calcular rango y desviación estándar, y contar con permutaciones y combinaciones."
+  ],
+  "glossary": [
+    {
+      "term": "seno",
+      "definition": "En un triángulo rectángulo, cateto opuesto ÷ hipotenusa."
+    },
+    {
+      "term": "radián",
+      "definition": "Ángulo cuyo arco mide lo mismo que el radio; π rad = 180°."
+    },
+    {
+      "term": "desviación estándar",
+      "definition": "Medida de qué tanto se alejan los datos de la media."
+    },
+    {
+      "term": "combinación",
+      "definition": "Selección de elementos en la que el orden no importa."
+    }
+  ],
+  "modules": [
+    {
+      "key": "razones-trigonometricas",
+      "title": "Razones trigonométricas",
+      "lessons": [
+        {
+          "key": "seno-coseno-tangente",
+          "title": "Seno, coseno y tangente",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "seno-coseno-tangente-1",
+              "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 3, el adyacente 4 y la hipotenusa 5. ¿Cuánto es el coseno de α? (redondea a dos decimales)",
+              "explanation": "coseno α = adyacente/hipotenusa = 4/5 ≈ **0,80**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 0.8,
+              "tolerance": 0.01
+            },
+            {
+              "key": "seno-coseno-tangente-2",
+              "stem": "Los catetos de un triángulo rectángulo miden 8 y 15 cm. ¿Cuánto mide la hipotenusa?",
+              "explanation": "c² = 8² + 15² = 289 → c = **17 cm**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 17,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            {
+              "key": "seno-coseno-tangente-3",
+              "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 7, el adyacente 24 y la hipotenusa 25. ¿Cuánto es el coseno de α? (redondea a dos decimales)",
+              "explanation": "coseno α = adyacente/hipotenusa = 24/25 ≈ **0,96**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 0.96,
+              "tolerance": 0.01
+            },
+            {
+              "key": "seno-coseno-tangente-4",
+              "stem": "Una escalera de 15 m se apoya en una pared con la base a 9 m. ¿A qué altura llega?",
+              "explanation": "h² = 15² − 9² = 144 → h = **12 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0,
+              "unit": "m"
+            },
+            {
+              "key": "seno-coseno-tangente-5",
+              "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 3, el adyacente 4 y la hipotenusa 5. ¿Cuánto es el seno de α? (redondea a dos decimales)",
+              "explanation": "seno α = opuesto/hipotenusa = 3/5 ≈ **0,60**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 0.6,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "key": "grados-y-radianes",
+          "title": "Grados y radianes",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "grados-y-radianes-1",
+              "stem": "¿Cuántos radianes son 150°?",
+              "explanation": "rad = grados × π/180 = 150π/180 = **5π/6**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "π/150"
+                },
+                {
+                  "key": "b",
+                  "label": "150π"
+                },
+                {
+                  "key": "c",
+                  "label": "6π/5"
+                },
+                {
+                  "key": "d",
+                  "label": "5π/6",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grados-y-radianes-2",
+              "stem": "¿Cuántos radianes son 135°?",
+              "explanation": "rad = grados × π/180 = 135π/180 = **3π/4**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "4π/3"
+                },
+                {
+                  "key": "b",
+                  "label": "3π/4",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "135π"
+                },
+                {
+                  "key": "d",
+                  "label": "π/135"
+                }
+              ]
+            },
+            {
+              "key": "grados-y-radianes-3",
+              "stem": "¿Cuántos radianes son 90°?",
+              "explanation": "rad = grados × π/180 = 90π/180 = **π/2**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "90π"
+                },
+                {
+                  "key": "b",
+                  "label": "π/90"
+                },
+                {
+                  "key": "c",
+                  "label": "π/2",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "2π"
+                }
+              ]
+            },
+            {
+              "key": "grados-y-radianes-4",
+              "stem": "¿Cuántos radianes son 60°?",
+              "explanation": "rad = grados × π/180 = 60π/180 = **π/3**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "π/60"
+                },
+                {
+                  "key": "b",
+                  "label": "π/3",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "60π"
+                },
+                {
+                  "key": "d",
+                  "label": "3π"
+                }
+              ]
+            },
+            {
+              "key": "grados-y-radianes-5",
+              "stem": "¿Cuántos radianes son 360°?",
+              "explanation": "rad = grados × π/180 = 360π/180 = **2π**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2π",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "1π/2"
+                },
+                {
+                  "key": "c",
+                  "label": "360π"
+                },
+                {
+                  "key": "d",
+                  "label": "π/360"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Razones trigonométricas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "razones-trigonometricas-r1",
+            "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 7, el adyacente 24 y la hipotenusa 25. ¿Cuánto es la tangente de α? (redondea a dos decimales)",
+            "explanation": "tangente α = opuesto/adyacente = 7/24 ≈ **0,29**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 0.29,
+            "tolerance": 0.01
+          },
+          {
+            "key": "razones-trigonometricas-r2",
+            "stem": "¿Cuántos radianes son 180°?",
+            "explanation": "rad = grados × π/180 = 180π/180 = **π**.",
+            "difficulty": 4,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1π"
+              },
+              {
+                "key": "b",
+                "label": "π",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "π/180"
+              },
+              {
+                "key": "d",
+                "label": "180π"
+              }
+            ]
+          },
+          {
+            "key": "razones-trigonometricas-r3",
+            "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 7, el adyacente 24 y la hipotenusa 25. ¿Cuánto es el seno de α? (redondea a dos decimales)",
+            "explanation": "seno α = opuesto/hipotenusa = 7/25 ≈ **0,28**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 0.28,
+            "tolerance": 0.01
+          },
+          {
+            "key": "razones-trigonometricas-r4",
+            "stem": "¿Cuántos radianes son 90°?",
+            "explanation": "rad = grados × π/180 = 90π/180 = **π/2**.",
+            "difficulty": 5,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "90π"
+              },
+              {
+                "key": "b",
+                "label": "2π"
+              },
+              {
+                "key": "c",
+                "label": "π/2",
+                "correct": true
+              },
+              {
+                "key": "d",
+                "label": "π/90"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "resolver-triangulos",
+      "title": "Alturas y distancias",
+      "lessons": [
+        {
+          "key": "angulo-de-elevacion",
+          "title": "Ángulos de elevación y depresión",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "angulo-de-elevacion-1",
+              "stem": "Desde un punto a 15 m de la base de un árbol, se ve la copa con un ángulo de elevación de 60°. ¿Cuánto mide el árbol? (tan 60° ≈ 1,732; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 60° = 15 × 1,732 ≈ **26,0 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 26,
+              "tolerance": 0.1,
+              "unit": "m"
+            },
+            {
+              "key": "angulo-de-elevacion-2",
+              "stem": "Desde un punto a 34 m de la base de un árbol, se ve la copa con un ángulo de elevación de 30°. ¿Cuánto mide el árbol? (tan 30° ≈ 0,577; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 30° = 34 × 0,577 ≈ **19,6 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 19.6,
+              "tolerance": 0.1,
+              "unit": "m"
+            },
+            {
+              "key": "angulo-de-elevacion-3",
+              "stem": "Desde un punto a 19 m de la base de un árbol, se ve la copa con un ángulo de elevación de 60°. ¿Cuánto mide el árbol? (tan 60° ≈ 1,732; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 60° = 19 × 1,732 ≈ **32,9 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 32.9,
+              "tolerance": 0.1,
+              "unit": "m"
+            },
+            {
+              "key": "angulo-de-elevacion-4",
+              "stem": "Desde un punto a 13 m de la base de un árbol, se ve la copa con un ángulo de elevación de 30°. ¿Cuánto mide el árbol? (tan 30° ≈ 0,577; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 30° = 13 × 0,577 ≈ **7,5 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7.5,
+              "tolerance": 0.1,
+              "unit": "m"
+            },
+            {
+              "key": "angulo-de-elevacion-5",
+              "stem": "Desde un punto a 8 m de la base de un árbol, se ve la copa con un ángulo de elevación de 45°. ¿Cuánto mide el árbol? (tan 45° ≈ 1,000; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 45° = 8 × 1,000 ≈ **8,0 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0.1,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "key": "ley-de-senos-y-cosenos",
+          "title": "Más allá del triángulo rectángulo",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "ley-de-senos-y-cosenos-1",
+              "stem": "Desde un punto a 11 m de la base de un árbol, se ve la copa con un ángulo de elevación de 45°. ¿Cuánto mide el árbol? (tan 45° ≈ 1,000; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 45° = 11 × 1,000 ≈ **11,0 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 11,
+              "tolerance": 0.1,
+              "unit": "m"
+            },
+            {
+              "key": "ley-de-senos-y-cosenos-2",
+              "stem": "Los catetos de un triángulo rectángulo miden 12 y 16 cm. ¿Cuánto mide la hipotenusa?",
+              "explanation": "c² = 12² + 16² = 400 → c = **20 cm**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 20,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            {
+              "key": "ley-de-senos-y-cosenos-3",
+              "stem": "Desde un punto a 11 m de la base de un árbol, se ve la copa con un ángulo de elevación de 30°. ¿Cuánto mide el árbol? (tan 30° ≈ 0,577; redondea a una cifra decimal)",
+              "explanation": "h = d · tan 30° = 11 × 0,577 ≈ **6,3 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6.3,
+              "tolerance": 0.1,
+              "unit": "m"
+            },
+            {
+              "key": "ley-de-senos-y-cosenos-4",
+              "stem": "Conoces dos lados de un triángulo y el ángulo comprendido entre ellos. ¿Qué herramienta te permite hallar el tercer lado?",
+              "explanation": "Con dos lados y el ángulo entre ellos se usa la **ley de cosenos**: c² = a² + b² − 2ab·cos C.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La ley de senos"
+                },
+                {
+                  "key": "b",
+                  "label": "El teorema de Tales"
+                },
+                {
+                  "key": "c",
+                  "label": "La ley de cosenos",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La fórmula del área del círculo"
+                }
+              ]
+            },
+            {
+              "key": "ley-de-senos-y-cosenos-5",
+              "stem": "La ley de cosenos con un ángulo de 90° es equivalente al teorema de Pitágoras.",
+              "explanation": "cos 90° = 0, así que c² = a² + b².",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Alturas y distancias",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "resolver-triangulos-r1",
+            "stem": "Desde un punto a 18 m de la base de un árbol, se ve la copa con un ángulo de elevación de 45°. ¿Cuánto mide el árbol? (tan 45° ≈ 1,000; redondea a una cifra decimal)",
+            "explanation": "h = d · tan 45° = 18 × 1,000 ≈ **18,0 m**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 18,
+            "tolerance": 0.1,
+            "unit": "m"
+          },
+          {
+            "key": "resolver-triangulos-r2",
+            "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 3, el adyacente 4 y la hipotenusa 5. ¿Cuánto es el seno de α? (redondea a dos decimales)",
+            "explanation": "seno α = opuesto/hipotenusa = 3/5 ≈ **0,60**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 0.6,
+            "tolerance": 0.01
+          },
+          {
+            "key": "resolver-triangulos-r3",
+            "stem": "Desde un punto a 16 m de la base de un árbol, se ve la copa con un ángulo de elevación de 45°. ¿Cuánto mide el árbol? (tan 45° ≈ 1,000; redondea a una cifra decimal)",
+            "explanation": "h = d · tan 45° = 16 × 1,000 ≈ **16,0 m**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 16,
+            "tolerance": 0.1,
+            "unit": "m"
+          },
+          {
+            "key": "resolver-triangulos-r4",
+            "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 7, el adyacente 24 y la hipotenusa 25. ¿Cuánto es la tangente de α? (redondea a dos decimales)",
+            "explanation": "tangente α = opuesto/adyacente = 7/24 ≈ **0,29**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 0.29,
+            "tolerance": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "key": "geometria-analitica",
+      "title": "Geometría analítica",
+      "lessons": [
+        {
+          "key": "circunferencia",
+          "title": "La circunferencia",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "circunferencia-1",
+              "stem": "¿Cuál es el radio de la circunferencia (x + 5)² + (y − 1)² = 16?",
+              "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 16, así que **r = 4** y el centro es (-5, 1).",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "circunferencia-2",
+              "stem": "¿Cuál es el radio de la circunferencia (x + 5)² + y² = 16?",
+              "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 16, así que **r = 4** y el centro es (-5, 0).",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "circunferencia-3",
+              "stem": "¿Cuál es el radio de la circunferencia (x + 2)² + (y − 5)² = 36?",
+              "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 36, así que **r = 6** y el centro es (-2, 5).",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            },
+            {
+              "key": "circunferencia-4",
+              "stem": "¿Cuál es el radio de la circunferencia (x + 5)² + (y + 4)² = 1?",
+              "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 1, así que **r = 1** y el centro es (-5, -4).",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "circunferencia-5",
+              "stem": "¿Cuál es el radio de la circunferencia (x − 4)² + (y + 4)² = 49?",
+              "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 49, así que **r = 7** y el centro es (4, -4).",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "rectas-y-funciones",
+          "title": "Rectas y composición",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "rectas-y-funciones-1",
+              "stem": "¿Cuál es la pendiente de la recta que pasa por (−2, 3) y (−1, 4)?",
+              "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (4 − 3)/(-1 − -2) = **1**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "rectas-y-funciones-2",
+              "stem": "Si f(x) = 2x + 0 y g(x) = x², ¿cuánto es f(g(4))?",
+              "explanation": "g(4) = 16; f(16) = 2·16 + 0 = **32**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 32,
+              "tolerance": 0
+            },
+            {
+              "key": "rectas-y-funciones-3",
+              "stem": "¿Cuál es la pendiente de la recta que pasa por (1, 5) y (3, 7)?",
+              "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (7 − 5)/(3 − 1) = **1**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "rectas-y-funciones-4",
+              "stem": "Si f(x) = 2x − 1 y g(x) = x², ¿cuánto es f(g(0))?",
+              "explanation": "g(0) = 0; f(0) = 2·0 − 1 = **-1**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -1,
+              "tolerance": 0
+            },
+            {
+              "key": "rectas-y-funciones-5",
+              "stem": "¿Cuál es la pendiente de la recta que pasa por (−4, −3) y (−2, −7)?",
+              "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (-7 − -3)/(-2 − -4) = **-2**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": -2,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Geometría analítica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "geometria-analitica-r1",
+            "stem": "¿Cuál es el radio de la circunferencia (x − 5)² + (y + 5)² = 25?",
+            "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 25, así que **r = 5** y el centro es (5, -5).",
+            "difficulty": 4,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 5,
+            "tolerance": 0
+          },
+          {
+            "key": "geometria-analitica-r2",
+            "stem": "Si f(x) = 5x + 5 y g(x) = x², ¿cuánto es f(g(0))?",
+            "explanation": "g(0) = 0; f(0) = 5·0 + 5 = **5**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 5,
+            "tolerance": 0
+          },
+          {
+            "key": "geometria-analitica-r3",
+            "stem": "¿Cuál es el radio de la circunferencia (x + 1)² + (y − 4)² = 25?",
+            "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 25, así que **r = 5** y el centro es (-1, 4).",
+            "difficulty": 5,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 5,
+            "tolerance": 0
+          },
+          {
+            "key": "geometria-analitica-r4",
+            "stem": "Si f(x) = 5x − 4 y g(x) = x², ¿cuánto es f(g(-1))?",
+            "explanation": "g(-1) = 1; f(1) = 5·1 − 4 = **1**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "estadistica",
+      "title": "Estadística: dispersión",
+      "lessons": [
+        {
+          "key": "rango-y-desviacion",
+          "title": "Rango y desviación estándar",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "rango-y-desviacion-1",
+              "stem": "¿Cuál es el rango de estos puntajes? 37, 15, 32, 21, 12, 17",
+              "explanation": "Rango = mayor − menor = 37 − 12 = **25**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 25,
+              "tolerance": 0
+            },
+            {
+              "key": "rango-y-desviacion-2",
+              "stem": "Halla la desviación estándar (poblacional) de: 5, 9, 5, 9",
+              "explanation": "Media = 7. Cada dato se aleja 2 de la media: varianza = 4, desviación = **2**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "rango-y-desviacion-3",
+              "stem": "¿Cuál es el rango de estos puntajes? 83, 43, 32, 54, 26, 44",
+              "explanation": "Rango = mayor − menor = 83 − 26 = **57**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 57,
+              "tolerance": 0
+            },
+            {
+              "key": "rango-y-desviacion-4",
+              "stem": "Halla la desviación estándar (poblacional) de: 8, 12, 8, 12",
+              "explanation": "Media = 10. Cada dato se aleja 2 de la media: varianza = 4, desviación = **2**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "rango-y-desviacion-5",
+              "stem": "¿Cuál es el rango de estos puntajes? 92, 96, 81, 80, 43, 12",
+              "explanation": "Rango = mayor − menor = 96 − 12 = **84**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 84,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "interpretar-datos",
+          "title": "Interpretar resúmenes",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "interpretar-datos-1",
+              "stem": "Los puntajes de Antonella en 5 pruebas fueron 8, 2, 30, 14, 26. ¿Cuál es el promedio?",
+              "explanation": "Suma: 80; dividido entre 5: **16**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 16,
+              "tolerance": 0
+            },
+            {
+              "key": "interpretar-datos-2",
+              "stem": "¿Cuál es el rango de estos puntajes? 59, 29, 81, 45, 14, 62",
+              "explanation": "Rango = mayor − menor = 81 − 14 = **67**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 67,
+              "tolerance": 0
+            },
+            {
+              "key": "interpretar-datos-3",
+              "stem": "Los puntajes de Thiago en 5 pruebas fueron 15, 21, 32, 29, 23. ¿Cuál es el promedio?",
+              "explanation": "Suma: 120; dividido entre 5: **24**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 24,
+              "tolerance": 0
+            },
+            {
+              "key": "interpretar-datos-4",
+              "stem": "¿Cuál es el rango de estos puntajes? 33, 89, 70, 43, 68, 84",
+              "explanation": "Rango = mayor − menor = 89 − 33 = **56**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 56,
+              "tolerance": 0
+            },
+            {
+              "key": "interpretar-datos-5",
+              "stem": "Dos cursos tienen la misma media en matemáticas. El curso A tiene desviación estándar 0,4 y el B, 1,5. ¿Qué se puede afirmar?",
+              "explanation": "Menor desviación = datos más concentrados: en **A** las notas son más parecidas entre sí.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El curso B tiene mejores notas"
+                },
+                {
+                  "key": "b",
+                  "label": "Las notas de A son más parecidas entre sí",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Las notas de B son todas iguales"
+                },
+                {
+                  "key": "d",
+                  "label": "El curso A tiene más estudiantes"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Estadística: dispersión",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "estadistica-r1",
+            "stem": "¿Cuál es el rango de estos puntajes? 25, 35, 76, 63, 38, 75",
+            "explanation": "Rango = mayor − menor = 76 − 25 = **51**.",
+            "difficulty": 4,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 51,
+            "tolerance": 0
+          },
+          {
+            "key": "estadistica-r2",
+            "stem": "Halla la desviación estándar (poblacional) de: 12, 4, 12, 4",
+            "explanation": "Media = 8. Cada dato se aleja 4 de la media: varianza = 16, desviación = **4**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 4,
+            "tolerance": 0
+          },
+          {
+            "key": "estadistica-r3",
+            "stem": "¿Cuál es el rango de estos puntajes? 72, 97, 76, 56, 22, 89",
+            "explanation": "Rango = mayor − menor = 97 − 22 = **75**.",
+            "difficulty": 5,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 75,
+            "tolerance": 0
+          },
+          {
+            "key": "estadistica-r4",
+            "stem": "Halla la desviación estándar (poblacional) de: 11, 9, 11, 9",
+            "explanation": "Media = 10. Cada dato se aleja 1 de la media: varianza = 1, desviación = **1**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "conteo",
+      "title": "Técnicas de conteo",
+      "lessons": [
+        {
+          "key": "permutaciones",
+          "title": "Permutaciones",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "permutaciones-1",
+              "stem": "¿De cuántas maneras se pueden ordenar 4 estudiantes en una fila?",
+              "explanation": "Son permutaciones de 4: 4! = **24**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 24,
+              "tolerance": 0
+            },
+            {
+              "key": "permutaciones-2",
+              "stem": "¿De cuántas maneras se pueden ordenar 7 estudiantes en una fila?",
+              "explanation": "Son permutaciones de 7: 7! = **5.040**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 5040,
+              "tolerance": 0
+            },
+            {
+              "key": "permutaciones-3",
+              "stem": "¿De cuántas maneras se pueden ordenar 3 estudiantes en una fila?",
+              "explanation": "Son permutaciones de 3: 3! = **6**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            },
+            {
+              "key": "permutaciones-4",
+              "stem": "¿De cuántas maneras se pueden ordenar 5 estudiantes en una fila?",
+              "explanation": "Son permutaciones de 5: 5! = **120**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 120,
+              "tolerance": 0
+            },
+            {
+              "key": "permutaciones-5",
+              "stem": "¿De cuántas maneras se pueden ordenar 6 estudiantes en una fila?",
+              "explanation": "Son permutaciones de 6: 6! = **720**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 720,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "combinaciones",
+          "title": "Combinaciones",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "combinaciones-1",
+              "stem": "¿Cuántos comités de 3 personas se pueden formar con 5 candidatos (el orden no importa)?",
+              "explanation": "C(5, 3) = 5! / (3!·2!) = **10**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 10,
+              "tolerance": 0
+            },
+            {
+              "key": "combinaciones-2",
+              "stem": "¿Cuántos comités de 2 personas se pueden formar con 6 candidatos (el orden no importa)?",
+              "explanation": "C(6, 2) = 6! / (2!·4!) = **15**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 15,
+              "tolerance": 0
+            },
+            {
+              "key": "combinaciones-3",
+              "stem": "¿Cuántos comités de 3 personas se pueden formar con 7 candidatos (el orden no importa)?",
+              "explanation": "C(7, 3) = 7! / (3!·4!) = **35**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 35,
+              "tolerance": 0
+            },
+            {
+              "key": "combinaciones-4",
+              "stem": "¿Cuántos comités de 3 personas se pueden formar con 6 candidatos (el orden no importa)?",
+              "explanation": "C(6, 3) = 6! / (3!·3!) = **20**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 20,
+              "tolerance": 0
+            },
+            {
+              "key": "combinaciones-5",
+              "stem": "¿Cuántos comités de 2 personas se pueden formar con 5 candidatos (el orden no importa)?",
+              "explanation": "C(5, 2) = 5! / (2!·3!) = **10**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 10,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Técnicas de conteo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "conteo-r1",
+            "stem": "¿De cuántas maneras se pueden ordenar 5 estudiantes en una fila?",
+            "explanation": "Son permutaciones de 5: 5! = **120**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 120,
+            "tolerance": 0
+          },
+          {
+            "key": "conteo-r2",
+            "stem": "¿Cuántos comités de 2 personas se pueden formar con 7 candidatos (el orden no importa)?",
+            "explanation": "C(7, 2) = 7! / (2!·5!) = **21**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 21,
+            "tolerance": 0
+          },
+          {
+            "key": "conteo-r3",
+            "stem": "¿De cuántas maneras se pueden ordenar 7 estudiantes en una fila?",
+            "explanation": "Son permutaciones de 7: 7! = **5.040**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 5040,
+            "tolerance": 0
+          },
+          {
+            "key": "conteo-r4",
+            "stem": "¿Cuántos comités de 2 personas se pueden formar con 5 candidatos (el orden no importa)?",
+            "explanation": "C(5, 2) = 5! / (2!·3!) = **10**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 10,
+            "tolerance": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 10.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 7, el adyacente 24 y la hipotenusa 25. ¿Cuánto es la tangente de α? (redondea a dos decimales)",
+        "explanation": "tangente α = opuesto/adyacente = 7/24 ≈ **0,29**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 0.29,
+        "tolerance": 0.01
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cuántos radianes son 45°?",
+        "explanation": "rad = grados × π/180 = 45π/180 = **π/4**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "4π"
+          },
+          {
+            "key": "b",
+            "label": "45π"
+          },
+          {
+            "key": "c",
+            "label": "π/4",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "π/45"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Desde un punto a 30 m de la base de un árbol, se ve la copa con un ángulo de elevación de 30°. ¿Cuánto mide el árbol? (tan 30° ≈ 0,577; redondea a una cifra decimal)",
+        "explanation": "h = d · tan 30° = 30 × 0,577 ≈ **17,3 m**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 17.3,
+        "tolerance": 0.1,
+        "unit": "m"
+      },
+      {
+        "key": "final-4",
+        "stem": "Los catetos de un triángulo rectángulo miden 5 y 12 cm. ¿Cuánto mide la hipotenusa?",
+        "explanation": "c² = 5² + 12² = 169 → c = **13 cm**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 13,
+        "tolerance": 0,
+        "unit": "cm"
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuál es el radio de la circunferencia (x − 2)² + (y − 3)² = 4?",
+        "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 4, así que **r = 2** y el centro es (2, 3).",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 2,
+        "tolerance": 0
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuál es la pendiente de la recta que pasa por (2, −1) y (3, −4)?",
+        "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (-4 − -1)/(3 − 2) = **-3**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": -3,
+        "tolerance": 0
+      },
+      {
+        "key": "final-7",
+        "stem": "Si f(x) = 5x + 3 y g(x) = x², ¿cuánto es f(g(1))?",
+        "explanation": "g(1) = 1; f(1) = 5·1 + 3 = **8**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 8,
+        "tolerance": 0
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuál es el rango de estos puntajes? 70, 16, 60, 63, 18, 76",
+        "explanation": "Rango = mayor − menor = 76 − 16 = **60**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 60,
+        "tolerance": 0
+      },
+      {
+        "key": "final-9",
+        "stem": "Halla la desviación estándar (poblacional) de: 10, 18, 18, 10",
+        "explanation": "Media = 14. Cada dato se aleja 4 de la media: varianza = 16, desviación = **4**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 4,
+        "tolerance": 0
+      },
+      {
+        "key": "final-10",
+        "stem": "¿De cuántas maneras se pueden ordenar 5 estudiantes en una fila?",
+        "explanation": "Son permutaciones de 5: 5! = **120**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 120,
+        "tolerance": 0
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Cuántos comités de 2 personas se pueden formar con 7 candidatos (el orden no importa)?",
+        "explanation": "C(7, 2) = 7! / (2!·5!) = **21**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 21,
+        "tolerance": 0
+      },
+      {
+        "key": "final-12",
+        "stem": "Los puntajes de Mateo en 5 pruebas fueron 11, 5, 29, 24, 31. ¿Cuál es el promedio?",
+        "explanation": "Suma: 100; dividido entre 5: **20**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 20,
+        "tolerance": 0
+      },
+      {
+        "key": "final-13",
+        "stem": "En un triángulo rectángulo, el cateto opuesto al ángulo α mide 6, el adyacente 8 y la hipotenusa 10. ¿Cuánto es la tangente de α? (redondea a dos decimales)",
+        "explanation": "tangente α = opuesto/adyacente = 6/8 ≈ **0,75**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 0.75,
+        "tolerance": 0.01
+      },
+      {
+        "key": "final-14",
+        "stem": "Se elige un comité de 3 personas entre 12 estudiantes, sin cargos. ¿Qué técnica de conteo se usa?",
+        "explanation": "En un comité sin cargos el orden **no importa**: se usa **combinación**, C(12, 3) = 220.",
+        "difficulty": 5,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Variación con repetición"
+          },
+          {
+            "key": "b",
+            "label": "Principio aditivo"
+          },
+          {
+            "key": "c",
+            "label": "Permutación"
+          },
+          {
+            "key": "d",
+            "label": "Combinación",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-15",
+        "stem": "sen²α + cos²α = 1 para cualquier ángulo α.",
+        "explanation": "Es la **identidad pitagórica**, consecuencia del teorema de Pitágoras en el círculo unitario.",
+        "difficulty": 5,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": true
+      }
+    ]
+  }
+}

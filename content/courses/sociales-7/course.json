@@ -1,0 +1,1557 @@
+{
+  "slug": "sociales-7",
+  "title": "Sociales 7.º: Edad Media, Renacimiento y derechos",
+  "summary": "Feudalismo y Edad Media, Renacimiento y Reforma, la expansión europea y sus efectos en América, geografía de América y derechos humanos para 7.º.",
+  "description": "Un curso para **7.º** que estudia la **Edad Media** y el feudalismo, el **Renacimiento** y la **Reforma**, la expansión europea que transformó América, la geografía del continente y el origen y valor de los **derechos humanos**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **7.º**. Tiene 68 actividades.",
+  "area": "sociales",
+  "grades": [
+    7
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-2"
+  ],
+  "prerequisites": [
+    "sociales-6"
+  ],
+  "objectives": [
+    "Describir la sociedad feudal y el papel de la Iglesia en la Edad Media.",
+    "Explicar el Renacimiento y la Reforma protestante.",
+    "Analizar las causas y efectos de la expansión europea.",
+    "Reconocer la geografía física y humana de América.",
+    "Comprender la Declaración Universal de los Derechos Humanos."
+  ],
+  "glossary": [
+    {
+      "term": "feudalismo",
+      "definition": "Sistema medieval en el que el señor daba tierras y protección a cambio de lealtad y trabajo."
+    },
+    {
+      "term": "humanismo",
+      "definition": "Movimiento del Renacimiento que puso al ser humano en el centro del conocimiento."
+    },
+    {
+      "term": "mercantilismo",
+      "definition": "Idea económica según la cual la riqueza de un país depende de acumular metales preciosos."
+    },
+    {
+      "term": "derechos humanos",
+      "definition": "Derechos que tiene toda persona por el solo hecho de serlo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "edad-media",
+      "title": "La Edad Media",
+      "lessons": [
+        {
+          "key": "feudalismo",
+          "title": "El feudalismo",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "feudalismo-1",
+              "stem": "¿Qué recibía un vasallo de su señor?",
+              "explanation": "A cambio de **lealtad y servicio**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un título universitario"
+                },
+                {
+                  "key": "b",
+                  "label": "Tierras y protección",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un salario en dólares"
+                }
+              ]
+            },
+            {
+              "key": "feudalismo-2",
+              "stem": "¿Quiénes trabajaban la tierra del señor feudal?",
+              "explanation": "Los **siervos**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los obispos"
+                },
+                {
+                  "key": "b",
+                  "label": "Los siervos",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los reyes"
+                }
+              ]
+            },
+            {
+              "key": "feudalismo-3",
+              "stem": "Ordena la pirámide feudal de arriba hacia abajo.",
+              "explanation": "Así se organizaba la **sociedad feudal**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Rey"
+                },
+                {
+                  "key": "i2",
+                  "label": "Nobles y señores feudales"
+                },
+                {
+                  "key": "i3",
+                  "label": "Caballeros"
+                },
+                {
+                  "key": "i4",
+                  "label": "Siervos"
+                }
+              ]
+            },
+            {
+              "key": "feudalismo-4",
+              "stem": "En la sociedad feudal era fácil cambiar de grupo social.",
+              "explanation": "Era una sociedad **estamental**, casi sin movilidad.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "feudalismo-5",
+              "stem": "¿Qué marca el inicio de la Edad Media?",
+              "explanation": "La caída de Roma en **476**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Revolución francesa"
+                },
+                {
+                  "key": "b",
+                  "label": "La llegada de Colón a América"
+                },
+                {
+                  "key": "c",
+                  "label": "La caída del Imperio romano de Occidente (476)",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "iglesia-y-ciudades",
+          "title": "La Iglesia y el renacer de las ciudades",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "iglesia-y-ciudades-1",
+              "stem": "¿Qué institución conservó libros antiguos en la Edad Media?",
+              "explanation": "Los monjes **copiaban** libros.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los cuarteles"
+                },
+                {
+                  "key": "b",
+                  "label": "Los monasterios",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los bancos"
+                }
+              ]
+            },
+            {
+              "key": "iglesia-y-ciudades-2",
+              "stem": "¿Qué grupo social surgió con el crecimiento de las ciudades?",
+              "explanation": "Comerciantes y artesanos: la **burguesía**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los faraones"
+                },
+                {
+                  "key": "b",
+                  "label": "Los cónsules"
+                },
+                {
+                  "key": "c",
+                  "label": "La burguesía",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "iglesia-y-ciudades-3",
+              "stem": "¿Qué efecto tuvieron las Cruzadas en la economía?",
+              "explanation": "Abrieron **rutas comerciales**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Crearon el internet"
+                },
+                {
+                  "key": "b",
+                  "label": "Aumentaron el comercio con Oriente",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Acabaron con el comercio"
+                }
+              ]
+            },
+            {
+              "key": "iglesia-y-ciudades-4",
+              "stem": "La peste negra causó la muerte de gran parte de la población europea.",
+              "explanation": "Cerca de **un tercio** de la población.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "iglesia-y-ciudades-5",
+              "stem": "¿Dónde nacieron algunas de las primeras universidades?",
+              "explanation": "En el siglo XI-XII: **Bolonia, París, Oxford**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Bolonia, París y Oxford",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Bogotá y Lima"
+                },
+                {
+                  "key": "c",
+                  "label": "Atenas y Esparta"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La Edad Media",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "edad-media-r1",
+            "stem": "¿Cómo se llamaba el territorio que un señor recibía del rey?",
+            "explanation": "El **feudo**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Feudo",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Polis"
+              },
+              {
+                "key": "c",
+                "label": "Virreinato"
+              }
+            ]
+          },
+          {
+            "key": "edad-media-r2",
+            "stem": "¿Cuáles eran los tres estamentos medievales?",
+            "explanation": "Nobleza, clero y **campesinado**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ricos, pobres y extranjeros"
+              },
+              {
+                "key": "b",
+                "label": "Nobleza, clero y campesinado",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Faraones, escribas y esclavos"
+              }
+            ]
+          },
+          {
+            "key": "edad-media-r3",
+            "stem": "La Iglesia católica fue muy poderosa en la Edad Media.",
+            "explanation": "Influía en la **vida, la educación y el arte**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "edad-media-r4",
+            "stem": "¿Qué fueron las Cruzadas?",
+            "explanation": "Expediciones **militares y religiosas**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Fiestas de la cosecha"
+              },
+              {
+                "key": "b",
+                "label": "Juegos deportivos"
+              },
+              {
+                "key": "c",
+                "label": "Expediciones militares a Tierra Santa",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "renacimiento-y-reforma",
+      "title": "Renacimiento y Reforma",
+      "lessons": [
+        {
+          "key": "renacimiento",
+          "title": "El Renacimiento",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "renacimiento-1",
+              "stem": "¿En qué país comenzó el Renacimiento?",
+              "explanation": "En **Italia**, especialmente Florencia.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Rusia"
+                },
+                {
+                  "key": "b",
+                  "label": "Italia",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Inglaterra"
+                }
+              ]
+            },
+            {
+              "key": "renacimiento-2",
+              "stem": "¿Qué propuso Copérnico?",
+              "explanation": "El **heliocentrismo**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que el Sol gira alrededor de la Luna"
+                },
+                {
+                  "key": "b",
+                  "label": "Que la Tierra es plana"
+                },
+                {
+                  "key": "c",
+                  "label": "Que la Tierra gira alrededor del Sol",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "renacimiento-3",
+              "stem": "¿Qué invento permitió difundir el conocimiento en el siglo XV?",
+              "explanation": "La **imprenta** de Gutenberg.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El teléfono"
+                },
+                {
+                  "key": "b",
+                  "label": "La radio"
+                },
+                {
+                  "key": "c",
+                  "label": "La imprenta",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "renacimiento-4",
+              "stem": "Une cada personaje con su aporte.",
+              "explanation": "Figuras del **Renacimiento**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Leonardo da Vinci",
+                  "right": "La Gioconda"
+                },
+                {
+                  "key": "p2",
+                  "left": "Galileo Galilei",
+                  "right": "observaciones con el telescopio"
+                },
+                {
+                  "key": "p3",
+                  "left": "Gutenberg",
+                  "right": "la imprenta"
+                }
+              ]
+            },
+            {
+              "key": "renacimiento-5",
+              "stem": "El humanismo puso al ser humano en el centro del conocimiento.",
+              "explanation": "Es el **antropocentrismo**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "reforma",
+          "title": "Reforma y Contrarreforma",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "reforma-1",
+              "stem": "¿Quién inició la Reforma protestante en 1517?",
+              "explanation": "**Martín Lutero**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Napoleón"
+                },
+                {
+                  "key": "b",
+                  "label": "Copérnico"
+                },
+                {
+                  "key": "c",
+                  "label": "Martín Lutero",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reforma-2",
+              "stem": "¿Qué criticaba Lutero?",
+              "explanation": "La **venta de indulgencias**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La imprenta"
+                },
+                {
+                  "key": "b",
+                  "label": "La venta de indulgencias",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los viajes de Colón"
+                }
+              ]
+            },
+            {
+              "key": "reforma-3",
+              "stem": "¿Cómo respondió la Iglesia católica?",
+              "explanation": "Con la **Contrarreforma**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Desapareciendo"
+                },
+                {
+                  "key": "b",
+                  "label": "Uniéndose a Lutero"
+                },
+                {
+                  "key": "c",
+                  "label": "Con la Contrarreforma y el Concilio de Trento",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reforma-4",
+              "stem": "¿Qué orden religiosa nació con la Contrarreforma y fundó colegios en América?",
+              "explanation": "Los **jesuitas**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los templarios"
+                },
+                {
+                  "key": "b",
+                  "label": "Los vikingos"
+                },
+                {
+                  "key": "c",
+                  "label": "Los jesuitas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reforma-5",
+              "stem": "La Reforma dividió al cristianismo occidental.",
+              "explanation": "Surgieron las **iglesias protestantes**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Renacimiento y Reforma",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "renacimiento-y-reforma-r1",
+            "stem": "¿Qué significa \"antropocentrismo\"?",
+            "explanation": "El **ser humano** como centro.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Dios como centro"
+              },
+              {
+                "key": "b",
+                "label": "La Tierra como centro"
+              },
+              {
+                "key": "c",
+                "label": "El ser humano como centro",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "renacimiento-y-reforma-r2",
+            "stem": "¿Qué teoría reemplazó la idea de que la Tierra era el centro del universo?",
+            "explanation": "El **heliocentrismo**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El mercantilismo"
+              },
+              {
+                "key": "b",
+                "label": "El heliocentrismo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El feudalismo"
+              }
+            ]
+          },
+          {
+            "key": "renacimiento-y-reforma-r3",
+            "stem": "¿En qué año publicó Lutero sus 95 tesis?",
+            "explanation": "En **1517**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1517",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "1789"
+              },
+              {
+                "key": "c",
+                "label": "1492"
+              }
+            ]
+          },
+          {
+            "key": "renacimiento-y-reforma-r4",
+            "stem": "La imprenta hizo que los libros fueran más accesibles.",
+            "explanation": "Abarató y multiplicó los **libros**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "expansion-europea-y-america",
+      "title": "Expansión europea y América",
+      "lessons": [
+        {
+          "key": "expansion-europea",
+          "title": "Causas y consecuencias",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "expansion-europea-1",
+              "stem": "¿Cuáles fueron causas de la expansión europea? (marca todas)",
+              "explanation": "El cambio climático actual no tiene relación.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Avances en navegación",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Escapar del calentamiento global"
+                },
+                {
+                  "key": "c",
+                  "label": "Buscar rutas hacia Asia",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Acumular oro y plata",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "expansion-europea-2",
+              "stem": "¿Qué fue el intercambio colombino?",
+              "explanation": "Fue un **intercambio** biológico y cultural.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un tratado de paz"
+                },
+                {
+                  "key": "b",
+                  "label": "Una moneda"
+                },
+                {
+                  "key": "c",
+                  "label": "El paso de plantas, animales y enfermedades entre América y Europa",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "expansion-europea-3",
+              "stem": "¿Qué alimento llegó de América a Europa?",
+              "explanation": "La **papa** es americana.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El trigo"
+                },
+                {
+                  "key": "b",
+                  "label": "La papa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La uva"
+                }
+              ]
+            },
+            {
+              "key": "expansion-europea-4",
+              "stem": "¿Qué instrumento ayudó a la navegación?",
+              "explanation": "La **brújula**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La brújula",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El telégrafo"
+                },
+                {
+                  "key": "c",
+                  "label": "El microscopio"
+                }
+              ]
+            },
+            {
+              "key": "expansion-europea-5",
+              "stem": "El mercantilismo consideraba que la riqueza dependía de acumular metales preciosos.",
+              "explanation": "Por eso la búsqueda de **oro y plata**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "geografia-de-america",
+          "title": "Geografía de América",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "geografia-de-america-1",
+              "stem": "¿Cuál es la cordillera más larga del mundo?",
+              "explanation": "Los **Andes**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El Himalaya"
+                },
+                {
+                  "key": "b",
+                  "label": "Los Andes",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los Alpes"
+                }
+              ]
+            },
+            {
+              "key": "geografia-de-america-2",
+              "stem": "¿Cuál es el río más caudaloso del mundo?",
+              "explanation": "El **Amazonas**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El Nilo"
+                },
+                {
+                  "key": "b",
+                  "label": "El Amazonas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El Misisipi"
+                }
+              ]
+            },
+            {
+              "key": "geografia-de-america-3",
+              "stem": "¿Dónde está el desierto más árido del mundo?",
+              "explanation": "En **Atacama**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En Atacama (Chile)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En México"
+                },
+                {
+                  "key": "c",
+                  "label": "En La Guajira"
+                }
+              ]
+            },
+            {
+              "key": "geografia-de-america-4",
+              "stem": "Une cada río con el país o región por donde pasa principalmente.",
+              "explanation": "Grandes ríos de **América**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Misisipi",
+                  "right": "Estados Unidos"
+                },
+                {
+                  "key": "p2",
+                  "left": "Orinoco",
+                  "right": "Venezuela y Colombia"
+                },
+                {
+                  "key": "p3",
+                  "left": "Paraná",
+                  "right": "Argentina, Brasil y Paraguay"
+                }
+              ]
+            },
+            {
+              "key": "geografia-de-america-5",
+              "stem": "La población americana es resultado de la mezcla de muchos pueblos.",
+              "explanation": "Indígenas, europeos, **africanos** y asiáticos.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Expansión europea y América",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "expansion-europea-y-america-r1",
+            "stem": "¿Qué animal llegó de Europa a América?",
+            "explanation": "El **caballo** no existía en América antes de 1492.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El jaguar"
+              },
+              {
+                "key": "b",
+                "label": "La llama"
+              },
+              {
+                "key": "c",
+                "label": "El caballo",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "expansion-europea-y-america-r2",
+            "stem": "¿Qué tipo de barco usaron los exploradores?",
+            "explanation": "La **carabela**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El trasatlántico de vapor"
+              },
+              {
+                "key": "b",
+                "label": "El submarino"
+              },
+              {
+                "key": "c",
+                "label": "La carabela",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "expansion-europea-y-america-r3",
+            "stem": "¿En qué zona de América está Colombia?",
+            "explanation": "En **Suramérica**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Suramérica",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Centroamérica"
+              },
+              {
+                "key": "c",
+                "label": "Norteamérica"
+              }
+            ]
+          },
+          {
+            "key": "expansion-europea-y-america-r4",
+            "stem": "El intercambio colombino solo trajo beneficios a los pueblos indígenas.",
+            "explanation": "También trajo **enfermedades** y sometimiento.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "derechos-humanos",
+      "title": "Derechos humanos",
+      "lessons": [
+        {
+          "key": "declaracion-universal",
+          "title": "La Declaración Universal",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "declaracion-universal-1",
+              "stem": "¿En qué año se aprobó la Declaración Universal de los Derechos Humanos?",
+              "explanation": "En **1948**, por la ONU.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1789"
+                },
+                {
+                  "key": "b",
+                  "label": "1991"
+                },
+                {
+                  "key": "c",
+                  "label": "1948",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "declaracion-universal-2",
+              "stem": "¿Qué significa que los derechos humanos son universales?",
+              "explanation": "Son para **todas las personas**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que solo valen en Europa"
+                },
+                {
+                  "key": "b",
+                  "label": "Que son para todas las personas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Que se compran"
+                }
+              ]
+            },
+            {
+              "key": "declaracion-universal-3",
+              "stem": "¿Qué significa \"inalienables\"?",
+              "explanation": "No se pueden **quitar ni vender**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que cambian cada año"
+                },
+                {
+                  "key": "b",
+                  "label": "Que solo los tienen los adultos"
+                },
+                {
+                  "key": "c",
+                  "label": "Que no se pueden quitar ni renunciar a ellos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "declaracion-universal-4",
+              "stem": "¿Cuáles son derechos humanos? (marca todos)",
+              "explanation": "Pagar impuestos es un **deber** ciudadano.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "A la libertad de expresión",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "A no pagar impuestos nunca"
+                },
+                {
+                  "key": "c",
+                  "label": "A la educación",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "A la vida",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "declaracion-universal-5",
+              "stem": "La Declaración Universal fue aprobada después de la Segunda Guerra Mundial.",
+              "explanation": "Como respuesta a los **horrores** de la guerra.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "derechos-y-deberes",
+          "title": "Derechos y deberes",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "derechos-y-deberes-1",
+              "stem": "¿Qué entidad colombiana promueve y protege los derechos humanos?",
+              "explanation": "La **Defensoría del Pueblo**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Registraduría"
+                },
+                {
+                  "key": "b",
+                  "label": "El Banco de la República"
+                },
+                {
+                  "key": "c",
+                  "label": "La Defensoría del Pueblo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "derechos-y-deberes-2",
+              "stem": "Un estudiante dice: \"Tengo derecho a la libre expresión, así que puedo insultar a mis compañeros\". ¿Qué está mal?",
+              "explanation": "Los derechos tienen **límites** en los derechos de otros.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Nada, tiene razón."
+                },
+                {
+                  "key": "b",
+                  "label": "Que los estudiantes no tienen derechos."
+                },
+                {
+                  "key": "c",
+                  "label": "Ignora el deber de respetar la dignidad de los demás.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "derechos-y-deberes-3",
+              "stem": "Clasifica cada frase.",
+              "explanation": "Derechos y **deberes** van juntos.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Recibir educación",
+                  "right": "derecho"
+                },
+                {
+                  "key": "p2",
+                  "left": "Cuidar el ambiente",
+                  "right": "deber"
+                }
+              ]
+            },
+            {
+              "key": "derechos-y-deberes-4",
+              "stem": "Mis derechos terminan donde empiezan los derechos de los demás.",
+              "explanation": "Es un principio de **convivencia**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "derechos-y-deberes-5",
+              "stem": "¿Cuál es un deber ciudadano?",
+              "explanation": "**Participar** es un deber.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Destruir lo público"
+                },
+                {
+                  "key": "b",
+                  "label": "Participar en la vida de la comunidad",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Discriminar a otros"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Derechos humanos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "derechos-humanos-r1",
+            "stem": "¿Qué organización aprobó la Declaración Universal de los Derechos Humanos?",
+            "explanation": "La **ONU**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La ONU",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La OEA únicamente"
+              },
+              {
+                "key": "c",
+                "label": "La FIFA"
+              }
+            ]
+          },
+          {
+            "key": "derechos-humanos-r2",
+            "stem": "¿Qué día se conmemoran los derechos humanos?",
+            "explanation": "El **10 de diciembre**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "20 de julio"
+              },
+              {
+                "key": "b",
+                "label": "10 de diciembre",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "7 de agosto"
+              }
+            ]
+          },
+          {
+            "key": "derechos-humanos-r3",
+            "stem": "Los derechos humanos solo pertenecen a los ciudadanos de algunos países.",
+            "explanation": "Son **universales**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "derechos-humanos-r4",
+            "stem": "¿Qué implica tener derechos?",
+            "explanation": "Derechos y **deberes** van juntos.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "También respetar los derechos de los demás",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "No tener deberes"
+              },
+              {
+                "key": "c",
+                "label": "Hacer lo que uno quiera"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 7.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué sistema organizó la sociedad medieval en señores y vasallos?",
+        "explanation": "El **feudalismo**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La democracia"
+          },
+          {
+            "key": "b",
+            "label": "El capitalismo"
+          },
+          {
+            "key": "c",
+            "label": "El feudalismo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué grupo surgió en las ciudades medievales?",
+        "explanation": "La **burguesía**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Los faraones"
+          },
+          {
+            "key": "b",
+            "label": "La burguesía",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Los encomenderos"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué movimiento recuperó el saber de Grecia y Roma?",
+        "explanation": "El **Renacimiento**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Renacimiento",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La Contrarreforma"
+          },
+          {
+            "key": "c",
+            "label": "El feudalismo"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Quién pintó la Gioconda?",
+        "explanation": "**Leonardo da Vinci**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Galileo"
+          },
+          {
+            "key": "b",
+            "label": "Miguel Ángel"
+          },
+          {
+            "key": "c",
+            "label": "Leonardo da Vinci",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué hecho dividió al cristianismo occidental en el siglo XVI?",
+        "explanation": "La **Reforma**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Reforma protestante",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Las Cruzadas"
+          },
+          {
+            "key": "c",
+            "label": "La peste negra"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué buscaban los europeos con la expansión del siglo XV?",
+        "explanation": "Rutas a Asia y **metales preciosos**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Escapar de la Revolución industrial"
+          },
+          {
+            "key": "b",
+            "label": "Nuevas rutas comerciales y riquezas",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Fundar la ONU"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué alimento llegó de Europa a América?",
+        "explanation": "El **trigo**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El cacao"
+          },
+          {
+            "key": "b",
+            "label": "El trigo",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El maíz"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué río es el más caudaloso del mundo?",
+        "explanation": "El **Amazonas**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Amazonas",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El Nilo"
+          },
+          {
+            "key": "c",
+            "label": "El Magdalena"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué característica tienen los derechos humanos?",
+        "explanation": "Son **universales e inalienables**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Solo valen en tiempos de paz"
+          },
+          {
+            "key": "b",
+            "label": "Son universales e inalienables",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Se venden"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué entidad vela por los derechos humanos en Colombia?",
+        "explanation": "La **Defensoría del Pueblo**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Congreso"
+          },
+          {
+            "key": "b",
+            "label": "La Federación de Cafeteros"
+          },
+          {
+            "key": "c",
+            "label": "La Defensoría del Pueblo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "La peste negra ocurrió en el siglo XIV.",
+        "explanation": "Entre **1347 y 1351**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-12",
+        "stem": "Ordena estos periodos históricos.",
+        "explanation": "Antigüedad → Edad Media → **Renacimiento**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Antigüedad"
+          },
+          {
+            "key": "i2",
+            "label": "Edad Media"
+          },
+          {
+            "key": "i3",
+            "label": "Renacimiento"
+          }
+        ]
+      }
+    ]
+  }
+}

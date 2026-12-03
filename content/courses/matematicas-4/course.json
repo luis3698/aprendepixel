@@ -1,0 +1,913 @@
+{
+  "slug": "matematicas-4",
+  "title": "Matemáticas 4.º: Grandes números y fracciones",
+  "summary": "Números hasta 999.999, multiplicación de dos cifras, división con residuo, fracciones equivalentes, área, ángulos y promedio.",
+  "description": "Un curso para **4.º** que trabaja con números grandes, multiplica por dos cifras, divide aunque sobre algo, compara fracciones y mide superficies, ángulos y datos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **4.º**. Tiene 50 actividades.",
+  "area": "matematicas",
+  "grades": [
+    4
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-3"
+  ],
+  "objectives": [
+    "Leer y comparar números hasta 999.999.",
+    "Multiplicar por dos cifras y dividir con residuo.",
+    "Encontrar fracciones equivalentes y compararlas.",
+    "Calcular perímetros y áreas, y clasificar ángulos.",
+    "Hallar el promedio y la moda de un conjunto de datos."
+  ],
+  "glossary": [
+    {
+      "term": "residuo",
+      "definition": "Lo que sobra en una división que no es exacta."
+    },
+    {
+      "term": "fracciones equivalentes",
+      "definition": "Fracciones que representan la misma cantidad: 1/2 = 2/4."
+    },
+    {
+      "term": "área",
+      "definition": "Medida de la superficie de una figura, en unidades cuadradas."
+    },
+    {
+      "term": "promedio",
+      "definition": "Suma de los datos dividida entre la cantidad de datos."
+    }
+  ],
+  "modules": [
+    {
+      "key": "numeros-grandes",
+      "title": "Números grandes",
+      "lessons": [
+        {
+          "key": "hasta-999999",
+          "title": "Miles y centenas de mil",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "hasta-999999-1",
+              "stem": "¿Cuánto vale la cifra 0 en el número 760.421? (está en las unidades de mil)",
+              "explanation": "En 760.421, el 0 está en las unidades de mil: vale **0**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 0,
+              "tolerance": 0
+            },
+            {
+              "key": "hasta-999999-2",
+              "stem": "¿Qué símbolo va en el espacio?  44.365 __ 737.720",
+              "explanation": "44.365 < 737.720. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "<",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "="
+                },
+                {
+                  "key": "c",
+                  "label": ">"
+                }
+              ]
+            },
+            {
+              "key": "hasta-999999-3",
+              "stem": "¿Cuánto vale la cifra 5 en el número 342.534? (está en las centenas)",
+              "explanation": "En 342.534, el 5 está en las centenas: vale **500**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 500,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "redondear-y-estimar",
+          "title": "Comparar y ordenar",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "redondear-y-estimar-1",
+              "stem": "¿Qué símbolo va en el espacio?  301.874 __ 773.168",
+              "explanation": "301.874 < 773.168. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "<",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "="
+                },
+                {
+                  "key": "c",
+                  "label": ">"
+                }
+              ]
+            },
+            {
+              "key": "redondear-y-estimar-2",
+              "stem": "¿Cuánto vale la cifra 0 en el número 60.573? (está en las unidades de mil)",
+              "explanation": "En 60.573, el 0 está en las unidades de mil: vale **0**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 0,
+              "tolerance": 0
+            },
+            {
+              "key": "redondear-y-estimar-3",
+              "stem": "¿Qué símbolo va en el espacio?  514.445 __ 514.445",
+              "explanation": "514.445 = 514.445. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "<"
+                },
+                {
+                  "key": "b",
+                  "label": ">"
+                },
+                {
+                  "key": "c",
+                  "label": "=",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Números grandes",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "numeros-grandes-r1",
+            "stem": "¿Cuánto vale la cifra 9 en el número 193.227? (está en las decenas de mil)",
+            "explanation": "En 193.227, el 9 está en las decenas de mil: vale **90.000**.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 90000,
+            "tolerance": 0
+          },
+          {
+            "key": "numeros-grandes-r2",
+            "stem": "¿Qué símbolo va en el espacio?  321.896 __ 461.665",
+            "explanation": "321.896 < 461.665. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": ">"
+              },
+              {
+                "key": "b",
+                "label": "="
+              },
+              {
+                "key": "c",
+                "label": "<",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "numeros-grandes-r3",
+            "stem": "¿Cuánto vale la cifra 0 en el número 147.410? (está en las unidades)",
+            "explanation": "En 147.410, el 0 está en las unidades: vale **0**.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 0,
+            "tolerance": 0
+          },
+          {
+            "key": "numeros-grandes-r4",
+            "stem": "¿Qué símbolo va en el espacio?  985.913 __ 896.173",
+            "explanation": "985.913 > 896.173. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "<"
+              },
+              {
+                "key": "b",
+                "label": ">",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "="
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "multiplicar-y-dividir",
+      "title": "Multiplicación y división",
+      "lessons": [
+        {
+          "key": "multiplicar-dos-cifras",
+          "title": "Multiplicar por dos cifras",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "multiplicar-dos-cifras-1",
+              "stem": "Una caja trae 72 mangos. ¿Cuántos hay en 47 cajas?",
+              "explanation": "72 × 47 = **3.384**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 3384,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-dos-cifras-2",
+              "stem": "Resuelve: 262 × 7",
+              "explanation": "262 × 7 = **1.834**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 1834,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-dos-cifras-3",
+              "stem": "Una caja trae 94 colores. ¿Cuántos hay en 79 cajas?",
+              "explanation": "94 × 79 = **7.426**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7426,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "division-con-residuo",
+          "title": "Cuando sobra algo: el residuo",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "division-con-residuo-1",
+              "stem": "Se empacan 471 buñuelos en bolsas de 7. ¿Cuántas bolsas se llenan completas?",
+              "explanation": "471 ÷ 7 = 67 y sobran 2, porque 67 × 7 + 2 = 471. Respuesta: **67**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 67,
+              "tolerance": 0
+            },
+            {
+              "key": "division-con-residuo-2",
+              "stem": "Resuelve: 504 ÷ 9",
+              "explanation": "504 ÷ 9 = **56**. Comprueba: 56 × 9 = 504.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 56,
+              "tolerance": 0
+            },
+            {
+              "key": "division-con-residuo-3",
+              "stem": "Se empacan 75 cuadernos en bolsas de 8. ¿Cuántas bolsas se llenan completas?",
+              "explanation": "75 ÷ 8 = 9 y sobran 3, porque 9 × 8 + 3 = 75. Respuesta: **9**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 9,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Multiplicación y división",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "multiplicar-y-dividir-r1",
+            "stem": "Una caja trae 71 borradores. ¿Cuántos hay en 48 cajas?",
+            "explanation": "71 × 48 = **3.408**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 3408,
+            "tolerance": 0
+          },
+          {
+            "key": "multiplicar-y-dividir-r2",
+            "stem": "Se empacan 311 borradores en bolsas de 3. ¿Cuántos sobran?",
+            "explanation": "311 ÷ 3 = 103 y sobran 2, porque 103 × 3 + 2 = 311. Respuesta: **2**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2,
+            "tolerance": 0
+          },
+          {
+            "key": "multiplicar-y-dividir-r3",
+            "stem": "Resuelve: 93 × 30",
+            "explanation": "93 × 30 = **2.790**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2790,
+            "tolerance": 0
+          },
+          {
+            "key": "multiplicar-y-dividir-r4",
+            "stem": "Se empacan 402 libros en bolsas de 5. ¿Cuántos sobran?",
+            "explanation": "402 ÷ 5 = 80 y sobran 2, porque 80 × 5 + 2 = 402. Respuesta: **2**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "fracciones",
+      "title": "Fracciones",
+      "lessons": [
+        {
+          "key": "fracciones-equivalentes",
+          "title": "Fracciones equivalentes",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "fracciones-equivalentes-1",
+              "stem": "Completa la fracción equivalente: 1/2 = ?/8",
+              "explanation": "Se multiplica numerador y denominador por 4: 1/2 = **4**/8.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "fracciones-equivalentes-2",
+              "stem": "Ubica 1/4 en la recta numérica.",
+              "explanation": "1/4 = 0,25: cuenta 1 saltos de 1/4 desde el 0.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "number_line",
+                "min": 0,
+                "max": 2,
+                "step": 0.25,
+                "labelEvery": 4,
+                "fractions": true
+              },
+              "type": "numeric",
+              "value": 0.25,
+              "tolerance": 0.0001
+            },
+            {
+              "key": "fracciones-equivalentes-3",
+              "stem": "¿Cuánto es 4/6 de 36?",
+              "explanation": "36 ÷ 6 = 6 (una parte); 4 partes: 6 × 4 = **24**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 24,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "comparar-fracciones",
+          "title": "Comparar fracciones",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "comparar-fracciones-1",
+              "stem": "¿Cuál fracción es mayor: 1/4 o 2/3?",
+              "explanation": "Con denominador común 12: 1/4 = 3/12 y 2/3 = 8/12. Mayor: **2/3**.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Son iguales"
+                },
+                {
+                  "key": "b",
+                  "label": "1/4"
+                },
+                {
+                  "key": "c",
+                  "label": "2/3",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "comparar-fracciones-2",
+              "stem": "Completa la fracción equivalente: 2/4 = ?/16",
+              "explanation": "Se multiplica numerador y denominador por 4: 2/4 = **8**/16.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0
+            },
+            {
+              "key": "comparar-fracciones-3",
+              "stem": "¿Cuál fracción es mayor: 2/6 o 3/4?",
+              "explanation": "Con denominador común 24: 2/6 = 8/24 y 3/4 = 18/24. Mayor: **3/4**.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2/6"
+                },
+                {
+                  "key": "b",
+                  "label": "3/4",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Son iguales"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fracciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fracciones-r1",
+            "stem": "¿Cuál fracción es mayor: 2/3 o 1/8?",
+            "explanation": "Con denominador común 24: 2/3 = 16/24 y 1/8 = 3/24. Mayor: **2/3**.",
+            "difficulty": 2,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "2/3",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "1/8"
+              },
+              {
+                "key": "c",
+                "label": "Son iguales"
+              }
+            ]
+          },
+          {
+            "key": "fracciones-r2",
+            "stem": "Completa la fracción equivalente: 3/4 = ?/12",
+            "explanation": "Se multiplica numerador y denominador por 3: 3/4 = **9**/12.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 9,
+            "tolerance": 0
+          },
+          {
+            "key": "fracciones-r3",
+            "stem": "¿Cuánto es 3/8 de 24?",
+            "explanation": "24 ÷ 8 = 3 (una parte); 3 partes: 3 × 3 = **9**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 9,
+            "tolerance": 0
+          },
+          {
+            "key": "fracciones-r4",
+            "stem": "¿Cuál fracción es mayor: 1/2 o 3/4?",
+            "explanation": "Con denominador común 8: 1/2 = 4/8 y 3/4 = 6/8. Mayor: **3/4**.",
+            "difficulty": 3,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Son iguales"
+              },
+              {
+                "key": "b",
+                "label": "1/2"
+              },
+              {
+                "key": "c",
+                "label": "3/4",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "geometria-y-datos",
+      "title": "Geometría y datos",
+      "lessons": [
+        {
+          "key": "area-y-angulos",
+          "title": "Área, perímetro y ángulos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "area-y-angulos-1",
+              "stem": "Un patio rectangular mide 5 m por 11 m. ¿Cuál es su área?",
+              "explanation": "Área = largo × ancho = 5 × 11 = **55 m²**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 55,
+              "tolerance": 0,
+              "unit": "m²"
+            },
+            {
+              "key": "area-y-angulos-2",
+              "stem": "Un rectángulo mide 18 cm de largo y 18 cm de ancho. ¿Cuál es su perímetro?",
+              "explanation": "Perímetro = suma de todos los lados: 18 + 18 + 18 + 18 = **72 cm**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 72,
+              "tolerance": 0,
+              "unit": "cm"
+            },
+            {
+              "key": "area-y-angulos-3",
+              "stem": "Un ángulo mide 45°. ¿De qué tipo es?",
+              "explanation": "Agudo < 90°, recto = 90°, obtuso entre 90° y 180°, llano = 180°. Este es **agudo**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Llano"
+                },
+                {
+                  "key": "b",
+                  "label": "Recto"
+                },
+                {
+                  "key": "c",
+                  "label": "Obtuso"
+                },
+                {
+                  "key": "d",
+                  "label": "Agudo",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "promedio-y-moda",
+          "title": "Promedio y moda",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "promedio-y-moda-1",
+              "stem": "Los puntajes de Salomé en 4 pruebas fueron 5, 9, 5, 1. ¿Cuál es el promedio?",
+              "explanation": "Suma: 20; dividido entre 4: **5**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 5,
+              "tolerance": 0
+            },
+            {
+              "key": "promedio-y-moda-2",
+              "stem": "¿Cuál es la moda de estos datos? 4, 9, 7, 7, 7, 6",
+              "explanation": "La moda es el dato que más se repite: **7** (aparece 3 veces).",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            },
+            {
+              "key": "promedio-y-moda-3",
+              "stem": "La gráfica muestra la fruta favorita de un curso. ¿Cuál fue la más votada?",
+              "explanation": "La barra más alta es la de **Mora**, con 5 votos.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "bar_chart",
+                "title": "Fruta favorita",
+                "unit": "votos",
+                "max": 10,
+                "step": 1,
+                "bars": [
+                  {
+                    "label": "Banano",
+                    "value": 2
+                  },
+                  {
+                    "label": "Mango",
+                    "value": 3
+                  },
+                  {
+                    "label": "Mora",
+                    "value": 5
+                  },
+                  {
+                    "label": "Lulo",
+                    "value": 3
+                  }
+                ]
+              },
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mora",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Lulo"
+                },
+                {
+                  "key": "c",
+                  "label": "Mango"
+                },
+                {
+                  "key": "d",
+                  "label": "Banano"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Geometría y datos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "geometria-y-datos-r1",
+            "stem": "Un patio rectangular mide 25 m por 8 m. ¿Cuál es su área?",
+            "explanation": "Área = largo × ancho = 25 × 8 = **200 m²**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 200,
+            "tolerance": 0,
+            "unit": "m²"
+          },
+          {
+            "key": "geometria-y-datos-r2",
+            "stem": "Un ángulo mide 120°. ¿De qué tipo es?",
+            "explanation": "Agudo < 90°, recto = 90°, obtuso entre 90° y 180°, llano = 180°. Este es **obtuso**.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Llano"
+              },
+              {
+                "key": "b",
+                "label": "Recto"
+              },
+              {
+                "key": "c",
+                "label": "Agudo"
+              },
+              {
+                "key": "d",
+                "label": "Obtuso",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "geometria-y-datos-r3",
+            "stem": "Los puntajes de Jerónimo en 4 pruebas fueron 7, 1, 2, 10. ¿Cuál es el promedio?",
+            "explanation": "Suma: 20; dividido entre 4: **5**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 5,
+            "tolerance": 0
+          },
+          {
+            "key": "geometria-y-datos-r4",
+            "stem": "¿Cuál es la moda de estos datos? 8, 6, 7, 8, 6, 5, 6",
+            "explanation": "La moda es el dato que más se repite: **6** (aparece 3 veces).",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 6,
+            "tolerance": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 4.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Cuánto vale la cifra 1 en el número 411.228? (está en las decenas de mil)",
+        "explanation": "En 411.228, el 1 está en las decenas de mil: vale **10.000**.",
+        "difficulty": 2,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 10000,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Resuelve: 38 × 21",
+        "explanation": "38 × 21 = **798**. Multiplica por partes: unidades, decenas… y suma los resultados.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 798,
+        "tolerance": 0
+      },
+      {
+        "key": "final-3",
+        "stem": "Se empacan 217 dulces en bolsas de 6. ¿Cuántos sobran?",
+        "explanation": "217 ÷ 6 = 36 y sobran 1, porque 36 × 6 + 1 = 217. Respuesta: **1**.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 1,
+        "tolerance": 0
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa la fracción equivalente: 3/5 = ?/10",
+        "explanation": "Se multiplica numerador y denominador por 2: 3/5 = **6**/10.",
+        "difficulty": 2,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 6,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuál fracción es mayor: 2/4 o 5/8?",
+        "explanation": "Con denominador común 32: 2/4 = 16/32 y 5/8 = 20/32. Mayor: **5/8**.",
+        "difficulty": 2,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "5/8",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "2/4"
+          },
+          {
+            "key": "c",
+            "label": "Son iguales"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Un patio rectangular mide 6 m por 5 m. ¿Cuál es su área?",
+        "explanation": "Área = largo × ancho = 6 × 5 = **30 m²**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 30,
+        "tolerance": 0,
+        "unit": "m²"
+      },
+      {
+        "key": "final-7",
+        "stem": "Un ángulo mide 110°. ¿De qué tipo es?",
+        "explanation": "Agudo < 90°, recto = 90°, obtuso entre 90° y 180°, llano = 180°. Este es **obtuso**.",
+        "difficulty": 3,
+        "competency": "MAT-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Llano"
+          },
+          {
+            "key": "b",
+            "label": "Recto"
+          },
+          {
+            "key": "c",
+            "label": "Obtuso",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Agudo"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Los puntajes de Antonella en 4 pruebas fueron 1, 10, 1, 4. ¿Cuál es el promedio?",
+        "explanation": "Suma: 16; dividido entre 4: **4**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 4,
+        "tolerance": 0
+      },
+      {
+        "key": "final-9",
+        "stem": "Un terreno de 12 m × 9 m se quiere cercar. ¿Qué se debe calcular?",
+        "explanation": "Cercar es rodear el borde: se calcula el **perímetro**, 2 × (12 + 9) = 42 m.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El promedio"
+          },
+          {
+            "key": "b",
+            "label": "El área"
+          },
+          {
+            "key": "c",
+            "label": "El perímetro",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "El volumen"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "En una división, el residuo puede ser mayor que el divisor.",
+        "explanation": "Si el residuo fuera mayor o igual que el divisor, todavía se podría repartir una vez más. El residuo siempre es **menor**.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": false
+      }
+    ]
+  }
+}

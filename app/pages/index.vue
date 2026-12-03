@@ -12,7 +12,6 @@ const benefits = [
   { icon: 'trophy', title: 'Puntajes destacados', text: 'Participa con un alias, solo si tú quieres. Tu privacidad va primero.' },
 ] as const
 
-const bands = ['1.º a 3.º', '4.º a 5.º', '6.º a 8.º', '9.º a 11.º']
 </script>
 
 <template>
@@ -46,7 +45,7 @@ const bands = ['1.º a 3.º', '4.º a 5.º', '6.º a 8.º', '9.º a 11.º']
     <section aria-labelledby="areas-title" class="flex flex-col gap-6">
       <div>
         <h2 id="areas-title" class="pixel-title text-base sm:text-lg">5 mundos para explorar</h2>
-        <p class="mt-2 text-muted">Cada área es un mundo con cursos para {{ bands.join(', ') }} grado.</p>
+        <p class="mt-2 text-muted">Cada área es un mundo con un curso para cada grado, de 1.º a 11.º, que sube de nivel año a año.</p>
       </div>
       <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         <li v-for="area in AREAS" :key="area.code" class="pixel-frame flex flex-col gap-2 p-4" :style="{ borderTopColor: area.color, borderTopWidth: '6px' }">

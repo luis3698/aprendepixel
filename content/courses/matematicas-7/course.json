@@ -1,0 +1,903 @@
+{
+  "slug": "matematicas-7",
+  "title": "Matemáticas 7.º: Enteros, proporciones y ecuaciones",
+  "summary": "Números enteros, proporcionalidad directa e inversa, porcentajes de aumento y descuento, ecuaciones, círculo y medidas de tendencia central.",
+  "description": "Un curso para **7.º** que amplía los números a los **enteros** (temperaturas, deudas, alturas), razona con proporciones y porcentajes de la vida diaria, resuelve las primeras **ecuaciones** y trabaja el círculo y la mediana.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **7.º**. Tiene 68 actividades.",
+  "area": "matematicas",
+  "grades": [
+    7
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-6"
+  ],
+  "objectives": [
+    "Sumar, restar y multiplicar números enteros.",
+    "Distinguir y resolver problemas de proporcionalidad directa e inversa.",
+    "Calcular aumentos y descuentos porcentuales.",
+    "Resolver ecuaciones lineales sencillas.",
+    "Calcular el área del círculo, la media y la mediana."
+  ],
+  "glossary": [
+    {
+      "term": "número entero",
+      "definition": "Números positivos, negativos y el cero: …, −2, −1, 0, 1, 2, …"
+    },
+    {
+      "term": "valor absoluto",
+      "definition": "Distancia de un número al cero; |−5| = 5."
+    },
+    {
+      "term": "proporcionalidad inversa",
+      "definition": "Cuando una cantidad aumenta, la otra disminuye en la misma proporción."
+    },
+    {
+      "term": "ecuación",
+      "definition": "Igualdad con una incógnita cuyo valor se busca."
+    }
+  ],
+  "modules": [
+    {
+      "key": "numeros-enteros",
+      "title": "Números enteros",
+      "lessons": [
+        {
+          "key": "sumar-restar-enteros",
+          "title": "Sumar y restar enteros",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "sumar-restar-enteros-1",
+              "stem": "Resuelve: 19 + (−18)",
+              "explanation": "Signos distintos: se restan y queda el signo del de mayor valor absoluto: **1**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "sumar-restar-enteros-2",
+              "stem": "Resuelve: 2 − (−13)",
+              "explanation": "Restar es sumar el opuesto: 2 + 13 = **15**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 15,
+              "tolerance": 0
+            },
+            {
+              "key": "sumar-restar-enteros-3",
+              "stem": "En el páramo la temperatura era 0 °C y subió 5 °C. ¿Cuál es la nueva temperatura?",
+              "explanation": "0 + 5 = **5 °C**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 5,
+              "tolerance": 0,
+              "unit": "°C"
+            },
+            {
+              "key": "sumar-restar-enteros-4",
+              "stem": "Resuelve: (−19) + (−7)",
+              "explanation": "Signos iguales: se suman y se deja el signo: **−26**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -26,
+              "tolerance": 0
+            },
+            {
+              "key": "sumar-restar-enteros-5",
+              "stem": "Resuelve: (−3) − 9",
+              "explanation": "Restar es sumar el opuesto: (−3) + (−9) = **−12**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -12,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "multiplicar-enteros",
+          "title": "Multiplicar enteros",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "multiplicar-enteros-1",
+              "stem": "Resuelve: 4 × (−11)",
+              "explanation": "Ley de signos: distintos dan −. Resultado: **−44**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -44,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-enteros-2",
+              "stem": "Resuelve: 13 + 18",
+              "explanation": "Signos iguales: se suman y se deja el signo: **31**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 31,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-enteros-3",
+              "stem": "Resuelve: 8 × (−1)",
+              "explanation": "Ley de signos: distintos dan −. Resultado: **−8**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -8,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-enteros-4",
+              "stem": "Resuelve: 7 + (−5)",
+              "explanation": "Signos distintos: se restan y queda el signo del de mayor valor absoluto: **2**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "multiplicar-enteros-5",
+              "stem": "Resuelve: 8 × (−9)",
+              "explanation": "Ley de signos: distintos dan −. Resultado: **−72**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -72,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Números enteros",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "numeros-enteros-r1",
+            "stem": "Resuelve: 10 + 1",
+            "explanation": "Signos iguales: se suman y se deja el signo: **11**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 11,
+            "tolerance": 0
+          },
+          {
+            "key": "numeros-enteros-r2",
+            "stem": "Resuelve: (−13) − (−1)",
+            "explanation": "Restar es sumar el opuesto: (−13) + 1 = **−12**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -12,
+            "tolerance": 0
+          },
+          {
+            "key": "numeros-enteros-r3",
+            "stem": "Resuelve: (−7) × (−2)",
+            "explanation": "Ley de signos: iguales dan +. Resultado: **14**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 14,
+            "tolerance": 0
+          },
+          {
+            "key": "numeros-enteros-r4",
+            "stem": "En el páramo la temperatura era 5 °C y bajó 11 °C. ¿Cuál es la nueva temperatura?",
+            "explanation": "5 − 11 = **−6 °C**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -6,
+            "tolerance": 0,
+            "unit": "°C"
+          }
+        ]
+      }
+    },
+    {
+      "key": "proporcionalidad",
+      "title": "Proporcionalidad",
+      "lessons": [
+        {
+          "key": "directa-e-inversa",
+          "title": "Directa e inversa",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "directa-e-inversa-1",
+              "stem": "Si 4 cuadernos cuestan $10.000, ¿cuánto cuestan 10 cuadernos?",
+              "explanation": "Cada cuaderno cuesta $10.000 ÷ 4 = $2.500; 10 cuestan **$25.000**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 25000,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "directa-e-inversa-2",
+              "stem": "3 pintores tardan 6 días en pintar un colegio. ¿Cuántos días tardarían 6 pintores trabajando al mismo ritmo?",
+              "explanation": "Es proporcionalidad inversa: 3 × 6 = 18 días-pintor; 18 ÷ 6 = **3 días**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0,
+              "unit": "días"
+            },
+            {
+              "key": "directa-e-inversa-3",
+              "stem": "Si 4 cuadernos cuestan $18.000, ¿cuánto cuestan 12 cuadernos?",
+              "explanation": "Cada cuaderno cuesta $18.000 ÷ 4 = $4.500; 12 cuestan **$54.000**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 54000,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "directa-e-inversa-4",
+              "stem": "2 pintores tardan 12 días en pintar un colegio. ¿Cuántos días tardarían 12 pintores trabajando al mismo ritmo?",
+              "explanation": "Es proporcionalidad inversa: 2 × 12 = 24 días-pintor; 24 ÷ 12 = **2 días**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0,
+              "unit": "días"
+            },
+            {
+              "key": "directa-e-inversa-5",
+              "stem": "Si 6 cuadernos cuestan $27.000, ¿cuánto cuestan 12 cuadernos?",
+              "explanation": "Cada cuaderno cuesta $27.000 ÷ 6 = $4.500; 12 cuestan **$54.000**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 54000,
+              "tolerance": 0,
+              "unit": "pesos"
+            }
+          ]
+        },
+        {
+          "key": "porcentajes-cotidianos",
+          "title": "Descuentos y aumentos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "porcentajes-cotidianos-1",
+              "stem": "Unos tenis cuestan $20.000 y tienen 20 % de descuento. ¿Cuánto se paga?",
+              "explanation": "Descuento: $4.000. Se paga $20.000 − $4.000 = **$16.000**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 16000,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "porcentajes-cotidianos-2",
+              "stem": "Un arriendo de $700.000 sube 20 %. ¿Cuál es el nuevo valor?",
+              "explanation": "$700.000 × 1,20 = **$840.000**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 840000,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "porcentajes-cotidianos-3",
+              "stem": "Unos tenis cuestan $130.000 y tienen 40 % de descuento. ¿Cuánto se paga?",
+              "explanation": "Descuento: $52.000. Se paga $130.000 − $52.000 = **$78.000**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 78000,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "porcentajes-cotidianos-4",
+              "stem": "Un arriendo de $950.000 sube 5 %. ¿Cuál es el nuevo valor?",
+              "explanation": "$950.000 × 1,05 = **$997.500**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 997500,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "porcentajes-cotidianos-5",
+              "stem": "Unos tenis cuestan $90.000 y tienen 25 % de descuento. ¿Cuánto se paga?",
+              "explanation": "Descuento: $22.500. Se paga $90.000 − $22.500 = **$67.500**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 67500,
+              "tolerance": 0,
+              "unit": "pesos"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Proporcionalidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "proporcionalidad-r1",
+            "stem": "Si 2 cuadernos cuestan $9.000, ¿cuánto cuestan 9 cuadernos?",
+            "explanation": "Cada cuaderno cuesta $9.000 ÷ 2 = $4.500; 9 cuestan **$40.500**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 40500,
+            "tolerance": 0,
+            "unit": "pesos"
+          },
+          {
+            "key": "proporcionalidad-r2",
+            "stem": "6 pintores tardan 6 días en pintar un colegio. ¿Cuántos días tardarían 3 pintores trabajando al mismo ritmo?",
+            "explanation": "Es proporcionalidad inversa: 6 × 6 = 36 días-pintor; 36 ÷ 3 = **12 días**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 12,
+            "tolerance": 0,
+            "unit": "días"
+          },
+          {
+            "key": "proporcionalidad-r3",
+            "stem": "Unos tenis cuestan $180.000 y tienen 10 % de descuento. ¿Cuánto se paga?",
+            "explanation": "Descuento: $18.000. Se paga $180.000 − $18.000 = **$162.000**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 162000,
+            "tolerance": 0,
+            "unit": "pesos"
+          },
+          {
+            "key": "proporcionalidad-r4",
+            "stem": "Un arriendo de $900.000 sube 12 %. ¿Cuál es el nuevo valor?",
+            "explanation": "$900.000 × 1,12 = **$1.008.000**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1008000,
+            "tolerance": 0,
+            "unit": "pesos"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ecuaciones",
+      "title": "Ecuaciones",
+      "lessons": [
+        {
+          "key": "ecuaciones-un-paso",
+          "title": "Despejar la incógnita",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "ecuaciones-un-paso-1",
+              "stem": "Resuelve: 9x + 10 = 1",
+              "explanation": "9x = 1 − 10 = −9 → x = −9 ÷ 9 = **−1**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -1,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-un-paso-2",
+              "stem": "Resuelve: 6x − 14 = 10",
+              "explanation": "6x = 10 + 14 = 24 → x = 24 ÷ 6 = **4**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-un-paso-3",
+              "stem": "Resuelve: 9x − 5 = −59",
+              "explanation": "9x = −59 + 5 = −54 → x = −54 ÷ 9 = **−6**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -6,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-un-paso-4",
+              "stem": "Resuelve: 8x + 15 = 47",
+              "explanation": "8x = 47 − 15 = 32 → x = 32 ÷ 8 = **4**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuaciones-un-paso-5",
+              "stem": "Resuelve: 8x − 2 = 30",
+              "explanation": "8x = 30 + 2 = 32 → x = 32 ÷ 8 = **4**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "plantear-ecuaciones",
+          "title": "Plantear ecuaciones",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "plantear-ecuaciones-1",
+              "stem": "Resuelve: 5x + 0 = 0",
+              "explanation": "5x = 0 − 0 = 0 → x = 0 ÷ 5 = **0**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 0,
+              "tolerance": 0
+            },
+            {
+              "key": "plantear-ecuaciones-2",
+              "stem": "Resuelve: 2x − 6 = −4",
+              "explanation": "2x = −4 + 6 = 2 → x = 2 ÷ 2 = **1**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "plantear-ecuaciones-3",
+              "stem": "Resuelve: 3x − 2 = 7",
+              "explanation": "3x = 7 + 2 = 9 → x = 9 ÷ 3 = **3**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0
+            },
+            {
+              "key": "plantear-ecuaciones-4",
+              "stem": "Resuelve: 6x + 0 = 12",
+              "explanation": "6x = 12 − 0 = 12 → x = 12 ÷ 6 = **2**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "plantear-ecuaciones-5",
+              "stem": "¿Qué ecuación representa \"el triple de un número, menos 4, es 20\"?",
+              "explanation": "\"El triple de un número\" es 3x; \"menos 4\" → 3x − 4; \"es 20\" → **3x − 4 = 20**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "3 + x − 4 = 20"
+                },
+                {
+                  "key": "b",
+                  "label": "3(x − 4) = 20"
+                },
+                {
+                  "key": "c",
+                  "label": "x/3 − 4 = 20"
+                },
+                {
+                  "key": "d",
+                  "label": "3x − 4 = 20",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ecuaciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ecuaciones-r1",
+            "stem": "Resuelve: 4x + 2 = −6",
+            "explanation": "4x = −6 − 2 = −8 → x = −8 ÷ 4 = **−2**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -2,
+            "tolerance": 0
+          },
+          {
+            "key": "ecuaciones-r2",
+            "stem": "Resuelve: 4x − 12 = 20",
+            "explanation": "4x = 20 + 12 = 32 → x = 32 ÷ 4 = **8**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 8,
+            "tolerance": 0
+          },
+          {
+            "key": "ecuaciones-r3",
+            "stem": "Resuelve: 9x − 6 = 3",
+            "explanation": "9x = 3 + 6 = 9 → x = 9 ÷ 9 = **1**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1,
+            "tolerance": 0
+          },
+          {
+            "key": "ecuaciones-r4",
+            "stem": "Resuelve: 2x − 14 = −14",
+            "explanation": "2x = −14 + 14 = 0 → x = 0 ÷ 2 = **0**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 0,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "circulo-y-datos",
+      "title": "Círculo y medidas de tendencia central",
+      "lessons": [
+        {
+          "key": "circulo",
+          "title": "Circunferencia y círculo",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "circulo-1",
+              "stem": "¿Cuál es el área de un círculo de radio 11 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "A = π·r² = 3,14 × 11² = **379,94 cm²**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 379.94,
+              "tolerance": 0.01,
+              "unit": "cm²"
+            },
+            {
+              "key": "circulo-2",
+              "stem": "¿Cuál es el área de un círculo de radio 9 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "A = π·r² = 3,14 × 9² = **254,34 cm²**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 254.34,
+              "tolerance": 0.01,
+              "unit": "cm²"
+            },
+            {
+              "key": "circulo-3",
+              "stem": "¿Cuál es el área de un círculo de radio 5 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "A = π·r² = 3,14 × 5² = **78,50 cm²**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 78.5,
+              "tolerance": 0.01,
+              "unit": "cm²"
+            },
+            {
+              "key": "circulo-4",
+              "stem": "¿Cuál es el área de un círculo de radio 6 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "A = π·r² = 3,14 × 6² = **113,04 cm²**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 113.04,
+              "tolerance": 0.01,
+              "unit": "cm²"
+            },
+            {
+              "key": "circulo-5",
+              "stem": "¿Cuál es el área de un círculo de radio 3 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+              "explanation": "A = π·r² = 3,14 × 3² = **28,26 cm²**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 28.26,
+              "tolerance": 0.01,
+              "unit": "cm²"
+            }
+          ]
+        },
+        {
+          "key": "media-mediana-moda",
+          "title": "Media, mediana y moda",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "media-mediana-moda-1",
+              "stem": "Halla la mediana de: 12, 24, 26, 18, 3, 30, 20",
+              "explanation": "Ordenados: 3, 12, 18, 20, 24, 26, 30. El dato central es **20**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 20,
+              "tolerance": 0
+            },
+            {
+              "key": "media-mediana-moda-2",
+              "stem": "Los puntajes de Sofía en 5 pruebas fueron 24, 2, 17, 12, 5. ¿Cuál es el promedio?",
+              "explanation": "Suma: 60; dividido entre 5: **12**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0
+            },
+            {
+              "key": "media-mediana-moda-3",
+              "stem": "Halla la mediana de: 21, 7, 28, 4, 14, 4, 28",
+              "explanation": "Ordenados: 4, 4, 7, 14, 21, 28, 28. El dato central es **14**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 14,
+              "tolerance": 0
+            },
+            {
+              "key": "media-mediana-moda-4",
+              "stem": "Los puntajes de Samuel en 5 pruebas fueron 4, 17, 18, 26, 30. ¿Cuál es el promedio?",
+              "explanation": "Suma: 95; dividido entre 5: **19**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 19,
+              "tolerance": 0
+            },
+            {
+              "key": "media-mediana-moda-5",
+              "stem": "Halla la mediana de: 15, 17, 17, 16, 7",
+              "explanation": "Ordenados: 7, 15, 16, 17, 17. El dato central es **16**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 16,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Círculo y medidas de tendencia central",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "circulo-y-datos-r1",
+            "stem": "¿Cuál es el área de un círculo de radio 9 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+            "explanation": "A = π·r² = 3,14 × 9² = **254,34 cm²**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 254.34,
+            "tolerance": 0.01,
+            "unit": "cm²"
+          },
+          {
+            "key": "circulo-y-datos-r2",
+            "stem": "Halla la mediana de: 7, 13, 18, 28, 12, 28, 9",
+            "explanation": "Ordenados: 7, 9, 12, 13, 18, 28, 28. El dato central es **13**.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 13,
+            "tolerance": 0
+          },
+          {
+            "key": "circulo-y-datos-r3",
+            "stem": "Los puntajes de Luciana en 4 pruebas fueron 22, 11, 19, 28. ¿Cuál es el promedio?",
+            "explanation": "Suma: 80; dividido entre 4: **20**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 20,
+            "tolerance": 0
+          },
+          {
+            "key": "circulo-y-datos-r4",
+            "stem": "¿Cuál es el área de un círculo de radio 8 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+            "explanation": "A = π·r² = 3,14 × 8² = **200,96 cm²**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 200.96,
+            "tolerance": 0.01,
+            "unit": "cm²"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 7.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Resuelve: (−7) + (−1)",
+        "explanation": "Signos iguales: se suman y se deja el signo: **−8**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": -8,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Resuelve: (−15) − (−8)",
+        "explanation": "Restar es sumar el opuesto: (−15) + 8 = **−7**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": -7,
+        "tolerance": 0
+      },
+      {
+        "key": "final-3",
+        "stem": "Resuelve: 12 × (−7)",
+        "explanation": "Ley de signos: distintos dan −. Resultado: **−84**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": -84,
+        "tolerance": 0
+      },
+      {
+        "key": "final-4",
+        "stem": "Si 4 cuadernos cuestan $12.000, ¿cuánto cuestan 10 cuadernos?",
+        "explanation": "Cada cuaderno cuesta $12.000 ÷ 4 = $3.000; 10 cuestan **$30.000**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 30000,
+        "tolerance": 0,
+        "unit": "pesos"
+      },
+      {
+        "key": "final-5",
+        "stem": "3 pintores tardan 12 días en pintar un colegio. ¿Cuántos días tardarían 12 pintores trabajando al mismo ritmo?",
+        "explanation": "Es proporcionalidad inversa: 3 × 12 = 36 días-pintor; 36 ÷ 12 = **3 días**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 3,
+        "tolerance": 0,
+        "unit": "días"
+      },
+      {
+        "key": "final-6",
+        "stem": "Unos tenis cuestan $40.000 y tienen 15 % de descuento. ¿Cuánto se paga?",
+        "explanation": "Descuento: $6.000. Se paga $40.000 − $6.000 = **$34.000**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 34000,
+        "tolerance": 0,
+        "unit": "pesos"
+      },
+      {
+        "key": "final-7",
+        "stem": "Resuelve: 3x + 13 = 37",
+        "explanation": "3x = 37 − 13 = 24 → x = 24 ÷ 3 = **8**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 8,
+        "tolerance": 0
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuál es el área de un círculo de radio 6 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+        "explanation": "A = π·r² = 3,14 × 6² = **113,04 cm²**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 113.04,
+        "tolerance": 0.01,
+        "unit": "cm²"
+      },
+      {
+        "key": "final-9",
+        "stem": "Halla la mediana de: 26, 21, 17, 29, 30, 30, 10",
+        "explanation": "Ordenados: 10, 17, 21, 26, 29, 30, 30. El dato central es **26**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 26,
+        "tolerance": 0
+      },
+      {
+        "key": "final-10",
+        "stem": "Un arriendo de $100.000 sube 12 %. ¿Cuál es el nuevo valor?",
+        "explanation": "$100.000 × 1,12 = **$112.000**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 112000,
+        "tolerance": 0,
+        "unit": "pesos"
+      },
+      {
+        "key": "final-11",
+        "stem": "Una llave llena un tanque en 6 horas. ¿Qué tipo de proporcionalidad hay entre el número de llaves iguales y el tiempo de llenado?",
+        "explanation": "Con más llaves se llena en **menos** tiempo: es proporcionalidad **inversa**.",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Directa"
+          },
+          {
+            "key": "b",
+            "label": "No hay proporcionalidad"
+          },
+          {
+            "key": "c",
+            "label": "Es la misma cantidad"
+          },
+          {
+            "key": "d",
+            "label": "Inversa",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "(−3) × (−3) = −9",
+        "explanation": "Signos iguales dan positivo: (−3) × (−3) = **+9**.",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": false
+      }
+    ]
+  }
+}

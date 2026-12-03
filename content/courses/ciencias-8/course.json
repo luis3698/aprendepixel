@@ -1,0 +1,1723 @@
+{
+  "slug": "ciencias-8",
+  "title": "Ciencias Naturales 8.º: Reproducción, control y reacciones",
+  "summary": "Reproducción sexual y asexual, ADN y herencia, sistemas nervioso y endocrino, enlaces y reacciones químicas, y presión en fluidos para 8.º.",
+  "description": "Un curso para **8.º** sobre cómo se **reproducen** los seres vivos y cómo heredan sus características (**ADN**), cómo el cuerpo se **regula** con los sistemas nervioso y endocrino, cómo se unen los átomos y ocurren las **reacciones químicas**, y cómo actúa la **presión** en líquidos y gases.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **8.º**. Tiene 74 actividades.",
+  "area": "ciencias",
+  "grades": [
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-7"
+  ],
+  "objectives": [
+    "Comparar la reproducción sexual y asexual.",
+    "Explicar la relación entre ADN, genes y cromosomas.",
+    "Describir el control nervioso y hormonal.",
+    "Diferenciar enlaces iónicos y covalentes y balancear ecuaciones sencillas.",
+    "Aplicar el concepto de presión en fluidos."
+  ],
+  "glossary": [
+    {
+      "term": "gen",
+      "definition": "Fragmento de ADN que contiene la información para una característica."
+    },
+    {
+      "term": "hormona",
+      "definition": "Sustancia química que viaja por la sangre y regula funciones del cuerpo."
+    },
+    {
+      "term": "enlace covalente",
+      "definition": "Unión entre átomos que comparten electrones."
+    },
+    {
+      "term": "presión",
+      "definition": "Fuerza aplicada sobre una superficie: P = F / A."
+    }
+  ],
+  "modules": [
+    {
+      "key": "reproduccion",
+      "title": "Reproducción",
+      "lessons": [
+        {
+          "key": "sexual-y-asexual",
+          "title": "Sexual y asexual",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "sexual-y-asexual-1",
+              "stem": "¿Qué tipo de reproducción produce descendientes idénticos?",
+              "explanation": "La **asexual** produce clones.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sexual"
+                },
+                {
+                  "key": "b",
+                  "label": "Ninguna"
+                },
+                {
+                  "key": "c",
+                  "label": "Asexual",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sexual-y-asexual-2",
+              "stem": "¿Qué ventaja tiene la reproducción sexual?",
+              "explanation": "La **variación** ayuda a adaptarse.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Es más rápida"
+                },
+                {
+                  "key": "b",
+                  "label": "Genera variación entre los descendientes",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Necesita un solo progenitor"
+                }
+              ]
+            },
+            {
+              "key": "sexual-y-asexual-3",
+              "stem": "Une cada organismo con su forma de reproducción.",
+              "explanation": "Formas de reproducción **asexual**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Bacteria",
+                  "right": "bipartición"
+                },
+                {
+                  "key": "p2",
+                  "left": "Levadura",
+                  "right": "gemación"
+                },
+                {
+                  "key": "p3",
+                  "left": "Papa",
+                  "right": "tubérculos"
+                }
+              ]
+            },
+            {
+              "key": "sexual-y-asexual-4",
+              "stem": "El cigoto se forma por la unión de un óvulo y un espermatozoide.",
+              "explanation": "Ocurre en la **fecundación**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "reproduccion-humana",
+          "title": "Reproducción humana y salud sexual",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "reproduccion-humana-1",
+              "stem": "¿Dónde ocurre normalmente la fecundación en el ser humano?",
+              "explanation": "En las **trompas de Falopio**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En las trompas de Falopio",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En los ovarios únicamente"
+                },
+                {
+                  "key": "c",
+                  "label": "En el estómago"
+                }
+              ]
+            },
+            {
+              "key": "reproduccion-humana-2",
+              "stem": "¿Cuánto dura aproximadamente el embarazo humano?",
+              "explanation": "Unos **9 meses**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2 años"
+                },
+                {
+                  "key": "b",
+                  "label": "3 meses"
+                },
+                {
+                  "key": "c",
+                  "label": "9 meses",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reproduccion-humana-3",
+              "stem": "¿Qué produce los cambios de la pubertad?",
+              "explanation": "Las **hormonas sexuales**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La comida chatarra"
+                },
+                {
+                  "key": "b",
+                  "label": "El ejercicio"
+                },
+                {
+                  "key": "c",
+                  "label": "Las hormonas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reproduccion-humana-4",
+              "stem": "La salud sexual incluye respetar las decisiones propias y las de los demás.",
+              "explanation": "El **respeto** y el consentimiento son fundamentales.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Reproducción",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "reproduccion-r1",
+            "stem": "¿Qué son los gametos?",
+            "explanation": "Son las **células sexuales**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Células de la piel"
+              },
+              {
+                "key": "b",
+                "label": "Hormonas"
+              },
+              {
+                "key": "c",
+                "label": "Células sexuales: óvulo y espermatozoide",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "reproduccion-r2",
+            "stem": "¿Qué tipo de reproducción tiene una estrella de mar que regenera un brazo y forma otro individuo?",
+            "explanation": "Es **fragmentación**, asexual.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Sexual"
+              },
+              {
+                "key": "b",
+                "label": "Asexual (fragmentación)",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Fotosíntesis"
+              }
+            ]
+          },
+          {
+            "key": "reproduccion-r3",
+            "stem": "La reproducción asexual genera mucha variación genética.",
+            "explanation": "Produce **clones**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "reproduccion-r4",
+            "stem": "¿En qué órgano se desarrolla el embrión humano?",
+            "explanation": "En el **útero**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El útero",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La vejiga"
+              },
+              {
+                "key": "c",
+                "label": "El ovario"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "herencia",
+      "title": "ADN y herencia",
+      "lessons": [
+        {
+          "key": "adn-genes-cromosomas",
+          "title": "ADN, genes y cromosomas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "adn-genes-cromosomas-1",
+              "stem": "¿Qué forma tiene la molécula de ADN?",
+              "explanation": "Una **doble hélice**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Doble hélice",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cubo"
+                },
+                {
+                  "key": "c",
+                  "label": "Esfera"
+                }
+              ]
+            },
+            {
+              "key": "adn-genes-cromosomas-2",
+              "stem": "¿Cuántos cromosomas tiene una célula humana del cuerpo?",
+              "explanation": "**46** (23 pares).",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "46",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "23"
+                },
+                {
+                  "key": "c",
+                  "label": "100"
+                }
+              ]
+            },
+            {
+              "key": "adn-genes-cromosomas-3",
+              "stem": "¿Cuántos cromosomas tiene un óvulo humano?",
+              "explanation": "Los gametos tienen **23**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "46"
+                },
+                {
+                  "key": "b",
+                  "label": "92"
+                },
+                {
+                  "key": "c",
+                  "label": "23",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "adn-genes-cromosomas-4",
+              "stem": "Un gen es un fragmento de ADN con información para una característica.",
+              "explanation": "Así se define el **gen**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "caracteres-heredados",
+          "title": "Caracteres heredados",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "caracteres-heredados-1",
+              "stem": "Si A (dominante) = ojos oscuros, ¿qué color de ojos tiene una persona Aa?",
+              "explanation": "El alelo **dominante** se manifiesta.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mitad y mitad"
+                },
+                {
+                  "key": "b",
+                  "label": "Claros"
+                },
+                {
+                  "key": "c",
+                  "label": "Oscuros",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "caracteres-heredados-2",
+              "stem": "¿Qué combinación produce el carácter recesivo?",
+              "explanation": "Solo con **dos alelos recesivos**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "AA"
+                },
+                {
+                  "key": "b",
+                  "label": "aa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Aa"
+                }
+              ]
+            },
+            {
+              "key": "caracteres-heredados-3",
+              "stem": "¿Cuántos alelos de cada gen heredamos de cada progenitor?",
+              "explanation": "Uno del padre y **uno de la madre**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguno"
+                },
+                {
+                  "key": "b",
+                  "label": "Uno",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Dos"
+                }
+              ]
+            },
+            {
+              "key": "caracteres-heredados-4",
+              "stem": "Algunas características dependen de los genes y también del ambiente.",
+              "explanation": "Como la **estatura**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: ADN y herencia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "herencia-r1",
+            "stem": "¿Quiénes describieron la estructura del ADN en 1953?",
+            "explanation": "**Watson y Crick** (con datos de Rosalind Franklin).",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Newton y Galileo"
+              },
+              {
+                "key": "b",
+                "label": "Watson y Crick",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Mendeléiev y Dalton"
+              }
+            ]
+          },
+          {
+            "key": "herencia-r2",
+            "stem": "¿Qué combinación de cromosomas sexuales tiene un hombre?",
+            "explanation": "**XY**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "XY",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "YY"
+              },
+              {
+                "key": "c",
+                "label": "XX"
+              }
+            ]
+          },
+          {
+            "key": "herencia-r3",
+            "stem": "Un alelo recesivo se manifiesta aunque solo haya uno.",
+            "explanation": "Necesita **dos copias**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "herencia-r4",
+            "stem": "¿Qué es un alelo?",
+            "explanation": "Una **versión** de un gen.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una versión de un gen",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Un tipo de célula"
+              },
+              {
+                "key": "c",
+                "label": "Una hormona"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "control-y-regulacion",
+      "title": "Control y regulación",
+      "lessons": [
+        {
+          "key": "sistema-nervioso",
+          "title": "El sistema nervioso",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "sistema-nervioso-1",
+              "stem": "¿Qué función cumple **el cerebelo**?",
+              "explanation": "El cerebelo: **equilibrio y coordinación**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Pensamiento, memoria y movimientos voluntarios"
+                },
+                {
+                  "key": "b",
+                  "label": "Equilibrio y coordinación",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Controlar la respiración y el ritmo cardiaco"
+                },
+                {
+                  "key": "d",
+                  "label": "Conducir mensajes y coordinar los reflejos"
+                }
+              ]
+            },
+            {
+              "key": "sistema-nervioso-2",
+              "stem": "¿Qué función cumple **el cerebro**?",
+              "explanation": "El cerebro: **pensamiento, memoria y movimientos voluntarios**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Pensamiento, memoria y movimientos voluntarios",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Conducir mensajes y coordinar los reflejos"
+                },
+                {
+                  "key": "c",
+                  "label": "Equilibrio y coordinación"
+                },
+                {
+                  "key": "d",
+                  "label": "Controlar la respiración y el ritmo cardiaco"
+                }
+              ]
+            },
+            {
+              "key": "sistema-nervioso-3",
+              "stem": "¿Qué función cumple **el tronco encefálico**?",
+              "explanation": "El tronco encefálico: **controlar la respiración y el ritmo cardiaco**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Equilibrio y coordinación"
+                },
+                {
+                  "key": "b",
+                  "label": "Pensamiento, memoria y movimientos voluntarios"
+                },
+                {
+                  "key": "c",
+                  "label": "Controlar la respiración y el ritmo cardiaco",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Conducir mensajes y coordinar los reflejos"
+                }
+              ]
+            },
+            {
+              "key": "sistema-nervioso-4",
+              "stem": "¿Qué función cumple **la médula espinal**?",
+              "explanation": "La médula espinal: **conducir mensajes y coordinar los reflejos**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Equilibrio y coordinación"
+                },
+                {
+                  "key": "b",
+                  "label": "Conducir mensajes y coordinar los reflejos",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Pensamiento, memoria y movimientos voluntarios"
+                },
+                {
+                  "key": "d",
+                  "label": "Controlar la respiración y el ritmo cardiaco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sistema-endocrino",
+          "title": "El sistema endocrino",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "sistema-endocrino-1",
+              "stem": "¿Qué hormona regula el azúcar en la sangre?",
+              "explanation": "La **insulina**, del páncreas.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La insulina",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La testosterona"
+                },
+                {
+                  "key": "c",
+                  "label": "La adrenalina"
+                }
+              ]
+            },
+            {
+              "key": "sistema-endocrino-2",
+              "stem": "¿Qué hormona prepara al cuerpo ante un susto?",
+              "explanation": "La **adrenalina**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La adrenalina",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La tiroxina"
+                },
+                {
+                  "key": "c",
+                  "label": "La insulina"
+                }
+              ]
+            },
+            {
+              "key": "sistema-endocrino-3",
+              "stem": "¿Qué glándula controla a muchas otras glándulas?",
+              "explanation": "La **hipófisis**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El páncreas"
+                },
+                {
+                  "key": "b",
+                  "label": "La hipófisis",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La tiroides"
+                }
+              ]
+            },
+            {
+              "key": "sistema-endocrino-4",
+              "stem": "Las hormonas viajan por la sangre.",
+              "explanation": "Así llegan a **todo el cuerpo**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Control y regulación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "control-y-regulacion-r1",
+            "stem": "¿Cómo se llama la comunicación entre dos neuronas?",
+            "explanation": "La **sinapsis**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Fotosíntesis"
+              },
+              {
+                "key": "b",
+                "label": "Mitosis"
+              },
+              {
+                "key": "c",
+                "label": "Sinapsis",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "control-y-regulacion-r2",
+            "stem": "¿Qué enfermedad se relaciona con la insulina?",
+            "explanation": "La **diabetes**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La caries"
+              },
+              {
+                "key": "b",
+                "label": "La diabetes",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La gripa"
+              }
+            ]
+          },
+          {
+            "key": "control-y-regulacion-r3",
+            "stem": "El sistema nervioso actúa más rápido que el endocrino.",
+            "explanation": "Usa **impulsos eléctricos**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "control-y-regulacion-r4",
+            "stem": "¿Qué parte del sistema nervioso coordina el equilibrio?",
+            "explanation": "El **cerebelo**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El páncreas"
+              },
+              {
+                "key": "b",
+                "label": "La tiroides"
+              },
+              {
+                "key": "c",
+                "label": "El cerebelo",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "enlaces-y-reacciones",
+      "title": "Enlaces y reacciones químicas",
+      "lessons": [
+        {
+          "key": "enlaces-quimicos",
+          "title": "Enlaces químicos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "enlaces-quimicos-1",
+              "stem": "¿Qué tipo de enlace tiene la sal de cocina (NaCl)?",
+              "explanation": "Metal (Na) + no metal (Cl): **iónico**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Covalente"
+                },
+                {
+                  "key": "b",
+                  "label": "Iónico",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Metálico"
+                }
+              ]
+            },
+            {
+              "key": "enlaces-quimicos-2",
+              "stem": "¿Qué tipo de enlace tiene la molécula de agua?",
+              "explanation": "Comparten electrones: **covalente**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Iónico"
+                },
+                {
+                  "key": "b",
+                  "label": "Metálico"
+                },
+                {
+                  "key": "c",
+                  "label": "Covalente",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "enlaces-quimicos-3",
+              "stem": "¿Qué ocurre en un enlace iónico?",
+              "explanation": "Hay **transferencia** de electrones.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los átomos comparten electrones"
+                },
+                {
+                  "key": "b",
+                  "label": "Un átomo cede electrones y otro los gana",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los átomos se separan"
+                }
+              ]
+            },
+            {
+              "key": "enlaces-quimicos-4",
+              "stem": "La regla del octeto dice que los átomos tienden a tener 8 electrones en su último nivel.",
+              "explanation": "Así alcanzan **estabilidad**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "reacciones-quimicas",
+          "title": "Reacciones y ecuaciones químicas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "reacciones-quimicas-1",
+              "stem": "En 2H₂ + O₂ → 2H₂O, ¿cuáles son los reactivos?",
+              "explanation": "Los que están **antes de la flecha**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "H₂ y O₂",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Solo O₂"
+                },
+                {
+                  "key": "c",
+                  "label": "H₂O"
+                }
+              ]
+            },
+            {
+              "key": "reacciones-quimicas-2",
+              "stem": "¿Qué ley explica por qué se balancean las ecuaciones?",
+              "explanation": "La **ley de Lavoisier**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La conservación de la masa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La ley de la gravedad"
+                },
+                {
+                  "key": "c",
+                  "label": "La ley de Ohm"
+                }
+              ]
+            },
+            {
+              "key": "reacciones-quimicas-3",
+              "stem": "¿Cuántos átomos de hidrógeno hay en el lado de los productos de 2H₂ + O₂ → 2H₂O?",
+              "explanation": "2 moléculas × 2 átomos = **4**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2"
+                },
+                {
+                  "key": "b",
+                  "label": "1"
+                },
+                {
+                  "key": "c",
+                  "label": "4",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reacciones-quimicas-4",
+              "stem": "Une cada reacción con su tipo.",
+              "explanation": "Tipos de **reacciones**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "A + B → AB",
+                  "right": "síntesis"
+                },
+                {
+                  "key": "p2",
+                  "left": "AB → A + B",
+                  "right": "descomposición"
+                },
+                {
+                  "key": "p3",
+                  "left": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+                  "right": "combustión"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Enlaces y reacciones químicas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "enlaces-y-reacciones-r1",
+            "stem": "¿Qué tipo de enlace se forma al compartir electrones?",
+            "explanation": "El **covalente**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Metálico"
+              },
+              {
+                "key": "b",
+                "label": "Covalente",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Iónico"
+              }
+            ]
+          },
+          {
+            "key": "enlaces-y-reacciones-r2",
+            "stem": "¿Qué productos se forman en una combustión completa?",
+            "explanation": "**CO₂ y H₂O**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Oxígeno e hidrógeno"
+              },
+              {
+                "key": "b",
+                "label": "Sal y azúcar"
+              },
+              {
+                "key": "c",
+                "label": "Dióxido de carbono y agua",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "enlaces-y-reacciones-r3",
+            "stem": "En una reacción química la masa total se conserva.",
+            "explanation": "Ley de **conservación de la masa**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "enlaces-y-reacciones-r4",
+            "stem": "¿Quién formuló la ley de conservación de la masa?",
+            "explanation": "**Antoine Lavoisier**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Mendel"
+              },
+              {
+                "key": "b",
+                "label": "Lavoisier",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Darwin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "presion-y-fluidos",
+      "title": "Presión y fluidos",
+      "lessons": [
+        {
+          "key": "presion",
+          "title": "La presión",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "presion-1",
+              "stem": "Una fuerza de 100 N actúa sobre 2 m². ¿Cuál es la presión?",
+              "explanation": "P = 100 / 2 = **50 Pa**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "50 Pa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "200 Pa"
+                },
+                {
+                  "key": "c",
+                  "label": "102 Pa"
+                }
+              ]
+            },
+            {
+              "key": "presion-2",
+              "stem": "¿Por qué un cuchillo afilado corta mejor?",
+              "explanation": "Menor área → **mayor presión**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque es de metal"
+                },
+                {
+                  "key": "b",
+                  "label": "Porque pesa más"
+                },
+                {
+                  "key": "c",
+                  "label": "Porque concentra la fuerza en un área pequeña",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "presion-3",
+              "stem": "¿Por qué los tractores tienen llantas anchas?",
+              "explanation": "Mayor área → **menor presión**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por estética"
+                },
+                {
+                  "key": "b",
+                  "label": "Para ir más rápido"
+                },
+                {
+                  "key": "c",
+                  "label": "Para repartir el peso y no hundirse",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "presion-4",
+              "stem": "La presión se mide en pascales.",
+              "explanation": "1 Pa = 1 N/m².",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "principios-de-fluidos",
+          "title": "Pascal, Arquímedes y la atmósfera",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "principios-de-fluidos-1",
+              "stem": "¿Qué principio explica que un barco de acero flote?",
+              "explanation": "El **empuje** de Arquímedes.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El principio de Pascal"
+                },
+                {
+                  "key": "b",
+                  "label": "La ley de Ohm"
+                },
+                {
+                  "key": "c",
+                  "label": "El principio de Arquímedes",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "principios-de-fluidos-2",
+              "stem": "¿Qué principio usa un gato hidráulico?",
+              "explanation": "El de **Pascal**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La gravitación"
+                },
+                {
+                  "key": "b",
+                  "label": "El principio de Pascal",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El principio de Arquímedes"
+                }
+              ]
+            },
+            {
+              "key": "principios-de-fluidos-3",
+              "stem": "¿Dónde es menor la presión atmosférica?",
+              "explanation": "Hay **menos aire** encima.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En la cima de una montaña",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Bajo el mar"
+                },
+                {
+                  "key": "c",
+                  "label": "En la playa"
+                }
+              ]
+            },
+            {
+              "key": "principios-de-fluidos-4",
+              "stem": "La presión de un líquido aumenta con la profundidad.",
+              "explanation": "Es la **presión hidrostática**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Presión y fluidos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "presion-y-fluidos-r1",
+            "stem": "¿Qué fórmula define la presión?",
+            "explanation": "**P = F / A**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "P = m × v"
+              },
+              {
+                "key": "b",
+                "label": "P = d / t"
+              },
+              {
+                "key": "c",
+                "label": "P = F / A",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "presion-y-fluidos-r2",
+            "stem": "¿Por qué duelen los oídos al bucear a gran profundidad?",
+            "explanation": "Aumenta la **presión hidrostática**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Porque baja la presión"
+              },
+              {
+                "key": "b",
+                "label": "Porque aumenta la presión del agua",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Porque el agua está fría"
+              }
+            ]
+          },
+          {
+            "key": "presion-y-fluidos-r3",
+            "stem": "El empuje que recibe un cuerpo sumergido es igual al peso del líquido que desaloja.",
+            "explanation": "Es el **principio de Arquímedes**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "presion-y-fluidos-r4",
+            "stem": "¿Dónde hierve antes el agua, en Bogotá o en Cartagena?",
+            "explanation": "Menor presión: **menor punto de ebullición**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Igual en ambas"
+              },
+              {
+                "key": "b",
+                "label": "En Bogotá, por la menor presión atmosférica",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "En Cartagena"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 8.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué ventaja tiene la reproducción asexual?",
+        "explanation": "Es **rápida**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Genera mucha variación"
+          },
+          {
+            "key": "b",
+            "label": "Requiere dos progenitores"
+          },
+          {
+            "key": "c",
+            "label": "Es rápida y no necesita pareja",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué contiene la información hereditaria?",
+        "explanation": "El **ADN**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La clorofila"
+          },
+          {
+            "key": "b",
+            "label": "El ADN",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La insulina"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Padres Aa × Aa. ¿Qué combinación puede tener un hijo con el carácter recesivo?",
+        "explanation": "Debe heredar **a** de cada uno.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "aa",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Aa"
+          },
+          {
+            "key": "c",
+            "label": "AA"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué glándula produce la insulina?",
+        "explanation": "El **páncreas**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La hipófisis"
+          },
+          {
+            "key": "b",
+            "label": "La tiroides"
+          },
+          {
+            "key": "c",
+            "label": "El páncreas",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué parte del encéfalo controla la respiración?",
+        "explanation": "El **tronco encefálico**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El tronco encefálico",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El cerebelo"
+          },
+          {
+            "key": "c",
+            "label": "La corteza visual"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué tipo de enlace hay en el CO₂?",
+        "explanation": "No metales que **comparten** electrones.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Metálico"
+          },
+          {
+            "key": "b",
+            "label": "Covalente",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Iónico"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué indica una ecuación química balanceada?",
+        "explanation": "Se **conserva la masa**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Que sobran átomos"
+          },
+          {
+            "key": "b",
+            "label": "Que hay igual número de átomos de cada elemento a ambos lados",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Que la reacción no ocurre"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Una persona de 600 N se apoya en 0,03 m² (dos pies). ¿Qué presión ejerce?",
+        "explanation": "600 / 0,03 = **20.000 Pa**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "20.000 Pa",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "18 Pa"
+          },
+          {
+            "key": "c",
+            "label": "600 Pa"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué principio explica los frenos hidráulicos?",
+        "explanation": "El de **Pascal**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Newton"
+          },
+          {
+            "key": "b",
+            "label": "Pascal",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Arquímedes"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué tipo de reacción es la quema de gas natural en una estufa?",
+        "explanation": "Es una **combustión**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Descomposición"
+          },
+          {
+            "key": "b",
+            "label": "Síntesis"
+          },
+          {
+            "key": "c",
+            "label": "Combustión",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "Los gametos humanos tienen 46 cromosomas.",
+        "explanation": "Los gametos tienen **23**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles son glándulas endocrinas? (marca todas)",
+        "explanation": "El corazón es del sistema **circulatorio**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Corazón"
+          },
+          {
+            "key": "b",
+            "label": "Hipófisis",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Páncreas",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Tiroides",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Une cada científico con su aporte.",
+        "explanation": "Aportes clave a la **ciencia**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Lavoisier",
+            "right": "conservación de la masa"
+          },
+          {
+            "key": "p2",
+            "left": "Arquímedes",
+            "right": "principio del empuje"
+          },
+          {
+            "key": "p3",
+            "left": "Pascal",
+            "right": "transmisión de la presión en líquidos"
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena de lo más pequeño a lo más grande.",
+        "explanation": "El gen está en el cromosoma, que está en el **núcleo** de la célula.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Gen"
+          },
+          {
+            "key": "i2",
+            "label": "Cromosoma"
+          },
+          {
+            "key": "i3",
+            "label": "Núcleo"
+          },
+          {
+            "key": "i4",
+            "label": "Célula"
+          }
+        ]
+      }
+    ]
+  }
+}

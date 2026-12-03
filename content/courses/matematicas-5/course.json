@@ -1,0 +1,1131 @@
+{
+  "slug": "matematicas-5",
+  "title": "Matemáticas 5.º: Decimales, porcentajes y volumen",
+  "summary": "Números decimales, suma de fracciones, porcentajes, múltiplos, volumen, plano cartesiano y probabilidad para 5.º.",
+  "description": "Un curso para **5.º** que conecta fracciones, decimales y porcentajes con situaciones reales (compras, descuentos, recetas), mide el volumen con cubos y da los primeros pasos en el plano cartesiano y la probabilidad.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **5.º**. Tiene 54 actividades.",
+  "area": "matematicas",
+  "grades": [
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-4"
+  ],
+  "objectives": [
+    "Leer, comparar y operar números decimales.",
+    "Sumar fracciones de igual denominador.",
+    "Calcular porcentajes sencillos.",
+    "Hallar volúmenes con cubos unitarios.",
+    "Ubicar puntos en el plano y calcular probabilidades simples."
+  ],
+  "glossary": [
+    {
+      "term": "décima",
+      "definition": "Una de las 10 partes iguales de la unidad: 0,1."
+    },
+    {
+      "term": "porcentaje",
+      "definition": "Fracción con denominador 100: 25 % = 25/100."
+    },
+    {
+      "term": "volumen",
+      "definition": "Espacio que ocupa un cuerpo; se mide en unidades cúbicas."
+    },
+    {
+      "term": "probabilidad",
+      "definition": "Qué tan posible es un evento: casos favorables entre casos posibles."
+    }
+  ],
+  "modules": [
+    {
+      "key": "decimales",
+      "title": "Números decimales",
+      "lessons": [
+        {
+          "key": "decimas-y-centesimas",
+          "title": "Décimas y centésimas",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "decimas-y-centesimas-1",
+              "stem": "¿Cuál número es mayor: 6,98 o 7,5?",
+              "explanation": "Compara cifra a cifra: 6,98 y 7,50. Mayor: **7,5**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "6,98"
+                },
+                {
+                  "key": "b",
+                  "label": "Son iguales"
+                },
+                {
+                  "key": "c",
+                  "label": "7,5",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "decimas-y-centesimas-2",
+              "stem": "Ubica 1/2 en la recta numérica.",
+              "explanation": "1/2 = 0,50: cuenta 1 saltos de 1/2 desde el 0.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "number_line",
+                "min": 0,
+                "max": 2,
+                "step": 0.5,
+                "labelEvery": 2,
+                "fractions": true
+              },
+              "type": "numeric",
+              "value": 0.5,
+              "tolerance": 0.0001
+            },
+            {
+              "key": "decimas-y-centesimas-3",
+              "stem": "¿Cuál número es mayor: 8,72 o 6,5?",
+              "explanation": "Compara cifra a cifra: 8,72 y 6,50. Mayor: **8,72**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Son iguales"
+                },
+                {
+                  "key": "b",
+                  "label": "6,5"
+                },
+                {
+                  "key": "c",
+                  "label": "8,72",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "decimas-y-centesimas-4",
+              "stem": "Ubica 7/4 en la recta numérica.",
+              "explanation": "7/4 = 1,75: cuenta 7 saltos de 1/4 desde el 0.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "widget": {
+                "kind": "number_line",
+                "min": 0,
+                "max": 2,
+                "step": 0.25,
+                "labelEvery": 4,
+                "fractions": true
+              },
+              "type": "numeric",
+              "value": 1.75,
+              "tolerance": 0.0001
+            }
+          ]
+        },
+        {
+          "key": "operar-decimales",
+          "title": "Sumar y restar decimales",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "operar-decimales-1",
+              "stem": "Resuelve: 21,1 + 6,68",
+              "explanation": "Alinea las comas: 21,10 + 6,68 = **27,78**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 27.78,
+              "tolerance": 0.001
+            },
+            {
+              "key": "operar-decimales-2",
+              "stem": "Martín tenía $24.400 y gastó $12.900. ¿Cuántos miles de pesos le quedan? (ej.: 12,5)",
+              "explanation": "24,4 − 12,9 = **11,5** miles de pesos.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 11.5,
+              "tolerance": 0.001
+            },
+            {
+              "key": "operar-decimales-3",
+              "stem": "Resuelve: 61,4 + 5,61",
+              "explanation": "Alinea las comas: 61,40 + 5,61 = **67,01**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 67.01,
+              "tolerance": 0.001
+            },
+            {
+              "key": "operar-decimales-4",
+              "stem": "Thiago tenía $32.200 y gastó $18.400. ¿Cuántos miles de pesos le quedan? (ej.: 12,5)",
+              "explanation": "32,2 − 18,4 = **13,8** miles de pesos.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 13.8,
+              "tolerance": 0.001
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Números decimales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "decimales-r1",
+            "stem": "Resuelve: 33,2 + 6,73",
+            "explanation": "Alinea las comas: 33,20 + 6,73 = **39,93**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 39.93,
+            "tolerance": 0.001
+          },
+          {
+            "key": "decimales-r2",
+            "stem": "¿Cuál número es mayor: 6,31 o 6,6?",
+            "explanation": "Compara cifra a cifra: 6,31 y 6,60. Mayor: **6,6**.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "6,6",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "6,31"
+              },
+              {
+                "key": "c",
+                "label": "Son iguales"
+              }
+            ]
+          },
+          {
+            "key": "decimales-r3",
+            "stem": "Isabella tenía $66.000 y gastó $9.000. ¿Cuántos miles de pesos le quedan? (ej.: 12,5)",
+            "explanation": "66,0 − 9,0 = **57,0** miles de pesos.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 57,
+            "tolerance": 0.001
+          }
+        ]
+      }
+    },
+    {
+      "key": "fracciones-y-porcentajes",
+      "title": "Fracciones y porcentajes",
+      "lessons": [
+        {
+          "key": "sumar-fracciones",
+          "title": "Sumar fracciones",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sumar-fracciones-1",
+              "stem": "Resuelve: 7/9 + 1/9",
+              "explanation": "Con igual denominador se suman los numeradores: **8/9**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "8/9",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "7/9"
+                },
+                {
+                  "key": "c",
+                  "label": "6/9"
+                },
+                {
+                  "key": "d",
+                  "label": "8/18"
+                }
+              ]
+            },
+            {
+              "key": "sumar-fracciones-2",
+              "stem": "¿Cuánto es 7/8 de 32?",
+              "explanation": "32 ÷ 8 = 4 (una parte); 7 partes: 4 × 7 = **28**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 28,
+              "tolerance": 0
+            },
+            {
+              "key": "sumar-fracciones-3",
+              "stem": "Resuelve: 2/5 + 1/5",
+              "explanation": "Con igual denominador se suman los numeradores: **3/5**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/5"
+                },
+                {
+                  "key": "b",
+                  "label": "2/5"
+                },
+                {
+                  "key": "c",
+                  "label": "3/10"
+                },
+                {
+                  "key": "d",
+                  "label": "3/5",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sumar-fracciones-4",
+              "stem": "¿Cuánto es 1/5 de 15?",
+              "explanation": "15 ÷ 5 = 3 (una parte); 1 partes: 3 × 1 = **3**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "porcentajes",
+          "title": "¿Qué es el porcentaje?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "porcentajes-1",
+              "stem": "¿Cuánto es el 50 % de 120?",
+              "explanation": "50 % = 50/100. 120 × 50 ÷ 100 = **60**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 60,
+              "tolerance": 0
+            },
+            {
+              "key": "porcentajes-2",
+              "stem": "¿Cuánto es el 20 % de 80?",
+              "explanation": "20 % = 20/100. 80 × 20 ÷ 100 = **16**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 16,
+              "tolerance": 0
+            },
+            {
+              "key": "porcentajes-3",
+              "stem": "¿Cuánto es el 20 % de 40?",
+              "explanation": "20 % = 20/100. 40 × 20 ÷ 100 = **8**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0
+            },
+            {
+              "key": "porcentajes-4",
+              "stem": "¿Cuánto es el 10 % de 400?",
+              "explanation": "10 % = 10/100. 400 × 10 ÷ 100 = **40**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 40,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fracciones y porcentajes",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fracciones-y-porcentajes-r1",
+            "stem": "Resuelve: 5/7 + 1/7",
+            "explanation": "Con igual denominador se suman los numeradores: **6/7**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "4/7"
+              },
+              {
+                "key": "b",
+                "label": "5/7"
+              },
+              {
+                "key": "c",
+                "label": "6/14"
+              },
+              {
+                "key": "d",
+                "label": "6/7",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "fracciones-y-porcentajes-r2",
+            "stem": "¿Cuánto es el 50 % de 80?",
+            "explanation": "50 % = 50/100. 80 × 50 ÷ 100 = **40**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 40,
+            "tolerance": 0
+          },
+          {
+            "key": "fracciones-y-porcentajes-r3",
+            "stem": "¿Cuánto es 1/5 de 35?",
+            "explanation": "35 ÷ 5 = 7 (una parte); 1 partes: 7 × 1 = **7**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 7,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "numeros-y-volumen",
+      "title": "Múltiplos y volumen",
+      "lessons": [
+        {
+          "key": "multiplos-y-divisores",
+          "title": "Múltiplos y divisores",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "multiplos-y-divisores-1",
+              "stem": "¿Cuáles de estos números son múltiplos de 6? (marca todos)",
+              "explanation": "Un múltiplo de 6 se obtiene multiplicando 6 por un natural: 12 y 36 lo son.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "19"
+                },
+                {
+                  "key": "b",
+                  "label": "12",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "38"
+                },
+                {
+                  "key": "d",
+                  "label": "36",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "multiplos-y-divisores-2",
+              "stem": "¿Cuáles de estos números son múltiplos de 8? (marca todos)",
+              "explanation": "Un múltiplo de 8 se obtiene multiplicando 8 por un natural: 16 y 56 lo son.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "41"
+                },
+                {
+                  "key": "b",
+                  "label": "16",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "66"
+                },
+                {
+                  "key": "d",
+                  "label": "56",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "multiplos-y-divisores-3",
+              "stem": "¿Cuáles de estos números son múltiplos de 7? (marca todos)",
+              "explanation": "Un múltiplo de 7 se obtiene multiplicando 7 por un natural: 35 y 42 lo son.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "42",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "35",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "15"
+                },
+                {
+                  "key": "d",
+                  "label": "65"
+                }
+              ]
+            },
+            {
+              "key": "multiplos-y-divisores-4",
+              "stem": "¿Cuáles de estos números son múltiplos de 3? (marca todos)",
+              "explanation": "Un múltiplo de 3 se obtiene multiplicando 3 por un natural: 6 y 27 lo son.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "26"
+                },
+                {
+                  "key": "b",
+                  "label": "6",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "27",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "volumen",
+          "title": "Volumen con cubos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "volumen-1",
+              "stem": "Una caja se llena con cubitos de 1 cm: 6 de largo, 3 de ancho y 4 de alto. ¿Cuál es su volumen?",
+              "explanation": "Volumen = 6 × 3 × 4 = **72 cm³**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 72,
+              "tolerance": 0,
+              "unit": "cm³"
+            },
+            {
+              "key": "volumen-2",
+              "stem": "Una caja se llena con cubitos de 1 cm: 5 de largo, 3 de ancho y 5 de alto. ¿Cuál es su volumen?",
+              "explanation": "Volumen = 5 × 3 × 5 = **75 cm³**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 75,
+              "tolerance": 0,
+              "unit": "cm³"
+            },
+            {
+              "key": "volumen-3",
+              "stem": "Una caja se llena con cubitos de 1 cm: 5 de largo, 6 de ancho y 4 de alto. ¿Cuál es su volumen?",
+              "explanation": "Volumen = 5 × 6 × 4 = **120 cm³**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 120,
+              "tolerance": 0,
+              "unit": "cm³"
+            },
+            {
+              "key": "volumen-4",
+              "stem": "Una caja se llena con cubitos de 1 cm: 6 de largo, 3 de ancho y 6 de alto. ¿Cuál es su volumen?",
+              "explanation": "Volumen = 6 × 3 × 6 = **108 cm³**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 108,
+              "tolerance": 0,
+              "unit": "cm³"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Múltiplos y volumen",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "numeros-y-volumen-r1",
+            "stem": "¿Cuáles de estos números son múltiplos de 4? (marca todos)",
+            "explanation": "Un múltiplo de 4 se obtiene multiplicando 4 por un natural: 20 y 28 lo son.",
+            "difficulty": 2,
+            "competency": "MAT-3",
+            "type": "multi_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "30"
+              },
+              {
+                "key": "b",
+                "label": "25"
+              },
+              {
+                "key": "c",
+                "label": "28",
+                "correct": true
+              },
+              {
+                "key": "d",
+                "label": "20",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "numeros-y-volumen-r2",
+            "stem": "Una caja se llena con cubitos de 1 cm: 3 de largo, 4 de ancho y 3 de alto. ¿Cuál es su volumen?",
+            "explanation": "Volumen = 3 × 4 × 3 = **36 cm³**.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 36,
+            "tolerance": 0,
+            "unit": "cm³"
+          },
+          {
+            "key": "numeros-y-volumen-r3",
+            "stem": "Una caja se llena con cubitos de 1 cm: 3 de largo, 2 de ancho y 3 de alto. ¿Cuál es su volumen?",
+            "explanation": "Volumen = 3 × 2 × 3 = **18 cm³**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 18,
+            "tolerance": 0,
+            "unit": "cm³"
+          }
+        ]
+      }
+    },
+    {
+      "key": "plano-y-azar",
+      "title": "Plano cartesiano y probabilidad",
+      "lessons": [
+        {
+          "key": "plano-cartesiano",
+          "title": "El plano cartesiano",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "plano-cartesiano-1",
+              "stem": "En el plano cartesiano, un punto está 7 unidades a la derecha del origen y 3 hacia arriba. ¿Cuáles son sus coordenadas?",
+              "explanation": "Primero va x (horizontal) y luego y (vertical): **(7, 3)**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "(7, 3)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "(8, 3)"
+                },
+                {
+                  "key": "c",
+                  "label": "(3, 7)"
+                },
+                {
+                  "key": "d",
+                  "label": "(7, 4)"
+                }
+              ]
+            },
+            {
+              "key": "plano-cartesiano-2",
+              "stem": "En el plano cartesiano, un punto está 9 unidades a la derecha del origen y 3 hacia arriba. ¿Cuáles son sus coordenadas?",
+              "explanation": "Primero va x (horizontal) y luego y (vertical): **(9, 3)**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "(9, 3)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "(3, 9)"
+                },
+                {
+                  "key": "c",
+                  "label": "(9, 4)"
+                },
+                {
+                  "key": "d",
+                  "label": "(10, 3)"
+                }
+              ]
+            },
+            {
+              "key": "plano-cartesiano-3",
+              "stem": "En el plano cartesiano, un punto está 3 unidades a la derecha del origen y 5 hacia arriba. ¿Cuáles son sus coordenadas?",
+              "explanation": "Primero va x (horizontal) y luego y (vertical): **(3, 5)**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "(3, 5)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "(3, 6)"
+                },
+                {
+                  "key": "c",
+                  "label": "(4, 5)"
+                },
+                {
+                  "key": "d",
+                  "label": "(5, 3)"
+                }
+              ]
+            },
+            {
+              "key": "plano-cartesiano-4",
+              "stem": "En el plano cartesiano, un punto está 5 unidades a la derecha del origen y 2 hacia arriba. ¿Cuáles son sus coordenadas?",
+              "explanation": "Primero va x (horizontal) y luego y (vertical): **(5, 2)**.",
+              "difficulty": 2,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "(6, 2)"
+                },
+                {
+                  "key": "b",
+                  "label": "(5, 2)",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "(5, 3)"
+                },
+                {
+                  "key": "d",
+                  "label": "(2, 5)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "probabilidad",
+          "title": "¿Qué tan probable es?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "probabilidad-1",
+              "stem": "En una bolsa hay 6 bolas rojas y 1 azules. Si sacas una sin mirar, ¿cuál es la probabilidad de que sea roja?",
+              "explanation": "Casos favorables / casos posibles = **6/7**.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "6/1"
+                },
+                {
+                  "key": "b",
+                  "label": "1/7"
+                },
+                {
+                  "key": "c",
+                  "label": "6/7",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "probabilidad-2",
+              "stem": "Los puntajes de Samuel en 4 pruebas fueron 3, 1, 15, 9. ¿Cuál es el promedio?",
+              "explanation": "Suma: 28; dividido entre 4: **7**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            },
+            {
+              "key": "probabilidad-3",
+              "stem": "En una bolsa hay 6 bolas rojas y 2 azules. Si sacas una sin mirar, ¿cuál es la probabilidad de que sea roja?",
+              "explanation": "Casos favorables / casos posibles = **6/8**.",
+              "difficulty": 2,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "6/8",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "1/8"
+                },
+                {
+                  "key": "c",
+                  "label": "2/8"
+                },
+                {
+                  "key": "d",
+                  "label": "6/2"
+                }
+              ]
+            },
+            {
+              "key": "probabilidad-4",
+              "stem": "Los puntajes de Thiago en 4 pruebas fueron 1, 11, 19, 17. ¿Cuál es el promedio?",
+              "explanation": "Suma: 48; dividido entre 4: **12**.",
+              "difficulty": 2,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Plano cartesiano y probabilidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "plano-y-azar-r1",
+            "stem": "En el plano cartesiano, un punto está 8 unidades a la derecha del origen y 5 hacia arriba. ¿Cuáles son sus coordenadas?",
+            "explanation": "Primero va x (horizontal) y luego y (vertical): **(8, 5)**.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "(5, 8)"
+              },
+              {
+                "key": "b",
+                "label": "(8, 5)",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "(8, 6)"
+              },
+              {
+                "key": "d",
+                "label": "(9, 5)"
+              }
+            ]
+          },
+          {
+            "key": "plano-y-azar-r2",
+            "stem": "En una bolsa hay 6 bolas rojas y 3 azules. Si sacas una sin mirar, ¿cuál es la probabilidad de que sea roja?",
+            "explanation": "Casos favorables / casos posibles = **6/9**.",
+            "difficulty": 2,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "6/3"
+              },
+              {
+                "key": "b",
+                "label": "3/9"
+              },
+              {
+                "key": "c",
+                "label": "6/9",
+                "correct": true
+              },
+              {
+                "key": "d",
+                "label": "1/9"
+              }
+            ]
+          },
+          {
+            "key": "plano-y-azar-r3",
+            "stem": "Los puntajes de Antonella en 5 pruebas fueron 7, 2, 17, 12, 2. ¿Cuál es el promedio?",
+            "explanation": "Suma: 40; dividido entre 5: **8**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 8,
+            "tolerance": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 5.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Resuelve: 24,2 + 5,50",
+        "explanation": "Alinea las comas: 24,20 + 5,50 = **29,70**.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 29.7,
+        "tolerance": 0.001
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cuál número es mayor: 5,98 o 2,6?",
+        "explanation": "Compara cifra a cifra: 5,98 y 2,60. Mayor: **5,98**.",
+        "difficulty": 2,
+        "competency": "MAT-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "2,6"
+          },
+          {
+            "key": "b",
+            "label": "5,98",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Son iguales"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Resuelve: 5/9 + 2/9",
+        "explanation": "Con igual denominador se suman los numeradores: **7/9**.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "3/9"
+          },
+          {
+            "key": "b",
+            "label": "7/9",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "10/9"
+          },
+          {
+            "key": "d",
+            "label": "7/18"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Cuánto es el 20 % de 80?",
+        "explanation": "20 % = 20/100. 80 × 20 ÷ 100 = **16**.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 16,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuáles de estos números son múltiplos de 9? (marca todos)",
+        "explanation": "Un múltiplo de 9 se obtiene multiplicando 9 por un natural: 45 y 63 lo son.",
+        "difficulty": 2,
+        "competency": "MAT-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "45",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "63",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "82"
+          },
+          {
+            "key": "d",
+            "label": "83"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Una caja se llena con cubitos de 1 cm: 4 de largo, 6 de ancho y 6 de alto. ¿Cuál es su volumen?",
+        "explanation": "Volumen = 4 × 6 × 6 = **144 cm³**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 144,
+        "tolerance": 0,
+        "unit": "cm³"
+      },
+      {
+        "key": "final-7",
+        "stem": "En el plano cartesiano, un punto está 5 unidades a la derecha del origen y 3 hacia arriba. ¿Cuáles son sus coordenadas?",
+        "explanation": "Primero va x (horizontal) y luego y (vertical): **(5, 3)**.",
+        "difficulty": 3,
+        "competency": "MAT-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "(5, 4)"
+          },
+          {
+            "key": "b",
+            "label": "(6, 3)"
+          },
+          {
+            "key": "c",
+            "label": "(5, 3)",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "(3, 5)"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "En una bolsa hay 1 bolas rojas y 4 azules. Si sacas una sin mirar, ¿cuál es la probabilidad de que sea roja?",
+        "explanation": "Casos favorables / casos posibles = **1/5**.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "1/5",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "4/5"
+          },
+          {
+            "key": "c",
+            "label": "1/4"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Cuál de estas cantidades es la mayor?",
+        "explanation": "0,8 = 80 %; 3/5 = 60 %; 50 %; 0,75 = 75 %. La mayor es **0,8**.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "0,75"
+          },
+          {
+            "key": "b",
+            "label": "3/5"
+          },
+          {
+            "key": "c",
+            "label": "0,8",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "50 %"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "El 50 % de una cantidad es lo mismo que la mitad.",
+        "explanation": "50 % = 50/100 = **1/2**.",
+        "difficulty": 3,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": true
+      }
+    ]
+  }
+}

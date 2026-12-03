@@ -1,0 +1,857 @@
+{
+  "slug": "sociales-2",
+  "title": "Sociales 2.º: Mi comunidad y mi entorno",
+  "summary": "La comunidad y sus oficios, los medios de transporte y comunicación, el paisaje y la orientación con los puntos cardinales para 2.º.",
+  "description": "Un curso para **2.º** que mira la **comunidad**: quiénes trabajan en ella y cómo nos ayudan, cómo nos movemos y comunicamos, cómo son los paisajes del campo y la ciudad, y cómo orientarnos con los **puntos cardinales**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **2.º**. Tiene 35 actividades.",
+  "area": "sociales",
+  "grades": [
+    2
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-1"
+  ],
+  "prerequisites": [
+    "sociales-1"
+  ],
+  "objectives": [
+    "Reconocer los oficios y profesiones de mi comunidad.",
+    "Clasificar medios de transporte y de comunicación.",
+    "Diferenciar paisajes naturales y transformados.",
+    "Usar los puntos cardinales para orientarme."
+  ],
+  "glossary": [
+    {
+      "term": "comunidad",
+      "definition": "Grupo de personas que viven en un mismo lugar y comparten servicios y normas."
+    },
+    {
+      "term": "oficio",
+      "definition": "Trabajo que una persona sabe hacer."
+    },
+    {
+      "term": "punto cardinal",
+      "definition": "Dirección que sirve para orientarse: norte, sur, oriente y occidente."
+    }
+  ],
+  "modules": [
+    {
+      "key": "la-comunidad",
+      "title": "La comunidad y sus oficios",
+      "lessons": [
+        {
+          "key": "oficios-y-profesiones",
+          "title": "Oficios y profesiones",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "oficios-y-profesiones-1",
+              "stem": "¿Qué hace un **campesino**?",
+              "explanation": "Un campesino **cultiva los alimentos**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Apaga incendios y rescata"
+                },
+                {
+                  "key": "b",
+                  "label": "Prepara el pan"
+                },
+                {
+                  "key": "c",
+                  "label": "Cultiva los alimentos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "oficios-y-profesiones-2",
+              "stem": "¿Qué hace un **bombero**?",
+              "explanation": "Un bombero **apaga incendios y rescata**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Apaga incendios y rescata",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Prepara el pan"
+                },
+                {
+                  "key": "c",
+                  "label": "Cultiva los alimentos"
+                }
+              ]
+            },
+            {
+              "key": "oficios-y-profesiones-3",
+              "stem": "¿Qué hace un **panadero**?",
+              "explanation": "Un panadero **prepara el pan**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cultiva los alimentos"
+                },
+                {
+                  "key": "b",
+                  "label": "Prepara el pan",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Apaga incendios y rescata"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "trabajo-en-equipo",
+          "title": "Juntos es mejor",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "trabajo-en-equipo-1",
+              "stem": "¿Qué es una minga?",
+              "explanation": "La **minga** es trabajo comunitario.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un juego de mesa"
+                },
+                {
+                  "key": "b",
+                  "label": "Un trabajo en grupo de los vecinos para el bien común",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un tipo de comida"
+                }
+              ]
+            },
+            {
+              "key": "trabajo-en-equipo-2",
+              "stem": "Cooperar significa ayudar a otros para lograr algo que beneficia a todos.",
+              "explanation": "Eso es **cooperar**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "trabajo-en-equipo-3",
+              "stem": "¿Qué organización reúne a los vecinos de un barrio o vereda?",
+              "explanation": "La **junta de acción comunal** organiza a la comunidad.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La junta de acción comunal",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El equipo de fútbol"
+                },
+                {
+                  "key": "c",
+                  "label": "La tienda"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La comunidad y sus oficios",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "la-comunidad-r1",
+            "stem": "¿Quién cuida nuestra salud?",
+            "explanation": "La **médica** cuida la salud.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El conductor"
+              },
+              {
+                "key": "b",
+                "label": "El panadero"
+              },
+              {
+                "key": "c",
+                "label": "La médica",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "la-comunidad-r2",
+            "stem": "El trabajo del campesino es importante también para la ciudad.",
+            "explanation": "Sin campesinos **no hay alimentos**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "la-comunidad-r3",
+            "stem": "Los vecinos se reúnen para arreglar el camino. Esto es…",
+            "explanation": "Trabajan juntos: **cooperan**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "cooperar",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "pelear"
+              },
+              {
+                "key": "c",
+                "label": "competir"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "transporte-y-comunicacion",
+      "title": "Transporte y comunicación",
+      "lessons": [
+        {
+          "key": "medios-de-transporte",
+          "title": "Medios de transporte",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "medios-de-transporte-1",
+              "stem": "Une cada medio de transporte con el lugar por donde se mueve.",
+              "explanation": "Los medios de transporte se clasifican por **tierra, agua y aire**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Canoa",
+                  "right": "agua"
+                },
+                {
+                  "key": "p2",
+                  "left": "Avión",
+                  "right": "aire"
+                },
+                {
+                  "key": "p3",
+                  "left": "Bicicleta",
+                  "right": "tierra"
+                }
+              ]
+            },
+            {
+              "key": "medios-de-transporte-2",
+              "stem": "¿Qué medio de transporte se usa mucho en los ríos del Pacífico?",
+              "explanation": "En los ríos se usan **lanchas y canoas**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La lancha o canoa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El avión"
+                },
+                {
+                  "key": "c",
+                  "label": "El metro"
+                }
+              ]
+            },
+            {
+              "key": "medios-de-transporte-3",
+              "stem": "La chiva es un medio de transporte terrestre.",
+              "explanation": "La **chiva** va por carretera.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "medios-de-comunicacion",
+          "title": "Medios de comunicación",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "medios-de-comunicacion-1",
+              "stem": "¿Qué medio de comunicación llega a muchas personas al mismo tiempo?",
+              "explanation": "La **televisión** es un medio masivo.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una nota en el cuaderno"
+                },
+                {
+                  "key": "b",
+                  "label": "La televisión",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Una carta"
+                }
+              ]
+            },
+            {
+              "key": "medios-de-comunicacion-2",
+              "stem": "¿Cuáles son medios de comunicación masivos? (marca todos)",
+              "explanation": "La carta es **personal**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Internet",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una carta para mi abuela"
+                },
+                {
+                  "key": "c",
+                  "label": "Periódico",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Radio",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "medios-de-comunicacion-3",
+              "stem": "La radio llega a muchos lugares del campo donde no hay internet.",
+              "explanation": "Por eso sigue siendo **muy importante**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Transporte y comunicación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "transporte-y-comunicacion-r1",
+            "stem": "¿Por dónde se mueve un helicóptero?",
+            "explanation": "Va **por el aire**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Por la tierra"
+              },
+              {
+                "key": "b",
+                "label": "Por el aire",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Por el agua"
+              }
+            ]
+          },
+          {
+            "key": "transporte-y-comunicacion-r2",
+            "stem": "¿Qué medio de comunicación es personal?",
+            "explanation": "El **teléfono** comunica a pocas personas.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La televisión"
+              },
+              {
+                "key": "b",
+                "label": "El teléfono",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El periódico"
+              }
+            ]
+          },
+          {
+            "key": "transporte-y-comunicacion-r3",
+            "stem": "¿Qué medio de transporte de Medellín va sobre rieles?",
+            "explanation": "El **metro**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El metro",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La canoa"
+              },
+              {
+                "key": "c",
+                "label": "El avión"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "paisaje-y-orientacion",
+      "title": "Paisajes y orientación",
+      "lessons": [
+        {
+          "key": "paisajes",
+          "title": "Paisaje natural y transformado",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "paisajes-1",
+              "stem": "Una ciudad con edificios y calles es un paisaje…",
+              "explanation": "Las personas lo construyeron: **transformado**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "submarino"
+                },
+                {
+                  "key": "b",
+                  "label": "transformado",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "natural"
+                }
+              ]
+            },
+            {
+              "key": "paisajes-2",
+              "stem": "Una selva sin carreteras ni casas es un paisaje…",
+              "explanation": "Casi no tiene cambios humanos: **natural**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "urbano"
+                },
+                {
+                  "key": "b",
+                  "label": "natural",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "transformado"
+                }
+              ]
+            },
+            {
+              "key": "paisajes-3",
+              "stem": "Un cultivo de café es un paisaje transformado por las personas.",
+              "explanation": "Los campesinos **sembraron** el cultivo.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "puntos-cardinales",
+          "title": "Los puntos cardinales",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "puntos-cardinales-1",
+              "stem": "¿Por dónde sale el Sol?",
+              "explanation": "El Sol sale por el **oriente**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por el sur"
+                },
+                {
+                  "key": "b",
+                  "label": "Por el oriente",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Por el occidente"
+                }
+              ]
+            },
+            {
+              "key": "puntos-cardinales-2",
+              "stem": "Ordena los puntos cardinales siguiendo las agujas del reloj, empezando por el norte.",
+              "explanation": "En sentido del reloj: **norte, oriente, sur, occidente**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Norte"
+                },
+                {
+                  "key": "i2",
+                  "label": "Oriente"
+                },
+                {
+                  "key": "i3",
+                  "label": "Sur"
+                },
+                {
+                  "key": "i4",
+                  "label": "Occidente"
+                }
+              ]
+            },
+            {
+              "key": "puntos-cardinales-3",
+              "stem": "En un mapa, ¿qué punto cardinal suele estar arriba?",
+              "explanation": "El **norte** suele ir arriba.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Norte",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Occidente"
+                },
+                {
+                  "key": "c",
+                  "label": "Sur"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Paisajes y orientación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "paisaje-y-orientacion-r1",
+            "stem": "¿Por dónde se oculta el Sol?",
+            "explanation": "Se oculta por el **occidente**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Por el occidente",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Por el oriente"
+              },
+              {
+                "key": "c",
+                "label": "Por el norte"
+              }
+            ]
+          },
+          {
+            "key": "paisaje-y-orientacion-r2",
+            "stem": "¿Qué paisaje es transformado?",
+            "explanation": "La **carretera** la hicieron las personas.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un río en la selva"
+              },
+              {
+                "key": "b",
+                "label": "Una carretera",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un páramo sin intervenir"
+              }
+            ]
+          },
+          {
+            "key": "paisaje-y-orientacion-r3",
+            "stem": "Colombia tiene costas en dos mares.",
+            "explanation": "En el **mar Caribe** y en el **océano Pacífico**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 2.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Quién cultiva los alimentos?",
+        "explanation": "El **campesino**.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El conductor"
+          },
+          {
+            "key": "b",
+            "label": "El bombero"
+          },
+          {
+            "key": "c",
+            "label": "El campesino",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué es la junta de acción comunal?",
+        "explanation": "Organiza a la **comunidad**.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un medio de transporte"
+          },
+          {
+            "key": "b",
+            "label": "Una organización de vecinos",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Un paisaje"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué medio de transporte va por el agua?",
+        "explanation": "La **lancha**.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La lancha",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El avión"
+          },
+          {
+            "key": "c",
+            "label": "El bus"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué medio de comunicación es masivo?",
+        "explanation": "La **radio** llega a muchos.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un mensaje a mi mamá"
+          },
+          {
+            "key": "b",
+            "label": "Una carta"
+          },
+          {
+            "key": "c",
+            "label": "La radio",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuál es un paisaje natural?",
+        "explanation": "El **páramo sin intervenir**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un páramo sin intervenir",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Un barrio"
+          },
+          {
+            "key": "c",
+            "label": "Un cultivo de arroz"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuáles son los cuatro puntos cardinales?",
+        "explanation": "Son **norte, sur, oriente y occidente**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Lunes, martes, miércoles y jueves"
+          },
+          {
+            "key": "b",
+            "label": "Norte, sur, oriente y occidente",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Arriba, abajo, izquierda y derecha"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "El Sol sale por el occidente.",
+        "explanation": "Sale por el **oriente**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuáles son medios de transporte? (marca todos)",
+        "explanation": "La radio y el periódico son medios de **comunicación**, no de transporte.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Canoa",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Bus",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Periódico"
+          },
+          {
+            "key": "d",
+            "label": "Avión",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "Radio"
+          }
+        ]
+      }
+    ]
+  }
+}

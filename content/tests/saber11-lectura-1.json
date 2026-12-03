@@ -1,228 +1,1119 @@
 {
-  "key": "saber11-lectura-1",
-  "type": "mock_exam",
-  "title": "Simulacro por área: Lectura Crítica · N.º 1",
-  "description": "8 preguntas de **Lectura Crítica** con **20 minutos**: un texto argumentativo y un poema.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y las explicaciones de cada pregunta.",
-  "minGrade": 10,
-  "maxGrade": 11,
-  "timeLimitSeconds": 1200,
-  "passingScorePct": 0,
-  "questions": [
+ "key": "saber11-lectura-1",
+ "type": "mock_exam",
+ "title": "Simulacro Saber 11 · Lectura Crítica",
+ "description": "41 preguntas, **la misma cantidad que la prueba de Lectura Crítica del examen real**, con 95 minutos (el ritmo aproximado del examen: unos 2 minutos por pregunta). Incluye textos literarios, filosóficos, informativos y discontinuos (tablas), y dos textos con posturas opuestas.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y la explicación de cada pregunta.",
+ "minGrade": 10,
+ "maxGrade": 11,
+ "timeLimitSeconds": 5700,
+ "passingScorePct": 0,
+ "questions": [
+  {
+   "key": "lc1-calculadora",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 1 a 5 de acuerdo con la siguiente información.**\n\n> Algunos docentes temen que las herramientas que generan textos automáticamente acaben con la escritura escolar. Sin embargo, la calculadora no acabó con las matemáticas: cambió lo que vale la pena enseñar. Si una máquina puede producir un resumen correcto, el reto educativo ya no es pedir resúmenes, sino formar lectores capaces de juzgar si ese resumen es fiel, sesgado o incompleto. Escribir seguirá siendo indispensable, no porque produzca textos, sino porque obliga a pensar con orden.\n\nSegún el texto, ¿qué hizo la calculadora?",
+   "options": [
     {
-      "key": "lc1-calculadora",
-      "type": "single_choice",
-      "stem": "**Responda las preguntas 1 a 5 de acuerdo con el siguiente texto.**\n\n> Algunos docentes temen que las herramientas que generan textos automáticamente acaben con la escritura escolar. Sin embargo, la calculadora no acabó con las matemáticas: cambió lo que vale la pena enseñar. Si una máquina puede producir un resumen correcto, el reto educativo ya no es pedir resúmenes, sino formar lectores capaces de juzgar si ese resumen es fiel, sesgado o incompleto. Escribir seguirá siendo indispensable, no porque produzca textos, sino porque obliga a pensar con orden.\n\n**1.** Según el texto, ¿qué hizo la calculadora?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Cambió lo que vale la pena enseñar en matemáticas.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Acabó con las matemáticas."
-        },
-        {
-          "key": "c",
-          "label": "Hizo innecesaria la escritura."
-        },
-        {
-          "key": "d",
-          "label": "Produjo resúmenes correctos."
-        }
-      ],
-      "explanation": "El texto dice: «la calculadora no acabó con las matemáticas: cambió lo que vale la pena enseñar».",
-      "difficulty": 2,
-      "competency": "LC-1"
+     "key": "a",
+     "label": "Cambió lo que vale la pena enseñar en matemáticas.",
+     "correct": true
     },
     {
-      "key": "lc2-comparacion",
-      "type": "single_choice",
-      "stem": "**2.** La comparación con la calculadora sirve para:",
-      "options": [
-        {
-          "key": "a",
-          "label": "apoyar la idea de que una herramienta transforma la enseñanza sin eliminarla.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "demostrar que esas herramientas son calculadoras."
-        },
-        {
-          "key": "c",
-          "label": "criticar a los docentes de matemáticas."
-        },
-        {
-          "key": "d",
-          "label": "explicar cómo funcionan esas herramientas."
-        }
-      ],
-      "explanation": "Es una analogía: lo que pasó con la calculadora ayuda a imaginar lo que puede pasar con la escritura.",
-      "difficulty": 3,
-      "competency": "LC-2"
+     "key": "b",
+     "label": "Acabó con las matemáticas."
     },
     {
-      "key": "lc3-sin-embargo",
-      "type": "single_choice",
-      "stem": "**3.** En el texto, «Sin embargo» introduce:",
-      "options": [
-        {
-          "key": "a",
-          "label": "una idea que se opone al temor mencionado antes.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "un ejemplo que confirma ese temor."
-        },
-        {
-          "key": "c",
-          "label": "una conclusión numérica."
-        },
-        {
-          "key": "d",
-          "label": "una definición."
-        }
-      ],
-      "explanation": "«Sin embargo» es un conector de contraste: después del temor viene el argumento contrario.",
-      "difficulty": 2,
-      "competency": "LC-2"
+     "key": "c",
+     "label": "Hizo innecesaria la escritura."
     },
     {
-      "key": "lc4-escribir",
-      "type": "single_choice",
-      "stem": "**4.** Según el autor, ¿por qué escribir seguirá siendo indispensable?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Porque obliga a pensar con orden.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Porque las máquinas no pueden escribir."
-        },
-        {
-          "key": "c",
-          "label": "Porque produce textos más largos."
-        },
-        {
-          "key": "d",
-          "label": "Porque los docentes lo exigen."
-        }
-      ],
-      "explanation": "Última oración: «no porque produzca textos, sino porque obliga a pensar con orden».",
-      "difficulty": 2,
-      "competency": "LC-1"
-    },
-    {
-      "key": "lc5-supuesto",
-      "type": "single_choice",
-      "stem": "**5.** ¿Qué supuesto está detrás del argumento del autor?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Que esas herramientas afectarán la escritura de forma parecida a como la calculadora afectó a las matemáticas.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Que las calculadoras escriben resúmenes."
-        },
-        {
-          "key": "c",
-          "label": "Que los docentes no saben matemáticas."
-        },
-        {
-          "key": "d",
-          "label": "Que la escritura ya no se enseña."
-        }
-      ],
-      "explanation": "Toda analogía supone que los dos casos son parecidos; si no lo fueran, el argumento se debilitaría.",
-      "difficulty": 4,
-      "competency": "LC-3"
-    },
-    {
-      "key": "lc6-abuelo",
-      "type": "single_choice",
-      "stem": "**Responda las preguntas 6 a 8 de acuerdo con el siguiente poema.**\n\n> Mi abuelo sembraba el maíz  \n> mirando el color de la luna;  \n> yo miro la pantalla del clima  \n> y me pregunto cuál de los dos  \n> sabe más del cielo.\n\n**6.** En el poema, ¿cómo decidía el abuelo cuándo sembrar?",
-      "options": [
-        {
-          "key": "a",
-          "label": "Observando el color de la luna.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "Consultando la pantalla del clima."
-        },
-        {
-          "key": "c",
-          "label": "Preguntándole al nieto."
-        },
-        {
-          "key": "d",
-          "label": "Mirando el maíz."
-        }
-      ],
-      "explanation": "Versos 1 y 2: «sembraba el maíz / mirando el color de la luna».",
-      "difficulty": 1,
-      "competency": "LC-1"
-    },
-    {
-      "key": "lc7-contraste",
-      "type": "single_choice",
-      "stem": "**7.** ¿Qué contraste plantea el poema?",
-      "options": [
-        {
-          "key": "a",
-          "label": "El saber tradicional frente al conocimiento tecnológico.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "La ciudad frente al mar."
-        },
-        {
-          "key": "c",
-          "label": "La riqueza frente a la pobreza."
-        },
-        {
-          "key": "d",
-          "label": "El día frente a la noche."
-        }
-      ],
-      "explanation": "El abuelo (la luna) y el nieto (la pantalla del clima) representan dos formas de conocer el cielo.",
-      "difficulty": 3,
-      "competency": "LC-2"
-    },
-    {
-      "key": "lc8-pregunta",
-      "type": "single_choice",
-      "stem": "**8.** La pregunta final del poema sugiere que el hablante:",
-      "options": [
-        {
-          "key": "a",
-          "label": "duda de que el conocimiento tecnológico sea superior al tradicional.",
-          "correct": true
-        },
-        {
-          "key": "b",
-          "label": "está seguro de que la pantalla siempre acierta."
-        },
-        {
-          "key": "c",
-          "label": "desprecia a su abuelo."
-        },
-        {
-          "key": "d",
-          "label": "no sabe sembrar maíz."
-        }
-      ],
-      "explanation": "Si se pregunta «cuál de los dos sabe más», no da por hecho que la tecnología gane.",
-      "difficulty": 3,
-      "competency": "LC-3"
+     "key": "d",
+     "label": "Produjo resúmenes correctos."
     }
-  ]
+   ],
+   "explanation": "El texto dice: «la calculadora no acabó con las matemáticas: cambió lo que vale la pena enseñar».",
+   "difficulty": 2,
+   "competency": "LC-1"
+  },
+  {
+   "key": "lc2-comparacion",
+   "type": "single_choice",
+   "stem": "La comparación con la calculadora sirve para:",
+   "options": [
+    {
+     "key": "a",
+     "label": "apoyar la idea de que una herramienta transforma la enseñanza sin eliminarla.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "demostrar que esas herramientas son calculadoras."
+    },
+    {
+     "key": "c",
+     "label": "criticar a los docentes de matemáticas."
+    },
+    {
+     "key": "d",
+     "label": "explicar cómo funcionan esas herramientas."
+    }
+   ],
+   "explanation": "Es una analogía: lo que pasó con la calculadora ayuda a imaginar lo que puede pasar con la escritura.",
+   "difficulty": 3,
+   "competency": "LC-2"
+  },
+  {
+   "key": "lc3-sin-embargo",
+   "type": "single_choice",
+   "stem": "En el texto, «Sin embargo» introduce:",
+   "options": [
+    {
+     "key": "a",
+     "label": "una idea que se opone al temor mencionado antes.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "un ejemplo que confirma ese temor."
+    },
+    {
+     "key": "c",
+     "label": "una conclusión numérica."
+    },
+    {
+     "key": "d",
+     "label": "una definición."
+    }
+   ],
+   "explanation": "«Sin embargo» es un conector de contraste: después del temor viene el argumento contrario.",
+   "difficulty": 2,
+   "competency": "LC-2"
+  },
+  {
+   "key": "lc4-escribir",
+   "type": "single_choice",
+   "stem": "Según el autor, ¿por qué escribir seguirá siendo indispensable?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque obliga a pensar con orden.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque las máquinas no pueden escribir."
+    },
+    {
+     "key": "c",
+     "label": "Porque produce textos más largos."
+    },
+    {
+     "key": "d",
+     "label": "Porque los docentes lo exigen."
+    }
+   ],
+   "explanation": "Última oración: «no porque produzca textos, sino porque obliga a pensar con orden».",
+   "difficulty": 2,
+   "competency": "LC-1"
+  },
+  {
+   "key": "lc5-supuesto",
+   "type": "single_choice",
+   "stem": "¿Qué supuesto está detrás del argumento del autor?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que esas herramientas afectarán la escritura de forma parecida a como la calculadora afectó a las matemáticas.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Que las calculadoras escriben resúmenes."
+    },
+    {
+     "key": "c",
+     "label": "Que los docentes no saben matemáticas."
+    },
+    {
+     "key": "d",
+     "label": "Que la escritura ya no se enseña."
+    }
+   ],
+   "explanation": "Toda analogía supone que los dos casos son parecidos; si no lo fueran, el argumento se debilitaría.",
+   "difficulty": 4,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lc6-abuelo",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 6 a 8 de acuerdo con la siguiente información.**\n\n> Mi abuelo sembraba el maíz  \n> mirando el color de la luna;  \n> yo miro la pantalla del clima  \n> y me pregunto cuál de los dos  \n> sabe más del cielo.\n\nEn el poema, ¿cómo decidía el abuelo cuándo sembrar?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Observando el color de la luna.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Consultando la pantalla del clima."
+    },
+    {
+     "key": "c",
+     "label": "Preguntándole al nieto."
+    },
+    {
+     "key": "d",
+     "label": "Mirando el maíz."
+    }
+   ],
+   "explanation": "Versos 1 y 2: «sembraba el maíz / mirando el color de la luna».",
+   "difficulty": 1,
+   "competency": "LC-1"
+  },
+  {
+   "key": "lc7-contraste",
+   "type": "single_choice",
+   "stem": "¿Qué contraste plantea el poema?",
+   "options": [
+    {
+     "key": "a",
+     "label": "El saber tradicional frente al conocimiento tecnológico.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La ciudad frente al mar."
+    },
+    {
+     "key": "c",
+     "label": "La riqueza frente a la pobreza."
+    },
+    {
+     "key": "d",
+     "label": "El día frente a la noche."
+    }
+   ],
+   "explanation": "El abuelo (la luna) y el nieto (la pantalla del clima) representan dos formas de conocer el cielo.",
+   "difficulty": 3,
+   "competency": "LC-2"
+  },
+  {
+   "key": "lc8-pregunta",
+   "type": "single_choice",
+   "stem": "La pregunta final del poema sugiere que el hablante:",
+   "options": [
+    {
+     "key": "a",
+     "label": "duda de que el conocimiento tecnológico sea superior al tradicional.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "está seguro de que la pantalla siempre acierta."
+    },
+    {
+     "key": "c",
+     "label": "desprecia a su abuelo."
+    },
+    {
+     "key": "d",
+     "label": "no sabe sembrar maíz."
+    }
+   ],
+   "explanation": "Si se pregunta «cuál de los dos sabe más», no da por hecho que la tecnología gane.",
+   "difficulty": 3,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lca-cuento-01",
+   "stem": "**Responda las preguntas 9 a 14 de acuerdo con la siguiente información.**\n\n> Mi madre guardaba los botones sueltos en una lata de galletas. Nunca supe para qué: en casa nadie cosía. Cuando murió, encontré la lata en el fondo del armario y la abrí esperando, no sé, una carta, un secreto. Solo había botones. Cientos. Algunos eran de camisas que yo había usado de niño; otros, de abrigos que nunca conocí. Pasé la tarde separándolos por colores sobre la mesa de la cocina, como ella hacía con los fríjoles antes de cocinarlos. Al anochecer comprendí que la lata no guardaba botones, sino el tiempo que mi madre había pasado esperando a que alguien volviera a necesitarlos.\n\nSegún el texto, la madre guardaba en la lata:",
+   "explanation": "El narrador encuentra \"solo botones\", de camisas de su niñez y de abrigos que no conoció.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "fríjoles para cocinar"
+    },
+    {
+     "key": "b",
+     "label": "galletas para su hijo"
+    },
+    {
+     "key": "c",
+     "label": "cartas y secretos familiares"
+    },
+    {
+     "key": "d",
+     "label": "botones de prendas de distintas épocas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-cuento-02",
+   "stem": "La expresión \"esperando, no sé, una carta, un secreto\" muestra que el narrador:",
+   "explanation": "Su expectativa de algo revelador contrasta con lo que encuentra.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "había escondido una carta allí"
+    },
+    {
+     "key": "b",
+     "label": "esperaba encontrar algo más revelador que botones",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "no quería abrir la lata"
+    },
+    {
+     "key": "d",
+     "label": "sabía exactamente lo que había en la lata"
+    }
+   ]
+  },
+  {
+   "key": "lca-cuento-03",
+   "stem": "La comparación entre separar botones y separar fríjoles sirve para:",
+   "explanation": "El narrador repite un gesto de su madre: la recuerda haciéndolo.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "explicar cómo se clasifican los botones"
+    },
+    {
+     "key": "b",
+     "label": "acercar al narrador a los gestos cotidianos de su madre",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "criticar las costumbres de la cocina"
+    },
+    {
+     "key": "d",
+     "label": "mostrar que la madre cocinaba mal"
+    }
+   ]
+  },
+  {
+   "key": "lca-cuento-04",
+   "stem": "La última oración sugiere que la lata representa:",
+   "explanation": "Los botones simbolizan \"el tiempo que mi madre había pasado esperando\".",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "la pobreza de la familia"
+    },
+    {
+     "key": "b",
+     "label": "el olvido del narrador"
+    },
+    {
+     "key": "c",
+     "label": "la espera y el cuidado de la madre a lo largo de los años",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "el desorden de la casa"
+    }
+   ]
+  },
+  {
+   "key": "lca-cuento-05",
+   "stem": "¿Qué tipo de narrador tiene el texto?",
+   "explanation": "El narrador cuenta su propia experiencia en primera persona.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Narrador en segunda persona"
+    },
+    {
+     "key": "b",
+     "label": "Testigo que no participa"
+    },
+    {
+     "key": "c",
+     "label": "Protagonista, en primera persona",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Omnisciente, en tercera persona"
+    }
+   ]
+  },
+  {
+   "key": "lca-cuento-06",
+   "stem": "¿Cuál de los siguientes enunciados expresa mejor el tema del texto?",
+   "explanation": "El texto trata del duelo y del sentido oculto de un objeto cotidiano.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La importancia de coser la ropa"
+    },
+    {
+     "key": "b",
+     "label": "El duelo y el descubrimiento del sentido de los objetos de un ser querido",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La economía doméstica"
+    },
+    {
+     "key": "d",
+     "label": "Las costumbres de la cocina colombiana"
+    }
+   ]
+  },
+  {
+   "key": "lca-filo-01",
+   "stem": "**Responda las preguntas 15 a 20 de acuerdo con la siguiente información.**\n\n> Solemos pensar que el tiempo libre es el tiempo en que no trabajamos. Pero si ese tiempo lo dedicamos a consumir lo que la publicidad nos ofrece, ¿es realmente libre? Aristóteles distinguía entre el descanso, que sirve para recuperar fuerzas y volver a trabajar, y el ocio, que es valioso por sí mismo: contemplar, conversar, aprender sin un fin práctico. Para él, una vida buena no consiste en trabajar para descansar, sino en trabajar para poder tener ocio. Si esto es cierto, una sociedad que solo ofrece entretenimiento para que la gente regrese descansada a sus labores habría confundido el medio con el fin.\n\n¿Qué distinción atribuye el texto a Aristóteles?",
+   "explanation": "Es la distinción entre **descanso** y **ocio**.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Entre el trabajo manual y el intelectual"
+    },
+    {
+     "key": "b",
+     "label": "Entre la publicidad y el consumo"
+    },
+    {
+     "key": "c",
+     "label": "Entre el descanso, que sirve para volver a trabajar, y el ocio, valioso por sí mismo",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Entre el día y la noche"
+    }
+   ]
+  },
+  {
+   "key": "lca-filo-02",
+   "stem": "La pregunta \"¿es realmente libre?\" cumple la función de:",
+   "explanation": "Es una pregunta retórica que cuestiona lo que \"solemos pensar\".",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "pedir información al lector"
+    },
+    {
+     "key": "b",
+     "label": "resumir la conclusión"
+    },
+    {
+     "key": "c",
+     "label": "cambiar de tema"
+    },
+    {
+     "key": "d",
+     "label": "cuestionar la idea común de tiempo libre",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-filo-03",
+   "stem": "Según el texto, para Aristóteles una vida buena consiste en:",
+   "explanation": "Lo dice el texto: \"trabajar para poder tener ocio\".",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "consumir entretenimiento"
+    },
+    {
+     "key": "b",
+     "label": "descansar para poder trabajar más"
+    },
+    {
+     "key": "c",
+     "label": "evitar todo trabajo"
+    },
+    {
+     "key": "d",
+     "label": "trabajar para poder tener ocio",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-filo-04",
+   "stem": "La expresión \"habría confundido el medio con el fin\" significa que esa sociedad:",
+   "explanation": "El trabajo sería el medio y el ocio el fin; esa sociedad lo invierte.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "prohíbe el entretenimiento"
+    },
+    {
+     "key": "b",
+     "label": "valora demasiado la contemplación"
+    },
+    {
+     "key": "c",
+     "label": "no sabe trabajar"
+    },
+    {
+     "key": "d",
+     "label": "tomaría el trabajo como fin, cuando debería ser un medio para el ocio",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-filo-05",
+   "stem": "¿Cuál de las siguientes afirmaciones, de ser cierta, debilitaría el argumento del texto?",
+   "explanation": "Si el ocio no mejora la vida, cae la tesis de que es el fin de una vida buena.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La publicidad ofrece entretenimiento"
+    },
+    {
+     "key": "b",
+     "label": "Muchas personas trabajan más de ocho horas"
+    },
+    {
+     "key": "c",
+     "label": "Las personas que más contemplan y conversan no tienen una vida mejor que las que solo descansan",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Aristóteles vivió en Grecia"
+    }
+   ]
+  },
+  {
+   "key": "lca-filo-06",
+   "stem": "¿Qué supuesto está detrás del texto?",
+   "explanation": "Supone que el ocio contemplativo vale por sí mismo.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que el trabajo no es necesario"
+    },
+    {
+     "key": "b",
+     "label": "Que nadie tiene tiempo libre"
+    },
+    {
+     "key": "c",
+     "label": "Que la publicidad siempre dice la verdad"
+    },
+    {
+     "key": "d",
+     "label": "Que hay actividades valiosas aunque no tengan un fin práctico",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-info-01",
+   "stem": "**Responda las preguntas 21 a 26 de acuerdo con la siguiente información.**\n\n> **El sueño de los adolescentes**\n>\n> Durante la adolescencia, el reloj biológico se retrasa: el cerebro empieza a producir melatonina, la hormona que induce el sueño, hasta dos horas más tarde que en la infancia. Por eso, muchos jóvenes no sienten sueño antes de las once de la noche. Sin embargo, los horarios escolares suelen empezar muy temprano. Diversos estudios en varios países han encontrado que retrasar la hora de entrada mejora la asistencia y la atención. Aun así, los investigadores advierten que el uso de pantallas por la noche también retrasa el sueño, de modo que cambiar los horarios, sin cambiar los hábitos, no resolvería del todo el problema.\n\nSegún el texto, ¿por qué muchos adolescentes no sienten sueño antes de las once?",
+   "explanation": "El reloj biológico se retrasa: la melatonina se produce más tarde.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque su cerebro produce melatonina más tarde",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque duermen de día"
+    },
+    {
+     "key": "c",
+     "label": "Porque no se cansan en el colegio"
+    },
+    {
+     "key": "d",
+     "label": "Porque toman café en la noche"
+    }
+   ]
+  },
+  {
+   "key": "lca-info-02",
+   "stem": "La expresión \"Sin embargo\" introduce:",
+   "explanation": "Opone el ritmo biológico a la hora de entrada.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "el contraste entre el reloj biológico y los horarios escolares",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "un ejemplo de la melatonina"
+    },
+    {
+     "key": "c",
+     "label": "la conclusión del texto"
+    },
+    {
+     "key": "d",
+     "label": "una definición"
+    }
+   ]
+  },
+  {
+   "key": "lca-info-03",
+   "stem": "¿Qué función cumple la última oración?",
+   "explanation": "Agrega el factor de las pantallas para matizar.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Contradecir todos los estudios"
+    },
+    {
+     "key": "b",
+     "label": "Matizar la conclusión: el horario no basta si no cambian los hábitos",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Dar un ejemplo de un país"
+    },
+    {
+     "key": "d",
+     "label": "Introducir el tema"
+    }
+   ]
+  },
+  {
+   "key": "lca-info-04",
+   "stem": "Un rector concluye: \"Basta con cambiar la hora de entrada para que los estudiantes duerman bien\". Según el texto, esta conclusión es:",
+   "explanation": "El texto advierte que cambiar horarios sin cambiar hábitos no lo resuelve del todo.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "correcta, porque el texto lo afirma"
+    },
+    {
+     "key": "b",
+     "label": "irrelevante para el texto"
+    },
+    {
+     "key": "c",
+     "label": "falsa, porque la melatonina no existe"
+    },
+    {
+     "key": "d",
+     "label": "incompleta, porque las pantallas también retrasan el sueño",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-info-05",
+   "stem": "¿Cuál es la intención principal del texto?",
+   "explanation": "Es un texto expositivo de divulgación.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Criticar a los profesores"
+    },
+    {
+     "key": "b",
+     "label": "Vender un medicamento para dormir"
+    },
+    {
+     "key": "c",
+     "label": "Narrar la historia de un estudiante"
+    },
+    {
+     "key": "d",
+     "label": "Explicar por qué los adolescentes duermen tarde y qué podría ayudar",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-info-06",
+   "stem": "¿Qué tipo de evidencia usa el texto para apoyar la idea de retrasar la entrada?",
+   "explanation": "Menciona \"diversos estudios en varios países\".",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Una encuesta en un solo colegio"
+    },
+    {
+     "key": "b",
+     "label": "Estudios realizados en varios países",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Un refrán popular"
+    },
+    {
+     "key": "d",
+     "label": "La opinión de un estudiante"
+    }
+   ]
+  },
+  {
+   "key": "lca-tabla-01",
+   "stem": "**Responda las preguntas 27 a 31 de acuerdo con la siguiente información.**\n\n> **Uso de la biblioteca escolar, 2025 (préstamos por mes)**\n>\n> | Mes | Préstamos de libros | Visitas a la sala de computadores |\n> |---|---|---|\n> | Febrero | 420 | 310 |\n> | Abril | 380 | 450 |\n> | Junio | 150 | 200 |\n> | Agosto | 360 | 520 |\n> | Octubre | 330 | 610 |\n>\n> *Nota: en junio hubo vacaciones de mitad de año durante tres semanas.*\n\n¿En qué mes hubo más visitas a la sala de computadores?",
+   "explanation": "Octubre: **610** visitas.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Febrero"
+    },
+    {
+     "key": "b",
+     "label": "Abril"
+    },
+    {
+     "key": "c",
+     "label": "Octubre",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Agosto"
+    }
+   ]
+  },
+  {
+   "key": "lca-tabla-02",
+   "stem": "¿Qué tendencia muestran los datos entre febrero y octubre (sin contar junio)?",
+   "explanation": "Libros: 420 → 330; computadores: 310 → 610.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Bajan ambos"
+    },
+    {
+     "key": "b",
+     "label": "Bajan los préstamos de libros y suben las visitas a computadores",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "No hay ningún cambio"
+    },
+    {
+     "key": "d",
+     "label": "Suben ambos"
+    }
+   ]
+  },
+  {
+   "key": "lca-tabla-03",
+   "stem": "¿Qué explica mejor los datos de junio?",
+   "explanation": "La nota aclara que hubo **tres semanas de vacaciones**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que los estudiantes dejaron de leer para siempre"
+    },
+    {
+     "key": "b",
+     "label": "Un error en la tabla"
+    },
+    {
+     "key": "c",
+     "label": "Que cerraron la sala de computadores"
+    },
+    {
+     "key": "d",
+     "label": "Las vacaciones de mitad de año",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-tabla-04",
+   "stem": "¿Cuál conclusión NO se puede sacar de la tabla?",
+   "explanation": "La tabla habla de la biblioteca escolar, **no de las casas**.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "En octubre hubo más visitas a computadores que préstamos de libros"
+    },
+    {
+     "key": "b",
+     "label": "Junio fue el mes con menos préstamos"
+    },
+    {
+     "key": "c",
+     "label": "En febrero hubo más préstamos que visitas a computadores"
+    },
+    {
+     "key": "d",
+     "label": "Los estudiantes leen menos en sus casas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-tabla-05",
+   "stem": "¿Para qué sirve la nota al pie de la tabla?",
+   "explanation": "Contextualiza un dato atípico.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Para mostrar quién hizo la tabla"
+    },
+    {
+     "key": "b",
+     "label": "Para evitar interpretar mal los datos de junio",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Para dar el nombre del colegio"
+    },
+    {
+     "key": "d",
+     "label": "Para cambiar los datos"
+    }
+   ]
+  },
+  {
+   "key": "lca-debate-01",
+   "stem": "**Responda las preguntas 32 a 36 de acuerdo con la siguiente información.**\n\n> **Texto 1.** Las tareas escolares deberían eliminarse. Los estudiantes pasan siete horas en el colegio; llegar a casa a seguir trabajando les quita tiempo para el juego, el deporte y la familia, que también educan.\n>\n> **Texto 2.** Eliminar las tareas sería un error. La práctica autónoma consolida lo aprendido en clase. El problema no son las tareas, sino su exceso y su mal diseño: unas pocas actividades significativas valen más que muchas repetitivas.\n\n¿En qué se diferencian las posturas de los dos textos?",
+   "explanation": "Uno elimina, el otro propone **mejorar su diseño**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ambos defienden más tareas"
+    },
+    {
+     "key": "b",
+     "label": "El texto 2 habla de deportes"
+    },
+    {
+     "key": "c",
+     "label": "Ambos proponen eliminar las tareas"
+    },
+    {
+     "key": "d",
+     "label": "El texto 1 propone eliminar las tareas; el 2, mejorarlas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lca-debate-02",
+   "stem": "¿Qué afirmación aceptarían los autores de ambos textos?",
+   "explanation": "El texto 1 lo dice explícitamente y el 2 critica el **exceso**.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las tareas deben ser muchas y repetitivas"
+    },
+    {
+     "key": "b",
+     "label": "El tiempo de los estudiantes fuera del colegio es valioso y no debería saturarse",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Las tareas no sirven para nada"
+    },
+    {
+     "key": "d",
+     "label": "El juego no educa"
+    }
+   ]
+  },
+  {
+   "key": "lca-debate-03",
+   "stem": "En el texto 2, la expresión \"El problema no son las tareas, sino su exceso\" cumple la función de:",
+   "explanation": "Reformula el problema: el exceso, no las tareas.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "precisar dónde está realmente el problema",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "concluir que hay que eliminarlas"
+    },
+    {
+     "key": "c",
+     "label": "dar un ejemplo"
+    },
+    {
+     "key": "d",
+     "label": "contar una anécdota"
+    }
+   ]
+  },
+  {
+   "key": "lca-debate-04",
+   "stem": "¿Qué argumento usa el texto 1?",
+   "explanation": "Apela al tiempo para **juego, deporte y familia**.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las tareas quitan tiempo a otras actividades que también educan",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los profesores no revisan las tareas"
+    },
+    {
+     "key": "c",
+     "label": "Las tareas mejoran las notas"
+    },
+    {
+     "key": "d",
+     "label": "Las tareas son caras"
+    }
+   ]
+  },
+  {
+   "key": "lca-debate-05",
+   "stem": "¿Qué tipo de texto son ambos?",
+   "explanation": "Ambos defienden una **postura** con razones.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Instructivos"
+    },
+    {
+     "key": "b",
+     "label": "Narrativos"
+    },
+    {
+     "key": "c",
+     "label": "Argumentativos",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Poéticos"
+    }
+   ]
+  },
+  {
+   "key": "lca-columna-01",
+   "stem": "**Responda las preguntas 37 a 41 de acuerdo con la siguiente información.**\n\n> En la última semana, tres pueblos de la región se quedaron sin agua durante varios días. Las autoridades culparon al verano. Es cierto que no ha llovido, pero conviene recordar que hace diez años esos mismos acueductos funcionaban con menos lluvia. Lo que cambió no fue solo el clima: también la tala de los bosques que rodeaban los nacimientos y la falta de inversión en tanques de almacenamiento. Culpar únicamente al verano es cómodo, porque el verano no rinde cuentas.\n\n¿Cuál es la tesis del autor?",
+   "explanation": "Lo dice: \"Lo que cambió no fue solo el clima\".",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La falta de agua no se debe solo al verano, sino también a la tala y a la falta de inversión",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El verano es la única causa del problema"
+    },
+    {
+     "key": "c",
+     "label": "No ha habido verano en la región"
+    },
+    {
+     "key": "d",
+     "label": "Los acueductos funcionan perfectamente"
+    }
+   ]
+  },
+  {
+   "key": "lca-columna-02",
+   "stem": "¿Qué función cumple la referencia a lo que ocurría \"hace diez años\"?",
+   "explanation": "Es una evidencia que **debilita** la explicación del verano.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Elogiar a las autoridades"
+    },
+    {
+     "key": "b",
+     "label": "Mostrar que con menos lluvia los acueductos funcionaban, lo que cuestiona la explicación oficial",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Explicar qué es un acueducto"
+    },
+    {
+     "key": "d",
+     "label": "Narrar la historia del pueblo"
+    }
+   ]
+  },
+  {
+   "key": "lca-columna-03",
+   "stem": "La frase final \"el verano no rinde cuentas\" sugiere que:",
+   "explanation": "Es una **ironía**: el clima no responde por sus actos; las autoridades sí deberían.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "culpar al clima evita asumir responsabilidades",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "el clima es fácil de controlar"
+    },
+    {
+     "key": "c",
+     "label": "el verano es un funcionario público"
+    },
+    {
+     "key": "d",
+     "label": "las autoridades no existen"
+    }
+   ]
+  },
+  {
+   "key": "lca-columna-04",
+   "stem": "¿Qué concede el autor antes de exponer su crítica?",
+   "explanation": "\"Es cierto que no ha llovido\" es una **concesión**.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que efectivamente no ha llovido",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Que los tanques son suficientes"
+    },
+    {
+     "key": "c",
+     "label": "Que las autoridades tienen toda la razón"
+    },
+    {
+     "key": "d",
+     "label": "Que no hubo tala"
+    }
+   ]
+  },
+  {
+   "key": "lca-columna-05",
+   "stem": "¿Cuál de las siguientes acciones sería coherente con la postura del autor?",
+   "explanation": "Ataca las causas que el autor señala.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Reforestar los nacimientos y construir tanques de almacenamiento",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Culpar a los habitantes de usar agua"
+    },
+    {
+     "key": "c",
+     "label": "Talar más bosques para hacer acueductos"
+    },
+    {
+     "key": "d",
+     "label": "Esperar a que vuelva a llover"
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,1604 @@
+{
+  "slug": "ciencias-9",
+  "title": "Ciencias Naturales 9.º: Genética, evolución y leyes del movimiento",
+  "summary": "Leyes de Mendel y cruces genéticos, evolución y selección natural, el mol y la estequiometría, movimiento y leyes de Newton, y biodiversidad para 9.º.",
+  "description": "Un curso para **9.º** que resuelve **cruces genéticos** con las leyes de Mendel, explica la **evolución** por selección natural, introduce el **mol** y los cálculos químicos, estudia el **movimiento** y las **leyes de Newton**, y analiza la **biodiversidad** de Colombia y cómo conservarla.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **9.º**. Tiene 79 actividades.",
+  "area": "ciencias",
+  "grades": [
+    9
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-8"
+  ],
+  "objectives": [
+    "Resolver cruces monohíbridos con el cuadro de Punnett.",
+    "Explicar la evolución por selección natural.",
+    "Calcular masas molares y cantidades de sustancia.",
+    "Aplicar las leyes de Newton y las ecuaciones del movimiento.",
+    "Analizar amenazas a la biodiversidad y estrategias de conservación."
+  ],
+  "glossary": [
+    {
+      "term": "genotipo",
+      "definition": "Combinación de alelos de un individuo (AA, Aa, aa)."
+    },
+    {
+      "term": "fenotipo",
+      "definition": "Característica que se observa (ojos oscuros)."
+    },
+    {
+      "term": "selección natural",
+      "definition": "Proceso por el que sobreviven y se reproducen más los individuos mejor adaptados."
+    },
+    {
+      "term": "mol",
+      "definition": "Cantidad de sustancia que contiene 6,02 × 10²³ partículas."
+    }
+  ],
+  "modules": [
+    {
+      "key": "genetica-mendeliana",
+      "title": "Genética mendeliana",
+      "lessons": [
+        {
+          "key": "leyes-de-mendel",
+          "title": "Las leyes de Mendel",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "leyes-de-mendel-1",
+              "stem": "¿Con qué planta trabajó Mendel?",
+              "explanation": "Con la **arveja**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El café"
+                },
+                {
+                  "key": "b",
+                  "label": "El maíz"
+                },
+                {
+                  "key": "c",
+                  "label": "La arveja",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "leyes-de-mendel-2",
+              "stem": "Al cruzar AA × aa, ¿cómo es toda la descendencia?",
+              "explanation": "Todos **Aa**: primera ley.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "aa"
+                },
+                {
+                  "key": "c",
+                  "label": "AA"
+                }
+              ]
+            },
+            {
+              "key": "leyes-de-mendel-3",
+              "stem": "¿Qué es el fenotipo?",
+              "explanation": "Lo que **se ve**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La característica que se observa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La combinación de alelos"
+                },
+                {
+                  "key": "c",
+                  "label": "El número de cromosomas"
+                }
+              ]
+            },
+            {
+              "key": "leyes-de-mendel-4",
+              "stem": "Según la segunda ley de Mendel, en un cruce Aa × Aa el carácter recesivo aparece en 1 de cada 4 descendientes.",
+              "explanation": "Proporción **3:1**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "cuadro-de-punnett",
+          "title": "El cuadro de Punnett",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "cuadro-de-punnett-1",
+              "stem": "En un cruce Aa × Aa, ¿qué porcentaje de descendientes muestra el carácter recesivo?",
+              "explanation": "1 de 4 es aa: **25 %**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 25,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            {
+              "key": "cuadro-de-punnett-2",
+              "stem": "En un cruce Aa × aa, ¿qué porcentaje de descendientes es aa?",
+              "explanation": "La mitad recibe a de ambos: **50 %**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 50,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            {
+              "key": "cuadro-de-punnett-3",
+              "stem": "En un cruce Aa × Aa, ¿cuál es la proporción de fenotipos?",
+              "explanation": "Proporción **3:1**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1 : 1"
+                },
+                {
+                  "key": "b",
+                  "label": "Todos dominantes"
+                },
+                {
+                  "key": "c",
+                  "label": "3 dominantes : 1 recesivo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "cuadro-de-punnett-4",
+              "stem": "Dos padres de ojos oscuros tienen un hijo de ojos claros (recesivo). ¿Qué genotipo tienen los padres?",
+              "explanation": "Ambos deben portar **a**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "AA y aa"
+                },
+                {
+                  "key": "b",
+                  "label": "Ambos AA"
+                },
+                {
+                  "key": "c",
+                  "label": "Ambos Aa",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Genética mendeliana",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "genetica-mendeliana-r1",
+            "stem": "¿Cómo se llama un individuo con dos alelos iguales (AA o aa)?",
+            "explanation": "**Homocigoto**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Híbrido"
+              },
+              {
+                "key": "b",
+                "label": "Heterocigoto"
+              },
+              {
+                "key": "c",
+                "label": "Homocigoto",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "genetica-mendeliana-r2",
+            "stem": "¿Cómo se llama un individuo Aa?",
+            "explanation": "**Heterocigoto**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Recesivo puro"
+              },
+              {
+                "key": "b",
+                "label": "Heterocigoto",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Homocigoto"
+              }
+            ]
+          },
+          {
+            "key": "genetica-mendeliana-r3",
+            "stem": "En un cruce AA × aa, ¿qué porcentaje de la descendencia muestra el carácter dominante?",
+            "explanation": "Todos son Aa: **100 %**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 100,
+            "tolerance": 0,
+            "unit": "%"
+          },
+          {
+            "key": "genetica-mendeliana-r4",
+            "stem": "El genotipo es la combinación de alelos de un individuo.",
+            "explanation": "Por ejemplo AA, Aa o aa.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "genetica-mendeliana-r5",
+            "stem": "¿Qué herramienta permite predecir los resultados de un cruce?",
+            "explanation": "El **cuadro de Punnett**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El cuadro de Punnett",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La tabla periódica"
+              },
+              {
+                "key": "c",
+                "label": "El termómetro"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "evolucion",
+      "title": "Evolución",
+      "lessons": [
+        {
+          "key": "seleccion-natural",
+          "title": "Darwin y la selección natural",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "seleccion-natural-1",
+              "stem": "¿Quién propuso la teoría de la evolución por selección natural?",
+              "explanation": "**Charles Darwin** (y Wallace).",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Gregor Mendel"
+                },
+                {
+                  "key": "b",
+                  "label": "Isaac Newton"
+                },
+                {
+                  "key": "c",
+                  "label": "Charles Darwin",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "seleccion-natural-2",
+              "stem": "¿Qué individuos tienen más probabilidad de reproducirse según la selección natural?",
+              "explanation": "Los mejor **adaptados**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los mejor adaptados a su ambiente",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los que nacen primero"
+                },
+                {
+                  "key": "c",
+                  "label": "Los más grandes siempre"
+                }
+              ]
+            },
+            {
+              "key": "seleccion-natural-3",
+              "stem": "¿Por qué aparecen bacterias resistentes a los antibióticos?",
+              "explanation": "Es **selección natural**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las bacterias deciden cambiar"
+                },
+                {
+                  "key": "b",
+                  "label": "Las resistentes sobreviven y se reproducen",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los antibióticos las fortalecen a propósito"
+                }
+              ]
+            },
+            {
+              "key": "seleccion-natural-4",
+              "stem": "La variación entre individuos es necesaria para que actúe la selección natural.",
+              "explanation": "Sin variación **no hay selección**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "evidencias-de-la-evolucion",
+          "title": "Evidencias de la evolución",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "evidencias-de-la-evolucion-1",
+              "stem": "¿Qué tipo de evidencia de la evolución es comparar el ala de un murciélago con el brazo humano?",
+              "explanation": "Es una evidencia de **anatomía comparada**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Molecular (ADN)"
+                },
+                {
+                  "key": "b",
+                  "label": "Fósiles"
+                },
+                {
+                  "key": "c",
+                  "label": "Anatomía comparada",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Biogeografía"
+                }
+              ]
+            },
+            {
+              "key": "evidencias-de-la-evolucion-2",
+              "stem": "¿Qué tipo de evidencia de la evolución es encontrar restos de un animal extinto en una roca?",
+              "explanation": "Es una evidencia de **fósiles**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Anatomía comparada"
+                },
+                {
+                  "key": "b",
+                  "label": "Fósiles",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Molecular (ADN)"
+                },
+                {
+                  "key": "d",
+                  "label": "Biogeografía"
+                }
+              ]
+            },
+            {
+              "key": "evidencias-de-la-evolucion-3",
+              "stem": "¿Qué tipo de evidencia de la evolución es comparar secuencias genéticas de dos especies?",
+              "explanation": "Es una evidencia de **molecular (adn)**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Biogeografía"
+                },
+                {
+                  "key": "b",
+                  "label": "Molecular (ADN)",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Fósiles"
+                },
+                {
+                  "key": "d",
+                  "label": "Anatomía comparada"
+                }
+              ]
+            },
+            {
+              "key": "evidencias-de-la-evolucion-4",
+              "stem": "¿Qué tipo de evidencia de la evolución es observar especies parecidas en islas cercanas?",
+              "explanation": "Es una evidencia de **biogeografía**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Anatomía comparada"
+                },
+                {
+                  "key": "b",
+                  "label": "Molecular (ADN)"
+                },
+                {
+                  "key": "c",
+                  "label": "Biogeografía",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Fósiles"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Evolución",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "evolucion-r1",
+            "stem": "¿Qué son los órganos homólogos?",
+            "explanation": "Mismo **origen**, distinta función.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Órganos con el mismo origen pero distinta función",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Órganos que no sirven"
+              },
+              {
+                "key": "c",
+                "label": "Órganos idénticos en todo"
+              }
+            ]
+          },
+          {
+            "key": "evolucion-r2",
+            "stem": "¿En qué islas estudió Darwin los pinzones?",
+            "explanation": "En las **Galápagos**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Galápagos",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Canarias"
+              },
+              {
+                "key": "c",
+                "label": "San Andrés"
+              }
+            ]
+          },
+          {
+            "key": "evolucion-r3",
+            "stem": "Los fósiles son una evidencia de la evolución.",
+            "explanation": "Muestran **cambios** a lo largo del tiempo.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "evolucion-r4",
+            "stem": "¿Qué indica que dos especies tengan ADN muy parecido?",
+            "explanation": "Parentesco **cercano**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Nada"
+              },
+              {
+                "key": "b",
+                "label": "Que están emparentadas de cerca",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Que son la misma especie siempre"
+              }
+            ]
+          },
+          {
+            "key": "evolucion-r5",
+            "stem": "¿En qué año publicó Darwin *El origen de las especies*?",
+            "explanation": "En **1859**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1789"
+              },
+              {
+                "key": "b",
+                "label": "1953"
+              },
+              {
+                "key": "c",
+                "label": "1859",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "quimica-cuantitativa",
+      "title": "El mol y la estequiometría",
+      "lessons": [
+        {
+          "key": "masa-molar",
+          "title": "El mol y la masa molar",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "masa-molar-1",
+              "stem": "¿Cuál es la masa molar del agua (H₂O)? (H = 1, O = 16)",
+              "explanation": "2(1) + 16 = **18 g/mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 18,
+              "tolerance": 0,
+              "unit": "g/mol"
+            },
+            {
+              "key": "masa-molar-2",
+              "stem": "¿Cuál es la masa molar del CO₂? (C = 12, O = 16)",
+              "explanation": "12 + 2(16) = **44 g/mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 44,
+              "tolerance": 0,
+              "unit": "g/mol"
+            },
+            {
+              "key": "masa-molar-3",
+              "stem": "¿Cuántos moles hay en 54 g de agua? (masa molar 18 g/mol)",
+              "explanation": "54 / 18 = **3 mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0,
+              "unit": "mol"
+            },
+            {
+              "key": "masa-molar-4",
+              "stem": "¿Cuántas partículas hay en un mol?",
+              "explanation": "El **número de Avogadro**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1.000"
+                },
+                {
+                  "key": "b",
+                  "label": "100"
+                },
+                {
+                  "key": "c",
+                  "label": "6,02 × 10²³",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "estequiometria",
+          "title": "Cálculos con ecuaciones",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "estequiometria-1",
+              "stem": "En 2H₂ + O₂ → 2H₂O, ¿cuántos moles de O₂ reaccionan con 6 mol de H₂?",
+              "explanation": "La proporción es 2:1 → 6/2 = **3 mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0,
+              "unit": "mol"
+            },
+            {
+              "key": "estequiometria-2",
+              "stem": "En 2H₂ + O₂ → 2H₂O, ¿cuántos moles de agua se forman con 5 mol de O₂ (con H₂ suficiente)?",
+              "explanation": "Proporción O₂:H₂O = 1:2 → **10 mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 10,
+              "tolerance": 0,
+              "unit": "mol"
+            },
+            {
+              "key": "estequiometria-3",
+              "stem": "¿Qué es el reactivo límite?",
+              "explanation": "Determina **cuánto producto** se forma.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El que se agota primero y limita el producto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El producto final"
+                },
+                {
+                  "key": "c",
+                  "label": "El que sobra"
+                }
+              ]
+            },
+            {
+              "key": "estequiometria-4",
+              "stem": "Los coeficientes de una ecuación balanceada indican proporciones en moles.",
+              "explanation": "Así se hacen los **cálculos estequiométricos**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El mol y la estequiometría",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "quimica-cuantitativa-r1",
+            "stem": "¿Cuál es la masa molar del NaCl? (Na = 23, Cl = 35,5)",
+            "explanation": "23 + 35,5 = **58,5 g/mol**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 58.5,
+            "tolerance": 0.01,
+            "unit": "g/mol"
+          },
+          {
+            "key": "quimica-cuantitativa-r2",
+            "stem": "¿Cuántos gramos son 2 mol de CO₂? (44 g/mol)",
+            "explanation": "2 × 44 = **88 g**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 88,
+            "tolerance": 0,
+            "unit": "g"
+          },
+          {
+            "key": "quimica-cuantitativa-r3",
+            "stem": "¿Qué número representa la cantidad de partículas en un mol?",
+            "explanation": "El **número de Avogadro**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El número de Avogadro",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El número atómico"
+              },
+              {
+                "key": "c",
+                "label": "El número de masa"
+              }
+            ]
+          },
+          {
+            "key": "quimica-cuantitativa-r4",
+            "stem": "Moles = masa / masa molar.",
+            "explanation": "Es la relación **básica** de la estequiometría.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "quimica-cuantitativa-r5",
+            "stem": "En N₂ + 3H₂ → 2NH₃, ¿cuántos moles de H₂ reaccionan con 2 mol de N₂?",
+            "explanation": "Proporción 1:3 → **6 mol**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 6,
+            "tolerance": 0,
+            "unit": "mol"
+          }
+        ]
+      }
+    },
+    {
+      "key": "movimiento-y-newton",
+      "title": "Movimiento y leyes de Newton",
+      "lessons": [
+        {
+          "key": "mru-y-mrua",
+          "title": "Movimiento uniforme y acelerado",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "mru-y-mrua-1",
+              "stem": "Un carro pasa de 0 a 30 m/s en 6 s. ¿Cuál es su aceleración?",
+              "explanation": "a = 30 / 6 = **5 m/s²**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 5,
+              "tolerance": 0,
+              "unit": "m/s²"
+            },
+            {
+              "key": "mru-y-mrua-2",
+              "stem": "Un ciclista va a 8 m/s constantes durante 25 s. ¿Qué distancia recorre?",
+              "explanation": "d = 8 × 25 = **200 m**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 200,
+              "tolerance": 0,
+              "unit": "m"
+            },
+            {
+              "key": "mru-y-mrua-3",
+              "stem": "Un objeto parte del reposo con a = 2 m/s². ¿Qué velocidad tiene a los 7 s?",
+              "explanation": "v = 0 + 2 × 7 = **14 m/s**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 14,
+              "tolerance": 0,
+              "unit": "m/s"
+            },
+            {
+              "key": "mru-y-mrua-4",
+              "stem": "Sin resistencia del aire, una pluma y un martillo caen con la misma aceleración.",
+              "explanation": "Todos caen con **g**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "leyes-de-newton",
+          "title": "Las tres leyes de Newton",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "leyes-de-newton-1",
+              "stem": "¿Qué fuerza se necesita para que un objeto de 10 kg acelere a 3 m/s²?",
+              "explanation": "F = m · a = 10 × 3 = **30 N**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 30,
+              "tolerance": 0,
+              "unit": "N"
+            },
+            {
+              "key": "leyes-de-newton-2",
+              "stem": "Une cada situación con la ley de Newton que explica.",
+              "explanation": "Las **tres leyes** en la vida diaria.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Al frenar el bus, los pasajeros se van hacia adelante",
+                  "right": "inercia"
+                },
+                {
+                  "key": "p2",
+                  "left": "Un cohete sube al expulsar gases hacia abajo",
+                  "right": "acción y reacción"
+                },
+                {
+                  "key": "p3",
+                  "left": "Empujar más fuerte un carrito lo acelera más",
+                  "right": "F = m·a"
+                }
+              ]
+            },
+            {
+              "key": "leyes-de-newton-3",
+              "stem": "¿Cuánto pesa una persona de 50 kg? (g = 9,8 m/s²)",
+              "explanation": "P = 50 × 9,8 = **490 N**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 490,
+              "tolerance": 0,
+              "unit": "N"
+            },
+            {
+              "key": "leyes-de-newton-4",
+              "stem": "Con la misma fuerza, ¿qué objeto acelera más?",
+              "explanation": "a = F/m: **menor masa**, más aceleración.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ambos igual"
+                },
+                {
+                  "key": "b",
+                  "label": "El de mayor masa"
+                },
+                {
+                  "key": "c",
+                  "label": "El de menor masa",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Movimiento y leyes de Newton",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "movimiento-y-newton-r1",
+            "stem": "Un balón de 0,5 kg recibe una fuerza de 10 N. ¿Cuál es su aceleración?",
+            "explanation": "a = 10 / 0,5 = **20 m/s²**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 20,
+            "tolerance": 0,
+            "unit": "m/s²"
+          },
+          {
+            "key": "movimiento-y-newton-r2",
+            "stem": "¿Qué ley explica el uso del cinturón de seguridad?",
+            "explanation": "La **inercia**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ley de la gravitación"
+              },
+              {
+                "key": "b",
+                "label": "Ley de acción y reacción"
+              },
+              {
+                "key": "c",
+                "label": "Ley de inercia",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "movimiento-y-newton-r3",
+            "stem": "¿Cuál es la aceleración de la gravedad en la Tierra?",
+            "explanation": "Cerca de **9,8 m/s²**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1 m/s²"
+              },
+              {
+                "key": "b",
+                "label": "100 m/s²"
+              },
+              {
+                "key": "c",
+                "label": "Aproximadamente 9,8 m/s²",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "movimiento-y-newton-r4",
+            "stem": "Masa y peso son lo mismo.",
+            "explanation": "La masa es materia (kg); el peso es una **fuerza** (N).",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "movimiento-y-newton-r5",
+            "stem": "Al remar hacia atrás, la canoa avanza. ¿Qué ley lo explica?",
+            "explanation": "La **tercera ley**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Inercia"
+              },
+              {
+                "key": "b",
+                "label": "Conservación de la masa"
+              },
+              {
+                "key": "c",
+                "label": "Acción y reacción",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "biodiversidad",
+      "title": "Biodiversidad y conservación",
+      "lessons": [
+        {
+          "key": "colombia-megadiversa",
+          "title": "Colombia megadiversa",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "colombia-megadiversa-1",
+              "stem": "¿En qué grupo es Colombia el primer país del mundo en número de especies?",
+              "explanation": "Colombia es primera en **aves** y orquídeas.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Osos polares"
+                },
+                {
+                  "key": "b",
+                  "label": "Pingüinos"
+                },
+                {
+                  "key": "c",
+                  "label": "Aves",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "colombia-megadiversa-2",
+              "stem": "¿Qué es una especie endémica?",
+              "explanation": "Solo existe en **una región**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una especie extinta"
+                },
+                {
+                  "key": "b",
+                  "label": "Una especie que vive en todo el mundo"
+                },
+                {
+                  "key": "c",
+                  "label": "Una especie que solo vive en un lugar",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "colombia-megadiversa-3",
+              "stem": "¿Qué factores explican la biodiversidad de Colombia? (marca todos)",
+              "explanation": "El trópico, las montañas y los climas **variados**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tres cordilleras",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Tener estaciones muy frías"
+                },
+                {
+                  "key": "c",
+                  "label": "Ubicación en el trópico",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Variedad de pisos térmicos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "colombia-megadiversa-4",
+              "stem": "El tití cabeciblanco es endémico de Colombia.",
+              "explanation": "Vive solo en el **norte de Colombia**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "amenazas-y-conservacion",
+          "title": "Amenazas y conservación",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "amenazas-y-conservacion-1",
+              "stem": "¿Cuál es la principal amenaza para la biodiversidad en Colombia?",
+              "explanation": "La **pérdida de hábitat**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La pérdida del hábitat por deforestación",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La lluvia"
+                },
+                {
+                  "key": "c",
+                  "label": "El exceso de parques naturales"
+                }
+              ]
+            },
+            {
+              "key": "amenazas-y-conservacion-2",
+              "stem": "¿Qué especie invasora afecta el Magdalena Medio?",
+              "explanation": "Los **hipopótamos**, descendientes de animales traídos ilegalmente.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El hipopótamo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El cóndor"
+                },
+                {
+                  "key": "c",
+                  "label": "El oso de anteojos"
+                }
+              ]
+            },
+            {
+              "key": "amenazas-y-conservacion-3",
+              "stem": "¿Qué puedes hacer contra el tráfico de fauna?",
+              "explanation": "No comprar y **denunciar**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No comprar animales silvestres y denunciar",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Comprar loros en la carretera"
+                },
+                {
+                  "key": "c",
+                  "label": "Tener monos como mascota"
+                }
+              ]
+            },
+            {
+              "key": "amenazas-y-conservacion-4",
+              "stem": "Los parques nacionales ayudan a conservar la biodiversidad.",
+              "explanation": "Protegen **ecosistemas completos**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Biodiversidad y conservación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "biodiversidad-r1",
+            "stem": "¿Qué es una especie invasora?",
+            "explanation": "Llega de fuera y **desplaza** a las nativas.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una especie endémica"
+              },
+              {
+                "key": "b",
+                "label": "Una especie en peligro"
+              },
+              {
+                "key": "c",
+                "label": "Una especie introducida que afecta a las nativas",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "biodiversidad-r2",
+            "stem": "¿Qué figura protege áreas naturales en Colombia?",
+            "explanation": "Los **Parques Nacionales Naturales**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Los centros comerciales"
+              },
+              {
+                "key": "b",
+                "label": "Los Parques Nacionales Naturales",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Las autopistas"
+              }
+            ]
+          },
+          {
+            "key": "biodiversidad-r3",
+            "stem": "Colombia es uno de los países más biodiversos del mundo.",
+            "explanation": "Es un país **megadiverso**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "biodiversidad-r4",
+            "stem": "¿Qué es la fragmentación del hábitat?",
+            "explanation": "Aísla poblaciones.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La migración de aves"
+              },
+              {
+                "key": "b",
+                "label": "La división de un ecosistema en parches aislados",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El crecimiento de un bosque"
+              }
+            ]
+          },
+          {
+            "key": "biodiversidad-r5",
+            "stem": "¿Qué especie invasora afecta los arrecifes del Caribe?",
+            "explanation": "El **pez león**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El pez león",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La tortuga carey"
+              },
+              {
+                "key": "c",
+                "label": "El tiburón ballena"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 9.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "En un cruce Aa × Aa, ¿qué porcentaje de descendientes es heterocigoto (Aa)?",
+        "explanation": "2 de 4 son Aa: **50 %**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 50,
+        "tolerance": 0,
+        "unit": "%"
+      },
+      {
+        "key": "final-2",
+        "stem": "Al cruzar dos razas puras (AA × aa), ¿qué fenotipo tiene la primera generación?",
+        "explanation": "Todos Aa: **dominante**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El recesivo"
+          },
+          {
+            "key": "b",
+            "label": "El dominante",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Mitad y mitad"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué explica la teoría de la selección natural?",
+        "explanation": "Explica la **evolución**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cómo cambian las especies a lo largo del tiempo",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Por qué llueve"
+          },
+          {
+            "key": "c",
+            "label": "Cómo se forman los átomos"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "El ala de un ave y el brazo humano son órganos…",
+        "explanation": "Mismo **origen** evolutivo.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "sin relación"
+          },
+          {
+            "key": "b",
+            "label": "idénticos"
+          },
+          {
+            "key": "c",
+            "label": "homólogos",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cuál es la masa molar del CH₄? (C = 12, H = 1)",
+        "explanation": "12 + 4(1) = **16 g/mol**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 16,
+        "tolerance": 0,
+        "unit": "g/mol"
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuántos moles hay en 88 g de CO₂? (44 g/mol)",
+        "explanation": "88 / 44 = **2 mol**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 2,
+        "tolerance": 0,
+        "unit": "mol"
+      },
+      {
+        "key": "final-7",
+        "stem": "Un tren recorre 300 m en 15 s a velocidad constante. ¿Cuál es su velocidad?",
+        "explanation": "v = 300 / 15 = **20 m/s**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 20,
+        "tolerance": 0,
+        "unit": "m/s"
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué fuerza neta acelera a 2 m/s² a una moto de 150 kg?",
+        "explanation": "F = 150 × 2 = **300 N**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 300,
+        "tolerance": 0,
+        "unit": "N"
+      },
+      {
+        "key": "final-9",
+        "stem": "Un patinador empuja una pared y se mueve hacia atrás. ¿Qué ley lo explica?",
+        "explanation": "La **tercera ley de Newton**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Ley de Mendel"
+          },
+          {
+            "key": "b",
+            "label": "Acción y reacción",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Inercia"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué es una especie endémica?",
+        "explanation": "Exclusiva de **un lugar**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una especie invasora"
+          },
+          {
+            "key": "b",
+            "label": "Una especie doméstica"
+          },
+          {
+            "key": "c",
+            "label": "Una especie exclusiva de una región",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Cuál es una estrategia de conservación?",
+        "explanation": "Los **corredores** conectan hábitats.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Talar bosques"
+          },
+          {
+            "key": "b",
+            "label": "Introducir especies exóticas"
+          },
+          {
+            "key": "c",
+            "label": "Crear corredores biológicos",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "El peso de un cuerpo se calcula como P = m · g.",
+        "explanation": "Masa por **gravedad**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-13",
+        "stem": "¿Cuáles son evidencias de la evolución? (marca todas)",
+        "explanation": "Las evidencias son **científicas**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Fósiles",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Los horóscopos"
+          },
+          {
+            "key": "c",
+            "label": "Órganos homólogos",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Comparación del ADN",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena los pasos de la selección natural.",
+        "explanation": "Así actúa la **selección natural**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Hay variación entre individuos"
+          },
+          {
+            "key": "i2",
+            "label": "Hay competencia por recursos"
+          },
+          {
+            "key": "i3",
+            "label": "Los mejor adaptados sobreviven y se reproducen"
+          },
+          {
+            "key": "i4",
+            "label": "La característica ventajosa se vuelve más común"
+          }
+        ]
+      }
+    ]
+  }
+}

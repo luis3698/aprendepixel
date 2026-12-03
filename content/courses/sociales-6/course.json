@@ -1,0 +1,1389 @@
+{
+  "slug": "sociales-6",
+  "title": "Sociales 6.º: Primeras civilizaciones y el planeta",
+  "summary": "La Tierra y los continentes, la prehistoria, las primeras civilizaciones (Mesopotamia, Egipto), Grecia y Roma, y la democracia escolar para 6.º.",
+  "description": "Un curso para **6.º** que viaja desde la **prehistoria** hasta **Grecia y Roma**, pasando por las primeras civilizaciones a orillas de los ríos. También estudia la Tierra como planeta y relaciona la democracia antigua con la participación en el colegio.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **6.º**. Tiene 60 actividades.",
+  "area": "sociales",
+  "grades": [
+    6
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-1"
+  ],
+  "prerequisites": [
+    "sociales-5"
+  ],
+  "objectives": [
+    "Describir la Tierra, sus movimientos y continentes.",
+    "Explicar los cambios del Paleolítico al Neolítico.",
+    "Caracterizar Mesopotamia y Egipto.",
+    "Reconocer aportes de Grecia y Roma.",
+    "Relacionar la democracia ateniense con la participación actual."
+  ],
+  "glossary": [
+    {
+      "term": "Neolítico",
+      "definition": "Periodo de la prehistoria en que aparecen la agricultura, la ganadería y los pueblos sedentarios."
+    },
+    {
+      "term": "civilización",
+      "definition": "Sociedad organizada con ciudades, escritura, gobierno y división del trabajo."
+    },
+    {
+      "term": "democracia",
+      "definition": "Gobierno en el que el poder reside en el pueblo."
+    },
+    {
+      "term": "república romana",
+      "definition": "Sistema de gobierno de Roma (509–27 a. C.) con magistrados elegidos y Senado."
+    }
+  ],
+  "modules": [
+    {
+      "key": "la-tierra",
+      "title": "La Tierra",
+      "lessons": [
+        {
+          "key": "movimientos-de-la-tierra",
+          "title": "Rotación y traslación",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "movimientos-de-la-tierra-1",
+              "stem": "¿Qué produce el movimiento de rotación?",
+              "explanation": "Girar sobre su eje produce **el día y la noche**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las estaciones"
+                },
+                {
+                  "key": "b",
+                  "label": "Los terremotos"
+                },
+                {
+                  "key": "c",
+                  "label": "El día y la noche",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "movimientos-de-la-tierra-2",
+              "stem": "¿Cuánto dura la traslación?",
+              "explanation": "Dura **365 días y 6 horas**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "30 días"
+                },
+                {
+                  "key": "b",
+                  "label": "24 horas"
+                },
+                {
+                  "key": "c",
+                  "label": "365 días y 6 horas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "movimientos-de-la-tierra-3",
+              "stem": "¿Por qué existen los años bisiestos?",
+              "explanation": "Cuatro veces 6 horas = **un día extra**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por una decisión de los futbolistas"
+                },
+                {
+                  "key": "b",
+                  "label": "Porque la Luna se detiene"
+                },
+                {
+                  "key": "c",
+                  "label": "Para sumar las 6 horas que sobran cada año",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "movimientos-de-la-tierra-4",
+              "stem": "La inclinación del eje terrestre, junto con la traslación, produce las estaciones.",
+              "explanation": "Por eso hay **verano e invierno** lejos del ecuador.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "continentes-y-oceanos",
+          "title": "Continentes y océanos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "continentes-y-oceanos-1",
+              "stem": "¿Cuál es el océano más grande?",
+              "explanation": "El **Pacífico**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Atlántico"
+                },
+                {
+                  "key": "b",
+                  "label": "Pacífico",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Índico"
+                }
+              ]
+            },
+            {
+              "key": "continentes-y-oceanos-2",
+              "stem": "¿En qué continente está Egipto?",
+              "explanation": "Egipto está en el norte de **África**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Europa"
+                },
+                {
+                  "key": "b",
+                  "label": "África",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Asia"
+                }
+              ]
+            },
+            {
+              "key": "continentes-y-oceanos-3",
+              "stem": "Colombia es el único país de Suramérica con costas en el Pacífico y en el Caribe.",
+              "explanation": "Es una ventaja **geográfica**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "continentes-y-oceanos-4",
+              "stem": "Une cada país con su continente.",
+              "explanation": "Ubicación de algunos países en los **continentes**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "China",
+                  "right": "Asia"
+                },
+                {
+                  "key": "p2",
+                  "left": "España",
+                  "right": "Europa"
+                },
+                {
+                  "key": "p3",
+                  "left": "Australia",
+                  "right": "Oceanía"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La Tierra",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "la-tierra-r1",
+            "stem": "¿Cuántas horas tarda la rotación?",
+            "explanation": "**24 horas**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "12"
+              },
+              {
+                "key": "b",
+                "label": "365"
+              },
+              {
+                "key": "c",
+                "label": "24",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "la-tierra-r2",
+            "stem": "¿Qué continente está cubierto de hielo en el polo sur?",
+            "explanation": "La **Antártida**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Antártida",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Oceanía"
+              },
+              {
+                "key": "c",
+                "label": "Europa"
+              }
+            ]
+          },
+          {
+            "key": "la-tierra-r3",
+            "stem": "¿En qué subcontinente está Colombia?",
+            "explanation": "En **América del Sur**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Europa"
+              },
+              {
+                "key": "b",
+                "label": "América del Sur",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "América del Norte"
+              }
+            ]
+          },
+          {
+            "key": "la-tierra-r4",
+            "stem": "La traslación es el giro de la Tierra sobre su eje.",
+            "explanation": "Ese giro es la **rotación**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "prehistoria",
+      "title": "La prehistoria",
+      "lessons": [
+        {
+          "key": "paleolitico",
+          "title": "El Paleolítico",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "paleolitico-1",
+              "stem": "¿Cómo se alimentaban los humanos del Paleolítico?",
+              "explanation": "Eran **cazadores y recolectores**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Caza, pesca y recolección",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Agricultura"
+                },
+                {
+                  "key": "c",
+                  "label": "Supermercados"
+                }
+              ]
+            },
+            {
+              "key": "paleolitico-2",
+              "stem": "¿Qué significa ser nómada?",
+              "explanation": "Los **nómadas** se desplazan buscando alimento.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vivir siempre en el mismo lugar"
+                },
+                {
+                  "key": "b",
+                  "label": "Moverse de un lugar a otro sin vivienda fija",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Trabajar en una fábrica"
+                }
+              ]
+            },
+            {
+              "key": "paleolitico-3",
+              "stem": "El descubrimiento del fuego ocurrió en el Paleolítico.",
+              "explanation": "Les permitió **cocinar, calentarse y protegerse**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "paleolitico-4",
+              "stem": "¿Qué marca el fin de la prehistoria?",
+              "explanation": "La **escritura** marca el inicio de la historia.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La invención de la rueda"
+                },
+                {
+                  "key": "b",
+                  "label": "La invención de la escritura",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La llegada a la Luna"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "neolitico",
+          "title": "La revolución neolítica",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "neolitico-1",
+              "stem": "¿Qué cambio trajo el Neolítico?",
+              "explanation": "Aparecen la **agricultura** y las **aldeas**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El uso del celular"
+                },
+                {
+                  "key": "b",
+                  "label": "La escritura en papel"
+                },
+                {
+                  "key": "c",
+                  "label": "La agricultura y la vida sedentaria",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "neolitico-2",
+              "stem": "Ordena estos avances de la humanidad.",
+              "explanation": "Fuego (Paleolítico), agricultura (Neolítico), escritura (inicio de la historia).",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Descubrimiento del fuego"
+                },
+                {
+                  "key": "i2",
+                  "label": "Invención de la agricultura"
+                },
+                {
+                  "key": "i3",
+                  "label": "Invención de la escritura"
+                }
+              ]
+            },
+            {
+              "key": "neolitico-3",
+              "stem": "Une cada periodo con su forma de vida.",
+              "explanation": "Así cambió la vida humana.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Paleolítico",
+                  "right": "nómadas cazadores"
+                },
+                {
+                  "key": "p2",
+                  "left": "Neolítico",
+                  "right": "agricultores sedentarios"
+                }
+              ]
+            },
+            {
+              "key": "neolitico-4",
+              "stem": "En América se domesticaron el maíz y la papa.",
+              "explanation": "Son **aportes americanos** al mundo.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La prehistoria",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "prehistoria-r1",
+            "stem": "¿Qué periodo se caracteriza por la piedra tallada y el nomadismo?",
+            "explanation": "El **Paleolítico**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Neolítico"
+              },
+              {
+                "key": "b",
+                "label": "Paleolítico",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Edad Media"
+              }
+            ]
+          },
+          {
+            "key": "prehistoria-r2",
+            "stem": "¿Qué significa sedentario?",
+            "explanation": "Vive en un **lugar fijo**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Que no come"
+              },
+              {
+                "key": "b",
+                "label": "Que vive en un lugar fijo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Que viaja siempre"
+              }
+            ]
+          },
+          {
+            "key": "prehistoria-r3",
+            "stem": "¿Dónde hay pinturas rupestres muy antiguas en Colombia?",
+            "explanation": "En la **Serranía de Chiribiquete**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "En San Andrés"
+              },
+              {
+                "key": "b",
+                "label": "En la plaza de Bolívar"
+              },
+              {
+                "key": "c",
+                "label": "En Chiribiquete",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "prehistoria-r4",
+            "stem": "La agricultura permitió formar aldeas permanentes.",
+            "explanation": "Con cosechas, la gente se quedó en **un solo lugar**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "primeras-civilizaciones",
+      "title": "Primeras civilizaciones",
+      "lessons": [
+        {
+          "key": "mesopotamia",
+          "title": "Mesopotamia",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "mesopotamia-1",
+              "stem": "¿Entre qué ríos estaba Mesopotamia?",
+              "explanation": "Entre el **Tigris** y el **Éufrates**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Nilo y Amazonas"
+                },
+                {
+                  "key": "b",
+                  "label": "Magdalena y Cauca"
+                },
+                {
+                  "key": "c",
+                  "label": "Tigris y Éufrates",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mesopotamia-2",
+              "stem": "¿Qué tipo de escritura inventaron los mesopotámicos?",
+              "explanation": "La **escritura cuneiforme**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cuneiforme",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Alfabeto latino"
+                },
+                {
+                  "key": "c",
+                  "label": "Jeroglífica"
+                }
+              ]
+            },
+            {
+              "key": "mesopotamia-3",
+              "stem": "¿Qué es el Código de Hammurabi?",
+              "explanation": "Es un **código de leyes**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Uno de los primeros conjuntos de leyes escritas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un mapa de Babilonia"
+                },
+                {
+                  "key": "c",
+                  "label": "Una pirámide"
+                }
+              ]
+            },
+            {
+              "key": "mesopotamia-4",
+              "stem": "Las primeras civilizaciones surgieron cerca de ríos.",
+              "explanation": "El agua permitía **cultivar**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "egipto",
+          "title": "El antiguo Egipto",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "egipto-1",
+              "stem": "¿Quién gobernaba Egipto?",
+              "explanation": "El **faraón**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El faraón",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El emperador romano"
+                },
+                {
+                  "key": "c",
+                  "label": "El cónsul"
+                }
+              ]
+            },
+            {
+              "key": "egipto-2",
+              "stem": "¿Para qué construían las pirámides?",
+              "explanation": "Eran **tumbas**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Como escuelas"
+                },
+                {
+                  "key": "b",
+                  "label": "Como tumbas de los faraones",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Como mercados"
+                }
+              ]
+            },
+            {
+              "key": "egipto-3",
+              "stem": "¿Por qué momificaban a los muertos?",
+              "explanation": "Creían en la **vida eterna**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por moda"
+                },
+                {
+                  "key": "b",
+                  "label": "Para venderlos"
+                },
+                {
+                  "key": "c",
+                  "label": "Creían en la vida después de la muerte",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "egipto-4",
+              "stem": "Une cada civilización con su escritura.",
+              "explanation": "Dos de los **primeros sistemas de escritura**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Egipto",
+                  "right": "jeroglífica"
+                },
+                {
+                  "key": "p2",
+                  "left": "Mesopotamia",
+                  "right": "cuneiforme"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Primeras civilizaciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "primeras-civilizaciones-r1",
+            "stem": "¿Qué río hizo posible la civilización egipcia?",
+            "explanation": "El **Nilo**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El Danubio"
+              },
+              {
+                "key": "b",
+                "label": "El Tigris"
+              },
+              {
+                "key": "c",
+                "label": "El Nilo",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "primeras-civilizaciones-r2",
+            "stem": "¿Dónde está hoy la antigua Mesopotamia?",
+            "explanation": "En el actual **Irak**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "En Egipto"
+              },
+              {
+                "key": "b",
+                "label": "Principalmente en Irak",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "En Grecia"
+              }
+            ]
+          },
+          {
+            "key": "primeras-civilizaciones-r3",
+            "stem": "¿En qué material escribían los egipcios?",
+            "explanation": "En **papiro**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Plástico"
+              },
+              {
+                "key": "b",
+                "label": "Papel de computador"
+              },
+              {
+                "key": "c",
+                "label": "Papiro",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "primeras-civilizaciones-r4",
+            "stem": "La rueda se inventó en Mesopotamia.",
+            "explanation": "Es uno de sus **grandes aportes**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "grecia-y-roma",
+      "title": "Grecia y Roma",
+      "lessons": [
+        {
+          "key": "grecia",
+          "title": "La antigua Grecia",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "grecia-1",
+              "stem": "¿Qué sistema de gobierno nació en Atenas?",
+              "explanation": "La **democracia**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El feudalismo"
+                },
+                {
+                  "key": "b",
+                  "label": "La democracia",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La monarquía absoluta"
+                }
+              ]
+            },
+            {
+              "key": "grecia-2",
+              "stem": "¿Quiénes NO podían votar en la democracia ateniense?",
+              "explanation": "Era una democracia **limitada**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Todos los hombres libres"
+                },
+                {
+                  "key": "b",
+                  "label": "Los filósofos"
+                },
+                {
+                  "key": "c",
+                  "label": "Mujeres, esclavos y extranjeros",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grecia-3",
+              "stem": "¿Qué polis griega era una sociedad militar?",
+              "explanation": "**Esparta**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Atenas"
+                },
+                {
+                  "key": "b",
+                  "label": "Esparta",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Roma"
+                }
+              ]
+            },
+            {
+              "key": "grecia-4",
+              "stem": "¿Cuáles son aportes de la antigua Grecia? (marca todos)",
+              "explanation": "La imprenta es del siglo **XV**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los Juegos Olímpicos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La filosofía",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La imprenta"
+                },
+                {
+                  "key": "d",
+                  "label": "El teatro",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "roma",
+          "title": "Roma: república e imperio",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "roma-1",
+              "stem": "Ordena las etapas de Roma.",
+              "explanation": "Esas fueron las **tres etapas**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Monarquía"
+                },
+                {
+                  "key": "i2",
+                  "label": "República"
+                },
+                {
+                  "key": "i3",
+                  "label": "Imperio"
+                }
+              ]
+            },
+            {
+              "key": "roma-2",
+              "stem": "¿Qué idioma romano dio origen al español?",
+              "explanation": "El **latín**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El griego"
+                },
+                {
+                  "key": "b",
+                  "label": "El árabe"
+                },
+                {
+                  "key": "c",
+                  "label": "El latín",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "roma-3",
+              "stem": "¿Qué aporte romano sigue presente en las leyes colombianas?",
+              "explanation": "El **derecho romano**.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El derecho romano",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La escritura cuneiforme"
+                },
+                {
+                  "key": "c",
+                  "label": "Las pirámides"
+                }
+              ]
+            },
+            {
+              "key": "roma-4",
+              "stem": "La caída del Imperio romano de Occidente (476 d. C.) marca el inicio de la Edad Media.",
+              "explanation": "Es una de las **fechas clave** de la historia.",
+              "difficulty": 3,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Grecia y Roma",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "grecia-y-roma-r1",
+            "stem": "¿Cómo se llamaban las ciudades-Estado griegas?",
+            "explanation": "**Polis**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Polis",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Virreinatos"
+              },
+              {
+                "key": "c",
+                "label": "Feudos"
+              }
+            ]
+          },
+          {
+            "key": "grecia-y-roma-r2",
+            "stem": "¿Quién fue el primer emperador romano?",
+            "explanation": "**Augusto**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Alejandro Magno"
+              },
+              {
+                "key": "b",
+                "label": "Sócrates"
+              },
+              {
+                "key": "c",
+                "label": "Augusto",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "grecia-y-roma-r3",
+            "stem": "Une cada civilización con un aporte.",
+            "explanation": "Aportes de las **civilizaciones antiguas**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "Grecia",
+                "right": "democracia"
+              },
+              {
+                "key": "p2",
+                "left": "Roma",
+                "right": "derecho"
+              },
+              {
+                "key": "p3",
+                "left": "Egipto",
+                "right": "pirámides"
+              }
+            ]
+          },
+          {
+            "key": "grecia-y-roma-r4",
+            "stem": "El español proviene del latín.",
+            "explanation": "Es una **lengua romance**.",
+            "difficulty": 4,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 6.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué movimiento de la Tierra produce el día y la noche?",
+        "explanation": "La **rotación**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Traslación"
+          },
+          {
+            "key": "b",
+            "label": "Precesión"
+          },
+          {
+            "key": "c",
+            "label": "Rotación",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cuál es el océano más grande del planeta?",
+        "explanation": "El **Pacífico**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Atlántico"
+          },
+          {
+            "key": "b",
+            "label": "Pacífico",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Ártico"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué caracterizó al Paleolítico?",
+        "explanation": "**Nomadismo** y caza-recolección.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El nomadismo y la caza",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La imprenta"
+          },
+          {
+            "key": "c",
+            "label": "La agricultura y las ciudades"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué trajo la revolución neolítica?",
+        "explanation": "**Agricultura y vida sedentaria**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Internet"
+          },
+          {
+            "key": "b",
+            "label": "Industria y fábricas"
+          },
+          {
+            "key": "c",
+            "label": "Agricultura y aldeas",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué civilización creó el Código de Hammurabi?",
+        "explanation": "**Babilonia**, en Mesopotamia.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Mesopotamia (Babilonia)",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Egipto"
+          },
+          {
+            "key": "c",
+            "label": "Grecia"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Por qué el Nilo era tan importante para Egipto?",
+        "explanation": "Las crecidas hacían **fértil** la tierra.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Tenía oro en el fondo"
+          },
+          {
+            "key": "b",
+            "label": "Sus crecidas fertilizaban la tierra",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Separaba a Egipto de Grecia"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué filósofo griego fue maestro de Platón?",
+        "explanation": "**Sócrates**.",
+        "difficulty": 4,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Hammurabi"
+          },
+          {
+            "key": "b",
+            "label": "Sócrates",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Augusto"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué gobierno tuvo Roma con Senado y cónsules elegidos?",
+        "explanation": "La **república romana**.",
+        "difficulty": 4,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La república",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El faraonato"
+          },
+          {
+            "key": "c",
+            "label": "La democracia ateniense"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué marca el inicio de la historia?",
+        "explanation": "La **escritura**.",
+        "difficulty": 4,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La agricultura"
+          },
+          {
+            "key": "b",
+            "label": "La escritura",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El fuego"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué obras de ingeniería construyeron los romanos?",
+        "explanation": "**Acueductos y carreteras**.",
+        "difficulty": 4,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Rascacielos"
+          },
+          {
+            "key": "b",
+            "label": "Satélites"
+          },
+          {
+            "key": "c",
+            "label": "Acueductos y carreteras",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "En la democracia ateniense votaban todos los habitantes, incluidas las mujeres.",
+        "explanation": "Solo votaban los **hombres libres** nacidos en Atenas.",
+        "difficulty": 4,
+        "competency": "SC-1",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles civilizaciones surgieron junto a ríos? (marca todas)",
+        "explanation": "Egipto (Nilo) y Mesopotamia (Tigris y Éufrates).",
+        "difficulty": 4,
+        "competency": "SC-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Mesopotamia",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Esparta en el desierto"
+          },
+          {
+            "key": "c",
+            "label": "Egipto",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

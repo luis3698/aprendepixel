@@ -1,0 +1,855 @@
+{
+  "slug": "ingles-1",
+  "title": "Inglés 1.º: Hello! Colores, números y animales",
+  "summary": "Saludos, colores, números del 1 al 10, objetos del salón y animales en inglés para 1.º.",
+  "description": "Un curso para **1.º** para dar los primeros pasos en inglés jugando: **saludar**, nombrar **colores**, contar del **1 al 10** y reconocer los objetos del salón y algunos **animales**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **1.º**. Tiene 33 actividades.",
+  "area": "ingles",
+  "grades": [
+    1
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [],
+  "objectives": [
+    "Saludar y despedirse en inglés.",
+    "Nombrar colores básicos.",
+    "Contar del 1 al 10.",
+    "Reconocer objetos del salón y animales."
+  ],
+  "glossary": [
+    {
+      "term": "hello",
+      "definition": "Hola."
+    },
+    {
+      "term": "goodbye",
+      "definition": "Adiós."
+    },
+    {
+      "term": "color",
+      "definition": "Color."
+    },
+    {
+      "term": "number",
+      "definition": "Número."
+    }
+  ],
+  "modules": [
+    {
+      "key": "greetings-and-colors",
+      "title": "Saludos y colores",
+      "lessons": [
+        {
+          "key": "hello-goodbye",
+          "title": "Hello and goodbye",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "hello-goodbye-1",
+              "stem": "¿Qué significa **Hello**?",
+              "explanation": "**Hello** = Hola.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Gracias"
+                },
+                {
+                  "key": "b",
+                  "label": "Adiós"
+                },
+                {
+                  "key": "c",
+                  "label": "Hola",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "hello-goodbye-2",
+              "stem": "¿Cómo se dice **Adiós** en inglés?",
+              "explanation": "**Goodbye** = Adiós.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Please"
+                },
+                {
+                  "key": "b",
+                  "label": "Hello"
+                },
+                {
+                  "key": "c",
+                  "label": "Goodbye",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "hello-goodbye-3",
+              "stem": "Por la mañana saludas a tu profesora. ¿Qué le dices?",
+              "explanation": "En la mañana: **Good morning**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Goodbye"
+                },
+                {
+                  "key": "b",
+                  "label": "Good night"
+                },
+                {
+                  "key": "c",
+                  "label": "Good morning",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "colors",
+          "title": "Colors",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "colors-1",
+              "stem": "¿Qué color es **red**?",
+              "explanation": "**red** = rojo.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Amarillo"
+                },
+                {
+                  "key": "b",
+                  "label": "Verde"
+                },
+                {
+                  "key": "c",
+                  "label": "Rojo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "colors-2",
+              "stem": "¿Qué color es **green**?",
+              "explanation": "**green** = verde.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Amarillo"
+                },
+                {
+                  "key": "b",
+                  "label": "Rojo"
+                },
+                {
+                  "key": "c",
+                  "label": "Verde",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "colors-3",
+              "stem": "¿Qué color es **yellow**?",
+              "explanation": "**yellow** = amarillo.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Verde"
+                },
+                {
+                  "key": "b",
+                  "label": "Rojo"
+                },
+                {
+                  "key": "c",
+                  "label": "Amarillo",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Saludos y colores",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "greetings-and-colors-r1",
+            "stem": "¿Cómo se dice **azul** en inglés?",
+            "explanation": "Azul = **blue**.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "brown"
+              },
+              {
+                "key": "b",
+                "label": "black"
+              },
+              {
+                "key": "c",
+                "label": "blue",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "greetings-and-colors-r2",
+            "stem": "¿Qué significa **Thank you**?",
+            "explanation": "**Thank you** = Gracias.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Hola"
+              },
+              {
+                "key": "b",
+                "label": "Gracias",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Por favor"
+              }
+            ]
+          },
+          {
+            "key": "greetings-and-colors-r3",
+            "stem": "Ordena los colores de la bandera de Colombia de arriba hacia abajo.",
+            "explanation": "Amarillo, azul y rojo.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "yellow"
+              },
+              {
+                "key": "i2",
+                "label": "blue"
+              },
+              {
+                "key": "i3",
+                "label": "red"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "numbers-and-classroom",
+      "title": "Números y salón de clase",
+      "lessons": [
+        {
+          "key": "numbers-1-10",
+          "title": "Numbers 1 to 10",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "numbers-1-10-1",
+              "stem": "¿Qué número es **three**?",
+              "explanation": "**three** = 3.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "3",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "2"
+                },
+                {
+                  "key": "c",
+                  "label": "8"
+                }
+              ]
+            },
+            {
+              "key": "numbers-1-10-2",
+              "stem": "¿Cómo se dice **7** en inglés?",
+              "explanation": "7 = **seven**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "seven",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "six"
+                },
+                {
+                  "key": "c",
+                  "label": "eleven"
+                }
+              ]
+            },
+            {
+              "key": "numbers-1-10-3",
+              "stem": "Ordena los números de menor a mayor.",
+              "explanation": "one, two, three, four = 1, 2, 3, 4.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "one"
+                },
+                {
+                  "key": "i2",
+                  "label": "two"
+                },
+                {
+                  "key": "i3",
+                  "label": "three"
+                },
+                {
+                  "key": "i4",
+                  "label": "four"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "classroom-objects",
+          "title": "In the classroom",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "classroom-objects-1",
+              "stem": "Une cada palabra con su significado.",
+              "explanation": "Objetos del **salón de clase**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "pencil",
+                  "right": "lápiz"
+                },
+                {
+                  "key": "p2",
+                  "left": "book",
+                  "right": "libro"
+                },
+                {
+                  "key": "p3",
+                  "left": "chair",
+                  "right": "silla"
+                }
+              ]
+            },
+            {
+              "key": "classroom-objects-2",
+              "stem": "¿Qué significa **bag**?",
+              "explanation": "**bag** = maleta.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mesa"
+                },
+                {
+                  "key": "b",
+                  "label": "Borrador"
+                },
+                {
+                  "key": "c",
+                  "label": "Maleta",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "classroom-objects-3",
+              "stem": "Escribe en inglés la palabra **libro**.",
+              "explanation": "Libro = **book**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "short_text",
+              "accepted": [
+                "book",
+                "a book"
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Números y salón de clase",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "numbers-and-classroom-r1",
+            "stem": "¿Qué número es **ten**?",
+            "explanation": "**ten** = 10.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "2"
+              },
+              {
+                "key": "b",
+                "label": "10",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "12"
+              }
+            ]
+          },
+          {
+            "key": "numbers-and-classroom-r2",
+            "stem": "¿Cómo se dice **lápiz** en inglés?",
+            "explanation": "Lápiz = **pencil**.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "paper"
+              },
+              {
+                "key": "b",
+                "label": "pen"
+              },
+              {
+                "key": "c",
+                "label": "pencil",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "numbers-and-classroom-r3",
+            "stem": "¿Cuánto es **two + two**?",
+            "explanation": "2 + 2 = 4 = **four**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "five"
+              },
+              {
+                "key": "b",
+                "label": "four",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "three"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "animals",
+      "title": "Animales",
+      "lessons": [
+        {
+          "key": "farm-animals",
+          "title": "Farm animals",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "farm-animals-1",
+              "stem": "¿Qué animal es **dog**?",
+              "explanation": "**dog** = perro.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Perro",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Vaca"
+                },
+                {
+                  "key": "c",
+                  "label": "Caballo"
+                }
+              ]
+            },
+            {
+              "key": "farm-animals-2",
+              "stem": "¿Qué animal es **cow**?",
+              "explanation": "**cow** = vaca.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Caballo"
+                },
+                {
+                  "key": "b",
+                  "label": "Perro"
+                },
+                {
+                  "key": "c",
+                  "label": "Vaca",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "farm-animals-3",
+              "stem": "¿Qué animal es **horse**?",
+              "explanation": "**horse** = caballo.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Caballo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Perro"
+                },
+                {
+                  "key": "c",
+                  "label": "Vaca"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "animals-and-colors",
+          "title": "Animals and colors",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "animals-and-colors-1",
+              "stem": "¿Qué significa **a white horse**?",
+              "explanation": "**white** = blanco, **horse** = caballo.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un caballo blanco",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una vaca blanca"
+                },
+                {
+                  "key": "c",
+                  "label": "Un perro negro"
+                }
+              ]
+            },
+            {
+              "key": "animals-and-colors-2",
+              "stem": "¿Cómo se dice **un gato negro**?",
+              "explanation": "El color va antes: **a black cat**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "a blue cat"
+                },
+                {
+                  "key": "b",
+                  "label": "a cat black"
+                },
+                {
+                  "key": "c",
+                  "label": "a black cat",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "animals-and-colors-3",
+              "stem": "**bird** significa pájaro.",
+              "explanation": "**bird** = pájaro.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Animales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "animals-r1",
+            "stem": "¿Cómo se dice **gato** en inglés?",
+            "explanation": "Gato = **cat**.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "cow"
+              },
+              {
+                "key": "b",
+                "label": "cat",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "dog"
+              }
+            ]
+          },
+          {
+            "key": "animals-r2",
+            "stem": "¿Qué animal hace **Woof!**?",
+            "explanation": "El **perro**.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "cat"
+              },
+              {
+                "key": "b",
+                "label": "cow"
+              },
+              {
+                "key": "c",
+                "label": "dog",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "animals-r3",
+            "stem": "¿Qué significa **a red bird**?",
+            "explanation": "**red** = rojo.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un pájaro azul"
+              },
+              {
+                "key": "b",
+                "label": "Un pájaro rojo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un gato rojo"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 1.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué significa **Good morning**?",
+        "explanation": "**Good morning** = Buenos días.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Buenas noches"
+          },
+          {
+            "key": "b",
+            "label": "Adiós"
+          },
+          {
+            "key": "c",
+            "label": "Buenos días",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cómo se dice **verde** en inglés?",
+        "explanation": "Verde = **green**.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "gray"
+          },
+          {
+            "key": "b",
+            "label": "green",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "red"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué número es **five**?",
+        "explanation": "**five** = 5.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "5",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "9"
+          },
+          {
+            "key": "c",
+            "label": "4"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué significa **notebook**?",
+        "explanation": "**notebook** = cuaderno.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Silla"
+          },
+          {
+            "key": "b",
+            "label": "Lápiz"
+          },
+          {
+            "key": "c",
+            "label": "Cuaderno",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cómo se dice **perro** en inglés?",
+        "explanation": "Perro = **dog**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "dog",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "pig"
+          },
+          {
+            "key": "c",
+            "label": "cat"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "**yellow** significa amarillo.",
+        "explanation": "**yellow** = amarillo.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "true_false",
+        "answer": true
+      }
+    ]
+  }
+}

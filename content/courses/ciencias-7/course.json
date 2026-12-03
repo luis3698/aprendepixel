@@ -1,0 +1,1593 @@
+{
+  "slug": "ciencias-7",
+  "title": "Ciencias Naturales 7.º: Átomos, energía y ecosistemas",
+  "summary": "Nutrición y excreción, el átomo y la tabla periódica, energía cinética y potencial, calor y temperatura, flujo de energía y ciclos de la materia, e introducción a la indagación para 7.º.",
+  "description": "Un curso para **7.º** que conecta la biología, la química y la física: cómo obtienen y usan energía los seres vivos, cómo está formada la materia (**átomos y tabla periódica**), qué son la energía **cinética y potencial**, y cómo circulan la energía y la materia en los ecosistemas. Incluye práctica de **indagación** con experimentos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **7.º**. Tiene 68 actividades.",
+  "area": "ciencias",
+  "grades": [
+    7
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-6"
+  ],
+  "objectives": [
+    "Explicar la nutrición y la excreción en los seres vivos.",
+    "Describir el modelo atómico y leer la tabla periódica.",
+    "Diferenciar energía cinética y potencial, calor y temperatura.",
+    "Explicar el flujo de energía y los ciclos de la materia.",
+    "Identificar variables en un experimento."
+  ],
+  "glossary": [
+    {
+      "term": "átomo",
+      "definition": "Partícula más pequeña de un elemento, formada por protones, neutrones y electrones."
+    },
+    {
+      "term": "número atómico",
+      "definition": "Cantidad de protones de un átomo; identifica al elemento."
+    },
+    {
+      "term": "energía cinética",
+      "definition": "Energía que tiene un cuerpo por estar en movimiento."
+    },
+    {
+      "term": "variable independiente",
+      "definition": "Lo que el investigador cambia a propósito en un experimento."
+    }
+  ],
+  "modules": [
+    {
+      "key": "nutricion-y-excrecion",
+      "title": "Nutrición y excreción",
+      "lessons": [
+        {
+          "key": "nutricion-en-seres-vivos",
+          "title": "Nutrición en los seres vivos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "nutricion-en-seres-vivos-1",
+              "stem": "¿Dónde ocurre la respiración celular?",
+              "explanation": "En las **mitocondrias**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En las mitocondrias",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En la pared celular"
+                },
+                {
+                  "key": "c",
+                  "label": "En los cloroplastos"
+                }
+              ]
+            },
+            {
+              "key": "nutricion-en-seres-vivos-2",
+              "stem": "¿Qué se libera en la respiración celular?",
+              "explanation": "Se libera **energía** al degradar la glucosa.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Energía",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Luz solar"
+                },
+                {
+                  "key": "c",
+                  "label": "Clorofila"
+                }
+              ]
+            },
+            {
+              "key": "nutricion-en-seres-vivos-3",
+              "stem": "¿Qué productos se forman en la respiración celular? (marca todos)",
+              "explanation": "El oxígeno es un **reactivo**, no un producto.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Energía",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Agua",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Dióxido de carbono",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Oxígeno"
+                }
+              ]
+            },
+            {
+              "key": "nutricion-en-seres-vivos-4",
+              "stem": "¿Por qué la fotosíntesis y la respiración son complementarias?",
+              "explanation": "Oxígeno y glucosa ↔ CO₂ y agua: se **complementan**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No tienen relación"
+                },
+                {
+                  "key": "b",
+                  "label": "Ocurren solo de noche"
+                },
+                {
+                  "key": "c",
+                  "label": "Los productos de una son los reactivos de la otra",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "nutricion-en-seres-vivos-5",
+              "stem": "Las plantas también realizan respiración celular.",
+              "explanation": "Todas las células eucariotas **respiran**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "sistema-excretor",
+          "title": "El sistema excretor",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "sistema-excretor-1",
+              "stem": "¿Qué órganos filtran la sangre y producen la orina?",
+              "explanation": "Los **riñones**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los pulmones"
+                },
+                {
+                  "key": "b",
+                  "label": "Los riñones",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El estómago"
+                }
+              ]
+            },
+            {
+              "key": "sistema-excretor-2",
+              "stem": "Ordena el recorrido de la orina.",
+              "explanation": "Así se forma y elimina la **orina**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Riñones"
+                },
+                {
+                  "key": "i2",
+                  "label": "Uréteres"
+                },
+                {
+                  "key": "i3",
+                  "label": "Vejiga"
+                },
+                {
+                  "key": "i4",
+                  "label": "Uretra"
+                }
+              ]
+            },
+            {
+              "key": "sistema-excretor-3",
+              "stem": "Une cada órgano con lo que elimina.",
+              "explanation": "Varios órganos participan en la **excreción**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Pulmones",
+                  "right": "dióxido de carbono"
+                },
+                {
+                  "key": "p2",
+                  "left": "Piel",
+                  "right": "sudor"
+                },
+                {
+                  "key": "p3",
+                  "left": "Riñones",
+                  "right": "orina"
+                }
+              ]
+            },
+            {
+              "key": "sistema-excretor-4",
+              "stem": "¿Qué desecho nitrogenado se elimina en la orina?",
+              "explanation": "La **urea**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La clorofila"
+                },
+                {
+                  "key": "b",
+                  "label": "La urea",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El oxígeno"
+                }
+              ]
+            },
+            {
+              "key": "sistema-excretor-5",
+              "stem": "Tomar suficiente agua ayuda al funcionamiento de los riñones.",
+              "explanation": "Facilita la **filtración**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Nutrición y excreción",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "nutricion-y-excrecion-r1",
+            "stem": "¿Qué organelo realiza la respiración celular?",
+            "explanation": "La **mitocondria**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Mitocondria",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Vacuola"
+              },
+              {
+                "key": "c",
+                "label": "Ribosoma"
+              }
+            ]
+          },
+          {
+            "key": "nutricion-y-excrecion-r2",
+            "stem": "¿Qué órgano almacena la orina?",
+            "explanation": "La **vejiga**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La vejiga",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El riñón"
+              },
+              {
+                "key": "c",
+                "label": "El hígado"
+              }
+            ]
+          },
+          {
+            "key": "nutricion-y-excrecion-r3",
+            "stem": "La excreción elimina desechos producidos por las células.",
+            "explanation": "Así se mantiene el **equilibrio** del cuerpo.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "nutricion-y-excrecion-r4",
+            "stem": "¿Qué necesita la respiración celular además de glucosa?",
+            "explanation": "**Oxígeno**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Luz"
+              },
+              {
+                "key": "b",
+                "label": "Oxígeno",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Clorofila"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "atomo-y-tabla-periodica",
+      "title": "El átomo y la tabla periódica",
+      "lessons": [
+        {
+          "key": "modelo-atomico",
+          "title": "El modelo atómico",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "modelo-atomico-1",
+              "stem": "¿Qué partícula tiene carga negativa?",
+              "explanation": "El **electrón**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El protón"
+                },
+                {
+                  "key": "b",
+                  "label": "El neutrón"
+                },
+                {
+                  "key": "c",
+                  "label": "El electrón",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "modelo-atomico-2",
+              "stem": "¿Qué indica el número atómico?",
+              "explanation": "El número de **protones**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El número de neutrones"
+                },
+                {
+                  "key": "b",
+                  "label": "La masa total"
+                },
+                {
+                  "key": "c",
+                  "label": "El número de protones",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "modelo-atomico-3",
+              "stem": "Un átomo tiene Z = 8 y A = 16. ¿Cuántos neutrones tiene?",
+              "explanation": "Neutrones = A − Z = 16 − 8 = **8**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "16"
+                },
+                {
+                  "key": "b",
+                  "label": "8",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "24"
+                }
+              ]
+            },
+            {
+              "key": "modelo-atomico-4",
+              "stem": "Un átomo neutro tiene 11 protones. ¿Cuántos electrones tiene?",
+              "explanation": "Neutro: electrones = protones = **11**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "0"
+                },
+                {
+                  "key": "b",
+                  "label": "11",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "22"
+                }
+              ]
+            },
+            {
+              "key": "modelo-atomico-5",
+              "stem": "Los protones y neutrones están en el núcleo.",
+              "explanation": "Los electrones están **alrededor**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "tabla-periodica",
+          "title": "La tabla periódica",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tabla-periodica-1",
+              "stem": "¿Qué elemento tiene el símbolo **Na**?",
+              "explanation": "Na es el símbolo del **sodio**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sodio",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Hierro"
+                },
+                {
+                  "key": "c",
+                  "label": "Carbono"
+                },
+                {
+                  "key": "d",
+                  "label": "Oro"
+                }
+              ]
+            },
+            {
+              "key": "tabla-periodica-2",
+              "stem": "¿Qué elemento tiene el símbolo **Fe**?",
+              "explanation": "Fe es el símbolo del **hierro**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hierro",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Sodio"
+                },
+                {
+                  "key": "c",
+                  "label": "Carbono"
+                },
+                {
+                  "key": "d",
+                  "label": "Oro"
+                }
+              ]
+            },
+            {
+              "key": "tabla-periodica-3",
+              "stem": "¿Qué elemento tiene el símbolo **Au**?",
+              "explanation": "Au es el símbolo del **oro**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sodio"
+                },
+                {
+                  "key": "b",
+                  "label": "Hierro"
+                },
+                {
+                  "key": "c",
+                  "label": "Carbono"
+                },
+                {
+                  "key": "d",
+                  "label": "Oro",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tabla-periodica-4",
+              "stem": "¿Qué elemento tiene el símbolo **C**?",
+              "explanation": "C es el símbolo del **carbono**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hierro"
+                },
+                {
+                  "key": "b",
+                  "label": "Sodio"
+                },
+                {
+                  "key": "c",
+                  "label": "Carbono",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Oro"
+                }
+              ]
+            },
+            {
+              "key": "tabla-periodica-5",
+              "stem": "¿Cómo se llaman las columnas de la tabla periódica?",
+              "explanation": "Las columnas son **grupos**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Periodos"
+                },
+                {
+                  "key": "b",
+                  "label": "Reinos"
+                },
+                {
+                  "key": "c",
+                  "label": "Grupos",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El átomo y la tabla periódica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "atomo-y-tabla-periodica-r1",
+            "stem": "¿Qué partícula no tiene carga?",
+            "explanation": "El **neutrón**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El protón"
+              },
+              {
+                "key": "b",
+                "label": "El neutrón",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El electrón"
+              }
+            ]
+          },
+          {
+            "key": "atomo-y-tabla-periodica-r2",
+            "stem": "¿Qué científico organizó la primera tabla periódica moderna?",
+            "explanation": "**Dmitri Mendeléiev**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Mendeléiev",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Newton"
+              },
+              {
+                "key": "c",
+                "label": "Darwin"
+              }
+            ]
+          },
+          {
+            "key": "atomo-y-tabla-periodica-r3",
+            "stem": "¿Qué grupo de elementos casi no reacciona?",
+            "explanation": "Los **gases nobles**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Los gases nobles",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Los metales alcalinos"
+              },
+              {
+                "key": "c",
+                "label": "Los halógenos"
+              }
+            ]
+          },
+          {
+            "key": "atomo-y-tabla-periodica-r4",
+            "stem": "Los metales son buenos conductores de la electricidad.",
+            "explanation": "Por eso los cables son de **cobre**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "energia-y-calor",
+      "title": "Energía, calor y temperatura",
+      "lessons": [
+        {
+          "key": "cinetica-y-potencial",
+          "title": "Energía cinética y potencial",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "cinetica-y-potencial-1",
+              "stem": "¿Qué energía tiene un balón en movimiento?",
+              "explanation": "Por moverse: **cinética**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cinética",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Potencial únicamente"
+                },
+                {
+                  "key": "c",
+                  "label": "Química únicamente"
+                }
+              ]
+            },
+            {
+              "key": "cinetica-y-potencial-2",
+              "stem": "¿Qué energía tiene un libro sobre una repisa alta?",
+              "explanation": "Por su altura: **potencial**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Potencial gravitatoria",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cinética"
+                },
+                {
+                  "key": "c",
+                  "label": "Sonora"
+                }
+              ]
+            },
+            {
+              "key": "cinetica-y-potencial-3",
+              "stem": "Un carro duplica su velocidad. ¿Qué pasa con su energía cinética?",
+              "explanation": "Ec depende de v²: 2² = **4 veces**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No cambia"
+                },
+                {
+                  "key": "b",
+                  "label": "Se cuadruplica",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Se duplica"
+                }
+              ]
+            },
+            {
+              "key": "cinetica-y-potencial-4",
+              "stem": "Ordena las transformaciones de energía en un salto desde un trampolín.",
+              "explanation": "La potencial se convierte en **cinética**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Potencial en lo alto"
+                },
+                {
+                  "key": "i2",
+                  "label": "Cinética al caer"
+                },
+                {
+                  "key": "i3",
+                  "label": "Se transfiere al agua al entrar"
+                }
+              ]
+            },
+            {
+              "key": "cinetica-y-potencial-5",
+              "stem": "La energía mecánica es la suma de la cinética y la potencial.",
+              "explanation": "Así se define.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "calor-y-temperatura",
+          "title": "Calor y temperatura",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "calor-y-temperatura-1",
+              "stem": "¿Hacia dónde fluye el calor?",
+              "explanation": "Siempre del **más caliente al más frío**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No fluye"
+                },
+                {
+                  "key": "b",
+                  "label": "Del más frío al más caliente"
+                },
+                {
+                  "key": "c",
+                  "label": "Del cuerpo más caliente al más frío",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "calor-y-temperatura-2",
+              "stem": "Une cada situación con la forma de transferencia de calor.",
+              "explanation": "Tres formas de **transferir calor**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "El mango de una olla se calienta",
+                  "right": "conducción"
+                },
+                {
+                  "key": "p2",
+                  "left": "El aire caliente sube en un cuarto",
+                  "right": "convección"
+                },
+                {
+                  "key": "p3",
+                  "left": "Sentimos el calor del Sol",
+                  "right": "radiación"
+                }
+              ]
+            },
+            {
+              "key": "calor-y-temperatura-3",
+              "stem": "¿Con qué instrumento se mide la temperatura?",
+              "explanation": "Con el **termómetro**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dinamómetro"
+                },
+                {
+                  "key": "b",
+                  "label": "Barómetro"
+                },
+                {
+                  "key": "c",
+                  "label": "Termómetro",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "calor-y-temperatura-4",
+              "stem": "¿Por qué el agua hierve a menos de 100 °C en Bogotá?",
+              "explanation": "A mayor altura, **menor presión**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque el agua es distinta"
+                },
+                {
+                  "key": "b",
+                  "label": "Porque hace frío"
+                },
+                {
+                  "key": "c",
+                  "label": "Porque la presión atmosférica es menor por la altura",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "calor-y-temperatura-5",
+              "stem": "Calor y temperatura significan exactamente lo mismo.",
+              "explanation": "El calor es **energía en tránsito**; la temperatura mide la agitación de las partículas.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Energía, calor y temperatura",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "energia-y-calor-r1",
+            "stem": "¿Qué fórmula corresponde a la energía potencial gravitatoria?",
+            "explanation": "**Ep = m·g·h**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ec = ½·m·v²"
+              },
+              {
+                "key": "b",
+                "label": "d = m/V"
+              },
+              {
+                "key": "c",
+                "label": "Ep = m·g·h",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "energia-y-calor-r2",
+            "stem": "¿Qué forma de transferencia de calor no necesita contacto?",
+            "explanation": "La **radiación**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Conducción"
+              },
+              {
+                "key": "b",
+                "label": "Radiación",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Convección"
+              }
+            ]
+          },
+          {
+            "key": "energia-y-calor-r3",
+            "stem": "En una montaña rusa, al bajar, la energía potencial se convierte en cinética.",
+            "explanation": "Por eso **acelera**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "energia-y-calor-r4",
+            "stem": "¿A qué temperatura hierve el agua al nivel del mar?",
+            "explanation": "A **100 °C**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "0 °C"
+              },
+              {
+                "key": "b",
+                "label": "100 °C",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "50 °C"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "ecologia-e-indagacion",
+      "title": "Ecología e indagación",
+      "lessons": [
+        {
+          "key": "flujo-de-energia-y-ciclos",
+          "title": "Flujo de energía y ciclos de la materia",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "flujo-de-energia-y-ciclos-1",
+              "stem": "¿Qué porcentaje de energía pasa aproximadamente de un nivel trófico al siguiente?",
+              "explanation": "Solo cerca del **10 %**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "90 %"
+                },
+                {
+                  "key": "b",
+                  "label": "10 %",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "100 %"
+                }
+              ]
+            },
+            {
+              "key": "flujo-de-energia-y-ciclos-2",
+              "stem": "¿De dónde viene la energía de casi todos los ecosistemas?",
+              "explanation": "Del **Sol**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "De los depredadores"
+                },
+                {
+                  "key": "b",
+                  "label": "Del Sol",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Del suelo"
+                }
+              ]
+            },
+            {
+              "key": "flujo-de-energia-y-ciclos-3",
+              "stem": "Ordena el ciclo del agua.",
+              "explanation": "Así **circula** el agua.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Evaporación"
+                },
+                {
+                  "key": "i2",
+                  "label": "Condensación"
+                },
+                {
+                  "key": "i3",
+                  "label": "Precipitación"
+                },
+                {
+                  "key": "i4",
+                  "label": "Escorrentía e infiltración"
+                }
+              ]
+            },
+            {
+              "key": "flujo-de-energia-y-ciclos-4",
+              "stem": "¿Qué proceso retira carbono de la atmósfera?",
+              "explanation": "Las plantas **fijan** CO₂.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La fotosíntesis",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La combustión"
+                },
+                {
+                  "key": "c",
+                  "label": "La respiración"
+                }
+              ]
+            },
+            {
+              "key": "flujo-de-energia-y-ciclos-5",
+              "stem": "La materia se recicla en los ecosistemas, pero la energía fluye en una sola dirección.",
+              "explanation": "Por eso se habla de **ciclos de materia** y **flujo de energía**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "disenar-un-experimento",
+          "title": "Diseñar un experimento",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "disenar-un-experimento-1",
+              "stem": "> Un grupo de estudiantes sembró 12 plantas de frijol iguales. Puso 4 al sol todo el día, 4 en sombra parcial y 4 en un cuarto oscuro. Las regó con la misma cantidad de agua. A las dos semanas midió su altura:\n>\n> | Condición | Altura promedio |\n> |---|---|\n> | Sol | 18 cm |\n> | Sombra parcial | 12 cm |\n> | Oscuridad | 6 cm (hojas amarillas) |\n\n¿Cuál es la variable independiente?",
+              "explanation": "Es lo que se **cambia a propósito**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La cantidad de luz",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La cantidad de agua"
+                },
+                {
+                  "key": "c",
+                  "label": "La altura de las plantas"
+                }
+              ]
+            },
+            {
+              "key": "disenar-un-experimento-2",
+              "stem": "> Un grupo de estudiantes sembró 12 plantas de frijol iguales. Puso 4 al sol todo el día, 4 en sombra parcial y 4 en un cuarto oscuro. Las regó con la misma cantidad de agua. A las dos semanas midió su altura:\n>\n> | Condición | Altura promedio |\n> |---|---|\n> | Sol | 18 cm |\n> | Sombra parcial | 12 cm |\n> | Oscuridad | 6 cm (hojas amarillas) |\n\n¿Cuál es la variable dependiente?",
+              "explanation": "Es lo que se **mide**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La altura de las plantas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La cantidad de luz"
+                },
+                {
+                  "key": "c",
+                  "label": "El tipo de frijol"
+                }
+              ]
+            },
+            {
+              "key": "disenar-un-experimento-3",
+              "stem": "> Un grupo de estudiantes sembró 12 plantas de frijol iguales. Puso 4 al sol todo el día, 4 en sombra parcial y 4 en un cuarto oscuro. Las regó con la misma cantidad de agua. A las dos semanas midió su altura:\n>\n> | Condición | Altura promedio |\n> |---|---|\n> | Sol | 18 cm |\n> | Sombra parcial | 12 cm |\n> | Oscuridad | 6 cm (hojas amarillas) |\n\n¿Por qué regaron todas las plantas con la misma cantidad de agua?",
+              "explanation": "Es una **variable controlada**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para que solo la luz cambiara entre los grupos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Para que crecieran igual"
+                },
+                {
+                  "key": "c",
+                  "label": "Porque no tenían más agua"
+                }
+              ]
+            },
+            {
+              "key": "disenar-un-experimento-4",
+              "stem": "> Un grupo de estudiantes sembró 12 plantas de frijol iguales. Puso 4 al sol todo el día, 4 en sombra parcial y 4 en un cuarto oscuro. Las regó con la misma cantidad de agua. A las dos semanas midió su altura:\n>\n> | Condición | Altura promedio |\n> |---|---|\n> | Sol | 18 cm |\n> | Sombra parcial | 12 cm |\n> | Oscuridad | 6 cm (hojas amarillas) |\n\n¿Qué conclusión se apoya en los datos?",
+              "explanation": "A más luz, **más altura**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La luz favorece el crecimiento del frijol",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Las plantas crecen más en la oscuridad"
+                },
+                {
+                  "key": "c",
+                  "label": "El agua no importa"
+                }
+              ]
+            },
+            {
+              "key": "disenar-un-experimento-5",
+              "stem": "> Un grupo de estudiantes sembró 12 plantas de frijol iguales. Puso 4 al sol todo el día, 4 en sombra parcial y 4 en un cuarto oscuro. Las regó con la misma cantidad de agua. A las dos semanas midió su altura:\n>\n> | Condición | Altura promedio |\n> |---|---|\n> | Sol | 18 cm |\n> | Sombra parcial | 12 cm |\n> | Oscuridad | 6 cm (hojas amarillas) |\n\nLas hojas amarillas en la oscuridad se relacionan con la falta de fotosíntesis.",
+              "explanation": "Sin luz no se forma suficiente **clorofila**.",
+              "difficulty": 3,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ecología e indagación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ecologia-e-indagacion-r1",
+            "stem": "¿Cómo son las pirámides de energía?",
+            "explanation": "Se pierde energía en cada **nivel**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Estrechas en la base"
+              },
+              {
+                "key": "b",
+                "label": "Anchas en la base y estrechas arriba",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Todas iguales"
+              }
+            ]
+          },
+          {
+            "key": "ecologia-e-indagacion-r2",
+            "stem": "En un experimento, ¿qué son las variables controladas?",
+            "explanation": "Se mantienen **constantes**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Las que se miden"
+              },
+              {
+                "key": "b",
+                "label": "Las que se mantienen iguales",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Las que se cambian"
+              }
+            ]
+          },
+          {
+            "key": "ecologia-e-indagacion-r3",
+            "stem": "¿Qué organismos fijan el nitrógeno en el suelo?",
+            "explanation": "Las **bacterias**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Bacterias",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Aves"
+              },
+              {
+                "key": "c",
+                "label": "Mamíferos"
+              }
+            ]
+          },
+          {
+            "key": "ecologia-e-indagacion-r4",
+            "stem": "Una conclusión científica debe apoyarse en los datos obtenidos.",
+            "explanation": "Es la base de la **indagación**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 7.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué proceso libera energía a partir de la glucosa en las células?",
+        "explanation": "La **respiración celular**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La fotosíntesis"
+          },
+          {
+            "key": "b",
+            "label": "La digestión"
+          },
+          {
+            "key": "c",
+            "label": "La respiración celular",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué órgano produce la orina?",
+        "explanation": "El **riñón**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La vejiga"
+          },
+          {
+            "key": "b",
+            "label": "El riñón",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El pulmón"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Un átomo tiene 17 protones y 18 neutrones. ¿Cuál es su número de masa?",
+        "explanation": "17 + 18 = **35**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "35",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "1"
+          },
+          {
+            "key": "c",
+            "label": "17"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué símbolo tiene el oxígeno?",
+        "explanation": "Su símbolo es **O**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Og"
+          },
+          {
+            "key": "b",
+            "label": "Ox"
+          },
+          {
+            "key": "c",
+            "label": "O",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Dónde están los metales en la tabla periódica?",
+        "explanation": "A la **izquierda y el centro**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Principalmente a la izquierda y en el centro",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Solo en la última columna"
+          },
+          {
+            "key": "c",
+            "label": "Solo arriba"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué energía tiene el agua almacenada en lo alto de una represa?",
+        "explanation": "Por su **altura**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Sonora"
+          },
+          {
+            "key": "b",
+            "label": "Potencial gravitatoria",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Cinética"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Una cuchara metálica se calienta en la sopa por…",
+        "explanation": "Por **contacto**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "convección"
+          },
+          {
+            "key": "b",
+            "label": "conducción",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "radiación"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué proceso del ciclo del carbono devuelve CO₂ a la atmósfera?",
+        "explanation": "**Respiración y combustión**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La respiración y la combustión",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La fotosíntesis"
+          },
+          {
+            "key": "c",
+            "label": "La condensación"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "> Un grupo de estudiantes sembró 12 plantas de frijol iguales. Puso 4 al sol todo el día, 4 en sombra parcial y 4 en un cuarto oscuro. Las regó con la misma cantidad de agua. A las dos semanas midió su altura:\n>\n> | Condición | Altura promedio |\n> |---|---|\n> | Sol | 18 cm |\n> | Sombra parcial | 12 cm |\n> | Oscuridad | 6 cm (hojas amarillas) |\n\n¿Qué grupo sirve como referencia para comparar?",
+        "explanation": "El grupo **control**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Ninguno"
+          },
+          {
+            "key": "b",
+            "label": "Las plantas al sol",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Las plantas en oscuridad"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué se mide en la variable dependiente?",
+        "explanation": "El **resultado**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Lo que se cambia a propósito"
+          },
+          {
+            "key": "b",
+            "label": "Lo que no cambia"
+          },
+          {
+            "key": "c",
+            "label": "El efecto o resultado",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "El electrón tiene carga positiva.",
+        "explanation": "El electrón tiene carga **negativa**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles son formas de transferencia de calor? (marca todas)",
+        "explanation": "La fotosíntesis es un proceso **biológico**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Fotosíntesis"
+          },
+          {
+            "key": "b",
+            "label": "Radiación",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Convección",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Conducción",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3144 @@
+{
+ "key": "simulacro-saber11-sesion-1",
+ "type": "mock_exam",
+ "title": "Simulacro completo Saber 11 · Sesión 1",
+ "description": "**Primera sesión** del simulacro completo, con la estructura del examen real: **120 preguntas en 4 h 30 min** — Matemáticas (25), Lectura Crítica (41), Sociales y Ciudadanas (25) y Ciencias Naturales (29). La segunda sesión completa las 254 preguntas del examen.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y la explicación de cada pregunta.",
+ "minGrade": 10,
+ "maxGrade": 11,
+ "timeLimitSeconds": 16200,
+ "passingScorePct": 0,
+ "questions": [
+  {
+   "key": "m1-promedio",
+   "type": "numeric",
+   "stem": "**Responda las preguntas 1 a 3 de acuerdo con la siguiente información.**\n\nUna tienda escolar registró los jugos vendidos en una semana:\n\n| Día | Lunes | Martes | Miércoles | Jueves | Viernes |\n|---|---|---|---|---|---|\n| Jugos | 40 | 35 | 50 | 45 | 80 |\n\n¿Cuál fue el promedio de jugos vendidos por día?",
+   "value": 50,
+   "unit": "jugos",
+   "explanation": "Total: 40 + 35 + 50 + 45 + 80 = 250. Promedio: 250 ÷ 5 = **50** jugos por día.",
+   "difficulty": 2,
+   "competency": "MAT-1"
+  },
+  {
+   "key": "m2-fraccion",
+   "type": "single_choice",
+   "stem": "¿Qué fracción del total de la semana se vendió el **viernes**?",
+   "options": [
+    {
+     "key": "a",
+     "label": "8/25",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "1/5"
+    },
+    {
+     "key": "c",
+     "label": "4/5"
+    },
+    {
+     "key": "d",
+     "label": "2/5"
+    }
+   ],
+   "explanation": "Viernes: 80 de 250 → 80/250, que simplificado (÷10) es **8/25**.",
+   "difficulty": 3,
+   "competency": "MAT-2"
+  },
+  {
+   "key": "m3-argumento",
+   "type": "single_choice",
+   "stem": "Un estudiante afirma: *\"Como el viernes se vendió el doble que el lunes, las ventas aumentaron todos los días de la semana\"*. Esta afirmación es **incorrecta** porque:",
+   "options": [
+    {
+     "key": "a",
+     "label": "el martes se vendió menos que el lunes.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "el viernes se vendió menos que el lunes."
+    },
+    {
+     "key": "c",
+     "label": "el promedio de la semana fue 50."
+    },
+    {
+     "key": "d",
+     "label": "no se pueden comparar ventas de días distintos."
+    }
+   ],
+   "explanation": "Para que aumenten **todos** los días, cada día debe superar al anterior; el martes (35) fue menor que el lunes (40), y el jueves (45) menor que el miércoles (50).",
+   "difficulty": 3,
+   "competency": "MAT-3"
+  },
+  {
+   "key": "m4-tanque",
+   "type": "numeric",
+   "stem": "Un tanque de 1.200 litros ya contiene 400 litros y se llena a razón de 40 litros por minuto. ¿Cuántos **minutos** tarda en llenarse por completo?",
+   "value": 20,
+   "unit": "minutos",
+   "explanation": "Faltan 1.200 − 400 = 800 litros. 800 ÷ 40 = **20** minutos.",
+   "difficulty": 3,
+   "competency": "MAT-2"
+  },
+  {
+   "key": "m5-probabilidad",
+   "type": "single_choice",
+   "stem": "En una bolsa hay 3 balotas rojas, 5 azules y 2 verdes. Si se saca una balota al azar, ¿cuál es la probabilidad de que sea **azul**?",
+   "options": [
+    {
+     "key": "a",
+     "label": "1/2",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "1/5"
+    },
+    {
+     "key": "c",
+     "label": "5/7"
+    },
+    {
+     "key": "d",
+     "label": "3/10"
+    }
+   ],
+   "explanation": "Hay 10 balotas y 5 son azules: 5/10 = **1/2**.",
+   "difficulty": 2,
+   "competency": "MAT-2"
+  },
+  {
+   "key": "m1-planes",
+   "type": "single_choice",
+   "stem": "El plan A de datos cuesta $30.000 al mes (ilimitado). El plan B cuesta $10.000 más $2.000 por cada GB usado. ¿Para qué consumo mensual es más barato el plan A?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Para más de 10 GB.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Para más de 5 GB."
+    },
+    {
+     "key": "c",
+     "label": "Para más de 15 GB."
+    },
+    {
+     "key": "d",
+     "label": "Para más de 20 GB."
+    }
+   ],
+   "explanation": "El plan B cuesta 10.000 + 2.000x. Es más caro que el A cuando 10.000 + 2.000x > 30.000, es decir, x > 10 GB.",
+   "difficulty": 3,
+   "competency": "MAT-1"
+  },
+  {
+   "key": "m2-tanque",
+   "type": "single_choice",
+   "stem": "Un tanque de 1.200 L ya tiene 200 L y se llena a razón de 40 L por minuto. ¿Cuántos minutos faltan para llenarlo?",
+   "options": [
+    {
+     "key": "a",
+     "label": "25",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "30"
+    },
+    {
+     "key": "c",
+     "label": "35"
+    },
+    {
+     "key": "d",
+     "label": "20"
+    }
+   ],
+   "explanation": "Faltan 1.200 − 200 = 1.000 L; 1.000 ÷ 40 = **25 minutos**.",
+   "difficulty": 2,
+   "competency": "MAT-2"
+  },
+  {
+   "key": "m3-mediana",
+   "type": "single_choice",
+   "stem": "En una empresa el salario medio (promedio) es alto porque el gerente gana mucho más que los demás. Un empleado dice que la **mediana** representa mejor los salarios. ¿Por qué tiene razón?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque la mediana se ve poco afectada por valores extremos.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque la mediana siempre es mayor que la media."
+    },
+    {
+     "key": "c",
+     "label": "Porque la media no se puede calcular."
+    },
+    {
+     "key": "d",
+     "label": "Porque la mediana es el valor más frecuente."
+    }
+   ],
+   "explanation": "Un solo valor muy alto sube el promedio, pero casi no mueve el valor central de los datos ordenados.",
+   "difficulty": 4,
+   "competency": "MAT-3"
+  },
+  {
+   "key": "m4-deportes",
+   "type": "single_choice",
+   "stem": "En un curso de 40 estudiantes, 24 juegan fútbol, 15 juegan baloncesto y 6 juegan ambos. ¿Cuántos no juegan ninguno de los dos?",
+   "options": [
+    {
+     "key": "a",
+     "label": "7",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "1"
+    },
+    {
+     "key": "c",
+     "label": "13"
+    },
+    {
+     "key": "d",
+     "label": "6"
+    }
+   ],
+   "explanation": "Juegan al menos uno: 24 + 15 − 6 = 33 (los 6 se contaron dos veces). No juegan: 40 − 33 = **7**.",
+   "difficulty": 3,
+   "competency": "MAT-2"
+  },
+  {
+   "key": "m5-aumento",
+   "type": "single_choice",
+   "stem": "Según la gráfica, ¿entre qué par de meses consecutivos hubo el **mayor aumento porcentual** de las ventas?",
+   "widget": {
+    "kind": "bar_chart",
+    "title": "Ventas de una tienda (millones de pesos)",
+    "unit": "millones",
+    "max": 10,
+    "step": 1,
+    "bars": [
+     {
+      "label": "Enero",
+      "value": 4
+     },
+     {
+      "label": "Febrero",
+      "value": 6
+     },
+     {
+      "label": "Marzo",
+      "value": 5
+     },
+     {
+      "label": "Abril",
+      "value": 9
+     }
+    ]
+   },
+   "options": [
+    {
+     "key": "a",
+     "label": "Entre marzo y abril.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Entre enero y febrero."
+    },
+    {
+     "key": "c",
+     "label": "Entre febrero y marzo."
+    },
+    {
+     "key": "d",
+     "label": "No hubo aumentos."
+    }
+   ],
+   "explanation": "Enero→febrero: de 4 a 6, +50 %. Marzo→abril: de 5 a 9, +80 %. Febrero→marzo fue una disminución.",
+   "difficulty": 4,
+   "competency": "MAT-1"
+  },
+  {
+   "key": "mtb-ventas-01",
+   "stem": "**Responda las preguntas 11 a 14 de acuerdo con la siguiente información.**\n\n> Una tienda escolar registró sus ventas de jugos durante cinco semanas:\n>\n> | Semana | 1 | 2 | 3 | 4 | 5 |\n> |---|---|---|---|---|---|\n> | Jugos vendidos | 120 | 150 | 180 | 210 | 240 |\n\n¿Qué tipo de crecimiento muestran las ventas?",
+   "explanation": "La diferencia es siempre **30**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Exponencial"
+    },
+    {
+     "key": "b",
+     "label": "Constante"
+    },
+    {
+     "key": "c",
+     "label": "Decreciente"
+    },
+    {
+     "key": "d",
+     "label": "Lineal: aumentan 30 jugos cada semana",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-ventas-02",
+   "stem": "Si la tendencia continúa, ¿cuántos jugos se venderán en la semana 8?",
+   "explanation": "240 + 3 × 30 = **330**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "300"
+    },
+    {
+     "key": "b",
+     "label": "360"
+    },
+    {
+     "key": "c",
+     "label": "330",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "270"
+    }
+   ]
+  },
+  {
+   "key": "mtb-ventas-03",
+   "stem": "¿Qué expresión da las ventas V en la semana s?",
+   "explanation": "Para s = 1: 30 + 90 = 120 ✔.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "V = 90s + 30"
+    },
+    {
+     "key": "b",
+     "label": "V = 120s"
+    },
+    {
+     "key": "c",
+     "label": "V = 30s"
+    },
+    {
+     "key": "d",
+     "label": "V = 30s + 90",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-ventas-04",
+   "stem": "Un estudiante dice: \"En 20 semanas venderán 2.400 jugos por semana\". ¿Es correcto según el modelo?",
+   "explanation": "V(20) = 30(20) + 90 = **690**.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Sí, el modelo lo predice"
+    },
+    {
+     "key": "b",
+     "label": "No se puede calcular"
+    },
+    {
+     "key": "c",
+     "label": "No, según el modelo serían 690",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Sí, porque 120 × 20 = 2.400"
+    }
+   ]
+  },
+  {
+   "key": "mtb-tanques-01",
+   "stem": "**Responda las preguntas 15 a 18 de acuerdo con la siguiente información.**\n\n> Dos tanques se llenan con agua. El tanque A tiene 200 L y recibe 30 L por minuto. El tanque B está vacío y recibe 50 L por minuto. Ambos tienen capacidad de 2.000 L.\n\n¿Después de cuántos minutos tendrán ambos tanques la misma cantidad de agua?",
+   "explanation": "200 + 30t = 50t → 20t = 200 → **t = 10**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 10,
+   "tolerance": 0,
+   "unit": "min"
+  },
+  {
+   "key": "mtb-tanques-02",
+   "stem": "¿Cuántos litros tiene el tanque A después de 20 minutos?",
+   "explanation": "200 + 30 × 20 = **800 L**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 800,
+   "tolerance": 0,
+   "unit": "L"
+  },
+  {
+   "key": "mtb-tanques-03",
+   "stem": "¿Cuál tanque se llena primero?",
+   "explanation": "A: (2.000−200)/30 = 60 min; B: 2.000/50 = **40 min**.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El tanque B, en 40 minutos",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El tanque A, en 40 minutos"
+    },
+    {
+     "key": "c",
+     "label": "El tanque A, en 60 minutos"
+    },
+    {
+     "key": "d",
+     "label": "Ambos al tiempo"
+    }
+   ]
+  },
+  {
+   "key": "mtb-tanques-04",
+   "stem": "¿Qué representa la pendiente de la recta del tanque B en una gráfica de litros contra minutos?",
+   "explanation": "La pendiente es la **tasa de llenado**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La capacidad del tanque"
+    },
+    {
+     "key": "b",
+     "label": "Los 50 litros que recibe por minuto",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "El tiempo de llenado"
+    },
+    {
+     "key": "d",
+     "label": "El agua inicial"
+    }
+   ]
+  },
+  {
+   "key": "mtb-urna-01",
+   "stem": "**Responda las preguntas 19 a 22 de acuerdo con la siguiente información.**\n\n> En una urna hay 4 balotas rojas, 6 azules y 2 verdes, todas del mismo tamaño. Se saca una balota al azar.\n\n¿Cuál es la probabilidad de sacar una balota azul?",
+   "explanation": "6/12 = **1/2**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "6/10"
+    },
+    {
+     "key": "b",
+     "label": "1/6"
+    },
+    {
+     "key": "c",
+     "label": "1/2",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "1/3"
+    }
+   ]
+  },
+  {
+   "key": "mtb-urna-02",
+   "stem": "¿Cuál es la probabilidad de que la balota NO sea roja?",
+   "explanation": "8/12 = **2/3**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "1/3"
+    },
+    {
+     "key": "b",
+     "label": "1/2"
+    },
+    {
+     "key": "c",
+     "label": "4/12"
+    },
+    {
+     "key": "d",
+     "label": "2/3",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-urna-03",
+   "stem": "Si se sacan dos balotas con reposición, ¿cuál es la probabilidad de que ambas sean verdes?",
+   "explanation": "(2/12)² = (1/6)² = **1/36**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "1/12"
+    },
+    {
+     "key": "b",
+     "label": "2/12"
+    },
+    {
+     "key": "c",
+     "label": "1/6"
+    },
+    {
+     "key": "d",
+     "label": "1/36",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-urna-04",
+   "stem": "Si se agregan 2 balotas verdes, la probabilidad de sacar verde se duplica.",
+   "explanation": "Pasa de 2/12 a 4/14 = 2/7 ≈ 0,29, que **no** es el doble de 1/6 ≈ 0,17 (sería 0,33).",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "true_false",
+   "answer": false
+  },
+  {
+   "key": "mtb-rampa-01",
+   "stem": "**Responda las preguntas 23 a 25 de acuerdo con la siguiente información.**\n\n> Una rampa de acceso para sillas de ruedas debe subir 60 cm de altura. La norma recomienda que la pendiente no supere el 8 % (8 cm de altura por cada 100 cm de distancia horizontal).\n\n¿Cuál es la distancia horizontal mínima que debe tener la rampa?",
+   "explanation": "60 / 0,08 = **750 cm** (7,5 m).",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 750,
+   "tolerance": 0,
+   "unit": "cm"
+  },
+  {
+   "key": "mtb-rampa-02",
+   "stem": "Una rampa sube 60 cm en 500 cm horizontales. ¿Cumple la norma?",
+   "explanation": "60/500 = 0,12 = **12 %** > 8 %.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No, su pendiente es 12 %",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Sí, su pendiente es 8 %"
+    },
+    {
+     "key": "c",
+     "label": "Sí, su pendiente es 5 %"
+    },
+    {
+     "key": "d",
+     "label": "No se puede saber"
+    }
+   ]
+  },
+  {
+   "key": "mtb-rampa-03",
+   "stem": "¿Qué significa una pendiente del 8 %?",
+   "explanation": "Así se define la pendiente en **porcentaje**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que tiene un ángulo de 8°"
+    },
+    {
+     "key": "b",
+     "label": "Que sube 8 cm en total"
+    },
+    {
+     "key": "c",
+     "label": "Que mide 8 metros"
+    },
+    {
+     "key": "d",
+     "label": "Que sube 8 cm por cada 100 cm horizontales",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lc1-mercator",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 26 a 30 de acuerdo con la siguiente información.**\n\n> Durante siglos, los mapas se consideraron representaciones objetivas del mundo. Sin embargo, todo mapa es el resultado de decisiones: qué incluir, qué omitir, qué colocar en el centro y a qué escala dibujar cada territorio. La proyección de Mercator, por ejemplo, creada en el siglo XVI para la navegación, conserva los ángulos pero agranda las regiones cercanas a los polos; por eso Groenlandia parece casi tan grande como África, aunque África es unas catorce veces más extensa. Reconocer estas decisiones no implica que los mapas sean inútiles, sino que deben leerse críticamente, preguntándose para qué y para quién fueron hechos.\n\nSegún el texto, la proyección de Mercator:",
+   "options": [
+    {
+     "key": "a",
+     "label": "conserva los ángulos, pero agranda las regiones cercanas a los polos.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "representa con exactitud el tamaño de todos los continentes."
+    },
+    {
+     "key": "c",
+     "label": "fue creada en el siglo XX para el turismo."
+    },
+    {
+     "key": "d",
+     "label": "reduce el tamaño aparente de Groenlandia."
+    }
+   ],
+   "explanation": "El texto dice que Mercator \"conserva los ángulos pero **agranda las regiones cercanas a los polos**\". Las demás opciones contradicen el texto.",
+   "difficulty": 2,
+   "competency": "LC-1"
+  },
+  {
+   "key": "lc2-ejemplo",
+   "type": "single_choice",
+   "stem": "¿Qué función cumple en el texto la comparación entre Groenlandia y África?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ilustrar cómo una decisión cartográfica modifica la percepción del tamaño.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Demostrar que África es el continente más grande del mundo."
+    },
+    {
+     "key": "c",
+     "label": "Criticar a los navegantes del siglo XVI."
+    },
+    {
+     "key": "d",
+     "label": "Probar que los mapas son inútiles."
+    }
+   ],
+   "explanation": "Es un **ejemplo** que concreta la idea general: los mapas resultan de decisiones que afectan lo que percibimos.",
+   "difficulty": 3,
+   "competency": "LC-2"
+  },
+  {
+   "key": "lc3-tesis",
+   "type": "single_choice",
+   "stem": "¿Cuál es la tesis que defiende el autor?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Los mapas implican decisiones y por eso deben leerse críticamente.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los mapas deberían prohibirse en la educación."
+    },
+    {
+     "key": "c",
+     "label": "La proyección de Mercator es la mejor que existe."
+    },
+    {
+     "key": "d",
+     "label": "La navegación moderna ya no necesita mapas."
+    }
+   ],
+   "explanation": "La última oración resume la postura: los mapas no son inútiles, pero **deben leerse críticamente**.",
+   "difficulty": 3,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lc4-conector",
+   "type": "single_choice",
+   "stem": "En la segunda oración, la expresión \"sin embargo\" introduce:",
+   "options": [
+    {
+     "key": "a",
+     "label": "una idea que contradice la creencia mencionada antes.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "una consecuencia de lo anterior."
+    },
+    {
+     "key": "c",
+     "label": "un ejemplo de lo anterior."
+    },
+    {
+     "key": "d",
+     "label": "la conclusión final del texto."
+    }
+   ],
+   "explanation": "\"Sin embargo\" marca **contraste**: opone la creencia en mapas objetivos a la idea de que todo mapa implica decisiones.",
+   "difficulty": 2,
+   "competency": "LC-2"
+  },
+  {
+   "key": "lc5-debilita",
+   "type": "single_choice",
+   "stem": "¿Cuál de las siguientes afirmaciones, de ser cierta, **debilitaría** el argumento del autor?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Existe un tipo de mapa que representa el mundo sin ninguna decisión de quien lo elabora.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los mapas escolares también usan proyecciones."
+    },
+    {
+     "key": "c",
+     "label": "Groenlandia es más pequeña que África."
+    },
+    {
+     "key": "d",
+     "label": "Algunos mapas se elaboran para navegar."
+    }
+   ],
+   "explanation": "El argumento sostiene que **todo** mapa implica decisiones; un mapa sin decisiones sería un contraejemplo. Las demás opciones apoyan o no afectan la tesis.",
+   "difficulty": 4,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lc1-propuesta",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 31 a 35 de acuerdo con la siguiente información.**\n\n> En la economía lineal, los productos se fabrican, se usan y se desechan. La economía circular propone otra lógica: diseñar desde el inicio para reparar, reutilizar y reciclar, de modo que los materiales permanezcan el mayor tiempo posible en uso. Sus defensores sostienen que así se reducen los residuos y la extracción de recursos. Sus críticos advierten que el reciclaje también consume energía y que, sin cambios en los hábitos de consumo, la circularidad puede convertirse en una excusa para comprar más con la conciencia tranquila. Quizá el mayor aporte de la propuesta no sea técnico sino cultural: recordarnos que la basura no desaparece cuando la sacamos de casa.\n\nSegún el texto, la economía circular propone:",
+   "options": [
+    {
+     "key": "a",
+     "label": "diseñar los productos para que puedan repararse, reutilizarse y reciclarse.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "fabricar más productos desechables."
+    },
+    {
+     "key": "c",
+     "label": "eliminar el reciclaje."
+    },
+    {
+     "key": "d",
+     "label": "aumentar la extracción de recursos."
+    }
+   ],
+   "explanation": "El texto dice que propone «diseñar desde el inicio para reparar, reutilizar y reciclar».",
+   "difficulty": 2,
+   "competency": "LC-1"
+  },
+  {
+   "key": "lc2-criticos",
+   "type": "single_choice",
+   "stem": "En el texto, la expresión «Sus críticos advierten» cumple la función de:",
+   "options": [
+    {
+     "key": "a",
+     "label": "introducir una objeción a la propuesta.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "presentar un ejemplo de economía lineal."
+    },
+    {
+     "key": "c",
+     "label": "resumir la tesis del autor."
+    },
+    {
+     "key": "d",
+     "label": "definir qué es la economía circular."
+    }
+   ],
+   "explanation": "Después de los argumentos de los defensores, el autor presenta las **objeciones** de los críticos.",
+   "difficulty": 3,
+   "competency": "LC-2"
+  },
+  {
+   "key": "lc3-conciencia",
+   "type": "single_choice",
+   "stem": "La expresión «comprar más con la conciencia tranquila» sugiere que:",
+   "options": [
+    {
+     "key": "a",
+     "label": "el reciclaje podría usarse para justificar un consumo excesivo.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "comprar productos reciclados siempre es negativo."
+    },
+    {
+     "key": "c",
+     "label": "el reciclaje elimina todos los problemas ambientales."
+    },
+    {
+     "key": "d",
+     "label": "los consumidores nunca reciclan."
+    }
+   ],
+   "explanation": "La crítica es que, si se cree que todo se recicla, la gente puede sentirse autorizada a consumir más.",
+   "difficulty": 3,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lc4-postura",
+   "type": "single_choice",
+   "stem": "¿Cuál es la postura del autor frente a la economía circular?",
+   "options": [
+    {
+     "key": "a",
+     "label": "La valora, sobre todo por su aporte cultural, sin ignorar las críticas.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La rechaza por completo."
+    },
+    {
+     "key": "c",
+     "label": "Cree que el reciclaje resuelve todos los problemas."
+    },
+    {
+     "key": "d",
+     "label": "Defiende la economía lineal."
+    }
+   ],
+   "explanation": "Presenta defensores y críticos, y concluye que su mayor aporte es cultural: una valoración matizada.",
+   "difficulty": 4,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lc5-opinion",
+   "type": "single_choice",
+   "stem": "¿Cuál de estos enunciados del texto expresa una **opinión** del autor?",
+   "options": [
+    {
+     "key": "a",
+     "label": "«Quizá el mayor aporte de la propuesta no sea técnico sino cultural».",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "«En la economía lineal, los productos se fabrican, se usan y se desechan»."
+    },
+    {
+     "key": "c",
+     "label": "«Sus defensores sostienen que así se reducen los residuos»."
+    },
+    {
+     "key": "d",
+     "label": "«Sus críticos advierten que el reciclaje también consume energía»."
+    }
+   ],
+   "explanation": "El «quizá» y la valoración («el mayor aporte») muestran una opinión. Los demás describen o atribuyen ideas a otros.",
+   "difficulty": 3,
+   "competency": "LC-3"
+  },
+  {
+   "key": "lcb-poema-01",
+   "stem": "**Responda las preguntas 36 a 41 de acuerdo con la siguiente información.**\n\n> **Desplazados**\n>\n> Trajeron la montaña en los bolsillos:\n> un puñado de tierra, una semilla,\n> el nombre del abuelo, una vasija,\n> y el canto de los gallos en los hilos\n> de la memoria. En la ciudad no hay sitio\n> para tanto paisaje. Lo guardaron\n> debajo de la cama, y cada año\n> la montaña les crece en el olvido.\n\n¿Qué llevaron consigo las personas del poema?",
+   "explanation": "Tierra, una semilla, el nombre del abuelo, una vasija y el canto de los gallos.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Herramientas de trabajo"
+    },
+    {
+     "key": "b",
+     "label": "Objetos y recuerdos de su lugar de origen",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Muebles de la ciudad"
+    },
+    {
+     "key": "d",
+     "label": "Dinero y ropa nueva"
+    }
+   ]
+  },
+  {
+   "key": "lcb-poema-02",
+   "stem": "El verso \"Trajeron la montaña en los bolsillos\" es:",
+   "explanation": "No es literal: expresa que llevan su territorio en la memoria.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "una exageración humorística"
+    },
+    {
+     "key": "b",
+     "label": "una instrucción"
+    },
+    {
+     "key": "c",
+     "label": "una metáfora del arraigo que conservan los desplazados",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "una descripción literal de un viaje"
+    }
+   ]
+  },
+  {
+   "key": "lcb-poema-03",
+   "stem": "\"En la ciudad no hay sitio / para tanto paisaje\" sugiere que:",
+   "explanation": "Expresa el desarraigo: la ciudad no acoge su mundo.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "las ciudades son muy pequeñas"
+    },
+    {
+     "key": "b",
+     "label": "los desplazados no quieren vivir en la ciudad"
+    },
+    {
+     "key": "c",
+     "label": "la vida urbana no tiene lugar para la identidad campesina de los desplazados",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "el paisaje urbano es más bello"
+    }
+   ]
+  },
+  {
+   "key": "lcb-poema-04",
+   "stem": "¿Qué paradoja contiene el último verso?",
+   "explanation": "Lo olvidado se vuelve más grande: es una **paradoja**.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La ciudad se convierte en montaña"
+    },
+    {
+     "key": "b",
+     "label": "La montaña desaparece por completo"
+    },
+    {
+     "key": "c",
+     "label": "La montaña \"crece\" precisamente en el olvido",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Los gallos cantan en la ciudad"
+    }
+   ]
+  },
+  {
+   "key": "lcb-poema-05",
+   "stem": "¿Qué contexto social evoca el poema?",
+   "explanation": "El título y las imágenes remiten al **desplazamiento**.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El desplazamiento forzado del campo a la ciudad",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La migración por estudios"
+    },
+    {
+     "key": "c",
+     "label": "Las vacaciones de verano"
+    },
+    {
+     "key": "d",
+     "label": "El turismo de montaña"
+    }
+   ]
+  },
+  {
+   "key": "lcb-poema-06",
+   "stem": "¿Cuál es el tono predominante del poema?",
+   "explanation": "Predominan la memoria y la pérdida.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Humorístico"
+    },
+    {
+     "key": "b",
+     "label": "Publicitario"
+    },
+    {
+     "key": "c",
+     "label": "Nostálgico",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Neutral e informativo"
+    }
+   ]
+  },
+  {
+   "key": "lcb-filo-01",
+   "stem": "**Responda las preguntas 42 a 47 de acuerdo con la siguiente información.**\n\n> Imagine que existe una máquina que puede darle cualquier experiencia que desee: escribir una gran novela, ganar un campeonato, enamorarse. Mientras esté conectado, creerá que todo es real. ¿Se conectaría para toda la vida? El filósofo Robert Nozick propuso este experimento para cuestionar el hedonismo, la idea de que lo único valioso es el placer. Si la mayoría de las personas se niega a conectarse, argumenta Nozick, es porque valoramos algo más que sentirnos bien: queremos hacer las cosas de verdad, ser cierto tipo de personas y estar en contacto con la realidad.\n\n¿Qué idea busca cuestionar el experimento de la máquina?",
+   "explanation": "Cuestiona el **hedonismo**.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que las máquinas son peligrosas"
+    },
+    {
+     "key": "b",
+     "label": "Que las novelas son importantes"
+    },
+    {
+     "key": "c",
+     "label": "Que el deporte es valioso"
+    },
+    {
+     "key": "d",
+     "label": "Que lo único valioso es el placer",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lcb-filo-02",
+   "stem": "¿Qué función cumple la pregunta \"¿Se conectaría para toda la vida?\"?",
+   "explanation": "Es el centro del experimento mental.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Invitar al lector a examinar sus propias intuiciones",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Concluir el argumento"
+    },
+    {
+     "key": "c",
+     "label": "Cambiar de tema"
+    },
+    {
+     "key": "d",
+     "label": "Pedir un dato numérico"
+    }
+   ]
+  },
+  {
+   "key": "lcb-filo-03",
+   "stem": "Según Nozick, si la gente se niega a conectarse es porque:",
+   "explanation": "Lo dice el final del texto.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "no le gusta el placer"
+    },
+    {
+     "key": "b",
+     "label": "le teme a la tecnología"
+    },
+    {
+     "key": "c",
+     "label": "valora hacer las cosas de verdad y estar en contacto con la realidad",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "prefiere sufrir"
+    }
+   ]
+  },
+  {
+   "key": "lcb-filo-04",
+   "stem": "¿Qué tipo de recurso es la máquina de experiencias?",
+   "explanation": "Es una situación imaginaria para pensar un problema.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Un experimento mental",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Una cita histórica"
+    },
+    {
+     "key": "c",
+     "label": "Una anécdota personal"
+    },
+    {
+     "key": "d",
+     "label": "Un dato estadístico"
+    }
+   ]
+  },
+  {
+   "key": "lcb-filo-05",
+   "stem": "¿Cuál de las siguientes respuestas sería una objeción al argumento de Nozick?",
+   "explanation": "Ofrece otra explicación del rechazo y debilita la conclusión.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Nozick era filósofo"
+    },
+    {
+     "key": "b",
+     "label": "Muchas personas se niegan por miedo a lo desconocido, no porque valoren la realidad",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "El placer es agradable"
+    },
+    {
+     "key": "d",
+     "label": "Las máquinas no existen"
+    }
+   ]
+  },
+  {
+   "key": "lcb-filo-06",
+   "stem": "¿Qué supuesto tiene el argumento?",
+   "explanation": "Supone que las intuiciones revelan **valores**.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que la máquina existe"
+    },
+    {
+     "key": "b",
+     "label": "Que todos quieren escribir novelas"
+    },
+    {
+     "key": "c",
+     "label": "Que el placer es malo"
+    },
+    {
+     "key": "d",
+     "label": "Que nuestras reacciones ante el experimento revelan lo que valoramos",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lcb-info-01",
+   "stem": "**Responda las preguntas 48 a 52 de acuerdo con la siguiente información.**\n\n> **Las abejas sin aguijón de Colombia**\n>\n> Además de la conocida abeja de miel, en Colombia viven más de 120 especies de abejas sin aguijón, llamadas meliponas. Los pueblos indígenas y campesinos las han criado durante siglos por su miel, a la que atribuyen propiedades medicinales. Estas abejas son polinizadoras clave de plantas silvestres y de cultivos como el café y el aguacate. Sin embargo, la deforestación y el uso de algunos plaguicidas han reducido sus poblaciones. Proyectos de meliponicultura en el Huila y el Valle buscan conservarlas y, al mismo tiempo, generar ingresos para las comunidades.\n\nSegún el texto, ¿cuántas especies de abejas sin aguijón hay en Colombia?",
+   "explanation": "**Más de 120** especies.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Más de 120",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Una sola"
+    },
+    {
+     "key": "c",
+     "label": "Exactamente 1.000"
+    },
+    {
+     "key": "d",
+     "label": "Menos de 10"
+    }
+   ]
+  },
+  {
+   "key": "lcb-info-02",
+   "stem": "¿Qué relación establece el texto entre las meliponas y la agricultura?",
+   "explanation": "Son **polinizadoras clave**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No tienen relación"
+    },
+    {
+     "key": "b",
+     "label": "Son polinizadoras de cultivos como el café y el aguacate",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Solo viven en ciudades"
+    },
+    {
+     "key": "d",
+     "label": "Destruyen los cultivos"
+    }
+   ]
+  },
+  {
+   "key": "lcb-info-03",
+   "stem": "\"Sin embargo\" introduce en el texto:",
+   "explanation": "Introduce la **deforestación y los plaguicidas**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "una definición de meliponicultura"
+    },
+    {
+     "key": "b",
+     "label": "la conclusión"
+    },
+    {
+     "key": "c",
+     "label": "las amenazas que enfrentan estas abejas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "un ejemplo de miel"
+    }
+   ]
+  },
+  {
+   "key": "lcb-info-04",
+   "stem": "¿Qué doble propósito tienen los proyectos de meliponicultura según el texto?",
+   "explanation": "Conservarlas y **generar ingresos**.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Eliminar las abejas y sembrar café"
+    },
+    {
+     "key": "b",
+     "label": "Vender plaguicidas"
+    },
+    {
+     "key": "c",
+     "label": "Conservar las abejas y generar ingresos",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Exportar abejas y prohibir la miel"
+    }
+   ]
+  },
+  {
+   "key": "lcb-info-05",
+   "stem": "¿Cuál es la intención principal del texto?",
+   "explanation": "Es un texto **informativo**.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Criticar a los campesinos"
+    },
+    {
+     "key": "b",
+     "label": "Vender miel"
+    },
+    {
+     "key": "c",
+     "label": "Narrar una leyenda"
+    },
+    {
+     "key": "d",
+     "label": "Informar sobre la importancia y las amenazas de las abejas sin aguijón",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lcb-tabla-01",
+   "stem": "**Responda las preguntas 53 a 57 de acuerdo con la siguiente información.**\n\n> **Medio de transporte para ir al colegio (encuesta a 200 estudiantes de una ciudad intermedia)**\n>\n> | Medio | 2015 | 2025 |\n> |---|---|---|\n> | A pie | 45 % | 30 % |\n> | Bus o buseta | 35 % | 30 % |\n> | Bicicleta | 5 % | 15 % |\n> | Moto | 10 % | 20 % |\n> | Carro particular | 5 % | 5 % |\n\n¿Qué medio de transporte tuvo el mayor aumento entre 2015 y 2025?",
+   "explanation": "Bicicleta 5 → 15 y moto 10 → 20.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El bus"
+    },
+    {
+     "key": "b",
+     "label": "El carro particular"
+    },
+    {
+     "key": "c",
+     "label": "Ir a pie"
+    },
+    {
+     "key": "d",
+     "label": "La bicicleta y la moto (10 puntos cada una)",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lcb-tabla-02",
+   "stem": "¿Qué medio perdió más participación?",
+   "explanation": "A pie: 45 % → 30 % (−15 puntos).",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La bicicleta"
+    },
+    {
+     "key": "b",
+     "label": "La moto"
+    },
+    {
+     "key": "c",
+     "label": "Ir a pie",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El carro particular"
+    }
+   ]
+  },
+  {
+   "key": "lcb-tabla-03",
+   "stem": "¿Cuántos estudiantes iban a pie en 2025?",
+   "explanation": "30 % de 200 = **60**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "60",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "45"
+    },
+    {
+     "key": "c",
+     "label": "90"
+    },
+    {
+     "key": "d",
+     "label": "30"
+    }
+   ]
+  },
+  {
+   "key": "lcb-tabla-04",
+   "stem": "¿Qué conclusión se apoya en los datos?",
+   "explanation": "La encuesta es de **una ciudad**; no permite generalizar al país.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "En esa ciudad, más estudiantes usan vehículos de dos ruedas que hace diez años",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los buses dejaron de funcionar"
+    },
+    {
+     "key": "c",
+     "label": "El carro particular desapareció"
+    },
+    {
+     "key": "d",
+     "label": "En todo el país los estudiantes prefieren la moto"
+    }
+   ]
+  },
+  {
+   "key": "lcb-tabla-05",
+   "stem": "¿Qué información adicional ayudaría a explicar el cambio?",
+   "explanation": "Permitiría entender **causas** del cambio.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El color de las motos"
+    },
+    {
+     "key": "b",
+     "label": "El nombre de los estudiantes"
+    },
+    {
+     "key": "c",
+     "label": "Si cambió la distancia entre las casas y los colegios o se construyeron ciclorrutas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La marca de los buses"
+    }
+   ]
+  },
+  {
+   "key": "lcb-debate-01",
+   "stem": "**Responda las preguntas 58 a 62 de acuerdo con la siguiente información.**\n\n> **Texto 1.** Las ciudades deberían cobrar una tarifa a los carros que entren al centro en horas pico. Así se reduciría el tráfico y el dinero recaudado podría financiar el transporte público.\n>\n> **Texto 2.** Cobrar por entrar al centro castiga a quienes no tienen alternativa. Mientras el transporte público sea lento e inseguro, una tarifa así solo afectará a la clase media trabajadora, mientras que los ricos pagarán sin problema.\n\n¿Cuál es el principal desacuerdo entre los textos?",
+   "explanation": "Uno propone el cobro; el otro lo critica.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Si hay horas pico"
+    },
+    {
+     "key": "b",
+     "label": "Si existen los carros"
+    },
+    {
+     "key": "c",
+     "label": "Si se debe cobrar por entrar al centro en horas pico",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Si el centro es bonito"
+    }
+   ]
+  },
+  {
+   "key": "lcb-debate-02",
+   "stem": "¿Qué argumento presenta el texto 2?",
+   "explanation": "Apela a la **equidad**.",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El tráfico no existe"
+    },
+    {
+     "key": "b",
+     "label": "Los ricos no tienen carro"
+    },
+    {
+     "key": "c",
+     "label": "El cobro afecta más a quienes no tienen alternativa de transporte",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El transporte público es excelente"
+    }
+   ]
+  },
+  {
+   "key": "lcb-debate-03",
+   "stem": "¿Con cuál afirmación estarían de acuerdo ambos autores?",
+   "explanation": "El texto 1 lo financiaría; el texto 2 exige que mejore.",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Los carros no causan tráfico"
+    },
+    {
+     "key": "b",
+     "label": "Hay que prohibir los buses"
+    },
+    {
+     "key": "c",
+     "label": "El transporte público es importante para resolver el problema",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Nadie debe ir al centro"
+    }
+   ]
+  },
+  {
+   "key": "lcb-debate-04",
+   "stem": "¿Qué condición plantea implícitamente el texto 2 para aceptar el cobro?",
+   "explanation": "\"Mientras el transporte público sea lento e inseguro…\".",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que se cobre solo a las motos"
+    },
+    {
+     "key": "b",
+     "label": "Que se cobre más caro"
+    },
+    {
+     "key": "c",
+     "label": "Ninguna condición"
+    },
+    {
+     "key": "d",
+     "label": "Que primero mejore el transporte público",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lcb-debate-05",
+   "stem": "En el texto 1, la expresión \"Así se reduciría el tráfico\" indica:",
+   "explanation": "Presenta el **efecto** esperado.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "un dato estadístico"
+    },
+    {
+     "key": "b",
+     "label": "una objeción"
+    },
+    {
+     "key": "c",
+     "label": "una consecuencia esperada de la medida",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "una causa del tráfico"
+    }
+   ]
+  },
+  {
+   "key": "lcb-aviso-01",
+   "stem": "**Responda las preguntas 63 a 66 de acuerdo con la siguiente información.**\n\n> **Campaña escolar**\n>\n> *(Imagen: un pupitre rayado con la frase \"Aquí estuvo Juan\".)*\n>\n> **\"Juan ya se fue. El pupitre se quedó. Y el próximo estudiante también.\"**\n> Cuida lo que es de todos.\n\n¿Cuál es el propósito de la campaña?",
+   "explanation": "\"Cuida lo que es de todos\".",
+   "difficulty": 3,
+   "competency": "LC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Felicitar a Juan"
+    },
+    {
+     "key": "b",
+     "label": "Promocionar pupitres"
+    },
+    {
+     "key": "c",
+     "label": "Anunciar una fiesta"
+    },
+    {
+     "key": "d",
+     "label": "Invitar a cuidar los bienes de uso común",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "lcb-aviso-02",
+   "stem": "¿Qué relación hay entre la imagen y el texto?",
+   "explanation": "Imagen y texto se **complementan**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El texto describe la ropa de Juan"
+    },
+    {
+     "key": "b",
+     "label": "La imagen muestra el daño y el texto recuerda que otros heredarán el pupitre",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La imagen contradice el texto"
+    },
+    {
+     "key": "d",
+     "label": "No tienen relación"
+    }
+   ]
+  },
+  {
+   "key": "lcb-aviso-03",
+   "stem": "La frase \"Juan ya se fue. El pupitre se quedó\" sugiere que:",
+   "explanation": "Recalca que el daño **afecta a otros**.",
+   "difficulty": 3,
+   "competency": "LC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "el pupitre es de Juan"
+    },
+    {
+     "key": "b",
+     "label": "los pupitres se mueven solos"
+    },
+    {
+     "key": "c",
+     "label": "el daño permanece aunque quien lo causó ya no esté",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Juan cambió de colegio por el pupitre"
+    }
+   ]
+  },
+  {
+   "key": "lcb-aviso-04",
+   "stem": "¿A qué público se dirige la campaña?",
+   "explanation": "Habla del \"próximo estudiante\".",
+   "difficulty": 3,
+   "competency": "LC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "A los padres de Juan"
+    },
+    {
+     "key": "b",
+     "label": "A los fabricantes de muebles"
+    },
+    {
+     "key": "c",
+     "label": "A los estudiantes",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "A los turistas"
+    }
+   ]
+  },
+  {
+   "key": "s1-estado-social",
+   "type": "single_choice",
+   "stem": "La Constitución de 1991 establece que Colombia es un **Estado social de derecho**. Esto implica que el Estado:",
+   "options": [
+    {
+     "key": "a",
+     "label": "debe cumplir la ley y además buscar condiciones de vida dignas para las personas.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "solo debe encargarse de castigar los delitos."
+    },
+    {
+     "key": "c",
+     "label": "puede desconocer la ley cuando lo considere necesario."
+    },
+    {
+     "key": "d",
+     "label": "no tiene obligaciones sociales con la población."
+    }
+   ],
+   "explanation": "El Estado social de derecho combina el sometimiento a la ley con el deber de **garantizar condiciones dignas** (salud, educación, vivienda, entre otras).",
+   "difficulty": 3,
+   "competency": "SC-1"
+  },
+  {
+   "key": "s2-consulta-previa",
+   "type": "single_choice",
+   "stem": "Una empresa propone un proyecto minero que generaría empleo en un municipio, pero una comunidad indígena de la zona teme la contaminación de su río. Antes de tomar una decisión que pueda afectar directamente a esta comunidad, debe realizarse:",
+   "options": [
+    {
+     "key": "a",
+     "label": "una consulta previa con la comunidad.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "una revocatoria del mandato del alcalde."
+    },
+    {
+     "key": "c",
+     "label": "un plebiscito nacional."
+    },
+    {
+     "key": "d",
+     "label": "una acción de cumplimiento contra la empresa."
+    }
+   ],
+   "explanation": "La **consulta previa** es un derecho fundamental de los pueblos étnicos (Convenio 169 de la OIT, aprobado en Colombia por la Ley 21 de 1991) frente a medidas que los afecten directamente.",
+   "difficulty": 3,
+   "competency": "SC-2"
+  },
+  {
+   "key": "s3-sistemico",
+   "type": "single_choice",
+   "stem": "Una ciudad decide prohibir el uso de carros particulares sin mejorar el transporte público. ¿Cuál es la consecuencia **más probable**?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Aumento de la congestión en el transporte público y dificultades para movilizarse.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Desaparición inmediata de toda la contaminación."
+    },
+    {
+     "key": "c",
+     "label": "Ningún efecto en la vida de los habitantes."
+    },
+    {
+     "key": "d",
+     "label": "Que todas las personas trabajen desde casa."
+    }
+   ],
+   "explanation": "Analizar el sistema completo muestra que, sin alternativas suficientes, la demanda se traslada al transporte público y la **movilidad empeora**.",
+   "difficulty": 3,
+   "competency": "SC-3"
+  },
+  {
+   "key": "s4-contraloria",
+   "type": "single_choice",
+   "stem": "¿Qué entidad vigila el uso de los **recursos públicos** en Colombia?",
+   "options": [
+    {
+     "key": "a",
+     "label": "La Contraloría General de la República",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La Registraduría Nacional del Estado Civil"
+    },
+    {
+     "key": "c",
+     "label": "La Corte Constitucional"
+    },
+    {
+     "key": "d",
+     "label": "El Congreso de la República"
+    }
+   ],
+   "explanation": "La **Contraloría** ejerce el control fiscal sobre los recursos públicos; la Registraduría organiza elecciones y la Corte guarda la Constitución.",
+   "difficulty": 2,
+   "competency": "SC-1"
+  },
+  {
+   "key": "s5-fuentes",
+   "type": "single_choice",
+   "stem": "Un historiador quiere conocer cómo vivían los campesinos colombianos en el siglo XIX. ¿Qué fuente le daría una perspectiva **más directa** de sus experiencias?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Cartas y diarios escritos por campesinos de esa época.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Una película de ficción filmada este año."
+    },
+    {
+     "key": "c",
+     "label": "Un videojuego ambientado en el siglo XIX."
+    },
+    {
+     "key": "d",
+     "label": "Una columna de opinión publicada en 2025."
+    }
+   ],
+   "explanation": "Las **fuentes primarias** producidas por los protagonistas en su época ofrecen la perspectiva más directa.",
+   "difficulty": 2,
+   "competency": "SC-2"
+  },
+  {
+   "key": "sc1-estado-social",
+   "type": "single_choice",
+   "stem": "La Constitución de 1991 define a Colombia como un Estado social de derecho. Esto significa que:",
+   "options": [
+    {
+     "key": "a",
+     "label": "el Estado está sometido a la ley y debe garantizar derechos y condiciones de vida digna.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "el presidente está por encima de la ley."
+    },
+    {
+     "key": "c",
+     "label": "el Estado solo protege el derecho a la propiedad."
+    },
+    {
+     "key": "d",
+     "label": "las leyes las hace la Corte Constitucional."
+    }
+   ],
+   "explanation": "«De derecho»: todos, incluido el Estado, se someten a la ley. «Social»: el Estado debe procurar condiciones de vida digna.",
+   "difficulty": 2,
+   "competency": "SC-1"
+  },
+  {
+   "key": "sc2-mineria",
+   "type": "single_choice",
+   "stem": "En un municipio se discute un proyecto minero. ¿Cuál afirmación corresponde a la perspectiva de los **campesinos** de la zona?",
+   "options": [
+    {
+     "key": "a",
+     "label": "La minería puede afectar las fuentes de agua de las que dependen sus cultivos.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La minería genera regalías para el país."
+    },
+    {
+     "key": "c",
+     "label": "La inversión extranjera crea empleo."
+    },
+    {
+     "key": "d",
+     "label": "El subsuelo es propiedad del Estado."
+    }
+   ],
+   "explanation": "Es el único argumento basado en los intereses directos de quienes viven de la tierra y del agua.",
+   "difficulty": 3,
+   "competency": "SC-2"
+  },
+  {
+   "key": "sc3-rios-voladores",
+   "type": "single_choice",
+   "stem": "La deforestación de la Amazonía puede afectar las lluvias en la región Andina porque:",
+   "options": [
+    {
+     "key": "a",
+     "label": "la selva libera humedad que viaja en el aire hacia otras regiones.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "los árboles bloquean el sol de los Andes."
+    },
+    {
+     "key": "c",
+     "label": "la deforestación aumenta las lluvias en todo el país."
+    },
+    {
+     "key": "d",
+     "label": "no hay relación entre las regiones."
+    }
+   ],
+   "explanation": "Los árboles transpiran grandes cantidades de agua que forman «ríos voladores»: menos selva, menos humedad que llega a otras regiones.",
+   "difficulty": 4,
+   "competency": "SC-3"
+  },
+  {
+   "key": "sc4-frente-nacional",
+   "type": "single_choice",
+   "stem": "El Frente Nacional (1958-1974) fue:",
+   "options": [
+    {
+     "key": "a",
+     "label": "un acuerdo para que liberales y conservadores alternaran la presidencia y se repartieran los cargos públicos.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "una guerra entre Colombia y Perú."
+    },
+    {
+     "key": "c",
+     "label": "el proceso de separación de Panamá."
+    },
+    {
+     "key": "d",
+     "label": "la asamblea que redactó la Constitución de 1991."
+    }
+   ],
+   "explanation": "Fue el pacto bipartidista que siguió al periodo de La Violencia; excluyó a otras fuerzas políticas.",
+   "difficulty": 2,
+   "competency": "SC-1"
+  },
+  {
+   "key": "sc5-fuente",
+   "type": "single_choice",
+   "stem": "Un estudiante investiga los hechos del 9 de abril de 1948 (El Bogotazo). ¿Cuál es una fuente **primaria**?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Un periódico publicado el 10 de abril de 1948.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Un libro escolar publicado en 2020."
+    },
+    {
+     "key": "c",
+     "label": "Una película reciente sobre esos hechos."
+    },
+    {
+     "key": "d",
+     "label": "Un resumen en una página web."
+    }
+   ],
+   "explanation": "Una fuente primaria se produjo en el momento de los hechos. Las demás son interpretaciones posteriores.",
+   "difficulty": 3,
+   "competency": "SC-2"
+  },
+  {
+   "key": "scb-caso3-01",
+   "stem": "**Responda las preguntas 77 a 81 de acuerdo con la siguiente información.**\n\n> En un barrio de Barranquilla, la comunidad debate qué hacer con un lote abandonado. La junta de acción comunal quiere un parque. Un grupo de comerciantes propone un parqueadero que genere ingresos. Las madres comunitarias piden un hogar infantil. Un constructor ofrece comprar el lote para hacer apartamentos y promete donar una cancha.\n\n¿Qué propuesta atiende sobre todo a la primera infancia?",
+   "explanation": "La piden las **madres comunitarias**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El parqueadero"
+    },
+    {
+     "key": "b",
+     "label": "Los apartamentos"
+    },
+    {
+     "key": "c",
+     "label": "La cancha"
+    },
+    {
+     "key": "d",
+     "label": "El hogar infantil",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-caso3-02",
+   "stem": "¿Qué interés tienen principalmente los comerciantes?",
+   "explanation": "Proponen un **parqueadero rentable**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Generar ingresos",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Construir viviendas"
+    },
+    {
+     "key": "c",
+     "label": "Crear espacios verdes"
+    },
+    {
+     "key": "d",
+     "label": "Proteger a los niños"
+    }
+   ]
+  },
+  {
+   "key": "scb-caso3-03",
+   "stem": "¿Qué mecanismo de participación permitiría que la comunidad discuta el uso del lote con el concejo?",
+   "explanation": "El **cabildo abierto** sirve para asuntos locales.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El plebiscito nacional"
+    },
+    {
+     "key": "b",
+     "label": "El cabildo abierto",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La moción de censura"
+    },
+    {
+     "key": "d",
+     "label": "La tutela"
+    }
+   ]
+  },
+  {
+   "key": "scb-caso3-04",
+   "stem": "¿Qué riesgo tiene aceptar la oferta del constructor solo por la cancha prometida?",
+   "explanation": "Hay que evaluar **beneficios a largo plazo**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que aumente el número de parques"
+    },
+    {
+     "key": "b",
+     "label": "Ninguno"
+    },
+    {
+     "key": "c",
+     "label": "Que llueva más"
+    },
+    {
+     "key": "d",
+     "label": "Que el uso del lote quede en manos privadas y la promesa no se cumpla",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-caso3-05",
+   "stem": "¿Qué propuesta podría combinar varios intereses?",
+   "explanation": "Concilia los intereses de la **junta** y de las **madres comunitarias**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Un parque con un espacio para el hogar infantil",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Vender el lote sin consultar"
+    },
+    {
+     "key": "c",
+     "label": "Solo el parqueadero"
+    },
+    {
+     "key": "d",
+     "label": "Dejar el lote abandonado"
+    }
+   ]
+  },
+  {
+   "key": "scb-caso4-01",
+   "stem": "**Responda las preguntas 82 a 86 de acuerdo con la siguiente información.**\n\n> Para reducir el embarazo adolescente, el gobierno de un departamento propone tres medidas: (1) campañas en redes sociales; (2) educación sexual integral en los colegios desde los 10 años; (3) más becas para que las jóvenes continúen sus estudios. Algunos padres se oponen a la segunda medida por razones religiosas; varias organizaciones de jóvenes la apoyan.\n\n¿Qué medida actúa sobre las oportunidades futuras de las jóvenes?",
+   "explanation": "Las **becas** amplían su proyecto de vida.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las becas para continuar estudios",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Las campañas en redes"
+    },
+    {
+     "key": "c",
+     "label": "Prohibir las redes sociales"
+    },
+    {
+     "key": "d",
+     "label": "Ninguna"
+    }
+   ]
+  },
+  {
+   "key": "scb-caso4-02",
+   "stem": "¿Qué tensión de valores expresa el desacuerdo sobre la educación sexual?",
+   "explanation": "Es una tensión entre **creencias y derechos**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las creencias religiosas de algunos padres frente al derecho a la información de los jóvenes",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La propiedad frente al trabajo"
+    },
+    {
+     "key": "c",
+     "label": "La libertad económica frente al ambiente"
+    },
+    {
+     "key": "d",
+     "label": "El derecho al voto frente a la salud"
+    }
+   ]
+  },
+  {
+   "key": "scb-caso4-03",
+   "stem": "¿Qué tipo de problema es el embarazo adolescente según el caso?",
+   "explanation": "Es **multidimensional**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Un problema solo individual"
+    },
+    {
+     "key": "b",
+     "label": "Un problema solo religioso"
+    },
+    {
+     "key": "c",
+     "label": "Un problema deportivo"
+    },
+    {
+     "key": "d",
+     "label": "Un problema con dimensiones educativas, de salud y económicas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-caso4-04",
+   "stem": "¿Qué argumento podrían usar las organizaciones de jóvenes?",
+   "explanation": "Apelan al **derecho a la información**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las becas son innecesarias"
+    },
+    {
+     "key": "b",
+     "label": "La información oportuna ayuda a tomar decisiones responsables",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Los jóvenes no tienen derechos"
+    },
+    {
+     "key": "d",
+     "label": "Los colegios no deben enseñar nada"
+    }
+   ]
+  },
+  {
+   "key": "scb-caso4-05",
+   "stem": "Para evaluar cuál medida funciona mejor, ¿qué sería más útil?",
+   "explanation": "Se necesita **evidencia** comparable.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Elegir la medida más barata sin datos"
+    },
+    {
+     "key": "b",
+     "label": "Hacer una votación en redes"
+    },
+    {
+     "key": "c",
+     "label": "Preguntar solo a un padre de familia"
+    },
+    {
+     "key": "d",
+     "label": "Comparar datos de embarazo adolescente antes y después en lugares donde se aplicó cada medida",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-fuente-01",
+   "stem": "**Responda las preguntas 87 a 90 de acuerdo con la siguiente información.**\n\n> \"Las mujeres, sin distinción de estado civil, son ciudadanas colombianas y tienen derecho a elegir y ser elegidas.\"\n>\n> *Acto legislativo n.º 3 de 1954 (adaptado)*\n\n¿Qué cambio introdujo la norma de 1954?",
+   "explanation": "Reconoció el **voto femenino**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Prohibió el voto de las mujeres"
+    },
+    {
+     "key": "b",
+     "label": "Reconoció el derecho de las mujeres a elegir y ser elegidas",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Abolió la esclavitud"
+    },
+    {
+     "key": "d",
+     "label": "Creó el Frente Nacional"
+    }
+   ]
+  },
+  {
+   "key": "scb-fuente-02",
+   "stem": "¿En qué votación ejercieron las mujeres colombianas su derecho por primera vez?",
+   "explanation": "En el **plebiscito de 1957**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "En el plebiscito de 1957",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "En la Constitución de 1886"
+    },
+    {
+     "key": "c",
+     "label": "En el Acuerdo de Paz de 2016"
+    },
+    {
+     "key": "d",
+     "label": "En la Independencia de 1810"
+    }
+   ]
+  },
+  {
+   "key": "scb-fuente-03",
+   "stem": "¿Qué tipo de fuente es el fragmento?",
+   "explanation": "Es una **fuente primaria**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Primaria, porque es una norma de la época",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Secundaria, porque es un libro de historia"
+    },
+    {
+     "key": "c",
+     "label": "Una noticia falsa"
+    },
+    {
+     "key": "d",
+     "label": "Una opinión personal"
+    }
+   ]
+  },
+  {
+   "key": "scb-fuente-04",
+   "stem": "¿Qué proceso posterior continuó la ampliación de los derechos políticos de las mujeres?",
+   "explanation": "Avances en **igualdad y participación**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La Guerra de los Mil Días"
+    },
+    {
+     "key": "b",
+     "label": "La Reconquista española"
+    },
+    {
+     "key": "c",
+     "label": "La igualdad de la Constitución de 1991 y la ley de cuotas de 2000",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La creación de la Gran Colombia"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-01",
+   "stem": "¿Qué mecanismo permite quitar el cargo a un gobernador que incumple su programa?",
+   "explanation": "La **revocatoria del mandato**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La revocatoria del mandato",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La acción popular"
+    },
+    {
+     "key": "c",
+     "label": "La tutela"
+    },
+    {
+     "key": "d",
+     "label": "El derecho de petición"
+    }
+   ]
+  },
+  {
+   "key": "c1-condensacion",
+   "type": "single_choice",
+   "stem": "En un día caluroso, al servir agua con hielo en un vaso, aparecen gotas en la parte **exterior** del vaso. Esto ocurre porque:",
+   "options": [
+    {
+     "key": "a",
+     "label": "el vapor de agua del aire se condensa al tocar la superficie fría.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "el agua del interior atraviesa el vidrio."
+    },
+    {
+     "key": "c",
+     "label": "el vidrio produce agua cuando se enfría."
+    },
+    {
+     "key": "d",
+     "label": "el calor derrite la superficie del vaso."
+    }
+   ],
+   "explanation": "El aire contiene vapor de agua; al enfriarse contra el vaso, pasa a estado líquido: **condensación**.",
+   "difficulty": 2,
+   "competency": "CN-2"
+  },
+  {
+   "key": "c2-resorte",
+   "type": "numeric",
+   "stem": "Un grupo midió cuánto se estira un resorte al colgarle distintas masas:\n\n| Masa (g) | 100 | 200 | 300 |\n|---|---|---|---|\n| Estiramiento (cm) | 2 | 4 | 6 |\n\nSi la relación se mantiene, ¿cuántos **centímetros** se estirará con una masa de 250 g?",
+   "value": 5,
+   "unit": "cm",
+   "explanation": "Por cada 100 g el resorte se estira 2 cm (relación proporcional). 250 g × (2 cm / 100 g) = **5 cm**.",
+   "difficulty": 3,
+   "competency": "CN-3"
+  },
+  {
+   "key": "c3-globulos",
+   "type": "single_choice",
+   "stem": "¿Cuál es la función principal de los **glóbulos rojos**?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Transportar oxígeno a las células del cuerpo.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Defender el cuerpo de infecciones."
+    },
+    {
+     "key": "c",
+     "label": "Detener el sangrado formando coágulos."
+    },
+    {
+     "key": "d",
+     "label": "Producir hormonas."
+    }
+   ],
+   "explanation": "Los glóbulos rojos contienen hemoglobina, que **transporta oxígeno**. La defensa es función de los glóbulos blancos y la coagulación, de las plaquetas.",
+   "difficulty": 2,
+   "competency": "CN-1"
+  },
+  {
+   "key": "c4-cadena",
+   "type": "single_choice",
+   "stem": "En una cadena alimentaria: **pasto → conejo → zorro**. Si desaparecen los zorros, ¿qué es lo que ocurriría **primero**?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Aumentaría la población de conejos.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Aumentaría la cantidad de pasto."
+    },
+    {
+     "key": "c",
+     "label": "Disminuiría la población de conejos."
+    },
+    {
+     "key": "d",
+     "label": "No ocurriría ningún cambio."
+    }
+   ],
+   "explanation": "Sin su depredador, los conejos **aumentan**; después, al comer más, el pasto podría disminuir.",
+   "difficulty": 3,
+   "competency": "CN-2"
+  },
+  {
+   "key": "c5-compuesto",
+   "type": "single_choice",
+   "stem": "El agua (H₂O) es:",
+   "options": [
+    {
+     "key": "a",
+     "label": "un compuesto formado por hidrógeno y oxígeno.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "un elemento químico."
+    },
+    {
+     "key": "c",
+     "label": "una mezcla heterogénea."
+    },
+    {
+     "key": "d",
+     "label": "un solo átomo."
+    }
+   ],
+   "explanation": "El agua es un **compuesto**: dos átomos de hidrógeno unidos químicamente a uno de oxígeno.",
+   "difficulty": 2,
+   "competency": "CN-1"
+  },
+  {
+   "key": "cn1-genetica",
+   "type": "single_choice",
+   "stem": "En una planta, el color morado (A) es dominante sobre el blanco (a). Si se cruzan dos plantas Aa, ¿qué proporción de colores se espera en la descendencia?",
+   "options": [
+    {
+     "key": "a",
+     "label": "3 moradas : 1 blanca.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "1 morada : 1 blanca."
+    },
+    {
+     "key": "c",
+     "label": "Todas moradas."
+    },
+    {
+     "key": "d",
+     "label": "1 morada : 2 blancas : 1 morada."
+    }
+   ],
+   "explanation": "Aa × Aa da AA, Aa, Aa, aa. Tres tienen al menos un A (moradas) y una es aa (blanca). 1:2:1 es la proporción de **genotipos**, no de colores.",
+   "difficulty": 3,
+   "competency": "CN-1"
+  },
+  {
+   "key": "cn2-flotar",
+   "type": "single_choice",
+   "stem": "¿Por qué un astronauta parece flotar dentro de la Estación Espacial Internacional?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque él y la estación caen libremente alrededor de la Tierra al mismo tiempo.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque allí no hay gravedad."
+    },
+    {
+     "key": "c",
+     "label": "Porque su traje es más liviano que el aire."
+    },
+    {
+     "key": "d",
+     "label": "Porque la estación lo empuja hacia arriba."
+    }
+   ],
+   "explanation": "A esa altura la gravedad sigue siendo casi 90 % de la de la superficie. Ambos caen juntos (en órbita), por eso el astronauta no siente su peso.",
+   "difficulty": 4,
+   "competency": "CN-2"
+  },
+  {
+   "key": "cn3-elodea",
+   "type": "single_choice",
+   "stem": "Se contó cuántas burbujas de oxígeno libera una planta acuática a distintas distancias de una lámpara:\n\n| Distancia | Burbujas por minuto |\n|---|---|\n| 10 cm | 40 |\n| 20 cm | 22 |\n| 40 cm | 9 |\n\n¿Qué conclusión es válida?",
+   "options": [
+    {
+     "key": "a",
+     "label": "A mayor intensidad de luz, mayor es la tasa de fotosíntesis.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La distancia a la lámpara no afecta la fotosíntesis."
+    },
+    {
+     "key": "c",
+     "label": "La planta deja de respirar lejos de la luz."
+    },
+    {
+     "key": "d",
+     "label": "Las burbujas son vapor que produce la lámpara."
+    }
+   ],
+   "explanation": "Más cerca de la lámpara hay más luz y la planta libera más oxígeno, un producto de la fotosíntesis.",
+   "difficulty": 3,
+   "competency": "CN-3"
+  },
+  {
+   "key": "cn4-ph",
+   "type": "single_choice",
+   "stem": "El jugo de limón tiene pH 2 y el agua jabonosa tiene pH 10. Esto indica que:",
+   "options": [
+    {
+     "key": "a",
+     "label": "el limón es ácido y el agua jabonosa es básica.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "los dos son neutros."
+    },
+    {
+     "key": "c",
+     "label": "el limón es básico."
+    },
+    {
+     "key": "d",
+     "label": "el agua jabonosa es ácida."
+    }
+   ],
+   "explanation": "pH menor que 7 es ácido; mayor que 7 es básico.",
+   "difficulty": 2,
+   "competency": "CN-2"
+  },
+  {
+   "key": "cn5-energia",
+   "type": "single_choice",
+   "stem": "¿Qué ocurre con la energía al pasar de un nivel trófico al siguiente en una cadena alimenticia?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Gran parte se pierde como calor y solo una pequeña fracción pasa al siguiente nivel.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Aumenta en cada nivel."
+    },
+    {
+     "key": "c",
+     "label": "Se conserva completa."
+    },
+    {
+     "key": "d",
+     "label": "Se convierte totalmente en materia."
+    }
+   ],
+   "explanation": "Los organismos usan la mayor parte de la energía para vivir y la liberan como calor; en promedio pasa cerca del 10 %.",
+   "difficulty": 3,
+   "competency": "CN-1"
+  },
+  {
+   "key": "cnb-bact-01",
+   "stem": "**Responda las preguntas 102 a 106 de acuerdo con la siguiente información.**\n\n> En un laboratorio se cultivaron bacterias en cuatro cajas de Petri. A tres se les agregó un antibiótico en distintas concentraciones y a una no. Después de 24 horas se contaron las colonias:\n>\n> | Caja | Antibiótico (mg/L) | Colonias |\n> |---|---|---|\n> | 1 | 0 | 150 |\n> | 2 | 5 | 90 |\n> | 3 | 10 | 40 |\n> | 4 | 20 | 12 |\n\n¿Qué función cumple la caja 1?",
+   "explanation": "Sirve de **referencia** sin antibiótico.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Es la que tiene más antibiótico"
+    },
+    {
+     "key": "b",
+     "label": "Es la variable dependiente"
+    },
+    {
+     "key": "c",
+     "label": "No tiene función"
+    },
+    {
+     "key": "d",
+     "label": "Es el grupo control",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-bact-02",
+   "stem": "¿Qué relación muestran los datos?",
+   "explanation": "De 150 a 12 colonias.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las colonias aumentan con el tiempo"
+    },
+    {
+     "key": "b",
+     "label": "El antibiótico no tiene efecto"
+    },
+    {
+     "key": "c",
+     "label": "A mayor concentración de antibiótico, menos colonias",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "A mayor concentración, más colonias"
+    }
+   ]
+  },
+  {
+   "key": "cnb-bact-03",
+   "stem": "¿En qué porcentaje se redujeron las colonias con 10 mg/L respecto al control?",
+   "explanation": "(150 − 40)/150 ≈ **73 %**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Cerca del 73 %",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "100 %"
+    },
+    {
+     "key": "c",
+     "label": "Cerca del 27 %"
+    },
+    {
+     "key": "d",
+     "label": "40 %"
+    }
+   ]
+  },
+  {
+   "key": "cnb-bact-04",
+   "stem": "Si algunas de las 12 colonias de la caja 4 se cultivan de nuevo con antibiótico, ¿qué podría ocurrir?",
+   "explanation": "Las sobrevivientes pueden ser **resistentes** (selección natural).",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que desaparezcan siempre"
+    },
+    {
+     "key": "b",
+     "label": "Que sobrevivan más, porque pueden ser resistentes",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Que se conviertan en hongos"
+    },
+    {
+     "key": "d",
+     "label": "Que se vuelvan plantas"
+    }
+   ]
+  },
+  {
+   "key": "cnb-bact-05",
+   "stem": "¿Por qué no se deben usar antibióticos sin fórmula médica?",
+   "explanation": "El mal uso **selecciona** bacterias resistentes.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque son muy baratos"
+    },
+    {
+     "key": "b",
+     "label": "Porque curan los virus"
+    },
+    {
+     "key": "c",
+     "label": "Su mal uso favorece la aparición de bacterias resistentes",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Porque no tienen ningún efecto"
+    }
+   ]
+  },
+  {
+   "key": "cnb-para-01",
+   "stem": "**Responda las preguntas 107 a 111 de acuerdo con la siguiente información.**\n\n> Unos estudiantes dejaron caer desde 5 m de altura un muñeco atado a paracaídas de distinto tamaño (misma forma y material) y midieron el tiempo de caída:\n>\n> | Área del paracaídas (cm²) | 100 | 400 | 900 | 1.600 |\n> |---|---|---|---|---|\n> | Tiempo de caída (s) | 1,2 | 1,8 | 2,6 | 3,3 |\n\n¿Cuál es la variable independiente?",
+   "explanation": "Es lo que se **cambia**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La altura"
+    },
+    {
+     "key": "b",
+     "label": "El tiempo de caída"
+    },
+    {
+     "key": "c",
+     "label": "El área del paracaídas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El material"
+    }
+   ]
+  },
+  {
+   "key": "cnb-para-02",
+   "stem": "¿Qué fuerza aumenta cuando el paracaídas es más grande?",
+   "explanation": "Mayor área → **más resistencia del aire**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La gravedad"
+    },
+    {
+     "key": "b",
+     "label": "La masa del muñeco"
+    },
+    {
+     "key": "c",
+     "label": "La fuerza magnética"
+    },
+    {
+     "key": "d",
+     "label": "La resistencia del aire",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-para-03",
+   "stem": "¿Qué conclusión se apoya en los datos?",
+   "explanation": "De 1,2 s a 3,3 s.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El muñeco cae más rápido con paracaídas grande"
+    },
+    {
+     "key": "b",
+     "label": "A mayor área, menor tiempo"
+    },
+    {
+     "key": "c",
+     "label": "El área no influye"
+    },
+    {
+     "key": "d",
+     "label": "A mayor área del paracaídas, mayor tiempo de caída",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-para-04",
+   "stem": "¿Por qué es importante usar paracaídas de la misma forma y material?",
+   "explanation": "Controlar **variables**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No es importante"
+    },
+    {
+     "key": "b",
+     "label": "Porque no había otros"
+    },
+    {
+     "key": "c",
+     "label": "Para que se vean iguales"
+    },
+    {
+     "key": "d",
+     "label": "Para que solo el área afecte el resultado",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-para-05",
+   "stem": "¿Qué fuerza hace caer al muñeco?",
+   "explanation": "La **gravedad**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La fuerza eléctrica"
+    },
+    {
+     "key": "b",
+     "label": "La gravedad",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La resistencia del aire"
+    },
+    {
+     "key": "d",
+     "label": "El rozamiento con el suelo"
+    }
+   ]
+  },
+  {
+   "key": "cnb-disol-01",
+   "stem": "**Responda las preguntas 112 a 116 de acuerdo con la siguiente información.**\n\n> Se disolvieron 10 g de azúcar en 100 mL de agua a distintas temperaturas, agitando siempre igual, y se midió el tiempo hasta que no quedaron cristales:\n>\n> | Temperatura (°C) | 10 | 30 | 50 | 70 |\n> |---|---|---|---|---|\n> | Tiempo de disolución (s) | 120 | 70 | 40 | 25 |\n\n¿Qué relación hay entre la temperatura y el tiempo de disolución?",
+   "explanation": "De 120 s a 25 s.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Solo influye la agitación"
+    },
+    {
+     "key": "b",
+     "label": "A mayor temperatura, mayor tiempo"
+    },
+    {
+     "key": "c",
+     "label": "A mayor temperatura, menor tiempo",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "No hay relación"
+    }
+   ]
+  },
+  {
+   "key": "cnb-disol-02",
+   "stem": "¿Qué variable se mantuvo constante?",
+   "explanation": "Agitación y cantidades **iguales**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguna"
+    },
+    {
+     "key": "b",
+     "label": "La agitación y las cantidades",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La temperatura"
+    },
+    {
+     "key": "d",
+     "label": "El tiempo de disolución"
+    }
+   ]
+  },
+  {
+   "key": "cnb-disol-03",
+   "stem": "En esta mezcla, ¿cuál es el soluto?",
+   "explanation": "Lo que se disuelve: **azúcar**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El vaso"
+    },
+    {
+     "key": "b",
+     "label": "El azúcar",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "El agua"
+    },
+    {
+     "key": "d",
+     "label": "El calor"
+    }
+   ]
+  },
+  {
+   "key": "cnb-disol-04",
+   "stem": "¿Cuál es la concentración del azúcar en g/mL en cada vaso?",
+   "explanation": "10 g / 100 mL = **0,1 g/mL**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "numeric",
+   "value": 0.1,
+   "tolerance": 0.001,
+   "unit": "g/mL"
+  },
+  {
+   "key": "cnb-disol-05",
+   "stem": "¿Qué otra variable podría acelerar la disolución?",
+   "explanation": "Más **superficie de contacto**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Agregar más azúcar"
+    },
+    {
+     "key": "b",
+     "label": "Usar agua más fría"
+    },
+    {
+     "key": "c",
+     "label": "Usar azúcar en polvo en lugar de cristales grandes",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "No agitar"
+    }
+   ]
+  },
+  {
+   "key": "cnb-cts-01",
+   "stem": "**Responda las preguntas 117 a 120 de acuerdo con la siguiente información.**\n\n> Las vacunas entrenan al sistema inmunitario para reconocer un microorganismo sin causar la enfermedad. Cuando una gran parte de la población está vacunada, el microorganismo circula menos y protege también a quienes no pueden vacunarse, como los bebés recién nacidos o las personas con ciertas enfermedades. Este efecto se conoce como inmunidad colectiva o de rebaño.\n\n¿Cómo funcionan las vacunas según el texto?",
+   "explanation": "Lo dice el texto.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Producen la enfermedad para curarla"
+    },
+    {
+     "key": "b",
+     "label": "Entrenan al sistema inmunitario sin causar la enfermedad",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Matan a todas las bacterias del cuerpo"
+    },
+    {
+     "key": "d",
+     "label": "Reemplazan los glóbulos rojos"
+    }
+   ]
+  },
+  {
+   "key": "cnb-cts-02",
+   "stem": "¿Por qué la vacunación protege a quienes no pueden vacunarse?",
+   "explanation": "Es la **inmunidad de rebaño**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Porque el microorganismo circula menos en la población",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Porque las vacunas se contagian"
+    },
+    {
+     "key": "c",
+     "label": "No los protege"
+    },
+    {
+     "key": "d",
+     "label": "Porque los bebés no se enferman nunca"
+    }
+   ]
+  },
+  {
+   "key": "cnb-cts-03",
+   "stem": "Si disminuye mucho la vacunación en una ciudad, ¿qué es más probable?",
+   "explanation": "Se rompe la **inmunidad colectiva**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Nada"
+    },
+    {
+     "key": "b",
+     "label": "Que desaparezcan las enfermedades"
+    },
+    {
+     "key": "c",
+     "label": "Que aumente la inmunidad colectiva"
+    },
+    {
+     "key": "d",
+     "label": "Que reaparezcan brotes de enfermedades prevenibles",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-cts-04",
+   "stem": "¿Qué grupo menciona el texto como especialmente beneficiado por la inmunidad colectiva?",
+   "explanation": "No pueden vacunarse y **dependen** de los demás.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Los recién nacidos y las personas con ciertas enfermedades",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Los médicos"
+    },
+    {
+     "key": "c",
+     "label": "Los adultos sanos solamente"
+    },
+    {
+     "key": "d",
+     "label": "Los deportistas"
+    }
+   ]
+  }
+ ]
+}

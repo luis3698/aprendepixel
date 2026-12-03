@@ -1,0 +1,567 @@
+{
+  "slug": "matematicas-2",
+  "title": "Matemáticas 2.º: Multiplico y divido",
+  "summary": "Números hasta 999, sumas y restas llevando, multiplicación (tablas del 2, 3, 4, 5 y 10) y división como reparto.",
+  "description": "Un curso para **2.º** en el que das el gran paso: **multiplicar** (sumar grupos iguales) y **dividir** (repartir en partes iguales). También repasas centenas, sumas y restas llevando, el dinero y la hora.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **2.º**. Tiene 35 actividades.",
+  "area": "matematicas",
+  "grades": [
+    2
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-1"
+  ],
+  "objectives": [
+    "Leer, escribir y comparar números hasta 999.",
+    "Sumar y restar llevando y prestando.",
+    "Multiplicar con las tablas del 2, 3, 4, 5 y 10.",
+    "Dividir repartiendo en partes iguales.",
+    "Resolver problemas con dinero, tiempo y longitudes."
+  ],
+  "glossary": [
+    {
+      "term": "centena",
+      "definition": "Un grupo de **100** unidades (10 decenas)."
+    },
+    {
+      "term": "multiplicar",
+      "definition": "Sumar varias veces el mismo número: 3 × 4 = 4 + 4 + 4."
+    },
+    {
+      "term": "dividir",
+      "definition": "Repartir una cantidad en partes iguales."
+    },
+    {
+      "term": "factor",
+      "definition": "Cada número que se multiplica: en 3 × 4, los factores son 3 y 4."
+    }
+  ],
+  "modules": [
+    {
+      "key": "centenas-y-operaciones",
+      "title": "Centenas, sumas y restas",
+      "lessons": [
+        {
+          "key": "hasta-999",
+          "title": "Números hasta 999",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "hasta-999-1",
+              "stem": "¿Cuánto vale la cifra 9 en el número 298? (está en las decenas)",
+              "explanation": "En 298, el 9 está en las decenas: vale **90**.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 90,
+              "tolerance": 0
+            },
+            {
+              "key": "hasta-999-2",
+              "stem": "¿Qué símbolo va en el espacio?  663 __ 820",
+              "explanation": "663 < 820. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": ">"
+                },
+                {
+                  "key": "b",
+                  "label": "="
+                },
+                {
+                  "key": "c",
+                  "label": "<",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "hasta-999-3",
+              "stem": "¿Cuánto vale la cifra 1 en el número 168? (está en las centenas)",
+              "explanation": "En 168, el 1 está en las centenas: vale **100**.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 100,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "llevar-y-prestar",
+          "title": "Sumar llevando y restar prestando",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "llevar-y-prestar-1",
+              "stem": "Antonella tenía 92 colores y le regalaron 74 más. ¿Cuántos tiene ahora?",
+              "explanation": "92 + 74 = **166**. Suma primero las unidades; si pasan de 9, lleva una decena.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 166,
+              "tolerance": 0
+            },
+            {
+              "key": "llevar-y-prestar-2",
+              "stem": "Resuelve: 72 − 60",
+              "explanation": "72 − 60 = **12**. Comprueba: 12 + 60 = 72.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0
+            },
+            {
+              "key": "llevar-y-prestar-3",
+              "stem": "Luciana tenía 45 bananos y le regalaron 95 más. ¿Cuántos tiene ahora?",
+              "explanation": "45 + 95 = **140**. Suma primero las unidades; si pasan de 9, lleva una decena.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 140,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Centenas, sumas y restas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "centenas-y-operaciones-r1",
+            "stem": "¿Cuánto vale la cifra 6 en el número 569? (está en las decenas)",
+            "explanation": "En 569, el 6 está en las decenas: vale **60**.",
+            "difficulty": 1,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 60,
+            "tolerance": 0
+          },
+          {
+            "key": "centenas-y-operaciones-r2",
+            "stem": "Resuelve: 16 + 196",
+            "explanation": "16 + 196 = **212**. Suma primero las unidades; si pasan de 9, lleva una decena.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 212,
+            "tolerance": 0
+          },
+          {
+            "key": "centenas-y-operaciones-r3",
+            "stem": "Resuelve: 420 − 47",
+            "explanation": "420 − 47 = **373**. Comprueba: 373 + 47 = 420.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 373,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "multiplicacion",
+      "title": "La multiplicación",
+      "lessons": [
+        {
+          "key": "grupos-iguales",
+          "title": "Grupos iguales",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "grupos-iguales-1",
+              "stem": "¿Qué multiplicación representa 10 + 10 + 10?",
+              "explanation": "Sumar 3 veces el 10 es lo mismo que **3 × 10** = 30.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "10 × 10"
+                },
+                {
+                  "key": "b",
+                  "label": "3 × 10",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "3 + 10"
+                },
+                {
+                  "key": "d",
+                  "label": "4 × 10"
+                }
+              ]
+            },
+            {
+              "key": "grupos-iguales-2",
+              "stem": "En la fiesta hay 7 platos y en cada plato hay 4 bananos. ¿Cuántos bananos hay en total?",
+              "explanation": "7 grupos de 4: 7 × 4 = **28**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 28,
+              "tolerance": 0
+            },
+            {
+              "key": "grupos-iguales-3",
+              "stem": "¿Qué multiplicación representa 4 + 4 + 4 + 4 + 4?",
+              "explanation": "Sumar 5 veces el 4 es lo mismo que **5 × 4** = 20.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "5 × 4",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "5 + 4"
+                },
+                {
+                  "key": "c",
+                  "label": "6 × 4"
+                },
+                {
+                  "key": "d",
+                  "label": "4 × 4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tablas",
+          "title": "Las tablas del 2, 3, 4, 5 y 10",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "tablas-1",
+              "stem": "Resuelve: 8 × 4",
+              "explanation": "8 × 4 = **32**. Puedes contar de 4 en 4, 8 veces.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 32,
+              "tolerance": 0
+            },
+            {
+              "key": "tablas-2",
+              "stem": "Resuelve: 9 × 3",
+              "explanation": "9 × 3 = **27**. Puedes contar de 3 en 3, 9 veces.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 27,
+              "tolerance": 0
+            },
+            {
+              "key": "tablas-3",
+              "stem": "Resuelve: 4 × 3",
+              "explanation": "4 × 3 = **12**. Puedes contar de 3 en 3, 4 veces.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La multiplicación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "multiplicacion-r1",
+            "stem": "Resuelve: 9 × 4",
+            "explanation": "9 × 4 = **36**. Puedes contar de 4 en 4, 9 veces.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 36,
+            "tolerance": 0
+          },
+          {
+            "key": "multiplicacion-r2",
+            "stem": "En la fiesta hay 4 platos y en cada plato hay 4 marcadores. ¿Cuántos marcadores hay en total?",
+            "explanation": "4 grupos de 4: 4 × 4 = **16**.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 16,
+            "tolerance": 0
+          },
+          {
+            "key": "multiplicacion-r3",
+            "stem": "Resuelve: 8 × 2",
+            "explanation": "8 × 2 = **16**. Puedes contar de 2 en 2, 8 veces.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 16,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "division",
+      "title": "La división y los problemas",
+      "lessons": [
+        {
+          "key": "repartir",
+          "title": "Repartir en partes iguales",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "repartir-1",
+              "stem": "Sofía reparte 9 bananos en partes iguales entre 3 amigos. ¿Cuántos le tocan a cada uno?",
+              "explanation": "9 ÷ 3 = **3**, porque 3 × 3 = 9. Dividir es repartir en partes iguales.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0
+            },
+            {
+              "key": "repartir-2",
+              "stem": "Resuelve: 20 ÷ 10",
+              "explanation": "20 ÷ 10 = **2**, porque 10 × 2 = 20.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "repartir-3",
+              "stem": "Si 4 × 4 = 16, ¿cuál de estas divisiones también es correcta?",
+              "explanation": "La división es la operación inversa de la multiplicación: 16 ÷ 4 = **4**.",
+              "difficulty": 1,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "16 ÷ 4 = 4",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "4 ÷ 4 = 16"
+                },
+                {
+                  "key": "c",
+                  "label": "16 ÷ 4 = 5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "problemas-cotidianos",
+          "title": "Dinero, hora y medidas",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "problemas-cotidianos-1",
+              "stem": "Thiago paga con un billete de $2.000 algo que cuesta $1.700. ¿Cuántos pesos le devuelven?",
+              "explanation": "$2.000 − $1.700 = **$300**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 300,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "problemas-cotidianos-2",
+              "stem": "Una clase empieza a las 1:30 y dura 3 horas. ¿A qué hora termina?",
+              "explanation": "1:30 + 3 h = **4:30**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "5:30"
+                },
+                {
+                  "key": "b",
+                  "label": "4:30",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "1:00"
+                },
+                {
+                  "key": "d",
+                  "label": "4:00"
+                }
+              ]
+            },
+            {
+              "key": "problemas-cotidianos-3",
+              "stem": "Una cinta mide 33 cm y otra 8 cm. Si las pones una detrás de la otra, ¿cuántos centímetros miden juntas?",
+              "explanation": "33 cm + 8 cm = **41 cm**.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 41,
+              "tolerance": 0,
+              "unit": "cm"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La división y los problemas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "division-r1",
+            "stem": "Juan José reparte 4 borradores en partes iguales entre 2 amigos. ¿Cuántos le tocan a cada uno?",
+            "explanation": "4 ÷ 2 = **2**, porque 2 × 2 = 4. Dividir es repartir en partes iguales.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2,
+            "tolerance": 0
+          },
+          {
+            "key": "division-r2",
+            "stem": "Mariana paga con un billete de $2.000 algo que cuesta $200. ¿Cuántos pesos le devuelven?",
+            "explanation": "$2.000 − $200 = **$1.800**.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1800,
+            "tolerance": 0,
+            "unit": "pesos"
+          },
+          {
+            "key": "division-r3",
+            "stem": "Resuelve: 100 ÷ 10",
+            "explanation": "100 ÷ 10 = **10**, porque 10 × 10 = 100.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 10,
+            "tolerance": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 2.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Cuánto vale la cifra 8 en el número 882? (está en las decenas)",
+        "explanation": "En 882, el 8 está en las decenas: vale **80**.",
+        "difficulty": 1,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 80,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Santiago tenía 435 bananos y le regalaron 289 más. ¿Cuántos tiene ahora?",
+        "explanation": "435 + 289 = **724**. Suma primero las unidades; si pasan de 9, lleva una decena.",
+        "difficulty": 1,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 724,
+        "tolerance": 0
+      },
+      {
+        "key": "final-3",
+        "stem": "Resuelve: 377 − 74",
+        "explanation": "377 − 74 = **303**. Comprueba: 303 + 74 = 377.",
+        "difficulty": 1,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 303,
+        "tolerance": 0
+      },
+      {
+        "key": "final-4",
+        "stem": "En la fiesta hay 9 platos y en cada plato hay 2 buñuelos. ¿Cuántos buñuelos hay en total?",
+        "explanation": "9 grupos de 2: 9 × 2 = **18**.",
+        "difficulty": 1,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 18,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "Resuelve: 9 × 10",
+        "explanation": "9 × 10 = **90**. Puedes contar de 10 en 10, 9 veces.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 90,
+        "tolerance": 0
+      },
+      {
+        "key": "final-6",
+        "stem": "Valentina reparte 70 colores en partes iguales entre 10 amigos. ¿Cuántos le tocan a cada uno?",
+        "explanation": "70 ÷ 10 = **7**, porque 7 × 10 = 70. Dividir es repartir en partes iguales.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 7,
+        "tolerance": 0
+      },
+      {
+        "key": "final-7",
+        "stem": "Resuelve: 70 ÷ 10",
+        "explanation": "70 ÷ 10 = **7**, porque 10 × 7 = 70.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 7,
+        "tolerance": 0
+      },
+      {
+        "key": "final-8",
+        "stem": "Sofía paga con un billete de $1.000 algo que cuesta $100. ¿Cuántos pesos le devuelven?",
+        "explanation": "$1.000 − $100 = **$900**.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 900,
+        "tolerance": 0,
+        "unit": "pesos"
+      }
+    ]
+  }
+}

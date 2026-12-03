@@ -1,0 +1,1948 @@
+{
+  "slug": "ingles-9",
+  "title": "Inglés 9.º: Experiences, conditions and technology",
+  "summary": "Presente perfecto, primer condicional, tecnología y lectura de textos informativos, phrasal verbs y textos para completar en inglés para 9.º (A2–B1).",
+  "description": "Un curso para **9.º** (niveles **A2–B1**) que habla de **experiencias** con el presente perfecto, de **consecuencias posibles** con el primer condicional, lee textos sobre **tecnología**, aprende **phrasal verbs** frecuentes y practica completar textos con la palabra adecuada, como en la prueba de inglés.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **9.º**. Tiene 79 actividades.",
+  "area": "ingles",
+  "grades": [
+    9
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [
+    "ingles-8"
+  ],
+  "objectives": [
+    "Usar el presente perfecto con ever, never, already, yet, for y since.",
+    "Formar oraciones con el primer condicional.",
+    "Comprender textos informativos sobre tecnología.",
+    "Usar phrasal verbs frecuentes.",
+    "Completar textos con la palabra gramatical o léxica adecuada."
+  ],
+  "glossary": [
+    {
+      "term": "present perfect",
+      "definition": "Tiempo que relaciona el pasado con el presente: I have visited…"
+    },
+    {
+      "term": "if",
+      "definition": "Si (condición)."
+    },
+    {
+      "term": "phrasal verb",
+      "definition": "Verbo + partícula con significado propio: give up = rendirse."
+    },
+    {
+      "term": "research",
+      "definition": "Investigación."
+    }
+  ],
+  "modules": [
+    {
+      "key": "present-perfect",
+      "title": "Presente perfecto",
+      "lessons": [
+        {
+          "key": "experiences",
+          "title": "Have you ever…?",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "experiences-1",
+              "stem": "Completa: \"I ___ never seen snow.\"",
+              "explanation": "Con I: **have**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "am"
+                },
+                {
+                  "key": "b",
+                  "label": "has"
+                },
+                {
+                  "key": "c",
+                  "label": "have",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "experiences-2",
+              "stem": "Completa: \"___ you ever eaten ajiaco?\"",
+              "explanation": "Experiencia: **Have you ever…?**",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Have",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Do"
+                },
+                {
+                  "key": "c",
+                  "label": "Did"
+                }
+              ]
+            },
+            {
+              "key": "experiences-3",
+              "stem": "¿Cuál es el participio de **write**?",
+              "explanation": "**written**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "wrote"
+                },
+                {
+                  "key": "b",
+                  "label": "written",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "writed"
+                }
+              ]
+            },
+            {
+              "key": "experiences-4",
+              "stem": "\"She has visited Medellín twice\" habla de una experiencia de vida.",
+              "explanation": "Presente perfecto para **experiencias**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "for-since-already-yet",
+          "title": "For, since, already, yet",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "for-since-already-yet-1",
+              "stem": "Completa: \"We have studied English ___ six years.\"",
+              "explanation": "Periodo: **for**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "ago"
+                },
+                {
+                  "key": "b",
+                  "label": "for",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "since"
+                }
+              ]
+            },
+            {
+              "key": "for-since-already-yet-2",
+              "stem": "Completa: \"He has worked here ___ January.\"",
+              "explanation": "Punto de inicio: **since**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "since",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "for"
+                },
+                {
+                  "key": "c",
+                  "label": "during"
+                }
+              ]
+            },
+            {
+              "key": "for-since-already-yet-3",
+              "stem": "Completa: \"I haven't done my homework ___.\"",
+              "explanation": "Negativo: **yet**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "since"
+                },
+                {
+                  "key": "b",
+                  "label": "already"
+                },
+                {
+                  "key": "c",
+                  "label": "yet",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "for-since-already-yet-4",
+              "stem": "¿Cuál oración está bien?",
+              "explanation": "Con un momento específico (last year) usamos **pasado simple**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I have visit Cali last year."
+                },
+                {
+                  "key": "b",
+                  "label": "I visited Cali last year.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "I have visited Cali last year."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Presente perfecto",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "present-perfect-r1",
+            "stem": "Completa: \"She ___ already left.\"",
+            "explanation": "Con she: **has**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "is"
+              },
+              {
+                "key": "b",
+                "label": "have"
+              },
+              {
+                "key": "c",
+                "label": "has",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "present-perfect-r2",
+            "stem": "Completa: \"They have known each other ___ they were children.\"",
+            "explanation": "Punto de inicio: **since**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "for"
+              },
+              {
+                "key": "b",
+                "label": "since",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "yet"
+              }
+            ]
+          },
+          {
+            "key": "present-perfect-r3",
+            "stem": "¿Cuál es el participio de **see**?",
+            "explanation": "**seen**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "seed"
+              },
+              {
+                "key": "b",
+                "label": "saw"
+              },
+              {
+                "key": "c",
+                "label": "seen",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "present-perfect-r4",
+            "stem": "\"I have finished already\" y \"I have already finished\" son correctas.",
+            "explanation": "Ambas posiciones de **already** son posibles.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "present-perfect-r5",
+            "stem": "**Have you ever been to San Andrés?** — No:",
+            "explanation": "Respuesta corta: **No, I haven't.**",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "No, I don't."
+              },
+              {
+                "key": "b",
+                "label": "No, I haven't.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "No, I didn't."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "first-conditional",
+      "title": "Primer condicional",
+      "lessons": [
+        {
+          "key": "if-will",
+          "title": "If + present, will",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "if-will-1",
+              "stem": "Completa: \"If you heat ice, it ___ .\"",
+              "explanation": "Consecuencia: **will melt**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "will melt",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "melts will"
+                },
+                {
+                  "key": "c",
+                  "label": "melted"
+                }
+              ]
+            },
+            {
+              "key": "if-will-2",
+              "stem": "Completa: \"If she ___ early, she will catch the bus.\"",
+              "explanation": "Después de if: **presente simple**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "will leave"
+                },
+                {
+                  "key": "b",
+                  "label": "left"
+                },
+                {
+                  "key": "c",
+                  "label": "leaves",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "if-will-3",
+              "stem": "¿Qué significa **unless**?",
+              "explanation": "**unless** = if not.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "A menos que (if not)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque"
+                },
+                {
+                  "key": "c",
+                  "label": "Aunque"
+                }
+              ]
+            },
+            {
+              "key": "if-will-4",
+              "stem": "\"If I will see him, I will tell him\" es correcto.",
+              "explanation": "Después de if va **presente**: *If I see him…*",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "consequences",
+          "title": "Causes and consequences",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "consequences-1",
+              "stem": "Completa: \"If we don't save water, there ___ water for the next generations.\"",
+              "explanation": "Consecuencia futura: **won't be**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "won't be",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "isn't"
+                },
+                {
+                  "key": "c",
+                  "label": "wasn't"
+                }
+              ]
+            },
+            {
+              "key": "consequences-2",
+              "stem": "Completa: \"If people recycle more, there ___ less garbage.\"",
+              "explanation": "**will be**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "will be",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "was"
+                },
+                {
+                  "key": "c",
+                  "label": "is being"
+                }
+              ]
+            },
+            {
+              "key": "consequences-3",
+              "stem": "Une cada condición con su consecuencia lógica.",
+              "explanation": "Condiciones **reales** y sus consecuencias.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "If you eat too much candy,",
+                  "right": "you will have problems with your teeth."
+                },
+                {
+                  "key": "p2",
+                  "left": "If it is sunny tomorrow,",
+                  "right": "we will go to the beach."
+                },
+                {
+                  "key": "p3",
+                  "left": "If you don't hurry,",
+                  "right": "you will miss the bus."
+                }
+              ]
+            },
+            {
+              "key": "consequences-4",
+              "stem": "¿Cuál oración usa bien el primer condicional?",
+              "explanation": "**If + presente, will + verbo**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "If you practice, you will improve.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "If you will practice, you improve."
+                },
+                {
+                  "key": "c",
+                  "label": "If you practiced, you will improve."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Primer condicional",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "first-conditional-r1",
+            "stem": "Completa: \"If I ___ time, I will help you.\"",
+            "explanation": "Después de if: **have**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "have",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "had"
+              },
+              {
+                "key": "c",
+                "label": "will have"
+              }
+            ]
+          },
+          {
+            "key": "first-conditional-r2",
+            "stem": "Completa: \"You will get wet ___ you take an umbrella.\"",
+            "explanation": "A menos que: **unless**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "unless",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "if"
+              },
+              {
+                "key": "c",
+                "label": "because"
+              }
+            ]
+          },
+          {
+            "key": "first-conditional-r3",
+            "stem": "¿Qué expresa el primer condicional?",
+            "explanation": "Situaciones **reales/posibles**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Rutinas"
+              },
+              {
+                "key": "b",
+                "label": "Hechos imposibles"
+              },
+              {
+                "key": "c",
+                "label": "Situaciones posibles en el futuro",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "first-conditional-r4",
+            "stem": "En el primer condicional se puede empezar por la consecuencia.",
+            "explanation": "*I will call you if I have time.*",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "first-conditional-r5",
+            "stem": "Completa: \"If you mix red and white, you ___ pink.\"",
+            "explanation": "**will get**.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "getting"
+              },
+              {
+                "key": "b",
+                "label": "will get",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "got"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "technology",
+      "title": "Tecnología",
+      "lessons": [
+        {
+          "key": "tech-vocabulary",
+          "title": "Technology vocabulary",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "tech-vocabulary-1",
+              "stem": "¿Qué significa **password**?",
+              "explanation": "**password** = contraseña.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dispositivo"
+                },
+                {
+                  "key": "b",
+                  "label": "Contraseña",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Descargar"
+                },
+                {
+                  "key": "d",
+                  "label": "Cargador"
+                }
+              ]
+            },
+            {
+              "key": "tech-vocabulary-2",
+              "stem": "¿Qué significa **download**?",
+              "explanation": "**download** = descargar.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dispositivo"
+                },
+                {
+                  "key": "b",
+                  "label": "Descargar",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cargador"
+                },
+                {
+                  "key": "d",
+                  "label": "Contraseña"
+                }
+              ]
+            },
+            {
+              "key": "tech-vocabulary-3",
+              "stem": "¿Qué significa **device**?",
+              "explanation": "**device** = dispositivo.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Contraseña"
+                },
+                {
+                  "key": "b",
+                  "label": "Descargar"
+                },
+                {
+                  "key": "c",
+                  "label": "Dispositivo",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Cargador"
+                }
+              ]
+            },
+            {
+              "key": "tech-vocabulary-4",
+              "stem": "¿Qué significa **charger**?",
+              "explanation": "**charger** = cargador.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dispositivo"
+                },
+                {
+                  "key": "b",
+                  "label": "Cargador",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Contraseña"
+                },
+                {
+                  "key": "d",
+                  "label": "Descargar"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reading-technology",
+          "title": "Reading: smartphones",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "reading-technology-1",
+              "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nWhat is the main idea of the text?",
+              "explanation": "Presenta ventajas y un **problema de uso**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Everyone in the world has a smartphone."
+                },
+                {
+                  "key": "b",
+                  "label": "Smartphones are useless."
+                },
+                {
+                  "key": "c",
+                  "label": "Smartphones have benefits, but how we use them can affect concentration.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reading-technology-2",
+              "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nWhat did the study find?",
+              "explanation": "Phones on the desk → **lower scores**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Phones improve exam scores."
+                },
+                {
+                  "key": "b",
+                  "label": "Students with phones on the desk got lower scores.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Students don't like exams."
+                }
+              ]
+            },
+            {
+              "key": "reading-technology-3",
+              "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nAccording to the researchers, what is the problem?",
+              "explanation": "\"Not the technology itself, but **how we use it**\".",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Technology itself"
+                },
+                {
+                  "key": "b",
+                  "label": "How we use technology",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "The price of phones"
+                }
+              ]
+            },
+            {
+              "key": "reading-technology-4",
+              "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nThe text says that all people in the world have a smartphone.",
+              "explanation": "It says **more than half**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Tecnología",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "technology-r1",
+            "stem": "¿Qué significa **fake news**?",
+            "explanation": "**fake news** = noticias falsas.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Noticias nuevas"
+              },
+              {
+                "key": "b",
+                "label": "Noticias de deportes"
+              },
+              {
+                "key": "c",
+                "label": "Noticias falsas",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "technology-r2",
+            "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nWhich word in the text means \"investigadores\"?",
+            "explanation": "**researchers**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "researchers",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "people"
+              },
+              {
+                "key": "c",
+                "label": "students"
+              }
+            ]
+          },
+          {
+            "key": "technology-r3",
+            "stem": "¿Qué significa **to post a photo**?",
+            "explanation": "**post** = publicar.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Borrar una foto"
+              },
+              {
+                "key": "b",
+                "label": "Imprimir una foto"
+              },
+              {
+                "key": "c",
+                "label": "Publicar una foto",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "technology-r4",
+            "stem": "\"Upload\" significa subir un archivo a internet.",
+            "explanation": "Lo contrario de **download**.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "technology-r5",
+            "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nWhat can we do with smartphones, according to the text?",
+            "explanation": "Find information, learn languages and **talk to people**.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Fly"
+              },
+              {
+                "key": "b",
+                "label": "Cook food"
+              },
+              {
+                "key": "c",
+                "label": "Find information and learn languages",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "phrasal-verbs",
+      "title": "Phrasal verbs",
+      "lessons": [
+        {
+          "key": "common-phrasal-verbs",
+          "title": "Common phrasal verbs",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "common-phrasal-verbs-1",
+              "stem": "¿Qué significa **give up**?",
+              "explanation": "**give up** = rendirse.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Averiguar"
+                },
+                {
+                  "key": "b",
+                  "label": "Cuidar"
+                },
+                {
+                  "key": "c",
+                  "label": "Apagar"
+                },
+                {
+                  "key": "d",
+                  "label": "Rendirse",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "common-phrasal-verbs-2",
+              "stem": "¿Qué significa **look after**?",
+              "explanation": "**look after** = cuidar.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Averiguar"
+                },
+                {
+                  "key": "b",
+                  "label": "Rendirse"
+                },
+                {
+                  "key": "c",
+                  "label": "Apagar"
+                },
+                {
+                  "key": "d",
+                  "label": "Cuidar",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "common-phrasal-verbs-3",
+              "stem": "¿Qué significa **find out**?",
+              "explanation": "**find out** = averiguar.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Averiguar",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Rendirse"
+                },
+                {
+                  "key": "c",
+                  "label": "Apagar"
+                },
+                {
+                  "key": "d",
+                  "label": "Cuidar"
+                }
+              ]
+            },
+            {
+              "key": "common-phrasal-verbs-4",
+              "stem": "¿Qué significa **turn off**?",
+              "explanation": "**turn off** = apagar.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Rendirse"
+                },
+                {
+                  "key": "b",
+                  "label": "Apagar",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Averiguar"
+                },
+                {
+                  "key": "d",
+                  "label": "Cuidar"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "phrasal-verbs-in-context",
+          "title": "Phrasal verbs in context",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "phrasal-verbs-in-context-1",
+              "stem": "Completa: \"It's dark. Can you ___ the light?\"",
+              "explanation": "Encender: **turn on**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "turn on",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "look after"
+                },
+                {
+                  "key": "c",
+                  "label": "give up"
+                }
+              ]
+            },
+            {
+              "key": "phrasal-verbs-in-context-2",
+              "stem": "Completa: \"I can't find my phone. I'm ___ it.\"",
+              "explanation": "Buscar: **looking for**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "giving up"
+                },
+                {
+                  "key": "b",
+                  "label": "looking for",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "looking after"
+                }
+              ]
+            },
+            {
+              "key": "phrasal-verbs-in-context-3",
+              "stem": "Completa: \"The exam is difficult, but don't ___ !\"",
+              "explanation": "No te rindas: **give up**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "turn on"
+                },
+                {
+                  "key": "b",
+                  "label": "take off"
+                },
+                {
+                  "key": "c",
+                  "label": "give up",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "phrasal-verbs-in-context-4",
+              "stem": "Completa: \"It's hot. ___ your sweater.\"",
+              "explanation": "Quitarse: **take off**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Put on"
+                },
+                {
+                  "key": "b",
+                  "label": "Look for"
+                },
+                {
+                  "key": "c",
+                  "label": "Take off",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Phrasal verbs",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "phrasal-verbs-r1",
+            "stem": "¿Qué significa **wake up**?",
+            "explanation": "**wake up** = despertarse.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Despertarse",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Levantar pesas"
+              },
+              {
+                "key": "c",
+                "label": "Caminar"
+              }
+            ]
+          },
+          {
+            "key": "phrasal-verbs-r2",
+            "stem": "Completa: \"Who will ___ your dog while you travel?\"",
+            "explanation": "Cuidar: **look after**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "find out"
+              },
+              {
+                "key": "b",
+                "label": "look after",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "look for"
+              }
+            ]
+          },
+          {
+            "key": "phrasal-verbs-r3",
+            "stem": "Completa: \"I want to ___ the truth.\"",
+            "explanation": "Averiguar: **find out**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "put on"
+              },
+              {
+                "key": "b",
+                "label": "turn off"
+              },
+              {
+                "key": "c",
+                "label": "find out",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "phrasal-verbs-r4",
+            "stem": "\"Put on\" significa ponerse una prenda.",
+            "explanation": "*Put on your shoes.*",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "phrasal-verbs-r5",
+            "stem": "¿Qué significa **give up smoking**?",
+            "explanation": "**give up** = dejar un hábito.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Empezar a fumar"
+              },
+              {
+                "key": "b",
+                "label": "Dejar de fumar",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Fumar más"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "cloze-texts",
+      "title": "Completar textos",
+      "lessons": [
+        {
+          "key": "grammar-in-context",
+          "title": "Grammar in context",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "grammar-in-context-1",
+              "stem": "> Colombia is (1) ___ of the most biodiverse countries in the world. It has more species of birds (2) ___ any other country. Scientists (3) ___ discovered many new species in the last ten years, and they think there are many more (4) ___ to find.\n\nWhich word goes in (1)?",
+              "explanation": "\"**one** of the most…\" es una colocación.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "one",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "some"
+                },
+                {
+                  "key": "c",
+                  "label": "a"
+                }
+              ]
+            },
+            {
+              "key": "grammar-in-context-2",
+              "stem": "> Colombia is (1) ___ of the most biodiverse countries in the world. It has more species of birds (2) ___ any other country. Scientists (3) ___ discovered many new species in the last ten years, and they think there are many more (4) ___ to find.\n\nWhich word goes in (2)?",
+              "explanation": "Comparativo: \"more … **than**\".",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "that"
+                },
+                {
+                  "key": "b",
+                  "label": "then"
+                },
+                {
+                  "key": "c",
+                  "label": "than",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grammar-in-context-3",
+              "stem": "> Colombia is (1) ___ of the most biodiverse countries in the world. It has more species of birds (2) ___ any other country. Scientists (3) ___ discovered many new species in the last ten years, and they think there are many more (4) ___ to find.\n\nWhich word goes in (3)?",
+              "explanation": "\"Scientists **have** discovered\" (presente perfecto).",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are"
+                },
+                {
+                  "key": "b",
+                  "label": "has"
+                },
+                {
+                  "key": "c",
+                  "label": "have",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grammar-in-context-4",
+              "stem": "> Colombia is (1) ___ of the most biodiverse countries in the world. It has more species of birds (2) ___ any other country. Scientists (3) ___ discovered many new species in the last ten years, and they think there are many more (4) ___ to find.\n\nWhich word goes in (4)?",
+              "explanation": "\"many more **still** to find\" = todavía por encontrar.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "ever"
+                },
+                {
+                  "key": "b",
+                  "label": "still",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "already"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "vocabulary-in-context",
+          "title": "Vocabulary in context",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "vocabulary-in-context-1",
+              "stem": "Completa: \"The class was so ___ that I almost fell asleep.\"",
+              "explanation": "Describe la clase: **boring**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "bored"
+                },
+                {
+                  "key": "b",
+                  "label": "bore"
+                },
+                {
+                  "key": "c",
+                  "label": "boring",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-in-context-2",
+              "stem": "Completa: \"I ___ a mistake in the exam.\"",
+              "explanation": "Colocación: **make a mistake**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "made",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "took"
+                },
+                {
+                  "key": "c",
+                  "label": "did"
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-in-context-3",
+              "stem": "Completa: \"Could you ___ me your notes? I'll return them tomorrow.\"",
+              "explanation": "Prestar a alguien: **lend**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "take"
+                },
+                {
+                  "key": "b",
+                  "label": "lend",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "borrow"
+                }
+              ]
+            },
+            {
+              "key": "vocabulary-in-context-4",
+              "stem": "Completa: \"I always ___ my homework after lunch.\"",
+              "explanation": "Colocación: **do homework**.",
+              "difficulty": 4,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "do",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "make"
+                },
+                {
+                  "key": "c",
+                  "label": "have"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Completar textos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "cloze-texts-r1",
+            "stem": "Completa: \"Colombia is famous ___ its coffee.\"",
+            "explanation": "Colocación: **famous for**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "for",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "by"
+              },
+              {
+                "key": "c",
+                "label": "of"
+              }
+            ]
+          },
+          {
+            "key": "cloze-texts-r2",
+            "stem": "Completa: \"I'm ___ in history. It's my favorite subject.\"",
+            "explanation": "Cómo me siento: **interested**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "interested",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "interesting"
+              },
+              {
+                "key": "c",
+                "label": "interest"
+              }
+            ]
+          },
+          {
+            "key": "cloze-texts-r3",
+            "stem": "Completa: \"She is good ___ math.\"",
+            "explanation": "Colocación: **good at**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "in"
+              },
+              {
+                "key": "b",
+                "label": "on"
+              },
+              {
+                "key": "c",
+                "label": "at",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "cloze-texts-r4",
+            "stem": "En los textos para completar hay que fijarse en la gramática y en el sentido.",
+            "explanation": "Ambos determinan la **respuesta**.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "cloze-texts-r5",
+            "stem": "Completa: \"I'm looking forward ___ seeing you.\"",
+            "explanation": "Colocación: **look forward to**.",
+            "difficulty": 5,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "at"
+              },
+              {
+                "key": "b",
+                "label": "to",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "for"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 9.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Completa: \"I ___ lived in Pasto since 2018.\"",
+        "explanation": "**have lived**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "has"
+          },
+          {
+            "key": "b",
+            "label": "am"
+          },
+          {
+            "key": "c",
+            "label": "have",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "Completa: \"Has he finished his project ___?\"",
+        "explanation": "Pregunta: **yet**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "already"
+          },
+          {
+            "key": "b",
+            "label": "yet",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "since"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Completa: \"We have been friends ___ ten years.\"",
+        "explanation": "Periodo: **for**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "for",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "ago"
+          },
+          {
+            "key": "c",
+            "label": "since"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa: \"If you ___ the bus, you will be late.\"",
+        "explanation": "Después de if: **presente**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "missed"
+          },
+          {
+            "key": "b",
+            "label": "will miss"
+          },
+          {
+            "key": "c",
+            "label": "miss",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Completa: \"If it rains tomorrow, the match ___ cancelled.\"",
+        "explanation": "**will be**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "will be",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "is"
+          },
+          {
+            "key": "c",
+            "label": "was"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "> **Are smartphones making us smarter?**\n>\n> Today, more than half of the people in the world have a smartphone. With them, we can find information in seconds, learn languages and talk to people on the other side of the planet. However, some researchers think that we are losing the ability to concentrate. A recent study found that students who kept their phones on the desk during an exam got lower scores than students who left their phones outside the classroom. The researchers suggest that the problem is not the technology itself, but how we use it.\n\nWhat do the researchers suggest?",
+        "explanation": "The problem is **how we use it**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Technology is always bad."
+          },
+          {
+            "key": "b",
+            "label": "The problem is how we use technology.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "We must ban all phones."
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué significa **account**?",
+        "explanation": "**account** = cuenta.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pantalla"
+          },
+          {
+            "key": "b",
+            "label": "Cuenta (usuario)",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Cargador"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"Please ___ the TV. Nobody is watching it.\"",
+        "explanation": "Apagar: **turn off**.",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "turn off",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "turn on"
+          },
+          {
+            "key": "c",
+            "label": "look for"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Completa: \"Who is going to ___ the baby tonight?\"",
+        "explanation": "Cuidar: **look after**.",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "give up"
+          },
+          {
+            "key": "b",
+            "label": "look after",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "look for"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> Colombia is (1) ___ of the most biodiverse countries in the world. It has more species of birds (2) ___ any other country. Scientists (3) ___ discovered many new species in the last ten years, and they think there are many more (4) ___ to find.\n\nWhat is the text about?",
+        "explanation": "It is about **biodiversity**.",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Colombian music"
+          },
+          {
+            "key": "b",
+            "label": "Technology"
+          },
+          {
+            "key": "c",
+            "label": "Colombia's biodiversity",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "Completa: \"I was ___ because the movie was very long.\"",
+        "explanation": "Cómo me sentí: **bored**.",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "boring"
+          },
+          {
+            "key": "b",
+            "label": "bore"
+          },
+          {
+            "key": "c",
+            "label": "bored",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles son phrasal verbs? (marca todos)",
+        "explanation": "Los otros son adjetivo y **adverbio**.",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "wake up",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "quickly"
+          },
+          {
+            "key": "c",
+            "label": "beautiful"
+          },
+          {
+            "key": "d",
+            "label": "find out",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "give up",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Une cada palabra con su uso en el presente perfecto.",
+        "explanation": "Palabras clave del **presente perfecto**.",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "for",
+            "right": "periodo de tiempo"
+          },
+          {
+            "key": "p2",
+            "left": "since",
+            "right": "punto de inicio"
+          },
+          {
+            "key": "p3",
+            "left": "yet",
+            "right": "negativo y preguntas"
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena las palabras para formar una oración.",
+        "explanation": "**If you study, you will pass.**",
+        "difficulty": 5,
+        "competency": "ING-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "If"
+          },
+          {
+            "key": "i2",
+            "label": "you"
+          },
+          {
+            "key": "i3",
+            "label": "study,"
+          },
+          {
+            "key": "i4",
+            "label": "you"
+          },
+          {
+            "key": "i5",
+            "label": "will"
+          },
+          {
+            "key": "i6",
+            "label": "pass"
+          }
+        ]
+      }
+    ]
+  }
+}

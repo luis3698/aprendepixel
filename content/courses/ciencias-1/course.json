@@ -1,0 +1,804 @@
+{
+  "slug": "ciencias-1",
+  "title": "Ciencias Naturales 1.º: Seres vivos, mi cuerpo y los materiales",
+  "summary": "Seres vivos y no vivos, partes del cuerpo y los sentidos, plantas y animales, y materiales de los objetos para 1.º.",
+  "description": "Un curso para **1.º** para observar el mundo como científicos: diferenciar lo **vivo** de lo **no vivo**, conocer el cuerpo y los cinco **sentidos**, descubrir plantas y animales, y explorar de qué están hechos los objetos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **1.º**. Tiene 33 actividades.",
+  "area": "ciencias",
+  "grades": [
+    1
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-1"
+  ],
+  "prerequisites": [],
+  "objectives": [
+    "Diferenciar seres vivos y objetos no vivos.",
+    "Nombrar partes del cuerpo y los cinco sentidos.",
+    "Reconocer partes de las plantas y características de los animales.",
+    "Clasificar objetos según su material."
+  ],
+  "glossary": [
+    {
+      "term": "ser vivo",
+      "definition": "Algo que nace, crece, se alimenta, se reproduce y muere."
+    },
+    {
+      "term": "sentido",
+      "definition": "Forma en que el cuerpo percibe el mundo: vista, oído, olfato, gusto y tacto."
+    },
+    {
+      "term": "material",
+      "definition": "Aquello de lo que está hecho un objeto: madera, plástico, metal, vidrio."
+    }
+  ],
+  "modules": [
+    {
+      "key": "vivo-y-no-vivo",
+      "title": "Vivo y no vivo",
+      "lessons": [
+        {
+          "key": "que-es-un-ser-vivo",
+          "title": "¿Qué es un ser vivo?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "que-es-un-ser-vivo-1",
+              "stem": "¿Cuál es un ser vivo?",
+              "explanation": "La **mariposa** nace, crece, se alimenta y se reproduce.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una mariposa",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un lápiz"
+                },
+                {
+                  "key": "c",
+                  "label": "Una piedra"
+                }
+              ]
+            },
+            {
+              "key": "que-es-un-ser-vivo-2",
+              "stem": "¿Cuál NO es un ser vivo?",
+              "explanation": "La **silla** no crece ni se alimenta.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una silla",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una planta de frijol"
+                },
+                {
+                  "key": "c",
+                  "label": "Un gato"
+                }
+              ]
+            },
+            {
+              "key": "que-es-un-ser-vivo-3",
+              "stem": "Las plantas son seres vivos.",
+              "explanation": "Las plantas **nacen, crecen y se reproducen**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "clasificar",
+          "title": "Clasificamos",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "clasificar-1",
+              "stem": "¿Cuáles son seres vivos? (marca todos)",
+              "explanation": "La gallina y el árbol se **alimentan y crecen**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Árbol de mango",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Gallina",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Bicicleta"
+                },
+                {
+                  "key": "d",
+                  "label": "Roca"
+                }
+              ]
+            },
+            {
+              "key": "clasificar-2",
+              "stem": "El agua es un ser vivo.",
+              "explanation": "El agua **no** es un ser vivo, aunque los seres vivos la necesitan.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "clasificar-3",
+              "stem": "¿Qué necesitan todos los seres vivos?",
+              "explanation": "Todos los seres vivos se **alimentan**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Alimentarse",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Usar ropa"
+                },
+                {
+                  "key": "c",
+                  "label": "Tener ruedas"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Vivo y no vivo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "vivo-y-no-vivo-r1",
+            "stem": "Ordena el ciclo de vida.",
+            "explanation": "Así es el **ciclo de vida** de los seres vivos.",
+            "difficulty": 1,
+            "competency": "CN-1",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "Nacer"
+              },
+              {
+                "key": "i2",
+                "label": "Crecer"
+              },
+              {
+                "key": "i3",
+                "label": "Reproducirse"
+              },
+              {
+                "key": "i4",
+                "label": "Morir"
+              }
+            ]
+          },
+          {
+            "key": "vivo-y-no-vivo-r2",
+            "stem": "¿Cuál de estos crece por sí mismo?",
+            "explanation": "El **pollito** es un ser vivo.",
+            "difficulty": 1,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un balón"
+              },
+              {
+                "key": "b",
+                "label": "Un carro"
+              },
+              {
+                "key": "c",
+                "label": "Un pollito",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "vivo-y-no-vivo-r3",
+            "stem": "Los hongos son seres vivos.",
+            "explanation": "Los hongos **crecen y se reproducen**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "mi-cuerpo",
+      "title": "Mi cuerpo y los sentidos",
+      "lessons": [
+        {
+          "key": "partes-del-cuerpo",
+          "title": "Las partes de mi cuerpo",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "partes-del-cuerpo-1",
+              "stem": "¿En qué parte del cuerpo están los ojos?",
+              "explanation": "Los ojos están en la **cabeza**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En las piernas"
+                },
+                {
+                  "key": "b",
+                  "label": "En el tronco"
+                },
+                {
+                  "key": "c",
+                  "label": "En la cabeza",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "partes-del-cuerpo-2",
+              "stem": "Une cada parte con el grupo al que pertenece.",
+              "explanation": "El cuerpo tiene **cabeza, tronco y extremidades**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Brazos",
+                  "right": "extremidades"
+                },
+                {
+                  "key": "p2",
+                  "left": "Barriga",
+                  "right": "tronco"
+                },
+                {
+                  "key": "p3",
+                  "left": "Nariz",
+                  "right": "cabeza"
+                }
+              ]
+            },
+            {
+              "key": "partes-del-cuerpo-3",
+              "stem": "¿Qué hábito cuida el cuerpo?",
+              "explanation": "Lavarse las manos evita **enfermedades**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dormir muy poco"
+                },
+                {
+                  "key": "b",
+                  "label": "Lavarse las manos antes de comer",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Comer solo dulces"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "los-cinco-sentidos",
+          "title": "Los cinco sentidos",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "los-cinco-sentidos-1",
+              "stem": "Une cada sentido con su órgano.",
+              "explanation": "Cada sentido tiene su **órgano**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Vista",
+                  "right": "ojos"
+                },
+                {
+                  "key": "p2",
+                  "left": "Olfato",
+                  "right": "nariz"
+                },
+                {
+                  "key": "p3",
+                  "left": "Gusto",
+                  "right": "lengua"
+                }
+              ]
+            },
+            {
+              "key": "los-cinco-sentidos-2",
+              "stem": "¿Con qué sentido sabes que el café está caliente al tocar la taza?",
+              "explanation": "La **piel** siente frío y calor.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tacto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Vista"
+                },
+                {
+                  "key": "c",
+                  "label": "Oído"
+                }
+              ]
+            },
+            {
+              "key": "los-cinco-sentidos-3",
+              "stem": "¿Qué sentido usas para escuchar música?",
+              "explanation": "Escuchamos con el **oído**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Gusto"
+                },
+                {
+                  "key": "b",
+                  "label": "Oído",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Olfato"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mi cuerpo y los sentidos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "mi-cuerpo-r1",
+            "stem": "¿Qué órgano usamos para oler una flor?",
+            "explanation": "Olemos con la **nariz**.",
+            "difficulty": 1,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La nariz",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Las orejas"
+              },
+              {
+                "key": "c",
+                "label": "La lengua"
+              }
+            ]
+          },
+          {
+            "key": "mi-cuerpo-r2",
+            "stem": "¿Cuántos sentidos tenemos?",
+            "explanation": "Tenemos **5 sentidos**.",
+            "difficulty": 1,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "5",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "10"
+              },
+              {
+                "key": "c",
+                "label": "3"
+              }
+            ]
+          },
+          {
+            "key": "mi-cuerpo-r3",
+            "stem": "La piel es el órgano del tacto.",
+            "explanation": "Con la **piel** sentimos texturas y temperaturas.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "plantas-animales-materiales",
+      "title": "Plantas, animales y materiales",
+      "lessons": [
+        {
+          "key": "plantas-y-animales",
+          "title": "Plantas y animales",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "plantas-y-animales-1",
+              "stem": "¿Qué parte de la planta toma el agua del suelo?",
+              "explanation": "La **raíz** absorbe el agua.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La flor"
+                },
+                {
+                  "key": "b",
+                  "label": "El fruto"
+                },
+                {
+                  "key": "c",
+                  "label": "La raíz",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "plantas-y-animales-2",
+              "stem": "Une cada animal con lo que cubre su cuerpo.",
+              "explanation": "Los animales tienen **coberturas** diferentes.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Gallina",
+                  "right": "plumas"
+                },
+                {
+                  "key": "p2",
+                  "left": "Pez",
+                  "right": "escamas"
+                },
+                {
+                  "key": "p3",
+                  "left": "Perro",
+                  "right": "pelo"
+                }
+              ]
+            },
+            {
+              "key": "plantas-y-animales-3",
+              "stem": "¿Qué animal vuela?",
+              "explanation": "El **colibrí** vuela.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El pez"
+                },
+                {
+                  "key": "b",
+                  "label": "La vaca"
+                },
+                {
+                  "key": "c",
+                  "label": "El colibrí",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "materiales",
+          "title": "¿De qué está hecho?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "materiales-1",
+              "stem": "¿De qué material suele ser una ventana?",
+              "explanation": "Las ventanas son de **vidrio**: deja pasar la luz.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tela"
+                },
+                {
+                  "key": "b",
+                  "label": "Vidrio",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Madera blanda"
+                }
+              ]
+            },
+            {
+              "key": "materiales-2",
+              "stem": "Une cada objeto con su material.",
+              "explanation": "Cada objeto está hecho de un **material**.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Camiseta",
+                  "right": "tela"
+                },
+                {
+                  "key": "p2",
+                  "left": "Cuchara",
+                  "right": "metal"
+                },
+                {
+                  "key": "p3",
+                  "left": "Lápiz",
+                  "right": "madera"
+                }
+              ]
+            },
+            {
+              "key": "materiales-3",
+              "stem": "El plástico se puede reciclar.",
+              "explanation": "Separarlo ayuda a **cuidar** el planeta.",
+              "difficulty": 1,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Plantas, animales y materiales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "plantas-animales-materiales-r1",
+            "stem": "¿Qué parte de la planta fabrica su alimento con la luz del sol?",
+            "explanation": "Las **hojas**.",
+            "difficulty": 1,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La raíz"
+              },
+              {
+                "key": "b",
+                "label": "Las hojas",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Las semillas"
+              }
+            ]
+          },
+          {
+            "key": "plantas-animales-materiales-r2",
+            "stem": "¿Qué material es transparente?",
+            "explanation": "El **vidrio**.",
+            "difficulty": 1,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El vidrio",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El metal"
+              },
+              {
+                "key": "c",
+                "label": "La madera"
+              }
+            ]
+          },
+          {
+            "key": "plantas-animales-materiales-r3",
+            "stem": "Todos los animales tienen plumas.",
+            "explanation": "Algunos tienen **pelo, escamas o piel desnuda**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 1.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Cuál es un ser vivo?",
+        "explanation": "El **frailejón** es una planta.",
+        "difficulty": 1,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una roca"
+          },
+          {
+            "key": "b",
+            "label": "Un balón"
+          },
+          {
+            "key": "c",
+            "label": "Un frailejón",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué sentido usamos para ver?",
+        "explanation": "La **vista**.",
+        "difficulty": 1,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El tacto"
+          },
+          {
+            "key": "b",
+            "label": "La vista",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El oído"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué parte de la planta sostiene las hojas?",
+        "explanation": "El **tallo**.",
+        "difficulty": 1,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El tallo",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La flor"
+          },
+          {
+            "key": "c",
+            "label": "La raíz"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué cubre el cuerpo de las aves?",
+        "explanation": "Las aves tienen **plumas**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Caparazón"
+          },
+          {
+            "key": "b",
+            "label": "Escamas"
+          },
+          {
+            "key": "c",
+            "label": "Plumas",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿De qué material es una llave?",
+        "explanation": "De **metal**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Metal",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Tela"
+          },
+          {
+            "key": "c",
+            "label": "Vidrio"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Los seres vivos se alimentan.",
+        "explanation": "Es una de sus **características**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "true_false",
+        "answer": true
+      }
+    ]
+  }
+}

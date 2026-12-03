@@ -1,0 +1,1330 @@
+{
+  "slug": "matematicas-9",
+  "title": "Matemáticas 9.º: Funciones y ecuaciones",
+  "summary": "Función lineal, sistemas de ecuaciones 2×2, ecuación cuadrática, potencias y raíces, semejanza, sucesiones y probabilidad.",
+  "description": "Un curso para **9.º** centrado en el concepto de **función** y en los modelos que usarás en la media: rectas, sistemas de ecuaciones, ecuaciones cuadráticas y sucesiones. Incluye semejanza de triángulos y probabilidad.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **9.º**. Tiene 79 actividades.",
+  "area": "matematicas",
+  "grades": [
+    9
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-8"
+  ],
+  "objectives": [
+    "Interpretar la pendiente y el intercepto de una función lineal.",
+    "Resolver sistemas de dos ecuaciones lineales.",
+    "Resolver ecuaciones cuadráticas por factorización.",
+    "Usar propiedades de potencias y semejanza de triángulos.",
+    "Reconocer sucesiones aritméticas y geométricas."
+  ],
+  "glossary": [
+    {
+      "term": "función",
+      "definition": "Relación que asigna a cada valor de x exactamente un valor de y."
+    },
+    {
+      "term": "pendiente",
+      "definition": "Cuánto cambia y por cada unidad que aumenta x."
+    },
+    {
+      "term": "sistema de ecuaciones",
+      "definition": "Varias ecuaciones que deben cumplirse al mismo tiempo."
+    },
+    {
+      "term": "triángulos semejantes",
+      "definition": "Triángulos con la misma forma: ángulos iguales y lados proporcionales."
+    }
+  ],
+  "modules": [
+    {
+      "key": "funcion-lineal",
+      "title": "La función lineal",
+      "lessons": [
+        {
+          "key": "pendiente-e-intercepto",
+          "title": "Pendiente e intercepto",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "pendiente-e-intercepto-1",
+              "stem": "¿Cuál es la pendiente de la recta que pasa por (5, −4) y (7, 4)?",
+              "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (4 − -4)/(7 − 5) = **4**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "pendiente-e-intercepto-2",
+              "stem": "Si f(x) = 5x − 1, ¿cuánto es f(6)?",
+              "explanation": "f(6) = 5(6) − 1 = **29**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 29,
+              "tolerance": 0
+            },
+            {
+              "key": "pendiente-e-intercepto-3",
+              "stem": "¿Cuál es la pendiente de la recta que pasa por (0, 1) y (2, −5)?",
+              "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (-5 − 1)/(2 − 0) = **-3**.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": -3,
+              "tolerance": 0
+            },
+            {
+              "key": "pendiente-e-intercepto-4",
+              "stem": "Si f(x) = 3x − 2, ¿cuánto es f(4)?",
+              "explanation": "f(4) = 3(4) − 2 = **10**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 10,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "modelos-lineales",
+          "title": "Modelos lineales",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "modelos-lineales-1",
+              "stem": "Un taxi cobra $8.000 de arranque más $1.800 por kilómetro. ¿Cuánto cuesta un viaje de 21 km?",
+              "explanation": "C(d) = 8.000 + 1.800·d → C(21) = **$45.800**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 45800,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "modelos-lineales-2",
+              "stem": "Si f(x) = -1x − 7, ¿cuánto es f(-4)?",
+              "explanation": "f(-4) = -1(-4) − 7 = **-3**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -3,
+              "tolerance": 0
+            },
+            {
+              "key": "modelos-lineales-3",
+              "stem": "Un taxi cobra $5.000 de arranque más $2.000 por kilómetro. ¿Cuánto cuesta un viaje de 17 km?",
+              "explanation": "C(d) = 5.000 + 2.000·d → C(17) = **$39.000**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 39000,
+              "tolerance": 0,
+              "unit": "pesos"
+            },
+            {
+              "key": "modelos-lineales-4",
+              "stem": "Si f(x) = -3x − 8, ¿cuánto es f(1)?",
+              "explanation": "f(1) = -3(1) − 8 = **-11**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -11,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La función lineal",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "funcion-lineal-r1",
+            "stem": "¿Cuál es la pendiente de la recta que pasa por (3, −3) y (6, 6)?",
+            "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (6 − -3)/(6 − 3) = **3**.",
+            "difficulty": 4,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 3,
+            "tolerance": 0
+          },
+          {
+            "key": "funcion-lineal-r2",
+            "stem": "Si f(x) = 5x + 0, ¿cuánto es f(5)?",
+            "explanation": "f(5) = 5(5) + 0 = **25**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 25,
+            "tolerance": 0
+          },
+          {
+            "key": "funcion-lineal-r3",
+            "stem": "Un taxi cobra $4.000 de arranque más $1.500 por kilómetro. ¿Cuánto cuesta un viaje de 6 km?",
+            "explanation": "C(d) = 4.000 + 1.500·d → C(6) = **$13.000**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 13000,
+            "tolerance": 0,
+            "unit": "pesos"
+          },
+          {
+            "key": "funcion-lineal-r4",
+            "stem": "¿Cuál es la pendiente de la recta que pasa por (0, −5) y (1, −4)?",
+            "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (-4 − -5)/(1 − 0) = **1**.",
+            "difficulty": 5,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 1,
+            "tolerance": 0
+          },
+          {
+            "key": "funcion-lineal-r5",
+            "stem": "Si f(x) = 6x + 9, ¿cuánto es f(7)?",
+            "explanation": "f(7) = 6(7) + 9 = **51**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 51,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "sistemas-de-ecuaciones",
+      "title": "Sistemas de ecuaciones",
+      "lessons": [
+        {
+          "key": "metodos-de-solucion",
+          "title": "Sustitución y eliminación",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "metodos-de-solucion-1",
+              "stem": "Resuelve el sistema y da el valor de x:\n\nx + 4y = 34\n\n2x − 4y = -28",
+              "explanation": "Por sustitución o eliminación: x = 2, y = 8. Respuesta: **2**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "metodos-de-solucion-2",
+              "stem": "Resuelve el sistema y da el valor de y:\n\n2x + y = 15\n\n3x − 3y = 18",
+              "explanation": "Por sustitución o eliminación: x = 7, y = 1. Respuesta: **1**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 1,
+              "tolerance": 0
+            },
+            {
+              "key": "metodos-de-solucion-3",
+              "stem": "Resuelve el sistema y da el valor de y:\n\n2x + y = 18\n\n4x − y = 30",
+              "explanation": "Por sustitución o eliminación: x = 8, y = 2. Respuesta: **2**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "metodos-de-solucion-4",
+              "stem": "Resuelve el sistema y da el valor de y:\n\nx + 2y = -6\n\n4x − y = 3",
+              "explanation": "Por sustitución o eliminación: x = 0, y = -3. Respuesta: **-3**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -3,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "problemas-con-sistemas",
+          "title": "Problemas con sistemas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "problemas-con-sistemas-1",
+              "stem": "Resuelve el sistema y da el valor de y:\n\nx + y = 2\n\n3x − 3y = 18",
+              "explanation": "Por sustitución o eliminación: x = 4, y = -2. Respuesta: **-2**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -2,
+              "tolerance": 0
+            },
+            {
+              "key": "problemas-con-sistemas-2",
+              "stem": "Resuelve el sistema y da el valor de x:\n\nx + 2y = 12\n\n4x − 2y = 18",
+              "explanation": "Por sustitución o eliminación: x = 6, y = 3. Respuesta: **6**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            },
+            {
+              "key": "problemas-con-sistemas-3",
+              "stem": "Resuelve el sistema y da el valor de x:\n\n3x + 4y = 16\n\nx − 2y = 12",
+              "explanation": "Por sustitución o eliminación: x = 8, y = -2. Respuesta: **8**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0
+            },
+            {
+              "key": "problemas-con-sistemas-4",
+              "stem": "En una granja hay gallinas y vacas: 20 cabezas y 56 patas. Si g son las gallinas y v las vacas, ¿qué sistema sirve?",
+              "explanation": "Cada animal tiene una cabeza (**g + v = 20**); las gallinas 2 patas y las vacas 4 (**2g + 4v = 56**). Solución: 12 gallinas y 8 vacas.",
+              "difficulty": 4,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "g + v = 56 y 2g + 4v = 20"
+                },
+                {
+                  "key": "b",
+                  "label": "g + v = 20 y 2g + 4v = 56",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "2g + v = 20 y g + 4v = 56"
+                },
+                {
+                  "key": "d",
+                  "label": "g + v = 20 y 4g + 2v = 56"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Sistemas de ecuaciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "sistemas-de-ecuaciones-r1",
+            "stem": "Resuelve el sistema y da el valor de x:\n\nx + 2y = 9\n\n2x − y = 8",
+            "explanation": "Por sustitución o eliminación: x = 5, y = 2. Respuesta: **5**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 5,
+            "tolerance": 0
+          },
+          {
+            "key": "sistemas-de-ecuaciones-r2",
+            "stem": "Resuelve el sistema y da el valor de y:\n\n3x + 2y = -11\n\nx − y = 3",
+            "explanation": "Por sustitución o eliminación: x = -1, y = -4. Respuesta: **-4**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -4,
+            "tolerance": 0
+          },
+          {
+            "key": "sistemas-de-ecuaciones-r3",
+            "stem": "Resuelve el sistema y da el valor de x:\n\n4x + 3y = -9\n\n2x − 3y = 9",
+            "explanation": "Por sustitución o eliminación: x = 0, y = -3. Respuesta: **0**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 0,
+            "tolerance": 0
+          },
+          {
+            "key": "sistemas-de-ecuaciones-r4",
+            "stem": "Resuelve el sistema y da el valor de x:\n\n4x + 3y = -21\n\n2x − 2y = 0",
+            "explanation": "Por sustitución o eliminación: x = -3, y = -3. Respuesta: **-3**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -3,
+            "tolerance": 0
+          },
+          {
+            "key": "sistemas-de-ecuaciones-r5",
+            "stem": "Resuelve el sistema y da el valor de x:\n\n2x + 4y = 4\n\n2x − 2y = 10",
+            "explanation": "Por sustitución o eliminación: x = 4, y = -1. Respuesta: **4**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 4,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "cuadratica-y-potencias",
+      "title": "Ecuación cuadrática y potencias",
+      "lessons": [
+        {
+          "key": "ecuacion-cuadratica",
+          "title": "Ecuación cuadrática",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "ecuacion-cuadratica-1",
+              "stem": "Resuelve x² − 2x − 48 = 0 y escribe la solución **mayor**.",
+              "explanation": "Factorizando: (x + 6)(x − 8) = 0 → x = -6 o x = 8. Mayor: **8**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuacion-cuadratica-2",
+              "stem": "Resuelve x² + 10x + 24 = 0 y escribe la solución **mayor**.",
+              "explanation": "Factorizando: (x + 4)(x + 6) = 0 → x = -4 o x = -6. Mayor: **-4**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -4,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuacion-cuadratica-3",
+              "stem": "Resuelve x² + 6x − 16 = 0 y escribe la solución **mayor**.",
+              "explanation": "Factorizando: (x − 2)(x + 8) = 0 → x = 2 o x = -8. Mayor: **2**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0
+            },
+            {
+              "key": "ecuacion-cuadratica-4",
+              "stem": "Resuelve x² − 3x − 28 = 0 y escribe la solución **mayor**.",
+              "explanation": "Factorizando: (x − 7)(x + 4) = 0 → x = 7 o x = -4. Mayor: **7**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "potencias-y-radicales",
+          "title": "Propiedades de las potencias",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "potencias-y-radicales-1",
+              "stem": "Simplifica: 3^5 · 3^3 ÷ 3^4",
+              "explanation": "Producto: se suman exponentes (5+3); cociente: se restan (−4). Resultado: **3^4**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "3^12"
+                },
+                {
+                  "key": "b",
+                  "label": "3^15"
+                },
+                {
+                  "key": "c",
+                  "label": "3^6"
+                },
+                {
+                  "key": "d",
+                  "label": "3^4",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "potencias-y-radicales-2",
+              "stem": "Calcula √225.",
+              "explanation": "√225 = **15**, porque 15² = 225.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 15,
+              "tolerance": 0
+            },
+            {
+              "key": "potencias-y-radicales-3",
+              "stem": "Simplifica: 2^2 · 2^1 ÷ 2^2",
+              "explanation": "Producto: se suman exponentes (2+1); cociente: se restan (−2). Resultado: **2^1**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2^5"
+                },
+                {
+                  "key": "b",
+                  "label": "2^1",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "2^3"
+                },
+                {
+                  "key": "d",
+                  "label": "2^2"
+                }
+              ]
+            },
+            {
+              "key": "potencias-y-radicales-4",
+              "stem": "Calcula √196.",
+              "explanation": "√196 = **14**, porque 14² = 196.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 14,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ecuación cuadrática y potencias",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "cuadratica-y-potencias-r1",
+            "stem": "Resuelve x² + 9x + 14 = 0 y escribe la solución **mayor**.",
+            "explanation": "Factorizando: (x + 7)(x + 2) = 0 → x = -7 o x = -2. Mayor: **-2**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -2,
+            "tolerance": 0
+          },
+          {
+            "key": "cuadratica-y-potencias-r2",
+            "stem": "Simplifica: 10^6 · 10^2 ÷ 10^3",
+            "explanation": "Producto: se suman exponentes (6+2); cociente: se restan (−3). Resultado: **10^5**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "10^5",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "10^11"
+              },
+              {
+                "key": "c",
+                "label": "10^12"
+              },
+              {
+                "key": "d",
+                "label": "10^7"
+              }
+            ]
+          },
+          {
+            "key": "cuadratica-y-potencias-r3",
+            "stem": "Resuelve x² − 4x − 32 = 0 y escribe la solución **mayor**.",
+            "explanation": "Factorizando: (x − 8)(x + 4) = 0 → x = 8 o x = -4. Mayor: **8**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 8,
+            "tolerance": 0
+          },
+          {
+            "key": "cuadratica-y-potencias-r4",
+            "stem": "Resuelve x² + x − 12 = 0 y escribe la solución **mayor**.",
+            "explanation": "Factorizando: (x + 4)(x − 3) = 0 → x = -4 o x = 3. Mayor: **3**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 3,
+            "tolerance": 0
+          },
+          {
+            "key": "cuadratica-y-potencias-r5",
+            "stem": "Simplifica: 3^4 · 3^2 ÷ 3^3",
+            "explanation": "Producto: se suman exponentes (4+2); cociente: se restan (−3). Resultado: **3^3**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "3^8"
+              },
+              {
+                "key": "b",
+                "label": "3^5"
+              },
+              {
+                "key": "c",
+                "label": "3^9"
+              },
+              {
+                "key": "d",
+                "label": "3^3",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "semejanza-y-sucesiones",
+      "title": "Semejanza y sucesiones",
+      "lessons": [
+        {
+          "key": "semejanza-de-triangulos",
+          "title": "Triángulos semejantes",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "semejanza-de-triangulos-1",
+              "stem": "Un poste de 1 m proyecta una sombra de 5 m. A la misma hora, un edificio proyecta una sombra de 40 m. ¿Cuánto mide el edificio?",
+              "explanation": "Triángulos semejantes: 1/5 = h/40 → h = **8 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0.01,
+              "unit": "m"
+            },
+            {
+              "key": "semejanza-de-triangulos-2",
+              "stem": "Un poste de 2 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 24 m. ¿Cuánto mide el edificio?",
+              "explanation": "Triángulos semejantes: 2/3 = h/24 → h = **16 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 16,
+              "tolerance": 0.01,
+              "unit": "m"
+            },
+            {
+              "key": "semejanza-de-triangulos-3",
+              "stem": "Un poste de 1 m proyecta una sombra de 6 m. A la misma hora, un edificio proyecta una sombra de 24 m. ¿Cuánto mide el edificio?",
+              "explanation": "Triángulos semejantes: 1/6 = h/24 → h = **4 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0.01,
+              "unit": "m"
+            },
+            {
+              "key": "semejanza-de-triangulos-4",
+              "stem": "Un poste de 1 m proyecta una sombra de 6 m. A la misma hora, un edificio proyecta una sombra de 36 m. ¿Cuánto mide el edificio?",
+              "explanation": "Triángulos semejantes: 1/6 = h/36 → h = **6 m**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0.01,
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "key": "sucesiones",
+          "title": "Sucesiones",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "sucesiones-1",
+              "stem": "En la sucesión 6, 0, -6, -12, … ¿cuál es el término 22?",
+              "explanation": "aₙ = a₁ + (n − 1)d = 6 + 21·(-6) = **-120**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -120,
+              "tolerance": 0
+            },
+            {
+              "key": "sucesiones-2",
+              "stem": "En la sucesión 1, 2, 4, … ¿cuál es el término 6?",
+              "explanation": "aₙ = a₁·rⁿ⁻¹ = 1·2^5 = **32**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 32,
+              "tolerance": 0
+            },
+            {
+              "key": "sucesiones-3",
+              "stem": "En la sucesión 6, 0, -6, -12, … ¿cuál es el término 36?",
+              "explanation": "aₙ = a₁ + (n − 1)d = 6 + 35·(-6) = **-204**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": -204,
+              "tolerance": 0
+            },
+            {
+              "key": "sucesiones-4",
+              "stem": "En la sucesión 5, 10, 20, … ¿cuál es el término 7?",
+              "explanation": "aₙ = a₁·rⁿ⁻¹ = 5·2^6 = **320**.",
+              "difficulty": 4,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 320,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Semejanza y sucesiones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "semejanza-y-sucesiones-r1",
+            "stem": "Un poste de 1 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 9 m. ¿Cuánto mide el edificio?",
+            "explanation": "Triángulos semejantes: 1/3 = h/9 → h = **3 m**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 3,
+            "tolerance": 0.01,
+            "unit": "m"
+          },
+          {
+            "key": "semejanza-y-sucesiones-r2",
+            "stem": "En la sucesión 2, 6, 10, 14, … ¿cuál es el término 16?",
+            "explanation": "aₙ = a₁ + (n − 1)d = 2 + 15·(4) = **62**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 62,
+            "tolerance": 0
+          },
+          {
+            "key": "semejanza-y-sucesiones-r3",
+            "stem": "En la sucesión 4, 12, 36, … ¿cuál es el término 6?",
+            "explanation": "aₙ = a₁·rⁿ⁻¹ = 4·3^5 = **972**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 972,
+            "tolerance": 0
+          },
+          {
+            "key": "semejanza-y-sucesiones-r4",
+            "stem": "Un poste de 1 m proyecta una sombra de 3 m. A la misma hora, un edificio proyecta una sombra de 12 m. ¿Cuánto mide el edificio?",
+            "explanation": "Triángulos semejantes: 1/3 = h/12 → h = **4 m**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 4,
+            "tolerance": 0.01,
+            "unit": "m"
+          },
+          {
+            "key": "semejanza-y-sucesiones-r5",
+            "stem": "En la sucesión 5, 2, -1, -4, … ¿cuál es el término 15?",
+            "explanation": "aₙ = a₁ + (n − 1)d = 5 + 14·(-3) = **-37**.",
+            "difficulty": 5,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": -37,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "probabilidad",
+      "title": "Probabilidad",
+      "lessons": [
+        {
+          "key": "eventos",
+          "title": "Eventos y probabilidad",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "eventos-1",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número mayor que 4?",
+              "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/3",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "1/2"
+                },
+                {
+                  "key": "c",
+                  "label": "2/3"
+                }
+              ]
+            },
+            {
+              "key": "eventos-2",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un 6?",
+              "explanation": "Casos favorables: 1 de 6. P = 1/6 = **1/6**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/2"
+                },
+                {
+                  "key": "b",
+                  "label": "5/6"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "1/3"
+                }
+              ]
+            },
+            {
+              "key": "eventos-3",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número primo?",
+              "explanation": "Casos favorables: 3 de 6. P = 3/6 = **1/2**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/2",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "2/3"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6"
+                }
+              ]
+            },
+            {
+              "key": "eventos-4",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número menor que 3?",
+              "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2/3"
+                },
+                {
+                  "key": "b",
+                  "label": "1/3",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "1/2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tablas-de-contingencia",
+          "title": "Tablas de doble entrada",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "tablas-de-contingencia-1",
+              "stem": "En un colegio: hombres que practican deporte 10, hombres que no 16, mujeres que practican deporte 5, mujeres que no 13. Si se elige una persona que practica deporte, ¿cuál es la probabilidad de que sea mujer?",
+              "explanation": "P(mujer | deporte) = mujeres que practican / total que practican = 5/15 = **1/3**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/3",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "5/44"
+                },
+                {
+                  "key": "c",
+                  "label": "5/18"
+                },
+                {
+                  "key": "d",
+                  "label": "2/3"
+                }
+              ]
+            },
+            {
+              "key": "tablas-de-contingencia-2",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número par?",
+              "explanation": "Casos favorables: 3 de 6. P = 3/6 = **1/2**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/2",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "2/3"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6"
+                }
+              ]
+            },
+            {
+              "key": "tablas-de-contingencia-3",
+              "stem": "En un colegio: hombres que practican deporte 9, hombres que no 14, mujeres que practican deporte 5, mujeres que no 6. Si se elige una persona que practica deporte, ¿cuál es la probabilidad de que sea mujer?",
+              "explanation": "P(mujer | deporte) = mujeres que practican / total que practican = 5/14 = **5/14**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "5/34"
+                },
+                {
+                  "key": "b",
+                  "label": "5/14",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "5/11"
+                },
+                {
+                  "key": "d",
+                  "label": "9/14"
+                }
+              ]
+            },
+            {
+              "key": "tablas-de-contingencia-4",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un 6?",
+              "explanation": "Casos favorables: 1 de 6. P = 1/6 = **1/6**.",
+              "difficulty": 4,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/2"
+                },
+                {
+                  "key": "b",
+                  "label": "5/6"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "1/3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Probabilidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "probabilidad-r1",
+            "stem": "En un colegio: hombres que practican deporte 9, hombres que no 15, mujeres que practican deporte 10, mujeres que no 13. Si se elige una persona que practica deporte, ¿cuál es la probabilidad de que sea mujer?",
+            "explanation": "P(mujer | deporte) = mujeres que practican / total que practican = 10/19 = **10/19**.",
+            "difficulty": 4,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "10/19",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "9/19"
+              },
+              {
+                "key": "c",
+                "label": "10/23"
+              },
+              {
+                "key": "d",
+                "label": "10/47"
+              }
+            ]
+          },
+          {
+            "key": "probabilidad-r2",
+            "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un múltiplo de 3?",
+            "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+            "difficulty": 4,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "2/3"
+              },
+              {
+                "key": "b",
+                "label": "1/3",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "1/2"
+              }
+            ]
+          },
+          {
+            "key": "probabilidad-r3",
+            "stem": "En un colegio: hombres que practican deporte 17, hombres que no 7, mujeres que practican deporte 11, mujeres que no 17. Si se elige una persona que practica deporte, ¿cuál es la probabilidad de que sea mujer?",
+            "explanation": "P(mujer | deporte) = mujeres que practican / total que practican = 11/28 = **11/28**.",
+            "difficulty": 4,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "11/52"
+              },
+              {
+                "key": "b",
+                "label": "17/28"
+              },
+              {
+                "key": "c",
+                "label": "11/28",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "probabilidad-r4",
+            "stem": "En un colegio: hombres que practican deporte 6, hombres que no 20, mujeres que practican deporte 12, mujeres que no 8. Si se elige una persona que practica deporte, ¿cuál es la probabilidad de que sea mujer?",
+            "explanation": "P(mujer | deporte) = mujeres que practican / total que practican = 12/18 = **2/3**.",
+            "difficulty": 5,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1/3"
+              },
+              {
+                "key": "b",
+                "label": "3/5"
+              },
+              {
+                "key": "c",
+                "label": "6/23"
+              },
+              {
+                "key": "d",
+                "label": "2/3",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "probabilidad-r5",
+            "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número menor que 3?",
+            "explanation": "Casos favorables: 2 de 6. P = 2/6 = **1/3**.",
+            "difficulty": 5,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1/3",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "1/2"
+              },
+              {
+                "key": "c",
+                "label": "2/3"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 9.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Cuál es la pendiente de la recta que pasa por (−1, 3) y (3, −9)?",
+        "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (-9 − 3)/(3 − -1) = **-3**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": -3,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Si f(x) = -3x − 7, ¿cuánto es f(7)?",
+        "explanation": "f(7) = -3(7) − 7 = **-28**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": -28,
+        "tolerance": 0
+      },
+      {
+        "key": "final-3",
+        "stem": "Un taxi cobra $6.000 de arranque más $1.900 por kilómetro. ¿Cuánto cuesta un viaje de 5 km?",
+        "explanation": "C(d) = 6.000 + 1.900·d → C(5) = **$15.500**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 15500,
+        "tolerance": 0,
+        "unit": "pesos"
+      },
+      {
+        "key": "final-4",
+        "stem": "Resuelve el sistema y da el valor de y:\n\n3x + y = -3\n\n3x − 4y = -33",
+        "explanation": "Por sustitución o eliminación: x = -3, y = 6. Respuesta: **6**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 6,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "Resuelve x² + 9x + 18 = 0 y escribe la solución **mayor**.",
+        "explanation": "Factorizando: (x + 6)(x + 3) = 0 → x = -6 o x = -3. Mayor: **-3**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": -3,
+        "tolerance": 0
+      },
+      {
+        "key": "final-6",
+        "stem": "Simplifica: 3^2 · 3^3 ÷ 3^4",
+        "explanation": "Producto: se suman exponentes (2+3); cociente: se restan (−4). Resultado: **3^1**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "3^1",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "3^3"
+          },
+          {
+            "key": "c",
+            "label": "3^9"
+          },
+          {
+            "key": "d",
+            "label": "3^6"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Un poste de 1 m proyecta una sombra de 2 m. A la misma hora, un edificio proyecta una sombra de 14 m. ¿Cuánto mide el edificio?",
+        "explanation": "Triángulos semejantes: 1/2 = h/14 → h = **7 m**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 7,
+        "tolerance": 0.01,
+        "unit": "m"
+      },
+      {
+        "key": "final-8",
+        "stem": "En la sucesión 20, 23, 26, 29, … ¿cuál es el término 40?",
+        "explanation": "aₙ = a₁ + (n − 1)d = 20 + 39·(3) = **137**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 137,
+        "tolerance": 0
+      },
+      {
+        "key": "final-9",
+        "stem": "En la sucesión 1, 3, 9, … ¿cuál es el término 7?",
+        "explanation": "aₙ = a₁·rⁿ⁻¹ = 1·3^6 = **729**.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 729,
+        "tolerance": 0
+      },
+      {
+        "key": "final-10",
+        "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número par?",
+        "explanation": "Casos favorables: 3 de 6. P = 3/6 = **1/2**.",
+        "difficulty": 5,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "2/3"
+          },
+          {
+            "key": "b",
+            "label": "1/6"
+          },
+          {
+            "key": "c",
+            "label": "1/2",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "En un colegio: hombres que practican deporte 17, hombres que no 16, mujeres que practican deporte 16, mujeres que no 13. Si se elige una persona que practica deporte, ¿cuál es la probabilidad de que sea mujer?",
+        "explanation": "P(mujer | deporte) = mujeres que practican / total que practican = 16/33 = **16/33**.",
+        "difficulty": 5,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "8/31"
+          },
+          {
+            "key": "b",
+            "label": "16/29"
+          },
+          {
+            "key": "c",
+            "label": "17/33"
+          },
+          {
+            "key": "d",
+            "label": "16/33",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Calcula √81.",
+        "explanation": "√81 = **9**, porque 9² = 81.",
+        "difficulty": 5,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 9,
+        "tolerance": 0
+      },
+      {
+        "key": "final-13",
+        "stem": "Si la pendiente de una recta es negativa, la recta baja de izquierda a derecha.",
+        "explanation": "m < 0 significa que y **disminuye** cuando x aumenta: la recta baja.",
+        "difficulty": 5,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-14",
+        "stem": "Una ecuación cuadrática tiene discriminante b² − 4ac = −16. ¿Qué se puede concluir?",
+        "explanation": "Con discriminante negativo, √(b² − 4ac) no es real: **no hay soluciones reales**.",
+        "difficulty": 5,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Su solución es x = −16"
+          },
+          {
+            "key": "b",
+            "label": "Tiene una sola solución real"
+          },
+          {
+            "key": "c",
+            "label": "Tiene dos soluciones reales"
+          },
+          {
+            "key": "d",
+            "label": "No tiene soluciones reales",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

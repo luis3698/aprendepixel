@@ -1,0 +1,830 @@
+{
+  "slug": "lectura-1",
+  "title": "Lectura 1.º: Leo mis primeras historias",
+  "summary": "Sílabas, palabras, oraciones con mayúscula y punto, y cuentos cortos para empezar a leer en 1.º.",
+  "description": "Un curso para **1.º** con palabras de la casa y del campo, oraciones cortas y cuentos sencillos. Aprenderás a unir sílabas, a escribir oraciones con mayúscula y punto, y a contar quién hizo qué en una historia.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **1.º**. Tiene 33 actividades.",
+  "area": "lectura",
+  "grades": [
+    1
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-1"
+  ],
+  "prerequisites": [],
+  "objectives": [
+    "Unir sílabas para leer palabras.",
+    "Leer oraciones cortas y reconocer la mayúscula y el punto.",
+    "Identificar personajes y hechos de un cuento corto.",
+    "Ordenar los sucesos de una historia."
+  ],
+  "glossary": [
+    {
+      "term": "sílaba",
+      "definition": "Cada golpe de voz de una palabra: ca-sa tiene 2 sílabas."
+    },
+    {
+      "term": "oración",
+      "definition": "Grupo de palabras que dice algo completo; empieza con mayúscula y termina en punto."
+    },
+    {
+      "term": "personaje",
+      "definition": "Quien participa en una historia."
+    }
+  ],
+  "modules": [
+    {
+      "key": "silabas-y-palabras",
+      "title": "Sílabas y palabras",
+      "lessons": [
+        {
+          "key": "unimos-silabas",
+          "title": "Unimos sílabas",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "unimos-silabas-1",
+              "stem": "¿Qué palabra se forma con **pa** + **to**?",
+              "explanation": "**pa** + **to** = **pato**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "topa"
+                },
+                {
+                  "key": "b",
+                  "label": "paso"
+                },
+                {
+                  "key": "c",
+                  "label": "pato",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "unimos-silabas-2",
+              "stem": "¿Cuántas sílabas tiene la palabra **mariposa**?",
+              "explanation": "ma – ri – po – sa: **4** sílabas.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2"
+                },
+                {
+                  "key": "b",
+                  "label": "3"
+                },
+                {
+                  "key": "c",
+                  "label": "4",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "unimos-silabas-3",
+              "stem": "Une las sílabas y escribe la palabra: **lu** + **na**",
+              "explanation": "**lu** + **na** = **luna**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "short_text",
+              "accepted": [
+                "luna"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "palabras-y-dibujos",
+          "title": "Palabras de mi casa",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "palabras-y-dibujos-1",
+              "stem": "Une cada palabra con lo que es.",
+              "explanation": "Leer es entender: el vaso es para tomar agua, la cama para dormir y la mesa para poner la comida.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "vaso",
+                  "right": "sirve para tomar agua"
+                },
+                {
+                  "key": "p2",
+                  "left": "cama",
+                  "right": "sirve para dormir"
+                },
+                {
+                  "key": "p3",
+                  "left": "mesa",
+                  "right": "sirve para comer encima"
+                }
+              ]
+            },
+            {
+              "key": "palabras-y-dibujos-2",
+              "stem": "¿Cuál palabra empieza igual que **gato**?",
+              "explanation": "**Ga**to y **ga**llina empiezan con la sílaba **ga**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "mesa"
+                },
+                {
+                  "key": "b",
+                  "label": "pato"
+                },
+                {
+                  "key": "c",
+                  "label": "gallina",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "palabras-y-dibujos-3",
+              "stem": "¿Qué palabra está bien escrita?",
+              "explanation": "El animal que ladra se escribe **perro**, con rr.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "pero"
+                },
+                {
+                  "key": "b",
+                  "label": "perrro"
+                },
+                {
+                  "key": "c",
+                  "label": "perro",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Sílabas y palabras",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "silabas-y-palabras-r1",
+            "stem": "¿Qué palabra se forma con **me** + **sa**?",
+            "explanation": "**me** + **sa** = **mesa**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "sama"
+              },
+              {
+                "key": "b",
+                "label": "masa"
+              },
+              {
+                "key": "c",
+                "label": "mesa",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "silabas-y-palabras-r2",
+            "stem": "¿Cuántas sílabas tiene **sol**?",
+            "explanation": "**sol** se dice de un solo golpe de voz: 1 sílaba.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "2"
+              },
+              {
+                "key": "b",
+                "label": "1",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "3"
+              }
+            ]
+          },
+          {
+            "key": "silabas-y-palabras-r3",
+            "stem": "Escribe la palabra que se forma con **ga** + **to**.",
+            "explanation": "**ga** + **to** = **gato**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "short_text",
+            "accepted": [
+              "gato"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "oraciones",
+      "title": "Oraciones",
+      "lessons": [
+        {
+          "key": "leer-oraciones",
+          "title": "Leemos oraciones",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "leer-oraciones-1",
+              "stem": "¿Cuál está escrita como una oración?",
+              "explanation": "Empieza con **mayúscula**, tiene las palabras en orden y termina con **punto**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La vaca da leche.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "la vaca da leche"
+                },
+                {
+                  "key": "c",
+                  "label": "vaca La leche da."
+                }
+              ]
+            },
+            {
+              "key": "leer-oraciones-2",
+              "stem": "Ordena las palabras para formar una oración.",
+              "explanation": "La oración es: **El niño juega fútbol.**",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "El"
+                },
+                {
+                  "key": "i2",
+                  "label": "niño"
+                },
+                {
+                  "key": "i3",
+                  "label": "juega"
+                },
+                {
+                  "key": "i4",
+                  "label": "fútbol."
+                }
+              ]
+            },
+            {
+              "key": "leer-oraciones-3",
+              "stem": "La oración \"Ana tiene un loro.\" empieza con mayúscula.",
+              "explanation": "Empieza con **A** mayúscula y termina con punto.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "entender-oraciones",
+          "title": "¿Qué dice la oración?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "entender-oraciones-1",
+              "stem": "Lee: \"Sara riega las flores del patio.\" ¿Quién riega las flores?",
+              "explanation": "La oración dice que **Sara** riega las flores.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "el patio"
+                },
+                {
+                  "key": "b",
+                  "label": "las flores"
+                },
+                {
+                  "key": "c",
+                  "label": "Sara",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "entender-oraciones-2",
+              "stem": "Lee: \"El bus llega a las siete.\" ¿Qué llega?",
+              "explanation": "Lo que llega es **el bus**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La escuela"
+                },
+                {
+                  "key": "b",
+                  "label": "Las siete"
+                },
+                {
+                  "key": "c",
+                  "label": "El bus",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "entender-oraciones-3",
+              "stem": "Lee: \"Los pájaros cantan en el árbol.\" ¿Dónde cantan?",
+              "explanation": "Cantan **en el árbol**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En la casa"
+                },
+                {
+                  "key": "b",
+                  "label": "En el río"
+                },
+                {
+                  "key": "c",
+                  "label": "En el árbol",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Oraciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "oraciones-r1",
+            "stem": "¿Qué le falta a la oración \"mi papá cocina arroz.\"?",
+            "explanation": "Una oración empieza con **mayúscula**: \"Mi papá cocina arroz.\"",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El punto final"
+              },
+              {
+                "key": "b",
+                "label": "La mayúscula al inicio",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Nada, está completa"
+              }
+            ]
+          },
+          {
+            "key": "oraciones-r2",
+            "stem": "Lee: \"Tomás pinta un barco azul.\" ¿De qué color es el barco?",
+            "explanation": "El texto dice que el barco es **azul**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Azul",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Rojo"
+              },
+              {
+                "key": "c",
+                "label": "Verde"
+              }
+            ]
+          },
+          {
+            "key": "oraciones-r3",
+            "stem": "Ordena para formar la oración.",
+            "explanation": "**La luna brilla de noche.**",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "La"
+              },
+              {
+                "key": "i2",
+                "label": "luna"
+              },
+              {
+                "key": "i3",
+                "label": "brilla"
+              },
+              {
+                "key": "i4",
+                "label": "de"
+              },
+              {
+                "key": "i5",
+                "label": "noche."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "cuentos-cortos",
+      "title": "Cuentos cortos",
+      "lessons": [
+        {
+          "key": "personajes",
+          "title": "¿Quién está en el cuento?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "personajes-1",
+              "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\n¿Qué animal es Pirulo?",
+              "explanation": "El cuento dice: \"Pirulo es un **gato** gris\".",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un gato",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un pájaro"
+                },
+                {
+                  "key": "c",
+                  "label": "Un perro"
+                }
+              ]
+            },
+            {
+              "key": "personajes-2",
+              "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\n¿Quién ayudó a Pirulo?",
+              "explanation": "**Ana** trajo una escalera y lo bajó.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ana",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Su mamá"
+                },
+                {
+                  "key": "c",
+                  "label": "Un vecino"
+                }
+              ]
+            },
+            {
+              "key": "personajes-3",
+              "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\nPirulo vive en una ciudad.",
+              "explanation": "El cuento dice que vive en una **finca**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "que-paso",
+          "title": "¿Qué pasó primero?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "que-paso-1",
+              "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\nOrdena lo que pasó.",
+              "explanation": "Primero subió al árbol, luego Ana trajo la escalera y al final Pirulo le dio un beso.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Pirulo subió a un árbol."
+                },
+                {
+                  "key": "i2",
+                  "label": "Ana trajo una escalera."
+                },
+                {
+                  "key": "i3",
+                  "label": "Pirulo le dio un beso a Ana."
+                }
+              ]
+            },
+            {
+              "key": "que-paso-2",
+              "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\n¿Cuál fue el problema del cuento?",
+              "explanation": "El problema es que **Pirulo no podía bajar** del árbol.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Pirulo tenía hambre."
+                },
+                {
+                  "key": "b",
+                  "label": "Pirulo no podía bajar del árbol.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ana perdió la escalera."
+                }
+              ]
+            },
+            {
+              "key": "que-paso-3",
+              "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\n¿Cómo se sintió Pirulo al final?",
+              "explanation": "Le dio un beso a Ana: estaba **agradecido**.",
+              "difficulty": 1,
+              "competency": "LC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Agradecido",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Triste"
+                },
+                {
+                  "key": "c",
+                  "label": "Enojado"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Cuentos cortos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "cuentos-cortos-r1",
+            "stem": "En un cuento, ¿cómo se llaman quienes viven la historia?",
+            "explanation": "Quienes viven la historia son los **personajes**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Personajes",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Dibujos"
+              },
+              {
+                "key": "c",
+                "label": "Títulos"
+              }
+            ]
+          },
+          {
+            "key": "cuentos-cortos-r2",
+            "stem": "Ordena las partes de un cuento.",
+            "explanation": "Un cuento tiene **inicio**, **problema** y **final**.",
+            "difficulty": 1,
+            "competency": "LC-1",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "Inicio"
+              },
+              {
+                "key": "i2",
+                "label": "Problema"
+              },
+              {
+                "key": "i3",
+                "label": "Final"
+              }
+            ]
+          },
+          {
+            "key": "cuentos-cortos-r3",
+            "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\n¿Dónde se subió Pirulo?",
+            "explanation": "Pirulo **subió a un árbol**.",
+            "difficulty": 2,
+            "competency": "LC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Al techo"
+              },
+              {
+                "key": "b",
+                "label": "A un árbol",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "A una silla"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 1.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué palabra se forma con **ca** + **ba** + **llo**?",
+        "explanation": "**ca** + **ba** + **llo** = **caballo**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "callabo"
+          },
+          {
+            "key": "b",
+            "label": "bacallo"
+          },
+          {
+            "key": "c",
+            "label": "caballo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cuál es una oración bien escrita?",
+        "explanation": "Tiene **mayúscula**, orden y **punto**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "el río es largo"
+          },
+          {
+            "key": "b",
+            "label": "El río es largo.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Río el largo es."
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Lee: \"Pedro come pan con queso.\" ¿Qué come Pedro?",
+        "explanation": "Pedro come **pan con queso**.",
+        "difficulty": 1,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pan con queso",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Una fruta"
+          },
+          {
+            "key": "c",
+            "label": "Arroz"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Las oraciones terminan con un punto.",
+        "explanation": "Sí: al final de una oración va un **punto**.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-5",
+        "stem": "> **El gato Pirulo**\n>\n> Pirulo es un gato gris. Vive en una finca con Ana. Un día, Pirulo subió a un árbol y no podía bajar. Ana trajo una escalera y lo bajó. Pirulo le dio un beso con su nariz fría.\n\n¿Cómo es Pirulo?",
+        "explanation": "El cuento dice que es un gato **gris**.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gris",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Negro"
+          },
+          {
+            "key": "c",
+            "label": "Blanco"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué parte del cuento cuenta cómo se solucionó el problema?",
+        "explanation": "El problema se resuelve en el **final**.",
+        "difficulty": 2,
+        "competency": "LC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El título"
+          },
+          {
+            "key": "b",
+            "label": "El final",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El inicio"
+          }
+        ]
+      }
+    ]
+  }
+}

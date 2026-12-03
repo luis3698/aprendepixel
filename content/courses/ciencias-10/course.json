@@ -1,0 +1,1676 @@
+{
+  "slug": "ciencias-10",
+  "title": "Ciencias Naturales 10.º: Gases, soluciones, energía y la célula",
+  "summary": "Leyes de los gases, soluciones y concentración, nomenclatura inorgánica, trabajo, energía y potencia, metabolismo y enzimas, mitosis y meiosis para 10.º.",
+  "description": "Un curso para **10.º** que profundiza en **química** (gases, soluciones y compuestos inorgánicos), **física** (trabajo, energía y potencia) y **biología celular** (enzimas, metabolismo y división celular), con práctica de interpretación de datos experimentales.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **10.º**. Tiene 85 actividades.",
+  "area": "ciencias",
+  "grades": [
+    10
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-9"
+  ],
+  "objectives": [
+    "Aplicar las leyes de Boyle, Charles y la ecuación de los gases ideales.",
+    "Calcular concentraciones de soluciones.",
+    "Clasificar compuestos inorgánicos (óxidos, ácidos, bases y sales).",
+    "Calcular trabajo, energía y potencia.",
+    "Explicar el papel de las enzimas y diferenciar mitosis y meiosis."
+  ],
+  "glossary": [
+    {
+      "term": "soluto",
+      "definition": "Sustancia que se disuelve (en menor cantidad) en una solución."
+    },
+    {
+      "term": "pH",
+      "definition": "Escala de 0 a 14 que mide la acidez (menor de 7) o basicidad (mayor de 7)."
+    },
+    {
+      "term": "trabajo",
+      "definition": "Energía transferida cuando una fuerza mueve un cuerpo: W = F · d."
+    },
+    {
+      "term": "enzima",
+      "definition": "Proteína que acelera reacciones químicas en los seres vivos."
+    }
+  ],
+  "modules": [
+    {
+      "key": "gases",
+      "title": "Los gases",
+      "lessons": [
+        {
+          "key": "leyes-de-los-gases",
+          "title": "Leyes de Boyle y Charles",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "leyes-de-los-gases-1",
+              "stem": "Un gas ocupa 6 L a 1 atm. Si la presión sube a 3 atm (T constante), ¿qué volumen ocupa?",
+              "explanation": "Boyle: 6 × 1 = 3 × V₂ → V₂ = **2 L**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0,
+              "unit": "L"
+            },
+            {
+              "key": "leyes-de-los-gases-2",
+              "stem": "Un gas ocupa 4 L a 200 K. Si se calienta a 400 K a presión constante, ¿qué volumen ocupa?",
+              "explanation": "Charles: 4/200 = V₂/400 → V₂ = **8 L**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 8,
+              "tolerance": 0,
+              "unit": "L"
+            },
+            {
+              "key": "leyes-de-los-gases-3",
+              "stem": "¿A cuántos kelvin equivalen 27 °C?",
+              "explanation": "27 + 273 = **300 K**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 300,
+              "tolerance": 0,
+              "unit": "K"
+            },
+            {
+              "key": "leyes-de-los-gases-4",
+              "stem": "¿Por qué una bomba inflada se encoge en el congelador?",
+              "explanation": "Es la **ley de Charles**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Al bajar la temperatura, baja el volumen del gas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El gas se escapa siempre"
+                },
+                {
+                  "key": "c",
+                  "label": "La bomba se derrite"
+                }
+              ]
+            },
+            {
+              "key": "leyes-de-los-gases-5",
+              "stem": "Según la ley de Boyle, a temperatura constante, presión y volumen son inversamente proporcionales.",
+              "explanation": "Si uno sube, el otro **baja**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "gases-ideales",
+          "title": "Ecuación de los gases ideales",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "gases-ideales-1",
+              "stem": "¿Qué volumen ocupa 1 mol de gas en condiciones normales (0 °C y 1 atm)? (redondea a una cifra decimal)",
+              "explanation": "V = 0,082 × 273 ≈ **22,4 L**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 22.4,
+              "tolerance": 0.1,
+              "unit": "L"
+            },
+            {
+              "key": "gases-ideales-2",
+              "stem": "¿Cuántos moles de gas hay en 44,8 L en condiciones normales?",
+              "explanation": "44,8 / 22,4 = **2 mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0,
+              "unit": "mol"
+            },
+            {
+              "key": "gases-ideales-3",
+              "stem": "Según la teoría cinética, ¿qué produce la presión de un gas?",
+              "explanation": "Los **choques** de las partículas.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El color del gas"
+                },
+                {
+                  "key": "b",
+                  "label": "La masa del recipiente"
+                },
+                {
+                  "key": "c",
+                  "label": "Los choques de las partículas contra las paredes",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "gases-ideales-4",
+              "stem": "¿En qué unidad debe estar la temperatura en PV = nRT?",
+              "explanation": "Siempre en **kelvin**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Fahrenheit"
+                },
+                {
+                  "key": "b",
+                  "label": "Grados Celsius"
+                },
+                {
+                  "key": "c",
+                  "label": "Kelvin",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "gases-ideales-5",
+              "stem": "Al calentar un gas en un recipiente cerrado, aumenta su presión.",
+              "explanation": "Es la **ley de Gay-Lussac**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Los gases",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "gases-r1",
+            "stem": "Un gas a 2 atm ocupa 10 L. ¿Qué volumen ocupa a 5 atm (T constante)?",
+            "explanation": "2 × 10 = 5 × V₂ → **4 L**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 4,
+            "tolerance": 0,
+            "unit": "L"
+          },
+          {
+            "key": "gases-r2",
+            "stem": "¿A cuántos °C equivalen 373 K?",
+            "explanation": "373 − 273 = **100 °C**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 100,
+            "tolerance": 0,
+            "unit": "°C"
+          },
+          {
+            "key": "gases-r3",
+            "stem": "¿Qué ley relaciona volumen y temperatura a presión constante?",
+            "explanation": "La **ley de Charles**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ley de Boyle"
+              },
+              {
+                "key": "b",
+                "label": "Ley de Charles",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Ley de Ohm"
+              }
+            ]
+          },
+          {
+            "key": "gases-r4",
+            "stem": "El cero absoluto corresponde a 0 K (−273 °C).",
+            "explanation": "Es la temperatura **más baja posible**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "soluciones",
+      "title": "Soluciones",
+      "lessons": [
+        {
+          "key": "concentracion",
+          "title": "Concentración de soluciones",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "concentracion-1",
+              "stem": "Se disuelven 15 g de azúcar en agua hasta tener 300 g de solución. ¿Cuál es el % m/m?",
+              "explanation": "(15 / 300) × 100 = **5 %**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 5,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            {
+              "key": "concentracion-2",
+              "stem": "¿Cuál es la molaridad de una solución con 2 mol de soluto en 4 L?",
+              "explanation": "M = 2 / 4 = **0,5 M**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 0.5,
+              "tolerance": 0.001,
+              "unit": "M"
+            },
+            {
+              "key": "concentracion-3",
+              "stem": "¿Cuántos moles de soluto hay en 3 L de una solución 2 M?",
+              "explanation": "n = M × V = 2 × 3 = **6 mol**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0,
+              "unit": "mol"
+            },
+            {
+              "key": "concentracion-4",
+              "stem": "En una solución de sal en agua, ¿cuál es el solvente?",
+              "explanation": "El **agua**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La sal"
+                },
+                {
+                  "key": "b",
+                  "label": "Ninguno"
+                },
+                {
+                  "key": "c",
+                  "label": "El agua",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "concentracion-5",
+              "stem": "Si se agrega más solvente a una solución, su concentración disminuye.",
+              "explanation": "Se **diluye**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "acidos-y-bases",
+          "title": "Ácidos, bases y pH",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "acidos-y-bases-1",
+              "stem": "¿Qué pH tiene el agua pura?",
+              "explanation": "Es **neutra**: pH 7.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "7",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "14"
+                },
+                {
+                  "key": "c",
+                  "label": "1"
+                }
+              ]
+            },
+            {
+              "key": "acidos-y-bases-2",
+              "stem": "El jugo de limón tiene pH 2. ¿Qué tipo de sustancia es?",
+              "explanation": "pH menor que 7: **ácida**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Básica"
+                },
+                {
+                  "key": "b",
+                  "label": "Neutra"
+                },
+                {
+                  "key": "c",
+                  "label": "Ácida",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "acidos-y-bases-3",
+              "stem": "¿Qué se produce en una neutralización?",
+              "explanation": "Ácido + base → **sal + agua**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sal y agua",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un metal"
+                },
+                {
+                  "key": "c",
+                  "label": "Solo gas"
+                }
+              ]
+            },
+            {
+              "key": "acidos-y-bases-4",
+              "stem": "Une cada sustancia con su tipo.",
+              "explanation": "Según su **pH**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Vinagre",
+                  "right": "ácido"
+                },
+                {
+                  "key": "p2",
+                  "left": "Jabón",
+                  "right": "básico"
+                },
+                {
+                  "key": "p3",
+                  "left": "Agua pura",
+                  "right": "neutro"
+                }
+              ]
+            },
+            {
+              "key": "acidos-y-bases-5",
+              "stem": "Un antiácido es una base que neutraliza el exceso de ácido del estómago.",
+              "explanation": "Es una **neutralización**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Soluciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "soluciones-r1",
+            "stem": "¿Cuántos gramos de sal hay en 500 g de una solución al 4 % m/m?",
+            "explanation": "500 × 0,04 = **20 g**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 20,
+            "tolerance": 0,
+            "unit": "g"
+          },
+          {
+            "key": "soluciones-r2",
+            "stem": "Una sustancia tiene pH 12. ¿Qué es?",
+            "explanation": "pH mayor que 7: **básica**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Neutra"
+              },
+              {
+                "key": "b",
+                "label": "Ácida"
+              },
+              {
+                "key": "c",
+                "label": "Básica",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "soluciones-r3",
+            "stem": "¿Qué expresa la molaridad?",
+            "explanation": "**mol/L**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Moles de soluto por litro de solución",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Gramos de solvente"
+              },
+              {
+                "key": "c",
+                "label": "Temperatura de la solución"
+              }
+            ]
+          },
+          {
+            "key": "soluciones-r4",
+            "stem": "El agua se llama \"solvente universal\" porque disuelve muchas sustancias.",
+            "explanation": "Por su **polaridad**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "compuestos-inorganicos",
+      "title": "Compuestos inorgánicos",
+      "lessons": [
+        {
+          "key": "funciones-quimicas",
+          "title": "Funciones químicas inorgánicas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "funciones-quimicas-1",
+              "stem": "¿A qué función química pertenece **NaOH**?",
+              "explanation": "NaOH es un **hidróxido**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hidróxido",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ácido"
+                },
+                {
+                  "key": "c",
+                  "label": "Óxido básico"
+                },
+                {
+                  "key": "d",
+                  "label": "Óxido ácido"
+                }
+              ]
+            },
+            {
+              "key": "funciones-quimicas-2",
+              "stem": "¿A qué función química pertenece **CO₂**?",
+              "explanation": "CO₂ es un **óxido ácido**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sal"
+                },
+                {
+                  "key": "b",
+                  "label": "Ácido"
+                },
+                {
+                  "key": "c",
+                  "label": "Óxido ácido",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Óxido básico"
+                }
+              ]
+            },
+            {
+              "key": "funciones-quimicas-3",
+              "stem": "¿A qué función química pertenece **H₂SO₄**?",
+              "explanation": "H₂SO₄ es un **ácido**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ácido",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Hidróxido"
+                },
+                {
+                  "key": "c",
+                  "label": "Óxido básico"
+                },
+                {
+                  "key": "d",
+                  "label": "Sal"
+                }
+              ]
+            },
+            {
+              "key": "funciones-quimicas-4",
+              "stem": "¿A qué función química pertenece **CaO**?",
+              "explanation": "CaO es un **óxido básico**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Óxido ácido"
+                },
+                {
+                  "key": "b",
+                  "label": "Óxido básico",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Hidróxido"
+                },
+                {
+                  "key": "d",
+                  "label": "Sal"
+                }
+              ]
+            },
+            {
+              "key": "funciones-quimicas-5",
+              "stem": "¿A qué función química pertenece **NaCl**?",
+              "explanation": "NaCl es un **sal**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hidróxido"
+                },
+                {
+                  "key": "b",
+                  "label": "Óxido ácido"
+                },
+                {
+                  "key": "c",
+                  "label": "Ácido"
+                },
+                {
+                  "key": "d",
+                  "label": "Sal",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nomenclatura",
+          "title": "Nomenclatura básica",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "nomenclatura-1",
+              "stem": "¿Cómo se llama el KCl?",
+              "explanation": "Sal binaria: **cloruro de potasio**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Óxido de potasio"
+                },
+                {
+                  "key": "b",
+                  "label": "Cloruro de potasio",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ácido clorhídrico"
+                }
+              ]
+            },
+            {
+              "key": "nomenclatura-2",
+              "stem": "¿Cómo se llama el HCl disuelto en agua?",
+              "explanation": "**Ácido clorhídrico**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cloruro de hidrógeno sólido"
+                },
+                {
+                  "key": "b",
+                  "label": "Hidróxido de cloro"
+                },
+                {
+                  "key": "c",
+                  "label": "Ácido clorhídrico",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "nomenclatura-3",
+              "stem": "¿Qué fórmula corresponde al hidróxido de potasio?",
+              "explanation": "**KOH**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "K₂O"
+                },
+                {
+                  "key": "b",
+                  "label": "KCl"
+                },
+                {
+                  "key": "c",
+                  "label": "KOH",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "nomenclatura-4",
+              "stem": "¿Cuál es la fórmula del amoníaco?",
+              "explanation": "**NH₃**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "H₂O"
+                },
+                {
+                  "key": "b",
+                  "label": "NH₃",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "CH₄"
+                }
+              ]
+            },
+            {
+              "key": "nomenclatura-5",
+              "stem": "El ácido clorhídrico está presente en el jugo gástrico.",
+              "explanation": "Ayuda a la **digestión**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Compuestos inorgánicos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "compuestos-inorganicos-r1",
+            "stem": "¿Qué se forma al combinar un metal con oxígeno?",
+            "explanation": "Un **óxido básico**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un ácido"
+              },
+              {
+                "key": "b",
+                "label": "Un óxido básico",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Una sal"
+              }
+            ]
+          },
+          {
+            "key": "compuestos-inorganicos-r2",
+            "stem": "¿Qué grupo caracteriza a los hidróxidos?",
+            "explanation": "El grupo **OH**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "H al inicio"
+              },
+              {
+                "key": "b",
+                "label": "O₂"
+              },
+              {
+                "key": "c",
+                "label": "OH",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "compuestos-inorganicos-r3",
+            "stem": "¿Qué se forma cuando reaccionan un ácido y un hidróxido?",
+            "explanation": "Es la **neutralización**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Óxido y gas"
+              },
+              {
+                "key": "b",
+                "label": "Sal y agua",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Metal puro"
+              }
+            ]
+          },
+          {
+            "key": "compuestos-inorganicos-r4",
+            "stem": "El CO₂ es un óxido ácido.",
+            "explanation": "No metal (C) + oxígeno.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "trabajo-energia-potencia",
+      "title": "Trabajo, energía y potencia",
+      "lessons": [
+        {
+          "key": "trabajo-y-energia",
+          "title": "Trabajo y energía",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "trabajo-y-energia-1",
+              "stem": "Se empuja una caja con 80 N a lo largo de 5 m. ¿Cuánto trabajo se realiza?",
+              "explanation": "W = 80 × 5 = **400 J**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 400,
+              "tolerance": 0,
+              "unit": "J"
+            },
+            {
+              "key": "trabajo-y-energia-2",
+              "stem": "¿Cuál es la energía cinética de un balón de 2 kg que va a 3 m/s?",
+              "explanation": "Ec = ½ × 2 × 9 = **9 J**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 9,
+              "tolerance": 0,
+              "unit": "J"
+            },
+            {
+              "key": "trabajo-y-energia-3",
+              "stem": "¿Cuál es la energía potencial de una piedra de 5 kg a 10 m de altura? (g = 10 m/s²)",
+              "explanation": "Ep = 5 × 10 × 10 = **500 J**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 500,
+              "tolerance": 0,
+              "unit": "J"
+            },
+            {
+              "key": "trabajo-y-energia-4",
+              "stem": "Una persona carga una maleta caminando en línea recta horizontal. ¿Cuánto trabajo hace la fuerza vertical con que la sostiene?",
+              "explanation": "La fuerza es **perpendicular** al desplazamiento.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mucho"
+                },
+                {
+                  "key": "b",
+                  "label": "Depende del color"
+                },
+                {
+                  "key": "c",
+                  "label": "Cero",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "trabajo-y-energia-5",
+              "stem": "Sin rozamiento, la suma de la energía cinética y potencial se conserva.",
+              "explanation": "Es la **conservación de la energía mecánica**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "potencia",
+          "title": "Potencia y eficiencia",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "potencia-1",
+              "stem": "Un motor realiza 1.200 J de trabajo en 4 s. ¿Cuál es su potencia?",
+              "explanation": "P = 1.200 / 4 = **300 W**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 300,
+              "tolerance": 0,
+              "unit": "W"
+            },
+            {
+              "key": "potencia-2",
+              "stem": "Un horno de 2.000 W funciona 3 horas. ¿Cuántos kWh consume?",
+              "explanation": "2 kW × 3 h = **6 kWh**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0,
+              "unit": "kWh"
+            },
+            {
+              "key": "potencia-3",
+              "stem": "Una máquina recibe 500 J y entrega 400 J útiles. ¿Cuál es su eficiencia?",
+              "explanation": "(400/500) × 100 = **80 %**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "numeric",
+              "value": 80,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            {
+              "key": "potencia-4",
+              "stem": "¿Por qué un bombillo LED es más eficiente que uno incandescente?",
+              "explanation": "Desperdicia **menos calor**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Convierte más energía en luz y menos en calor",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque es más grande"
+                },
+                {
+                  "key": "c",
+                  "label": "Porque usa más energía"
+                }
+              ]
+            },
+            {
+              "key": "potencia-5",
+              "stem": "La potencia se mide en vatios.",
+              "explanation": "1 W = 1 J/s.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Trabajo, energía y potencia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "trabajo-energia-potencia-r1",
+            "stem": "Una grúa sube 1.000 N a 20 m de altura. ¿Qué trabajo realiza?",
+            "explanation": "W = 1.000 × 20 = **20.000 J**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 20000,
+            "tolerance": 0,
+            "unit": "J"
+          },
+          {
+            "key": "trabajo-energia-potencia-r2",
+            "stem": "¿En qué unidad se cobra el consumo de energía eléctrica en las casas?",
+            "explanation": "En **kWh**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Pascal"
+              },
+              {
+                "key": "b",
+                "label": "Kilovatio-hora (kWh)",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Newton"
+              }
+            ]
+          },
+          {
+            "key": "trabajo-energia-potencia-r3",
+            "stem": "¿Cuál es la potencia de un aparato que consume 3.600 J en 60 s?",
+            "explanation": "3.600 / 60 = **60 W**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "numeric",
+            "value": 60,
+            "tolerance": 0,
+            "unit": "W"
+          },
+          {
+            "key": "trabajo-energia-potencia-r4",
+            "stem": "Ninguna máquina real tiene eficiencia del 100 %.",
+            "explanation": "Siempre hay **pérdidas** (calor, rozamiento).",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "biologia-celular",
+      "title": "Enzimas y división celular",
+      "lessons": [
+        {
+          "key": "enzimas-y-metabolismo",
+          "title": "Enzimas y metabolismo",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "enzimas-y-metabolismo-1",
+              "stem": "> Un estudiante midió la velocidad de una enzima digestiva (que funciona en el estómago) a distintos pH:\n>\n> | pH | Velocidad de reacción (unidades) |\n> |---|---|\n> | 1 | 40 |\n> | 2 | 90 |\n> | 4 | 50 |\n> | 7 | 5 |\n\n¿A qué pH funciona mejor la enzima?",
+              "explanation": "Mayor velocidad: **pH 2**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "4"
+                },
+                {
+                  "key": "c",
+                  "label": "7"
+                }
+              ]
+            },
+            {
+              "key": "enzimas-y-metabolismo-2",
+              "stem": "> Un estudiante midió la velocidad de una enzima digestiva (que funciona en el estómago) a distintos pH:\n>\n> | pH | Velocidad de reacción (unidades) |\n> |---|---|\n> | 1 | 40 |\n> | 2 | 90 |\n> | 4 | 50 |\n> | 7 | 5 |\n\n¿Qué se concluye de los datos?",
+              "explanation": "Su óptimo es **ácido**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La enzima funciona mejor en medio neutro"
+                },
+                {
+                  "key": "b",
+                  "label": "La enzima funciona mejor en medio ácido, como el del estómago",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El pH no influye"
+                }
+              ]
+            },
+            {
+              "key": "enzimas-y-metabolismo-3",
+              "stem": "¿Qué es el catabolismo?",
+              "explanation": "Degrada y **libera energía**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Reacciones que degradan moléculas y liberan energía",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La división celular"
+                },
+                {
+                  "key": "c",
+                  "label": "Reacciones que construyen moléculas"
+                }
+              ]
+            },
+            {
+              "key": "enzimas-y-metabolismo-4",
+              "stem": "¿Qué les pasa a muchas enzimas con temperaturas muy altas?",
+              "explanation": "Se **desnaturalizan**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se desnaturalizan y pierden su función",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Funcionan mejor siempre"
+                },
+                {
+                  "key": "c",
+                  "label": "Se multiplican"
+                }
+              ]
+            },
+            {
+              "key": "enzimas-y-metabolismo-5",
+              "stem": "Las enzimas se consumen en las reacciones que aceleran.",
+              "explanation": "Las enzimas **no se gastan**: pueden usarse muchas veces.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "mitosis-y-meiosis",
+          "title": "Mitosis y meiosis",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "mitosis-y-meiosis-1",
+              "stem": "¿Qué tipo de división forma los gametos?",
+              "explanation": "La **meiosis**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Fisión"
+                },
+                {
+                  "key": "b",
+                  "label": "Mitosis"
+                },
+                {
+                  "key": "c",
+                  "label": "Meiosis",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mitosis-y-meiosis-2",
+              "stem": "¿Cuántas células hijas produce la mitosis?",
+              "explanation": "**2** células idénticas.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "4"
+                },
+                {
+                  "key": "b",
+                  "label": "2",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "8"
+                }
+              ]
+            },
+            {
+              "key": "mitosis-y-meiosis-3",
+              "stem": "Ordena las fases de la mitosis.",
+              "explanation": "Ese es el orden de la **mitosis**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Profase"
+                },
+                {
+                  "key": "i2",
+                  "label": "Metafase"
+                },
+                {
+                  "key": "i3",
+                  "label": "Anafase"
+                },
+                {
+                  "key": "i4",
+                  "label": "Telofase"
+                }
+              ]
+            },
+            {
+              "key": "mitosis-y-meiosis-4",
+              "stem": "¿Para qué sirve la mitosis en el cuerpo humano?",
+              "explanation": "Para **crecer y reparar**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Formar óvulos y espermatozoides"
+                },
+                {
+                  "key": "b",
+                  "label": "Crecimiento y reparación de tejidos",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Producir hormonas"
+                }
+              ]
+            },
+            {
+              "key": "mitosis-y-meiosis-5",
+              "stem": "La meiosis reduce a la mitad el número de cromosomas.",
+              "explanation": "De 46 a **23**.",
+              "difficulty": 4,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Enzimas y división celular",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "biologia-celular-r1",
+            "stem": "¿Qué tipo de molécula son las enzimas?",
+            "explanation": "Son **proteínas**.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Minerales"
+              },
+              {
+                "key": "b",
+                "label": "Proteínas",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Lípidos"
+              }
+            ]
+          },
+          {
+            "key": "biologia-celular-r2",
+            "stem": "¿Qué tipo de división tiene una célula de la piel al cicatrizar una herida?",
+            "explanation": "La **mitosis** repara tejidos.",
+            "difficulty": 4,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Meiosis"
+              },
+              {
+                "key": "b",
+                "label": "Ninguna"
+              },
+              {
+                "key": "c",
+                "label": "Mitosis",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "biologia-celular-r3",
+            "stem": "La fotosíntesis es un proceso anabólico.",
+            "explanation": "**Construye** glucosa.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "biologia-celular-r4",
+            "stem": "¿Con qué se relaciona el cáncer?",
+            "explanation": "Una **división descontrolada**.",
+            "difficulty": 5,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Con la meiosis normal"
+              },
+              {
+                "key": "b",
+                "label": "Con una división celular descontrolada",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Con la fotosíntesis"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 10.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Un gas ocupa 12 L a 1 atm. ¿Qué volumen ocupa a 4 atm si la temperatura no cambia?",
+        "explanation": "12 × 1 = 4 × V₂ → **3 L**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 3,
+        "tolerance": 0,
+        "unit": "L"
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cuál es la molaridad de 0,6 mol de soluto en 300 mL de solución?",
+        "explanation": "0,6 / 0,3 = **2 M**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 2,
+        "tolerance": 0,
+        "unit": "M"
+      },
+      {
+        "key": "final-3",
+        "stem": "El vinagre tiene pH 3. ¿Qué tipo de sustancia es?",
+        "explanation": "pH menor que 7: **ácida**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Ácida",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Neutra"
+          },
+          {
+            "key": "c",
+            "label": "Básica"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué función química es el Ca(OH)₂?",
+        "explanation": "Tiene el grupo **OH**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Óxido ácido"
+          },
+          {
+            "key": "b",
+            "label": "Ácido"
+          },
+          {
+            "key": "c",
+            "label": "Hidróxido",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cómo se llama el NaCl?",
+        "explanation": "**Cloruro de sodio**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cloruro de sodio",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Óxido de sodio"
+          },
+          {
+            "key": "c",
+            "label": "Hidróxido de sodio"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Se aplica una fuerza de 25 N a lo largo de 8 m. ¿Qué trabajo se realiza?",
+        "explanation": "25 × 8 = **200 J**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 200,
+        "tolerance": 0,
+        "unit": "J"
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Cuál es la energía cinética de un carro de 1.000 kg que va a 10 m/s?",
+        "explanation": "Ec = ½ × 1.000 × 100 = **50.000 J**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 50000,
+        "tolerance": 0,
+        "unit": "J"
+      },
+      {
+        "key": "final-8",
+        "stem": "Una nevera de 200 W funciona 10 horas. ¿Cuántos kWh consume?",
+        "explanation": "0,2 kW × 10 h = **2 kWh**.",
+        "difficulty": 4,
+        "competency": "CN-2",
+        "type": "numeric",
+        "value": 2,
+        "tolerance": 0,
+        "unit": "kWh"
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué tipo de división celular produce cuatro células con la mitad de cromosomas?",
+        "explanation": "La **meiosis**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Bipartición"
+          },
+          {
+            "key": "b",
+            "label": "Meiosis",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Mitosis"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> Un estudiante midió la velocidad de una enzima digestiva (que funciona en el estómago) a distintos pH:\n>\n> | pH | Velocidad de reacción (unidades) |\n> |---|---|\n> | 1 | 40 |\n> | 2 | 90 |\n> | 4 | 50 |\n> | 7 | 5 |\n\n¿Por qué la enzima casi no funciona a pH 7?",
+        "explanation": "Su óptimo es **ácido** (pH 2).",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque el agua la destruye siempre"
+          },
+          {
+            "key": "b",
+            "label": "Porque no hay sustrato"
+          },
+          {
+            "key": "c",
+            "label": "Está lejos de su pH óptimo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Qué ley de los gases explica que una olla a presión cocine más rápido?",
+        "explanation": "Más presión → **más temperatura**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La ley de Ohm"
+          },
+          {
+            "key": "b",
+            "label": "La ley de Mendel"
+          },
+          {
+            "key": "c",
+            "label": "A mayor presión, mayor temperatura de ebullición (Gay-Lussac)",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Qué se forma en la reacción HCl + NaOH?",
+        "explanation": "Sal y agua: **neutralización**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cl₂ + Na"
+          },
+          {
+            "key": "b",
+            "label": "HNa + ClOH"
+          },
+          {
+            "key": "c",
+            "label": "NaCl + H₂O",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Un aumento de temperatura a presión constante aumenta el volumen de un gas.",
+        "explanation": "Es la **ley de Charles**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-14",
+        "stem": "¿Cuáles son sustancias básicas? (marca todas)",
+        "explanation": "El limón es **ácido**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Jugo de limón"
+          },
+          {
+            "key": "b",
+            "label": "Soda cáustica",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Bicarbonato",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Jabón",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-15",
+        "stem": "Une cada magnitud con su unidad.",
+        "explanation": "Unidades del **Sistema Internacional**.",
+        "difficulty": 5,
+        "competency": "CN-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Trabajo",
+            "right": "julio"
+          },
+          {
+            "key": "p2",
+            "left": "Potencia",
+            "right": "vatio"
+          },
+          {
+            "key": "p3",
+            "left": "Presión",
+            "right": "pascal"
+          }
+        ]
+      }
+    ]
+  }
+}

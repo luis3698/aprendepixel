@@ -124,7 +124,7 @@ export const standaloneTestSchema = z
     description: z.string().trim().min(1),
     minGrade: z.number().int().min(1).max(11),
     maxGrade: z.number().int().min(1).max(11),
-    timeLimitSeconds: z.number().int().positive().max(14_400).optional(),
+    timeLimitSeconds: z.number().int().positive().max(16_200).optional(),
     passingScorePct: z.number().int().min(0).max(100).default(0),
     questions: z.array(questionSchema).min(5),
   })

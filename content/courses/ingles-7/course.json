@@ -1,0 +1,1614 @@
+{
+  "slug": "ingles-7",
+  "title": "Inglés 7.º: Stories, travel and directions",
+  "summary": "Pasado simple (regular, irregular, was/were), viajes y direcciones, comparativos y superlativos, y lectura de relatos en inglés para 7.º (A2).",
+  "description": "Un curso para **7.º** (nivel **A2**) que cuenta experiencias en **pasado**, planea **viajes**, da y entiende **direcciones**, compara lugares con **comparativos y superlativos** y lee relatos cortos para entender lo que pasó.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **7.º**. Tiene 68 actividades.",
+  "area": "ingles",
+  "grades": [
+    7
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [
+    "ingles-6"
+  ],
+  "objectives": [
+    "Narrar hechos pasados con el pasado simple.",
+    "Usar was / were.",
+    "Dar y seguir direcciones.",
+    "Comparar con comparativos y superlativos.",
+    "Comprender relatos cortos en pasado."
+  ],
+  "glossary": [
+    {
+      "term": "yesterday",
+      "definition": "Ayer."
+    },
+    {
+      "term": "last week",
+      "definition": "La semana pasada."
+    },
+    {
+      "term": "turn left",
+      "definition": "Gira a la izquierda."
+    },
+    {
+      "term": "the tallest",
+      "definition": "El más alto."
+    }
+  ],
+  "modules": [
+    {
+      "key": "past-simple",
+      "title": "Pasado simple",
+      "lessons": [
+        {
+          "key": "regular-verbs",
+          "title": "Regular verbs and was / were",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "regular-verbs-1",
+              "stem": "Completa: \"Yesterday I ___ soccer with my cousins.\"",
+              "explanation": "Pasado regular: **played**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "playing"
+                },
+                {
+                  "key": "b",
+                  "label": "played",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "play"
+                }
+              ]
+            },
+            {
+              "key": "regular-verbs-2",
+              "stem": "Completa: \"We ___ at home last night.\"",
+              "explanation": "Con we: **were**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "was"
+                },
+                {
+                  "key": "b",
+                  "label": "are"
+                },
+                {
+                  "key": "c",
+                  "label": "were",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "regular-verbs-3",
+              "stem": "Completa: \"The movie ___ very funny.\"",
+              "explanation": "Con it (the movie): **was**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "were"
+                },
+                {
+                  "key": "b",
+                  "label": "is being"
+                },
+                {
+                  "key": "c",
+                  "label": "was",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "regular-verbs-4",
+              "stem": "¿Cómo se escribe el pasado de **study**?",
+              "explanation": "-y → -ied: **studied**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "studed"
+                },
+                {
+                  "key": "b",
+                  "label": "studied",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "studyed"
+                }
+              ]
+            },
+            {
+              "key": "regular-verbs-5",
+              "stem": "\"Last week\" indica una acción en pasado.",
+              "explanation": "**last week** = la semana pasada.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "irregular-verbs",
+          "title": "Irregular verbs",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "irregular-verbs-1",
+              "stem": "¿Cuál es el pasado de **go**?",
+              "explanation": "El pasado de go es **went**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "ate"
+                },
+                {
+                  "key": "b",
+                  "label": "went",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "bought"
+                }
+              ]
+            },
+            {
+              "key": "irregular-verbs-2",
+              "stem": "¿Cuál es el pasado de **eat**?",
+              "explanation": "El pasado de eat es **ate**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "went"
+                },
+                {
+                  "key": "b",
+                  "label": "ate",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "bought"
+                }
+              ]
+            },
+            {
+              "key": "irregular-verbs-3",
+              "stem": "¿Cuál es el pasado de **buy**?",
+              "explanation": "El pasado de buy es **bought**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "went"
+                },
+                {
+                  "key": "b",
+                  "label": "bought",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "ate"
+                }
+              ]
+            },
+            {
+              "key": "irregular-verbs-4",
+              "stem": "¿Cuál oración está bien?",
+              "explanation": "Con didn't, el verbo va en **forma base**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I didn't see the bus.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "I didn't saw the bus."
+                },
+                {
+                  "key": "c",
+                  "label": "I not saw the bus."
+                }
+              ]
+            },
+            {
+              "key": "irregular-verbs-5",
+              "stem": "Completa: \"___ you go to the party?\"",
+              "explanation": "Pregunta en pasado: **Did**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Do"
+                },
+                {
+                  "key": "b",
+                  "label": "Were"
+                },
+                {
+                  "key": "c",
+                  "label": "Did",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Pasado simple",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "past-simple-r1",
+            "stem": "Completa: \"She ___ a new phone last month.\"",
+            "explanation": "Irregular: **bought**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "bought",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "buys"
+              },
+              {
+                "key": "c",
+                "label": "buyed"
+              }
+            ]
+          },
+          {
+            "key": "past-simple-r2",
+            "stem": "Completa: \"They ___ tired after the trip.\"",
+            "explanation": "Con they: **were**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "were",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "did"
+              },
+              {
+                "key": "c",
+                "label": "was"
+              }
+            ]
+          },
+          {
+            "key": "past-simple-r3",
+            "stem": "¿Cuál es el pasado de **take**?",
+            "explanation": "**took**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "took",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "taked"
+              },
+              {
+                "key": "c",
+                "label": "takes"
+              }
+            ]
+          },
+          {
+            "key": "past-simple-r4",
+            "stem": "\"Did she went?\" es correcto.",
+            "explanation": "Debe ser **Did she go?**",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "travel",
+      "title": "Viajes",
+      "lessons": [
+        {
+          "key": "reading-a-trip",
+          "title": "Reading: a trip",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "reading-a-trip-1",
+              "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nWhere did the family go?",
+              "explanation": "They traveled **to Salento**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "To Leticia"
+                },
+                {
+                  "key": "b",
+                  "label": "To Salento, in Quindío",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "To Cartagena"
+                }
+              ]
+            },
+            {
+              "key": "reading-a-trip-2",
+              "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nHow did they travel?",
+              "explanation": "They went **by bus**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "By boat"
+                },
+                {
+                  "key": "b",
+                  "label": "By bus",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "By plane"
+                }
+              ]
+            },
+            {
+              "key": "reading-a-trip-3",
+              "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nWhat did they see in the Cocora Valley?",
+              "explanation": "The tallest **wax palms**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "The tallest wax palms in the world",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "A volcano"
+                },
+                {
+                  "key": "c",
+                  "label": "The sea"
+                }
+              ]
+            },
+            {
+              "key": "reading-a-trip-4",
+              "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nWhy did they stay in a café?",
+              "explanation": "It **rained** in the afternoon.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Because it was closed"
+                },
+                {
+                  "key": "b",
+                  "label": "Because they were hungry"
+                },
+                {
+                  "key": "c",
+                  "label": "Because it rained",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reading-a-trip-5",
+              "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nThe writer wanted to go back home quickly.",
+              "explanation": "\"I **didn't want** to go back home!\"",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "travel-vocabulary",
+          "title": "Travel vocabulary",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "travel-vocabulary-1",
+              "stem": "Une cada palabra con su significado.",
+              "explanation": "Vocabulario de **viajes**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "suitcase",
+                  "right": "maleta"
+                },
+                {
+                  "key": "p2",
+                  "left": "ticket",
+                  "right": "tiquete"
+                },
+                {
+                  "key": "p3",
+                  "left": "passport",
+                  "right": "pasaporte"
+                }
+              ]
+            },
+            {
+              "key": "travel-vocabulary-2",
+              "stem": "¿Qué significa **to book a hotel**?",
+              "explanation": "**book** (verbo) = reservar.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Leer un libro en el hotel"
+                },
+                {
+                  "key": "b",
+                  "label": "Salir del hotel"
+                },
+                {
+                  "key": "c",
+                  "label": "Reservar un hotel",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "travel-vocabulary-3",
+              "stem": "Where do you take a plane?",
+              "explanation": "At the **airport**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "At the airport",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "At the bus station"
+                },
+                {
+                  "key": "c",
+                  "label": "At the bakery"
+                }
+              ]
+            },
+            {
+              "key": "travel-vocabulary-4",
+              "stem": "Completa: \"We ___ at the hotel at 10 p.m.\" (llegar)",
+              "explanation": "**arrived** = llegamos.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "booked"
+                },
+                {
+                  "key": "b",
+                  "label": "packed"
+                },
+                {
+                  "key": "c",
+                  "label": "arrived",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "travel-vocabulary-5",
+              "stem": "**pack** significa empacar.",
+              "explanation": "*Pack your suitcase* = empaca tu maleta.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Viajes",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "travel-r1",
+            "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nWhat did they drink in the café?",
+            "explanation": "They drank **hot chocolate with cheese**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Juice"
+              },
+              {
+                "key": "b",
+                "label": "Coffee"
+              },
+              {
+                "key": "c",
+                "label": "Hot chocolate",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "travel-r2",
+            "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nWho showed them how to grow coffee?",
+            "explanation": "**A farmer** showed them.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "A farmer",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "A tourist"
+              },
+              {
+                "key": "c",
+                "label": "A teacher"
+              }
+            ]
+          },
+          {
+            "key": "travel-r3",
+            "stem": "¿Qué necesitas para viajar a otro país?",
+            "explanation": "Un **passport**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "A passport",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "A ruler"
+              },
+              {
+                "key": "c",
+                "label": "A notebook"
+              }
+            ]
+          },
+          {
+            "key": "travel-r4",
+            "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nThe trip happened last December.",
+            "explanation": "\"**Last December**\".",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "directions",
+      "title": "Direcciones",
+      "lessons": [
+        {
+          "key": "giving-directions",
+          "title": "How do I get to…?",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "giving-directions-1",
+              "stem": "¿Qué significa **Turn right**?",
+              "explanation": "**right** = derecha.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Gira a la derecha",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Gira a la izquierda"
+                },
+                {
+                  "key": "c",
+                  "label": "Sigue derecho"
+                }
+              ]
+            },
+            {
+              "key": "giving-directions-2",
+              "stem": "¿Qué significa **Go straight for two blocks**?",
+              "explanation": "**straight** = derecho; **blocks** = cuadras.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sigue derecho dos cuadras",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Regresa dos cuadras"
+                },
+                {
+                  "key": "c",
+                  "label": "Gira dos veces"
+                }
+              ]
+            },
+            {
+              "key": "giving-directions-3",
+              "stem": "¿Cómo preguntas por un lugar?",
+              "explanation": "**How do I get to…?**",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "How do I get to the bank?",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "What is the bank?"
+                },
+                {
+                  "key": "c",
+                  "label": "How old is the bank?"
+                }
+              ]
+            },
+            {
+              "key": "giving-directions-4",
+              "stem": "Une cada expresión con su significado.",
+              "explanation": "Expresiones de **ubicación**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "at the corner",
+                  "right": "en la esquina"
+                },
+                {
+                  "key": "p2",
+                  "left": "across from",
+                  "right": "al frente de"
+                },
+                {
+                  "key": "p3",
+                  "left": "next to",
+                  "right": "al lado de"
+                }
+              ]
+            },
+            {
+              "key": "giving-directions-5",
+              "stem": "**Turn left** significa \"gira a la izquierda\".",
+              "explanation": "**left** = izquierda.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "following-directions",
+          "title": "Following directions",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "following-directions-1",
+              "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nWhere do you start?",
+              "explanation": "You are at the **bus station**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "At the church"
+                },
+                {
+                  "key": "b",
+                  "label": "At the museum"
+                },
+                {
+                  "key": "c",
+                  "label": "At the bus station",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "following-directions-2",
+              "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nWhere do you turn left?",
+              "explanation": "Turn left **at the church**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "At the church",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "At the bank"
+                },
+                {
+                  "key": "c",
+                  "label": "At the park"
+                }
+              ]
+            },
+            {
+              "key": "following-directions-3",
+              "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nWhat is next to the museum?",
+              "explanation": "The museum is **next to the bank**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "The bus station"
+                },
+                {
+                  "key": "b",
+                  "label": "The bank",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "The park"
+                }
+              ]
+            },
+            {
+              "key": "following-directions-4",
+              "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nWhat is across from the museum?",
+              "explanation": "Across from **the park**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "The bank"
+                },
+                {
+                  "key": "b",
+                  "label": "The church"
+                },
+                {
+                  "key": "c",
+                  "label": "The park",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "following-directions-5",
+              "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nOrdena los pasos para llegar al museo.",
+              "explanation": "Así llegas al **museo**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Go straight two blocks"
+                },
+                {
+                  "key": "i2",
+                  "label": "Turn left at the church"
+                },
+                {
+                  "key": "i3",
+                  "label": "Find the museum on the right"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Direcciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "directions-r1",
+            "stem": "¿Qué significa **block**?",
+            "explanation": "**block** = cuadra.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cuadra",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Calle cerrada"
+              },
+              {
+                "key": "c",
+                "label": "Bloqueo"
+              }
+            ]
+          },
+          {
+            "key": "directions-r2",
+            "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nIs the museum on the left or on the right?",
+            "explanation": "**On the right**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Behind the church"
+              },
+              {
+                "key": "b",
+                "label": "On the left"
+              },
+              {
+                "key": "c",
+                "label": "On the right",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "directions-r3",
+            "stem": "¿Qué significa **Go past the school**?",
+            "explanation": "**go past** = pasar de largo.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Pasa el colegio (sigue de largo)",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Regresa al colegio"
+              },
+              {
+                "key": "c",
+                "label": "Entra al colegio"
+              }
+            ]
+          },
+          {
+            "key": "directions-r4",
+            "stem": "**across from** significa \"al frente de\".",
+            "explanation": "Está al otro lado de la calle.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "comparatives-superlatives",
+      "title": "Comparativos y superlativos",
+      "lessons": [
+        {
+          "key": "superlatives",
+          "title": "The biggest, the most beautiful",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "superlatives-1",
+              "stem": "Completa: \"Bogotá is ___ city in Colombia.\" (big)",
+              "explanation": "Superlativo: **the biggest**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "the biggest",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "the bigger"
+                },
+                {
+                  "key": "c",
+                  "label": "the most big"
+                }
+              ]
+            },
+            {
+              "key": "superlatives-2",
+              "stem": "Completa: \"Pico Cristóbal Colón is one of ___ mountains in Colombia.\" (high)",
+              "explanation": "**the highest**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "the higher"
+                },
+                {
+                  "key": "b",
+                  "label": "the highest",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "the most high"
+                }
+              ]
+            },
+            {
+              "key": "superlatives-3",
+              "stem": "¿Cuál es el superlativo de **good**?",
+              "explanation": "Irregular: **the best**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "the best",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "the better"
+                },
+                {
+                  "key": "c",
+                  "label": "the goodest"
+                }
+              ]
+            },
+            {
+              "key": "superlatives-4",
+              "stem": "Completa: \"This is ___ book I have ever read.\" (interesting)",
+              "explanation": "Adjetivo largo: **the most interesting**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "the interestingest"
+                },
+                {
+                  "key": "b",
+                  "label": "more interesting"
+                },
+                {
+                  "key": "c",
+                  "label": "the most interesting",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "superlatives-5",
+              "stem": "\"The worst\" es el superlativo de \"bad\".",
+              "explanation": "bad → worse → **the worst**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "comparing-places",
+          "title": "Comparing places",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "comparing-places-1",
+              "stem": "According to the table, which city is the hottest?",
+              "explanation": "Cartagena has **28 °C**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cartagena",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Medellín"
+                },
+                {
+                  "key": "c",
+                  "label": "Bogotá"
+                }
+              ]
+            },
+            {
+              "key": "comparing-places-2",
+              "stem": "Completa: \"Medellín is ___ than Bogotá.\" (warm)",
+              "explanation": "Comparativo: **warmer**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "more warm"
+                },
+                {
+                  "key": "b",
+                  "label": "the warmest"
+                },
+                {
+                  "key": "c",
+                  "label": "warmer",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "comparing-places-3",
+              "stem": "Which city has the biggest population?",
+              "explanation": "**Bogotá**, about 8 million.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cartagena"
+                },
+                {
+                  "key": "b",
+                  "label": "Medellín"
+                },
+                {
+                  "key": "c",
+                  "label": "Bogotá",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "comparing-places-4",
+              "stem": "According to the table, Bogotá is colder than Cartagena.",
+              "explanation": "14 °C < 28 °C.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "comparing-places-5",
+              "stem": "¿Cuáles son superlativos? (marca todos)",
+              "explanation": "Colder y better son **comparativos**.",
+              "difficulty": 3,
+              "competency": "ING-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "the most expensive",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "the best",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "colder"
+                },
+                {
+                  "key": "d",
+                  "label": "the coldest",
+                  "correct": true
+                },
+                {
+                  "key": "e",
+                  "label": "better"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Comparativos y superlativos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "comparatives-superlatives-r1",
+            "stem": "Completa: \"Shakira is one of ___ famous Colombian singers.\"",
+            "explanation": "**the most famous**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "the most",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "the more"
+              },
+              {
+                "key": "c",
+                "label": "most"
+              }
+            ]
+          },
+          {
+            "key": "comparatives-superlatives-r2",
+            "stem": "Completa: \"A car is ___ than a bike.\" (fast)",
+            "explanation": "Comparativo: **faster**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "the fastest"
+              },
+              {
+                "key": "b",
+                "label": "faster",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "more fast"
+              }
+            ]
+          },
+          {
+            "key": "comparatives-superlatives-r3",
+            "stem": "¿Cuál es el superlativo de **hot**?",
+            "explanation": "Se dobla la t: **the hottest**.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "the hotest"
+              },
+              {
+                "key": "b",
+                "label": "the most hot"
+              },
+              {
+                "key": "c",
+                "label": "the hottest",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "comparatives-superlatives-r4",
+            "stem": "\"More beautiful than\" es un comparativo.",
+            "explanation": "Compara dos cosas.",
+            "difficulty": 4,
+            "competency": "ING-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 7.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Completa: \"I ___ my grandparents last weekend.\"",
+        "explanation": "Pasado: **visited**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "visit"
+          },
+          {
+            "key": "b",
+            "label": "visiting"
+          },
+          {
+            "key": "c",
+            "label": "visited",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "Completa: \"She ___ a delicious cake yesterday.\"",
+        "explanation": "Irregular: **made**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "maked"
+          },
+          {
+            "key": "b",
+            "label": "made",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "makes"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Completa: \"We ___ go to school yesterday. It was a holiday.\"",
+        "explanation": "Negativo pasado: **didn't**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "didn't",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "weren't"
+          },
+          {
+            "key": "c",
+            "label": "don't"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa: \"Where ___ you last night?\"",
+        "explanation": "Con you: **were**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "did"
+          },
+          {
+            "key": "b",
+            "label": "was"
+          },
+          {
+            "key": "c",
+            "label": "were",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "> **A trip to the Coffee Region**\n>\n> Last December, my family and I traveled to Salento, in Quindío. We went by bus from Bogotá, and the trip was long but beautiful. On the first day, we visited the Cocora Valley and saw the tallest wax palms in the world. It rained in the afternoon, so we stayed in a small café and drank hot chocolate with cheese. The next day, we visited a coffee farm. A farmer showed us how they grow and process coffee. I didn't want to go back home!\n\nWhat did they visit on the second day?",
+        "explanation": "They visited **a coffee farm**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "A coffee farm",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "A museum"
+          },
+          {
+            "key": "c",
+            "label": "A beach"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué significa **Turn left at the corner**?",
+        "explanation": "**left** + **corner**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gira a la derecha en el parque"
+          },
+          {
+            "key": "b",
+            "label": "Gira a la izquierda en la esquina",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Sigue derecho"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "> You are at the **bus station**. Go straight on Main Street for two blocks. Turn left at the church. The museum is on the right, next to the bank, across from the park.\n\nHow many blocks do you walk on Main Street?",
+        "explanation": "**Two blocks**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "One"
+          },
+          {
+            "key": "b",
+            "label": "Two",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Three"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"Caño Cristales is ___ river in the world, some people say.\" (beautiful)",
+        "explanation": "**the most beautiful**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "the most beautiful",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "more beautiful"
+          },
+          {
+            "key": "c",
+            "label": "the beautifulest"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Completa: \"My brother is ___ than me.\" (old)",
+        "explanation": "Comparativo: **older**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "more old"
+          },
+          {
+            "key": "b",
+            "label": "older",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "the oldest"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Cuál es el pasado de **see**?",
+        "explanation": "**saw**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "seed"
+          },
+          {
+            "key": "b",
+            "label": "seen"
+          },
+          {
+            "key": "c",
+            "label": "saw",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Cuáles verbos son irregulares? (marca todos)",
+        "explanation": "Play y visit son **regulares**.",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "eat",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "buy",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "play"
+          },
+          {
+            "key": "d",
+            "label": "visit"
+          },
+          {
+            "key": "e",
+            "label": "go",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Ordena las palabras para formar una pregunta en pasado.",
+        "explanation": "**Did you like the movie?**",
+        "difficulty": 4,
+        "competency": "ING-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Did"
+          },
+          {
+            "key": "i2",
+            "label": "you"
+          },
+          {
+            "key": "i3",
+            "label": "like"
+          },
+          {
+            "key": "i4",
+            "label": "the"
+          },
+          {
+            "key": "i5",
+            "label": "movie?"
+          }
+        ]
+      }
+    ]
+  }
+}

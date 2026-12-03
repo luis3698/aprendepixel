@@ -1,0 +1,1364 @@
+{
+  "slug": "ingles-5",
+  "title": "Inglés 5.º: People, actions and animals",
+  "summary": "Describir personas, presente continuo, animales y sus hábitats, comparativos y la casa con preposiciones, en inglés para 5.º.",
+  "description": "Un curso para **5.º** que describe en inglés el **aspecto y la personalidad** de las personas, cuenta lo que pasa **ahora mismo** (presente continuo), compara **animales** y describe la **casa**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **5.º**. Tiene 54 actividades.",
+  "area": "ingles",
+  "grades": [
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [
+    "ingles-4"
+  ],
+  "objectives": [
+    "Describir la apariencia y la personalidad de una persona.",
+    "Usar el presente continuo para acciones en curso.",
+    "Comparar animales con adjetivos comparativos.",
+    "Describir la casa y ubicar objetos con preposiciones."
+  ],
+  "glossary": [
+    {
+      "term": "tall",
+      "definition": "Alto."
+    },
+    {
+      "term": "kind",
+      "definition": "Amable."
+    },
+    {
+      "term": "bigger than",
+      "definition": "Más grande que."
+    },
+    {
+      "term": "kitchen",
+      "definition": "Cocina."
+    }
+  ],
+  "modules": [
+    {
+      "key": "describing-people",
+      "title": "Describir personas",
+      "lessons": [
+        {
+          "key": "appearance",
+          "title": "Appearance",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "appearance-1",
+              "stem": "¿Qué significa **short hair**?",
+              "explanation": "**short hair** = pelo corto.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Pelo corto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Pelo crespo"
+                },
+                {
+                  "key": "c",
+                  "label": "Pelo largo"
+                }
+              ]
+            },
+            {
+              "key": "appearance-2",
+              "stem": "Completa: \"My mom ___ green eyes.\"",
+              "explanation": "Para ojos y pelo usamos **has**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "is"
+                },
+                {
+                  "key": "b",
+                  "label": "are"
+                },
+                {
+                  "key": "c",
+                  "label": "has",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "appearance-3",
+              "stem": "Completa: \"My dad ___ tall and strong.\"",
+              "explanation": "Para el tamaño usamos **is**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "has"
+                },
+                {
+                  "key": "b",
+                  "label": "is",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "have"
+                }
+              ]
+            },
+            {
+              "key": "appearance-4",
+              "stem": "Une cada adjetivo con su opuesto.",
+              "explanation": "Adjetivos **opuestos**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "tall",
+                  "right": "short"
+                },
+                {
+                  "key": "p2",
+                  "left": "long",
+                  "right": "short (hair)"
+                },
+                {
+                  "key": "p3",
+                  "left": "curly",
+                  "right": "straight"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "personality",
+          "title": "Personality",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "personality-1",
+              "stem": "> **My best friend**\n>\n> My best friend is Tomás. He is eleven years old. He is tall and thin, and he has short black hair and brown eyes. He is very funny and kind. He likes drawing and playing video games. He doesn't like vegetables!\n\nHow old is Tomás?",
+              "explanation": "He is **eleven** years old.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Twelve"
+                },
+                {
+                  "key": "b",
+                  "label": "Ten"
+                },
+                {
+                  "key": "c",
+                  "label": "Eleven",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "personality-2",
+              "stem": "> **My best friend**\n>\n> My best friend is Tomás. He is eleven years old. He is tall and thin, and he has short black hair and brown eyes. He is very funny and kind. He likes drawing and playing video games. He doesn't like vegetables!\n\nWhat color is his hair?",
+              "explanation": "He has short **black** hair.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Brown"
+                },
+                {
+                  "key": "b",
+                  "label": "Blond"
+                },
+                {
+                  "key": "c",
+                  "label": "Black",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "personality-3",
+              "stem": "> **My best friend**\n>\n> My best friend is Tomás. He is eleven years old. He is tall and thin, and he has short black hair and brown eyes. He is very funny and kind. He likes drawing and playing video games. He doesn't like vegetables!\n\nWhat does Tomás like?",
+              "explanation": "He likes **drawing and playing video games**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vegetables"
+                },
+                {
+                  "key": "b",
+                  "label": "Drawing and video games",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Swimming"
+                }
+              ]
+            },
+            {
+              "key": "personality-4",
+              "stem": "> **My best friend**\n>\n> My best friend is Tomás. He is eleven years old. He is tall and thin, and he has short black hair and brown eyes. He is very funny and kind. He likes drawing and playing video games. He doesn't like vegetables!\n\nTomás is funny and kind.",
+              "explanation": "He is very **funny and kind**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Describir personas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "describing-people-r1",
+            "stem": "¿Qué significa **shy**?",
+            "explanation": "**shy** = tímido.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Tímido",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Valiente"
+              },
+              {
+                "key": "c",
+                "label": "Perezoso"
+              }
+            ]
+          },
+          {
+            "key": "describing-people-r2",
+            "stem": "> **My best friend**\n>\n> My best friend is Tomás. He is eleven years old. He is tall and thin, and he has short black hair and brown eyes. He is very funny and kind. He likes drawing and playing video games. He doesn't like vegetables!\n\nWhat doesn't Tomás like?",
+            "explanation": "He **doesn't like vegetables**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Drawing"
+              },
+              {
+                "key": "b",
+                "label": "Video games"
+              },
+              {
+                "key": "c",
+                "label": "Vegetables",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "describing-people-r3",
+            "stem": "¿Cómo se dice \"Ella tiene el pelo largo\"?",
+            "explanation": "**She has long hair.**",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "She have long hair."
+              },
+              {
+                "key": "b",
+                "label": "She is long hair."
+              },
+              {
+                "key": "c",
+                "label": "She has long hair.",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "present-continuous",
+      "title": "Presente continuo",
+      "lessons": [
+        {
+          "key": "what-are-you-doing",
+          "title": "What are you doing?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "what-are-you-doing-1",
+              "stem": "Completa: \"She ___ dancing now.\"",
+              "explanation": "Con **she**: **is**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are"
+                },
+                {
+                  "key": "b",
+                  "label": "am"
+                },
+                {
+                  "key": "c",
+                  "label": "is",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "what-are-you-doing-2",
+              "stem": "Completa: \"We ___ watching a movie.\"",
+              "explanation": "Con **we**: **are**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "is"
+                },
+                {
+                  "key": "c",
+                  "label": "am"
+                }
+              ]
+            },
+            {
+              "key": "what-are-you-doing-3",
+              "stem": "¿Cómo se escribe **swim** con -ing?",
+              "explanation": "Se dobla la m: **swimming**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "swiming"
+                },
+                {
+                  "key": "b",
+                  "label": "swimming",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "swimeing"
+                }
+              ]
+            },
+            {
+              "key": "what-are-you-doing-4",
+              "stem": "¿Qué significa **I am eating**?",
+              "explanation": "Presente continuo: **estoy comiendo**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Estoy comiendo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Como todos los días"
+                },
+                {
+                  "key": "c",
+                  "label": "Comí ayer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "now-vs-every-day",
+          "title": "Now or every day?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "now-vs-every-day-1",
+              "stem": "Completa: \"Look! The baby ___ .\" (sleep, ahora)",
+              "explanation": "\"Look!\" indica ahora: **is sleeping**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "is sleeping",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "sleeps"
+                },
+                {
+                  "key": "c",
+                  "label": "sleep"
+                }
+              ]
+            },
+            {
+              "key": "now-vs-every-day-2",
+              "stem": "Completa: \"My dad ___ coffee every morning.\"",
+              "explanation": "\"Every morning\" es rutina: **drinks**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "drink"
+                },
+                {
+                  "key": "b",
+                  "label": "drinks",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "is drinking"
+                }
+              ]
+            },
+            {
+              "key": "now-vs-every-day-3",
+              "stem": "Une cada expresión con el tiempo verbal que suele acompañar.",
+              "explanation": "Palabras **clave** de cada tiempo.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "every day",
+                  "right": "presente simple"
+                },
+                {
+                  "key": "p2",
+                  "left": "right now",
+                  "right": "presente continuo"
+                }
+              ]
+            },
+            {
+              "key": "now-vs-every-day-4",
+              "stem": "\"I am doing my homework now\" está en presente continuo.",
+              "explanation": "Usa **am + doing**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Presente continuo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "present-continuous-r1",
+            "stem": "Completa: \"They ___ playing in the park.\"",
+            "explanation": "Con **they**: **are**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "am"
+              },
+              {
+                "key": "b",
+                "label": "is"
+              },
+              {
+                "key": "c",
+                "label": "are",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "present-continuous-r2",
+            "stem": "¿Cuál está en presente continuo?",
+            "explanation": "**is singing**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "She sings."
+              },
+              {
+                "key": "b",
+                "label": "She is singing.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "She sang."
+              }
+            ]
+          },
+          {
+            "key": "present-continuous-r3",
+            "stem": "Completa: \"Be quiet! I ___ .\"",
+            "explanation": "Ahora mismo: **am studying**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "am studying",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "study"
+              },
+              {
+                "key": "c",
+                "label": "studies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "animals-and-comparatives",
+      "title": "Animales y comparativos",
+      "lessons": [
+        {
+          "key": "wild-animals",
+          "title": "Wild animals and habitats",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "wild-animals-1",
+              "stem": "Where does the **dolphin** live?",
+              "explanation": "The dolphin lives **in the ocean**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In the mountains"
+                },
+                {
+                  "key": "b",
+                  "label": "In the rainforest"
+                },
+                {
+                  "key": "c",
+                  "label": "In the ocean",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "In the desert"
+                }
+              ]
+            },
+            {
+              "key": "wild-animals-2",
+              "stem": "Where does the **camel** live?",
+              "explanation": "The camel lives **in the desert**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In the rainforest"
+                },
+                {
+                  "key": "b",
+                  "label": "In the desert",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "In the mountains"
+                },
+                {
+                  "key": "d",
+                  "label": "In the ocean"
+                }
+              ]
+            },
+            {
+              "key": "wild-animals-3",
+              "stem": "Where does the **jaguar** live?",
+              "explanation": "The jaguar lives **in the rainforest**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In the mountains"
+                },
+                {
+                  "key": "b",
+                  "label": "In the rainforest",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "In the desert"
+                },
+                {
+                  "key": "d",
+                  "label": "In the ocean"
+                }
+              ]
+            },
+            {
+              "key": "wild-animals-4",
+              "stem": "Where does the **spectacled bear** live?",
+              "explanation": "The spectacled bear lives **in the mountains**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In the rainforest"
+                },
+                {
+                  "key": "b",
+                  "label": "In the ocean"
+                },
+                {
+                  "key": "c",
+                  "label": "In the mountains",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "In the desert"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "comparatives",
+          "title": "Bigger, faster, more beautiful",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "comparatives-1",
+              "stem": "Completa: \"A cheetah is ___ than a turtle.\"",
+              "explanation": "Adjetivo corto: **faster**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "faster",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "fastest"
+                },
+                {
+                  "key": "c",
+                  "label": "more fast"
+                }
+              ]
+            },
+            {
+              "key": "comparatives-2",
+              "stem": "Completa: \"A lion is ___ than a cat.\"",
+              "explanation": "Adjetivo largo: **more dangerous**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "dangerouser"
+                },
+                {
+                  "key": "b",
+                  "label": "more dangerous",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "most dangerous"
+                }
+              ]
+            },
+            {
+              "key": "comparatives-3",
+              "stem": "¿Cuál es el comparativo de **good**?",
+              "explanation": "Es irregular: **better**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "more good"
+                },
+                {
+                  "key": "b",
+                  "label": "gooder"
+                },
+                {
+                  "key": "c",
+                  "label": "better",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "comparatives-4",
+              "stem": "\"A mouse is bigger than an elephant\" es verdadero.",
+              "explanation": "El elefante es mucho **más grande**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Animales y comparativos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "animals-and-comparatives-r1",
+            "stem": "Where does the pink river dolphin live?",
+            "explanation": "In the **Amazon River**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "In the desert"
+              },
+              {
+                "key": "b",
+                "label": "In the Amazon River",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "In the snow"
+              }
+            ]
+          },
+          {
+            "key": "animals-and-comparatives-r2",
+            "stem": "Completa: \"My sister is ___ than me.\" (tall)",
+            "explanation": "**taller**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "more tall"
+              },
+              {
+                "key": "b",
+                "label": "tallest"
+              },
+              {
+                "key": "c",
+                "label": "taller",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "animals-and-comparatives-r3",
+            "stem": "¿Cuál es el comparativo de **happy**?",
+            "explanation": "-y → -ier: **happier**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "happyer"
+              },
+              {
+                "key": "b",
+                "label": "more happy"
+              },
+              {
+                "key": "c",
+                "label": "happier",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "my-house",
+      "title": "Mi casa",
+      "lessons": [
+        {
+          "key": "rooms",
+          "title": "Rooms of the house",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "rooms-1",
+              "stem": "Where do you cook?",
+              "explanation": "We cook **in the kitchen**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In the bedroom"
+                },
+                {
+                  "key": "b",
+                  "label": "In the garden"
+                },
+                {
+                  "key": "c",
+                  "label": "In the kitchen",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "rooms-2",
+              "stem": "¿Qué significa **bedroom**?",
+              "explanation": "**bedroom** = habitación.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Habitación",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Sala"
+                },
+                {
+                  "key": "c",
+                  "label": "Baño"
+                }
+              ]
+            },
+            {
+              "key": "rooms-3",
+              "stem": "Une cada lugar con lo que haces allí.",
+              "explanation": "Actividades en **la casa**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "bathroom",
+                  "right": "take a shower"
+                },
+                {
+                  "key": "p2",
+                  "left": "dining room",
+                  "right": "have lunch"
+                },
+                {
+                  "key": "p3",
+                  "left": "living room",
+                  "right": "watch TV"
+                }
+              ]
+            },
+            {
+              "key": "rooms-4",
+              "stem": "Escribe en inglés la palabra **cocina** (lugar de la casa).",
+              "explanation": "Cocina = **kitchen**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "short_text",
+              "accepted": [
+                "kitchen",
+                "the kitchen"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "prepositions",
+          "title": "In, on, under",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "prepositions-1",
+              "stem": "El libro está encima de la mesa. \"The book is ___ the table.\"",
+              "explanation": "Encima: **on**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "on",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "in"
+                },
+                {
+                  "key": "c",
+                  "label": "under"
+                }
+              ]
+            },
+            {
+              "key": "prepositions-2",
+              "stem": "Los zapatos están debajo de la cama. \"The shoes are ___ the bed.\"",
+              "explanation": "Debajo: **under**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "under",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "on"
+                },
+                {
+                  "key": "c",
+                  "label": "in"
+                }
+              ]
+            },
+            {
+              "key": "prepositions-3",
+              "stem": "¿Qué significa **The cat is in the box**?",
+              "explanation": "**in** = dentro de.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El gato está encima de la caja"
+                },
+                {
+                  "key": "b",
+                  "label": "El gato está dentro de la caja",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El gato está detrás de la caja"
+                }
+              ]
+            },
+            {
+              "key": "prepositions-4",
+              "stem": "**behind** significa \"detrás de\".",
+              "explanation": "**behind** = detrás de.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mi casa",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "my-house-r1",
+            "stem": "Where do you take a shower?",
+            "explanation": "**In the bathroom**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "In the kitchen"
+              },
+              {
+                "key": "b",
+                "label": "In the bathroom",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "In the garden"
+              }
+            ]
+          },
+          {
+            "key": "my-house-r2",
+            "stem": "\"The ball is ___ the chair.\" (debajo)",
+            "explanation": "**under**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "under",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "on"
+              },
+              {
+                "key": "c",
+                "label": "in"
+              }
+            ]
+          },
+          {
+            "key": "my-house-r3",
+            "stem": "¿Qué significa **living room**?",
+            "explanation": "**living room** = sala.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cocina"
+              },
+              {
+                "key": "b",
+                "label": "Sala",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Comedor"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 5.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Completa: \"He ___ short brown hair.\"",
+        "explanation": "Pelo: **has**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "is"
+          },
+          {
+            "key": "b",
+            "label": "are"
+          },
+          {
+            "key": "c",
+            "label": "has",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué significa **friendly**?",
+        "explanation": "**friendly** = amigable.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Perezoso"
+          },
+          {
+            "key": "b",
+            "label": "Amigable",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Tímido"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Completa: \"Listen! My sister ___ the piano.\"",
+        "explanation": "Ahora: **is playing**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "is playing",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "play"
+          },
+          {
+            "key": "c",
+            "label": "plays"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Completa: \"I ___ to school every day.\"",
+        "explanation": "Rutina: **walk**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "walking"
+          },
+          {
+            "key": "b",
+            "label": "am walking"
+          },
+          {
+            "key": "c",
+            "label": "walk",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Where does the camel live?",
+        "explanation": "In the **desert**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "In the desert",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "In the ocean"
+          },
+          {
+            "key": "c",
+            "label": "In the rainforest"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Completa: \"A giraffe is ___ than a horse.\"",
+        "explanation": "**taller**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "tallest"
+          },
+          {
+            "key": "b",
+            "label": "taller",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "more tall"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Completa: \"Bogotá is ___ than Cartagena.\" (cold)",
+        "explanation": "**colder**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "coldest"
+          },
+          {
+            "key": "b",
+            "label": "colder",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "more cold"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "\"The keys are ___ the bag.\" (dentro)",
+        "explanation": "**in**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "in",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "on"
+          },
+          {
+            "key": "c",
+            "label": "under"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Cuáles son partes de la casa? (marca todas)",
+        "explanation": "Jaguar es un animal y desert un **hábitat**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "jaguar"
+          },
+          {
+            "key": "b",
+            "label": "desert"
+          },
+          {
+            "key": "c",
+            "label": "bedroom",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "kitchen",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "bathroom",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "Ordena las palabras para formar una oración.",
+        "explanation": "**The dog is sleeping.**",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "The"
+          },
+          {
+            "key": "i2",
+            "label": "dog"
+          },
+          {
+            "key": "i3",
+            "label": "is"
+          },
+          {
+            "key": "i4",
+            "label": "sleeping"
+          }
+        ]
+      }
+    ]
+  }
+}

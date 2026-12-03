@@ -1,0 +1,1428 @@
+{
+  "slug": "ciencias-6",
+  "title": "Ciencias Naturales 6.º: Células, reinos y materia",
+  "summary": "Células procariotas y eucariotas y sus organelos, los cinco reinos, propiedades de la materia y densidad, y fuerza y movimiento para 6.º.",
+  "description": "Un curso para **6.º** que profundiza en la **célula** y sus organelos, clasifica la vida en **reinos**, estudia las **propiedades de la materia** (masa, volumen, densidad) y explica cómo las **fuerzas** producen movimiento.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **6.º**. Tiene 60 actividades.",
+  "area": "ciencias",
+  "grades": [
+    6
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-1"
+  ],
+  "prerequisites": [
+    "ciencias-5"
+  ],
+  "objectives": [
+    "Diferenciar células procariotas y eucariotas.",
+    "Relacionar organelos con sus funciones.",
+    "Clasificar seres vivos en los cinco reinos.",
+    "Calcular la densidad y diferenciar sustancias puras y mezclas.",
+    "Describir movimiento, velocidad y fuerzas."
+  ],
+  "glossary": [
+    {
+      "term": "procariota",
+      "definition": "Célula sin núcleo definido, como las bacterias."
+    },
+    {
+      "term": "mitocondria",
+      "definition": "Organelo que produce energía para la célula (respiración celular)."
+    },
+    {
+      "term": "densidad",
+      "definition": "Relación entre la masa y el volumen de un cuerpo: d = m / V."
+    },
+    {
+      "term": "velocidad",
+      "definition": "Distancia recorrida en una unidad de tiempo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "celula-y-organelos",
+      "title": "La célula y sus organelos",
+      "lessons": [
+        {
+          "key": "procariotas-y-eucariotas",
+          "title": "Procariotas y eucariotas",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "procariotas-y-eucariotas-1",
+              "stem": "¿Qué tipo de célula tienen las bacterias?",
+              "explanation": "Las bacterias son **procariotas**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Procariota",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Vegetal"
+                },
+                {
+                  "key": "c",
+                  "label": "Eucariota"
+                }
+              ]
+            },
+            {
+              "key": "procariotas-y-eucariotas-2",
+              "stem": "¿Qué diferencia principal tiene una célula eucariota?",
+              "explanation": "Tiene **núcleo** rodeado de membrana.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tiene núcleo definido",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "No tiene ADN"
+                },
+                {
+                  "key": "c",
+                  "label": "No tiene membrana"
+                }
+              ]
+            },
+            {
+              "key": "procariotas-y-eucariotas-3",
+              "stem": "¿Qué dice la teoría celular? (marca todo lo correcto)",
+              "explanation": "Las piedras **no** son seres vivos.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las piedras están formadas por células"
+                },
+                {
+                  "key": "b",
+                  "label": "Todos los seres vivos están formados por células",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Toda célula proviene de otra célula",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "procariotas-y-eucariotas-4",
+              "stem": "Las primeras formas de vida fueron procariotas.",
+              "explanation": "Las **bacterias** fueron las primeras.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "organelos",
+          "title": "Organelos y funciones",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "organelos-1",
+              "stem": "¿Cuál es la función de **la mitocondria**?",
+              "explanation": "La función de la mitocondria es **producir energía para la célula**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Realizar la fotosíntesis"
+                },
+                {
+                  "key": "b",
+                  "label": "Fabricar proteínas"
+                },
+                {
+                  "key": "c",
+                  "label": "Almacenar agua y sustancias"
+                },
+                {
+                  "key": "d",
+                  "label": "Producir energía para la célula",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "organelos-2",
+              "stem": "¿Cuál es la función de **los ribosomas**?",
+              "explanation": "La función de los ribosomas es **fabricar proteínas**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Realizar la fotosíntesis"
+                },
+                {
+                  "key": "b",
+                  "label": "Fabricar proteínas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Producir energía para la célula"
+                },
+                {
+                  "key": "d",
+                  "label": "Almacenar agua y sustancias"
+                }
+              ]
+            },
+            {
+              "key": "organelos-3",
+              "stem": "¿Cuál es la función de **el cloroplasto**?",
+              "explanation": "La función de el cloroplasto es **realizar la fotosíntesis**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Producir energía para la célula"
+                },
+                {
+                  "key": "b",
+                  "label": "Realizar la fotosíntesis",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Almacenar agua y sustancias"
+                },
+                {
+                  "key": "d",
+                  "label": "Fabricar proteínas"
+                }
+              ]
+            },
+            {
+              "key": "organelos-4",
+              "stem": "¿Cuál es la función de **la vacuola**?",
+              "explanation": "La función de la vacuola es **almacenar agua y sustancias**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Producir energía para la célula"
+                },
+                {
+                  "key": "b",
+                  "label": "Realizar la fotosíntesis"
+                },
+                {
+                  "key": "c",
+                  "label": "Fabricar proteínas"
+                },
+                {
+                  "key": "d",
+                  "label": "Almacenar agua y sustancias",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La célula y sus organelos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "celula-y-organelos-r1",
+            "stem": "¿Qué organelo se conoce como la \"central de energía\" de la célula?",
+            "explanation": "La **mitocondria**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La mitocondria",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La vacuola"
+              },
+              {
+                "key": "c",
+                "label": "El ribosoma"
+              }
+            ]
+          },
+          {
+            "key": "celula-y-organelos-r2",
+            "stem": "¿Dónde está el ADN en una célula eucariota?",
+            "explanation": "En el **núcleo**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "En el núcleo",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "En la vacuola"
+              },
+              {
+                "key": "c",
+                "label": "En la pared celular"
+              }
+            ]
+          },
+          {
+            "key": "celula-y-organelos-r3",
+            "stem": "Las células animales tienen pared celular.",
+            "explanation": "La pared celular es de células **vegetales** (y hongos y bacterias).",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "celula-y-organelos-r4",
+            "stem": "¿Qué organelo fabrica proteínas?",
+            "explanation": "Los **ribosomas**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La pared celular"
+              },
+              {
+                "key": "b",
+                "label": "Los cloroplastos"
+              },
+              {
+                "key": "c",
+                "label": "Los ribosomas",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "clasificacion-de-los-seres-vivos",
+      "title": "Los reinos de la naturaleza",
+      "lessons": [
+        {
+          "key": "cinco-reinos",
+          "title": "Los cinco reinos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "cinco-reinos-1",
+              "stem": "¿A qué reino pertenece un champiñón?",
+              "explanation": "Un champiñón pertenece al reino **Fungi**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Fungi",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Monera"
+                },
+                {
+                  "key": "c",
+                  "label": "Protista"
+                },
+                {
+                  "key": "d",
+                  "label": "Plantae"
+                }
+              ]
+            },
+            {
+              "key": "cinco-reinos-2",
+              "stem": "¿A qué reino pertenece una bacteria?",
+              "explanation": "Una bacteria pertenece al reino **Monera**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Protista"
+                },
+                {
+                  "key": "b",
+                  "label": "Fungi"
+                },
+                {
+                  "key": "c",
+                  "label": "Plantae"
+                },
+                {
+                  "key": "d",
+                  "label": "Monera",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "cinco-reinos-3",
+              "stem": "¿A qué reino pertenece una ameba?",
+              "explanation": "Una ameba pertenece al reino **Protista**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Plantae"
+                },
+                {
+                  "key": "b",
+                  "label": "Protista",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Monera"
+                },
+                {
+                  "key": "d",
+                  "label": "Fungi"
+                }
+              ]
+            },
+            {
+              "key": "cinco-reinos-4",
+              "stem": "¿A qué reino pertenece un helecho?",
+              "explanation": "Un helecho pertenece al reino **Plantae**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Plantae",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Fungi"
+                },
+                {
+                  "key": "c",
+                  "label": "Protista"
+                },
+                {
+                  "key": "d",
+                  "label": "Monera"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nutricion-y-taxonomia",
+          "title": "Autótrofos, heterótrofos y nombres científicos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "nutricion-y-taxonomia-1",
+              "stem": "¿Qué es un organismo autótrofo?",
+              "explanation": "Fabrica su alimento: **autótrofo**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El que come otros animales"
+                },
+                {
+                  "key": "b",
+                  "label": "El que fabrica su propio alimento",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El que no se alimenta"
+                }
+              ]
+            },
+            {
+              "key": "nutricion-y-taxonomia-2",
+              "stem": "¿Cuál es el nombre científico del ser humano?",
+              "explanation": "*Homo sapiens*.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vultur gryphus"
+                },
+                {
+                  "key": "b",
+                  "label": "Homo sapiens",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Tremarctos ornatus"
+                }
+              ]
+            },
+            {
+              "key": "nutricion-y-taxonomia-3",
+              "stem": "¿Quién creó el sistema de nombres científicos de dos palabras?",
+              "explanation": "**Carl von Linneo**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Linneo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Darwin"
+                },
+                {
+                  "key": "c",
+                  "label": "Newton"
+                }
+              ]
+            },
+            {
+              "key": "nutricion-y-taxonomia-4",
+              "stem": "Los hongos son heterótrofos.",
+              "explanation": "Absorben **materia orgánica** de otros seres.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Los reinos de la naturaleza",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "clasificacion-de-los-seres-vivos-r1",
+            "stem": "¿Qué reino agrupa a los seres que hacen fotosíntesis y son pluricelulares?",
+            "explanation": "El reino **Plantae**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Plantae",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Animalia"
+              },
+              {
+                "key": "c",
+                "label": "Fungi"
+              }
+            ]
+          },
+          {
+            "key": "clasificacion-de-los-seres-vivos-r2",
+            "stem": "¿Qué reino agrupa a seres procariotas?",
+            "explanation": "El reino **Monera**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Animalia"
+              },
+              {
+                "key": "b",
+                "label": "Protista"
+              },
+              {
+                "key": "c",
+                "label": "Monera",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "clasificacion-de-los-seres-vivos-r3",
+            "stem": "Los nombres científicos se escriben en latín.",
+            "explanation": "Así se entienden en **todo el mundo**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "clasificacion-de-los-seres-vivos-r4",
+            "stem": "Las levaduras usadas para hacer pan pertenecen al reino…",
+            "explanation": "Son **hongos**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Fungi",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Monera"
+              },
+              {
+                "key": "c",
+                "label": "Plantae"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "propiedades-de-la-materia",
+      "title": "Propiedades de la materia",
+      "lessons": [
+        {
+          "key": "masa-volumen-densidad",
+          "title": "Masa, volumen y densidad",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "masa-volumen-densidad-1",
+              "stem": "Un objeto tiene masa 300 g y volumen 150 cm³. ¿Cuál es su densidad?",
+              "explanation": "d = 300 / 150 = **2 g/cm³**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2 g/cm³",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "0,5 g/cm³"
+                },
+                {
+                  "key": "c",
+                  "label": "450 g/cm³"
+                }
+              ]
+            },
+            {
+              "key": "masa-volumen-densidad-2",
+              "stem": "¿Por qué el aceite flota sobre el agua?",
+              "explanation": "Menor densidad: **flota**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque es caliente"
+                },
+                {
+                  "key": "b",
+                  "label": "Porque es menos denso que el agua",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Porque es más pesado"
+                }
+              ]
+            },
+            {
+              "key": "masa-volumen-densidad-3",
+              "stem": "¿Con qué instrumento se mide la masa?",
+              "explanation": "Con la **balanza**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El termómetro"
+                },
+                {
+                  "key": "b",
+                  "label": "La balanza",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La regla"
+                }
+              ]
+            },
+            {
+              "key": "masa-volumen-densidad-4",
+              "stem": "Un objeto con densidad mayor que 1 g/cm³ se hunde en el agua.",
+              "explanation": "Es **más denso** que el agua.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "sustancias-y-mezclas",
+          "title": "Sustancias puras y mezclas",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "sustancias-y-mezclas-1",
+              "stem": "Clasifica cada sustancia.",
+              "explanation": "Elemento, compuesto o **mezcla**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Oro",
+                  "right": "elemento"
+                },
+                {
+                  "key": "p2",
+                  "left": "Agua (H₂O)",
+                  "right": "compuesto"
+                },
+                {
+                  "key": "p3",
+                  "left": "Aire",
+                  "right": "mezcla homogénea"
+                }
+              ]
+            },
+            {
+              "key": "sustancias-y-mezclas-2",
+              "stem": "¿Qué método separa agua y aceite?",
+              "explanation": "Se dejan reposar y se separan las capas: **decantación**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Imantación"
+                },
+                {
+                  "key": "b",
+                  "label": "Decantación",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Tamizado"
+                }
+              ]
+            },
+            {
+              "key": "sustancias-y-mezclas-3",
+              "stem": "¿Qué es un compuesto?",
+              "explanation": "Ejemplo: el **agua**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una mezcla de arena y piedras"
+                },
+                {
+                  "key": "b",
+                  "label": "Dos o más elementos unidos químicamente",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un solo tipo de átomo"
+                }
+              ]
+            },
+            {
+              "key": "sustancias-y-mezclas-4",
+              "stem": "El aire es una mezcla homogénea de gases.",
+              "explanation": "Nitrógeno, oxígeno y otros gases **sin distinguirse**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Propiedades de la materia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "propiedades-de-la-materia-r1",
+            "stem": "¿Qué fórmula calcula la densidad?",
+            "explanation": "**d = m / V**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "d = V − m"
+              },
+              {
+                "key": "b",
+                "label": "d = m × V"
+              },
+              {
+                "key": "c",
+                "label": "d = m / V",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "propiedades-de-la-materia-r2",
+            "stem": "¿Qué es el hierro?",
+            "explanation": "Un solo tipo de átomo: **elemento**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una mezcla"
+              },
+              {
+                "key": "b",
+                "label": "Un compuesto"
+              },
+              {
+                "key": "c",
+                "label": "Un elemento",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "propiedades-de-la-materia-r3",
+            "stem": "¿Qué método separa líquidos con distinto punto de ebullición?",
+            "explanation": "La **destilación**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Imantación"
+              },
+              {
+                "key": "b",
+                "label": "Destilación",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Tamizado"
+              }
+            ]
+          },
+          {
+            "key": "propiedades-de-la-materia-r4",
+            "stem": "Una mezcla heterogénea tiene partes que se pueden distinguir.",
+            "explanation": "Como agua con **arena**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "fuerza-y-movimiento",
+      "title": "Fuerza y movimiento",
+      "lessons": [
+        {
+          "key": "movimiento-y-velocidad",
+          "title": "Movimiento y velocidad",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "movimiento-y-velocidad-1",
+              "stem": "Un ciclista recorre 30 km en 2 horas. ¿Cuál es su velocidad?",
+              "explanation": "30 ÷ 2 = **15 km/h**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "60 km/h"
+                },
+                {
+                  "key": "b",
+                  "label": "32 km/h"
+                },
+                {
+                  "key": "c",
+                  "label": "15 km/h",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "movimiento-y-velocidad-2",
+              "stem": "¿Qué es la trayectoria?",
+              "explanation": "Es el **camino** recorrido.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La masa del cuerpo"
+                },
+                {
+                  "key": "b",
+                  "label": "El tiempo que tarda"
+                },
+                {
+                  "key": "c",
+                  "label": "El camino que sigue un cuerpo al moverse",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "movimiento-y-velocidad-3",
+              "stem": "Un carro va a 80 km/h durante 3 horas. ¿Qué distancia recorre?",
+              "explanation": "80 × 3 = **240 km**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "83 km"
+                },
+                {
+                  "key": "b",
+                  "label": "26 km"
+                },
+                {
+                  "key": "c",
+                  "label": "240 km",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "movimiento-y-velocidad-4",
+              "stem": "Para saber si algo se mueve, se necesita un punto de referencia.",
+              "explanation": "El movimiento es **relativo** a una referencia.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "tipos-de-fuerzas",
+          "title": "Tipos de fuerzas",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tipos-de-fuerzas-1",
+              "stem": "Une cada situación con la fuerza que actúa.",
+              "explanation": "Distintas **fuerzas** en la vida diaria.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Una manzana cae del árbol",
+                  "right": "peso (gravedad)"
+                },
+                {
+                  "key": "p2",
+                  "left": "Un balón rodando se detiene",
+                  "right": "rozamiento"
+                },
+                {
+                  "key": "p3",
+                  "left": "Un imán atrae un clip",
+                  "right": "fuerza magnética"
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-fuerzas-2",
+              "stem": "¿En qué unidad se miden las fuerzas?",
+              "explanation": "En **newtons (N)**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Litros"
+                },
+                {
+                  "key": "b",
+                  "label": "Grados"
+                },
+                {
+                  "key": "c",
+                  "label": "Newtons",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-fuerzas-3",
+              "stem": "¿Qué fuerza se opone al movimiento entre dos superficies?",
+              "explanation": "El **rozamiento**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El magnetismo"
+                },
+                {
+                  "key": "b",
+                  "label": "La gravedad"
+                },
+                {
+                  "key": "c",
+                  "label": "El rozamiento",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-fuerzas-4",
+              "stem": "El peso de un cuerpo se debe a la atracción de la Tierra.",
+              "explanation": "Es la fuerza de **gravedad**.",
+              "difficulty": 3,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fuerza y movimiento",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fuerza-y-movimiento-r1",
+            "stem": "¿Qué fórmula calcula la velocidad?",
+            "explanation": "**v = d / t**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Tiempo / distancia"
+              },
+              {
+                "key": "b",
+                "label": "Distancia / tiempo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Masa × volumen"
+              }
+            ]
+          },
+          {
+            "key": "fuerza-y-movimiento-r2",
+            "stem": "¿Con qué instrumento se mide una fuerza?",
+            "explanation": "Con el **dinamómetro**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El dinamómetro",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El barómetro"
+              },
+              {
+                "key": "c",
+                "label": "El microscopio"
+              }
+            ]
+          },
+          {
+            "key": "fuerza-y-movimiento-r3",
+            "stem": "El rozamiento hace que un objeto en movimiento se detenga.",
+            "explanation": "Se opone al **movimiento**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "fuerza-y-movimiento-r4",
+            "stem": "¿Qué fuerza ejerce un resorte estirado?",
+            "explanation": "La fuerza **elástica**.",
+            "difficulty": 4,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Elástica",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Magnética"
+              },
+              {
+                "key": "c",
+                "label": "Eléctrica"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 6.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué tipo de célula no tiene núcleo definido?",
+        "explanation": "La **procariota**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Eucariota"
+          },
+          {
+            "key": "b",
+            "label": "Vegetal"
+          },
+          {
+            "key": "c",
+            "label": "Procariota",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué organelo produce la energía de la célula?",
+        "explanation": "La **mitocondria**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La vacuola"
+          },
+          {
+            "key": "b",
+            "label": "La mitocondria",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El cloroplasto"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿A qué reino pertenecen los mohos?",
+        "explanation": "Son **hongos**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Fungi",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Monera"
+          },
+          {
+            "key": "c",
+            "label": "Plantae"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué tipo de nutrición tienen los animales?",
+        "explanation": "Son **heterótrofos**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Fotosintética"
+          },
+          {
+            "key": "b",
+            "label": "Autótrofa"
+          },
+          {
+            "key": "c",
+            "label": "Heterótrofa",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Un bloque de 50 g ocupa 25 cm³. ¿Cuál es su densidad?",
+        "explanation": "50 ÷ 25 = **2 g/cm³**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "2 g/cm³",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "75 g/cm³"
+          },
+          {
+            "key": "c",
+            "label": "0,5 g/cm³"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué es la sal de cocina (NaCl)?",
+        "explanation": "Sodio y cloro unidos: **compuesto**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una mezcla heterogénea"
+          },
+          {
+            "key": "b",
+            "label": "Un compuesto",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Un elemento"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Una moto recorre 90 km en 1,5 horas. ¿Cuál es su velocidad?",
+        "explanation": "90 ÷ 1,5 = **60 km/h**.",
+        "difficulty": 4,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "45 km/h"
+          },
+          {
+            "key": "b",
+            "label": "60 km/h",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "135 km/h"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué fuerza hace que un objeto caiga al suelo?",
+        "explanation": "La **gravedad**.",
+        "difficulty": 4,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La gravedad",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El rozamiento"
+          },
+          {
+            "key": "c",
+            "label": "La fuerza elástica"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué afirma la teoría celular?",
+        "explanation": "**Toda célula proviene de otra**.",
+        "difficulty": 4,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Solo los animales tienen células"
+          },
+          {
+            "key": "b",
+            "label": "Toda célula proviene de otra célula",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Las células se forman de la nada"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué método separa limaduras de hierro y azufre?",
+        "explanation": "El imán atrae el hierro: **imantación**.",
+        "difficulty": 4,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Destilación"
+          },
+          {
+            "key": "b",
+            "label": "Evaporación"
+          },
+          {
+            "key": "c",
+            "label": "Imantación",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "Un objeto menos denso que el agua flota.",
+        "explanation": "Como la **madera** o el **aceite**.",
+        "difficulty": 4,
+        "competency": "CN-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles organelos están solo en la célula vegetal? (marca todos)",
+        "explanation": "Núcleo y mitocondria están en **ambas**.",
+        "difficulty": 4,
+        "competency": "CN-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Mitocondria"
+          },
+          {
+            "key": "b",
+            "label": "Núcleo"
+          },
+          {
+            "key": "c",
+            "label": "Pared celular",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Cloroplastos",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

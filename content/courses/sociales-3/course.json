@@ -1,0 +1,975 @@
+{
+  "slug": "sociales-3",
+  "title": "Sociales 3.º: Mi municipio y mi departamento",
+  "summary": "Municipio y departamento, autoridades y gobierno escolar, relieve y pisos térmicos, y símbolos patrios para 3.º.",
+  "description": "Un curso para **3.º** que explica cómo se organiza el lugar donde vives: el **municipio** y el **departamento**, sus autoridades y el **gobierno escolar**. También el relieve, el clima según la altura y los símbolos que nos identifican como colombianos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **3.º**. Tiene 41 actividades.",
+  "area": "sociales",
+  "grades": [
+    3
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 79,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-1"
+  ],
+  "prerequisites": [
+    "sociales-2"
+  ],
+  "objectives": [
+    "Diferenciar municipio y departamento.",
+    "Reconocer las autoridades y el gobierno escolar.",
+    "Relacionar el relieve con los pisos térmicos.",
+    "Conocer los símbolos patrios de Colombia."
+  ],
+  "glossary": [
+    {
+      "term": "municipio",
+      "definition": "Territorio con un alcalde y un concejo; tiene una cabecera y zonas rurales."
+    },
+    {
+      "term": "departamento",
+      "definition": "Unión de varios municipios, gobernada por un gobernador."
+    },
+    {
+      "term": "piso térmico",
+      "definition": "Franja de altura con un clima parecido."
+    },
+    {
+      "term": "personero estudiantil",
+      "definition": "Estudiante elegido para promover los derechos y deberes en el colegio."
+    }
+  ],
+  "modules": [
+    {
+      "key": "municipio-y-departamento",
+      "title": "Municipio y departamento",
+      "lessons": [
+        {
+          "key": "el-municipio",
+          "title": "El municipio",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "el-municipio-1",
+              "stem": "¿Quién administra un municipio?",
+              "explanation": "El municipio lo administra el **alcalde**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El presidente"
+                },
+                {
+                  "key": "b",
+                  "label": "El alcalde o la alcaldesa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El gobernador"
+                }
+              ]
+            },
+            {
+              "key": "el-municipio-2",
+              "stem": "¿Cómo se llama el casco urbano de un municipio?",
+              "explanation": "Es la **cabecera municipal**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vereda"
+                },
+                {
+                  "key": "b",
+                  "label": "Cabecera municipal",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Departamento"
+                }
+              ]
+            },
+            {
+              "key": "el-municipio-3",
+              "stem": "Las veredas forman parte de la zona rural del municipio.",
+              "explanation": "La zona rural se divide en **veredas y corregimientos**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "el-municipio-4",
+              "stem": "¿Quién elige al alcalde?",
+              "explanation": "Se elige por **voto popular**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El presidente"
+                },
+                {
+                  "key": "b",
+                  "label": "El rector del colegio"
+                },
+                {
+                  "key": "c",
+                  "label": "Los ciudadanos con su voto",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "el-departamento",
+          "title": "El departamento",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "el-departamento-1",
+              "stem": "¿Cuál es la capital de **Antioquia**?",
+              "explanation": "La capital de Antioquia es **Medellín**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Bucaramanga"
+                },
+                {
+                  "key": "b",
+                  "label": "Barranquilla"
+                },
+                {
+                  "key": "c",
+                  "label": "Medellín",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "el-departamento-2",
+              "stem": "¿Cuál es la capital de **Atlántico**?",
+              "explanation": "La capital de Atlántico es **Barranquilla**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Barranquilla",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Bucaramanga"
+                },
+                {
+                  "key": "c",
+                  "label": "Medellín"
+                }
+              ]
+            },
+            {
+              "key": "el-departamento-3",
+              "stem": "¿Cuál es la capital de **Santander**?",
+              "explanation": "La capital de Santander es **Bucaramanga**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Medellín"
+                },
+                {
+                  "key": "b",
+                  "label": "Bucaramanga",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Barranquilla"
+                }
+              ]
+            },
+            {
+              "key": "el-departamento-4",
+              "stem": "¿Quién gobierna un departamento?",
+              "explanation": "El **gobernador**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El gobernador",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El alcalde"
+                },
+                {
+                  "key": "c",
+                  "label": "El concejal"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Municipio y departamento",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "municipio-y-departamento-r1",
+            "stem": "¿Cuántos departamentos tiene Colombia?",
+            "explanation": "**32 departamentos** y el Distrito Capital.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "11"
+              },
+              {
+                "key": "b",
+                "label": "32",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "100"
+              }
+            ]
+          },
+          {
+            "key": "municipio-y-departamento-r2",
+            "stem": "Une cada territorio con su autoridad.",
+            "explanation": "Cada nivel tiene su **autoridad**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "Municipio",
+                "right": "alcalde"
+              },
+              {
+                "key": "p2",
+                "left": "Departamento",
+                "right": "gobernador"
+              }
+            ]
+          },
+          {
+            "key": "municipio-y-departamento-r3",
+            "stem": "¿Cuál es la capital del Valle del Cauca?",
+            "explanation": "**Cali**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cali",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Neiva"
+              },
+              {
+                "key": "c",
+                "label": "Pasto"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "gobierno-y-participacion",
+      "title": "Gobierno escolar y participación",
+      "lessons": [
+        {
+          "key": "gobierno-escolar",
+          "title": "El gobierno escolar",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "gobierno-escolar-1",
+              "stem": "¿Qué hace el personero estudiantil?",
+              "explanation": "El **personero** vela por derechos y deberes.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Promueve los derechos y deberes de los estudiantes",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cocina en el restaurante escolar"
+                },
+                {
+                  "key": "c",
+                  "label": "Califica los exámenes"
+                }
+              ]
+            },
+            {
+              "key": "gobierno-escolar-2",
+              "stem": "¿Cómo se elige al representante de curso?",
+              "explanation": "Se elige **votando**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por votación de los compañeros",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Por sorteo del rector"
+                },
+                {
+                  "key": "c",
+                  "label": "Por ser el más alto"
+                }
+              ]
+            },
+            {
+              "key": "gobierno-escolar-3",
+              "stem": "En el gobierno escolar participan estudiantes, profesores y familias.",
+              "explanation": "Es un espacio **democrático**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "gobierno-escolar-4",
+              "stem": "¿Quiénes forman parte del gobierno escolar? (marca todos)",
+              "explanation": "El alcalde y el gobernador son autoridades del **municipio y el departamento**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El personero estudiantil",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El alcalde"
+                },
+                {
+                  "key": "c",
+                  "label": "El consejo estudiantil",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "El gobernador"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "votar-y-elegir",
+          "title": "Votar y elegir",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "votar-y-elegir-1",
+              "stem": "Ordena los pasos de una elección escolar.",
+              "explanation": "Así funciona una **elección democrática**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Conocer las propuestas"
+                },
+                {
+                  "key": "i2",
+                  "label": "Votar en secreto"
+                },
+                {
+                  "key": "i3",
+                  "label": "Contar los votos"
+                },
+                {
+                  "key": "i4",
+                  "label": "Respetar el resultado"
+                }
+              ]
+            },
+            {
+              "key": "votar-y-elegir-2",
+              "stem": "¿Qué significa democracia?",
+              "explanation": "Democracia: **gobierno del pueblo**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No hay reglas"
+                },
+                {
+                  "key": "b",
+                  "label": "Manda una sola persona para siempre"
+                },
+                {
+                  "key": "c",
+                  "label": "El poder viene del pueblo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "votar-y-elegir-3",
+              "stem": "El voto debe ser secreto.",
+              "explanation": "El voto **secreto** protege la libertad de elegir.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "votar-y-elegir-4",
+              "stem": "Tu candidato perdió la elección. ¿Qué es lo correcto?",
+              "explanation": "En democracia se **respeta** el resultado.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Romper los tarjetones"
+                },
+                {
+                  "key": "b",
+                  "label": "Respetar el resultado",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Insultar al ganador"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Gobierno escolar y participación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "gobierno-y-participacion-r1",
+            "stem": "¿Qué estudiante defiende los derechos de los demás en el colegio?",
+            "explanation": "El **personero**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El bibliotecario"
+              },
+              {
+                "key": "b",
+                "label": "El personero",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El monitor de deportes"
+              }
+            ]
+          },
+          {
+            "key": "gobierno-y-participacion-r2",
+            "stem": "Antes de votar es bueno conocer las propuestas de los candidatos.",
+            "explanation": "Así se vota **con información**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "gobierno-y-participacion-r3",
+            "stem": "¿Con qué elegimos a nuestros representantes?",
+            "explanation": "Con el **voto**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Con una pelea"
+              },
+              {
+                "key": "b",
+                "label": "Con un sorteo"
+              },
+              {
+                "key": "c",
+                "label": "Con el voto",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "relieve-y-simbolos",
+      "title": "Relieve, clima y símbolos",
+      "lessons": [
+        {
+          "key": "relieve-y-pisos-termicos",
+          "title": "Relieve y pisos térmicos",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "relieve-y-pisos-termicos-1",
+              "stem": "¿En qué piso térmico se cultiva mucho café?",
+              "explanation": "El café crece bien en clima **templado**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Templado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cálido extremo"
+                },
+                {
+                  "key": "c",
+                  "label": "Páramo"
+                }
+              ]
+            },
+            {
+              "key": "relieve-y-pisos-termicos-2",
+              "stem": "¿Qué pasa con la temperatura cuando subimos una montaña?",
+              "explanation": "A mayor altura, **más frío**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No cambia"
+                },
+                {
+                  "key": "b",
+                  "label": "Baja",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Sube"
+                }
+              ]
+            },
+            {
+              "key": "relieve-y-pisos-termicos-3",
+              "stem": "Une cada ciudad con su piso térmico.",
+              "explanation": "Depende de la **altura** de cada ciudad.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Cartagena",
+                  "right": "cálido"
+                },
+                {
+                  "key": "p2",
+                  "left": "Bogotá",
+                  "right": "frío"
+                },
+                {
+                  "key": "p3",
+                  "left": "Medellín",
+                  "right": "templado"
+                }
+              ]
+            },
+            {
+              "key": "relieve-y-pisos-termicos-4",
+              "stem": "El páramo es el piso térmico más frío de los mencionados.",
+              "explanation": "Está por encima de los **3.000 m**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "simbolos-patrios",
+          "title": "Símbolos patrios",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "simbolos-patrios-1",
+              "stem": "Ordena los colores de la bandera de Colombia de arriba hacia abajo.",
+              "explanation": "Amarillo, azul y rojo.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Amarillo"
+                },
+                {
+                  "key": "i2",
+                  "label": "Azul"
+                },
+                {
+                  "key": "i3",
+                  "label": "Rojo"
+                }
+              ]
+            },
+            {
+              "key": "simbolos-patrios-2",
+              "stem": "¿Qué ave aparece en el escudo de Colombia?",
+              "explanation": "El **cóndor de los Andes**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El cóndor",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La garza"
+                },
+                {
+                  "key": "c",
+                  "label": "El colibrí"
+                }
+              ]
+            },
+            {
+              "key": "simbolos-patrios-3",
+              "stem": "¿Qué representa el color azul de la bandera?",
+              "explanation": "Representa **los mares y los ríos**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El oro"
+                },
+                {
+                  "key": "b",
+                  "label": "La sangre"
+                },
+                {
+                  "key": "c",
+                  "label": "Los mares y ríos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "simbolos-patrios-4",
+              "stem": "Al escuchar el himno nacional nos ponemos de pie en señal de respeto.",
+              "explanation": "Es una forma de **respeto** a los símbolos.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Relieve, clima y símbolos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "relieve-y-simbolos-r1",
+            "stem": "¿Cuáles son los tres símbolos patrios de Colombia?",
+            "explanation": "Son la **bandera, el escudo y el himno**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Río, montaña y mar"
+              },
+              {
+                "key": "b",
+                "label": "Bandera, escudo e himno",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Café, flores y esmeraldas"
+              }
+            ]
+          },
+          {
+            "key": "relieve-y-simbolos-r2",
+            "stem": "¿Qué cultivo es típico del clima frío?",
+            "explanation": "La **papa** se da en clima frío.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La papa",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El banano"
+              },
+              {
+                "key": "c",
+                "label": "El cacao"
+              }
+            ]
+          },
+          {
+            "key": "relieve-y-simbolos-r3",
+            "stem": "En Colombia el clima depende mucho de la altura.",
+            "explanation": "Por eso hay **pisos térmicos**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 3.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué autoridad tiene el municipio?",
+        "explanation": "El **alcalde**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gobernador"
+          },
+          {
+            "key": "b",
+            "label": "Rey"
+          },
+          {
+            "key": "c",
+            "label": "Alcalde",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Cuál es la capital de Atlántico?",
+        "explanation": "**Barranquilla**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Santa Marta"
+          },
+          {
+            "key": "b",
+            "label": "Barranquilla",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Montería"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué cargo del gobierno escolar ocupa un estudiante de grado 11?",
+        "explanation": "El **personero**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Personero estudiantil",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Gobernador"
+          },
+          {
+            "key": "c",
+            "label": "Rector"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué es la democracia?",
+        "explanation": "El poder viene **del pueblo**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un símbolo patrio"
+          },
+          {
+            "key": "b",
+            "label": "Un tipo de clima"
+          },
+          {
+            "key": "c",
+            "label": "El gobierno en el que el pueblo elige",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Medellín tiene clima templado porque…",
+        "explanation": "Su **altura** (cerca de 1.500 m) le da clima templado.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "está a una altura media",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "está junto al mar"
+          },
+          {
+            "key": "c",
+            "label": "está en el páramo"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué color de la bandera representa la sangre de los patriotas?",
+        "explanation": "El **rojo**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Amarillo"
+          },
+          {
+            "key": "b",
+            "label": "Rojo",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Azul"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "El departamento agrupa varios municipios.",
+        "explanation": "Por eso tiene un **gobernador**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué aparece en el escudo de Colombia? (marca todos)",
+        "explanation": "El escudo tiene **cóndor, granada, cuernos de la abundancia, gorro frigio e istmo**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un cóndor",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Un frailejón"
+          },
+          {
+            "key": "c",
+            "label": "El istmo de Panamá",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Un colibrí"
+          }
+        ]
+      }
+    ]
+  }
+}

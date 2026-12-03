@@ -1,0 +1,611 @@
+{
+  "slug": "matematicas-1",
+  "title": "Matemáticas 1.º: Cuento, sumo y resto",
+  "summary": "Números hasta 99, decenas y unidades, sumas y restas sencillas, figuras y patrones para 1.º.",
+  "description": "Un curso para **1.º** con situaciones de la casa, la tienda y el colegio. Aprenderás a contar de 10 en 10, comparar números, sumar y restar con objetos, y reconocer figuras.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **1.º**. Tiene 33 actividades.",
+  "area": "matematicas",
+  "grades": [
+    1
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [],
+  "objectives": [
+    "Contar, leer y escribir números hasta 99.",
+    "Agrupar de 10 en 10 (decenas y unidades).",
+    "Resolver sumas y restas sencillas.",
+    "Reconocer figuras planas y continuar patrones."
+  ],
+  "glossary": [
+    {
+      "term": "decena",
+      "definition": "Un grupo de **10** unidades."
+    },
+    {
+      "term": "sumar",
+      "definition": "Juntar cantidades para saber cuántas hay en total."
+    },
+    {
+      "term": "restar",
+      "definition": "Quitar una cantidad a otra para saber cuántas quedan."
+    }
+  ],
+  "modules": [
+    {
+      "key": "numeros-hasta-99",
+      "title": "Números hasta 99",
+      "lessons": [
+        {
+          "key": "contamos-de-10-en-10",
+          "title": "Contamos de 10 en 10",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "contamos-de-10-en-10-1",
+              "stem": "Jerónimo tiene 4 bolsas de 10 libros y 8 sueltos. ¿Cuántos tiene en total?",
+              "explanation": "4 decenas = 40 y 8 unidades: **48**.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 48,
+              "tolerance": 0
+            },
+            {
+              "key": "contamos-de-10-en-10-2",
+              "stem": "Martín tiene 5 bolsas de 10 libros y 0 sueltos. ¿Cuántos tiene en total?",
+              "explanation": "5 decenas = 50 y 0 unidades: **50**.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 50,
+              "tolerance": 0
+            },
+            {
+              "key": "contamos-de-10-en-10-3",
+              "stem": "Martín tiene 4 bolsas de 10 lápices y 5 sueltos. ¿Cuántos tiene en total?",
+              "explanation": "4 decenas = 40 y 5 unidades: **45**.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 45,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "mayor-y-menor",
+          "title": "¿Cuál es mayor?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "mayor-y-menor-1",
+              "stem": "¿Qué símbolo va en el espacio?  92 __ 72",
+              "explanation": "92 > 72. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "<"
+                },
+                {
+                  "key": "b",
+                  "label": "="
+                },
+                {
+                  "key": "c",
+                  "label": ">",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mayor-y-menor-2",
+              "stem": "Ordena de **menor a mayor**:",
+              "explanation": "De menor a mayor: 21 < 29 < 61 < 64.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "21"
+                },
+                {
+                  "key": "i2",
+                  "label": "29"
+                },
+                {
+                  "key": "i3",
+                  "label": "61"
+                },
+                {
+                  "key": "i4",
+                  "label": "64"
+                }
+              ]
+            },
+            {
+              "key": "mayor-y-menor-3",
+              "stem": "¿Qué símbolo va en el espacio?  35 __ 55",
+              "explanation": "35 < 55. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "<",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": ">"
+                },
+                {
+                  "key": "c",
+                  "label": "="
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Números hasta 99",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "numeros-hasta-99-r1",
+            "stem": "Jerónimo tiene 7 bolsas de 10 libros y 0 sueltos. ¿Cuántos tiene en total?",
+            "explanation": "7 decenas = 70 y 0 unidades: **70**.",
+            "difficulty": 1,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 70,
+            "tolerance": 0
+          },
+          {
+            "key": "numeros-hasta-99-r2",
+            "stem": "¿Qué símbolo va en el espacio?  29 __ 89",
+            "explanation": "29 < 89. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+            "difficulty": 1,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": ">"
+              },
+              {
+                "key": "b",
+                "label": "="
+              },
+              {
+                "key": "c",
+                "label": "<",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "numeros-hasta-99-r3",
+            "stem": "Ordena de **menor a mayor**:",
+            "explanation": "De menor a mayor: 2 < 21 < 28 < 29.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "ordering",
+            "items": [
+              {
+                "key": "i1",
+                "label": "2"
+              },
+              {
+                "key": "i2",
+                "label": "21"
+              },
+              {
+                "key": "i3",
+                "label": "28"
+              },
+              {
+                "key": "i4",
+                "label": "29"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "sumas-y-restas",
+      "title": "Sumas y restas",
+      "lessons": [
+        {
+          "key": "juntamos",
+          "title": "Juntamos: la suma",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "juntamos-1",
+              "stem": "Sofía tenía 21 bananos y le regalaron 43 más. ¿Cuántos tiene ahora?",
+              "explanation": "21 + 43 = **64**. Suma primero las unidades.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 64,
+              "tolerance": 0
+            },
+            {
+              "key": "juntamos-2",
+              "stem": "Emmanuel tenía 12 borradores y le regalaron 23 más. ¿Cuántos tiene ahora?",
+              "explanation": "12 + 23 = **35**. Suma primero las unidades.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 35,
+              "tolerance": 0
+            },
+            {
+              "key": "juntamos-3",
+              "stem": "Resuelve: 22 + 50",
+              "explanation": "22 + 50 = **72**. Suma primero las unidades.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 72,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "quitamos",
+          "title": "Quitamos: la resta",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "quitamos-1",
+              "stem": "En la tienda había 28 lápices y se vendieron 17. ¿Cuántos quedan?",
+              "explanation": "28 − 17 = **11**. Comprueba: 11 + 17 = 28.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 11,
+              "tolerance": 0
+            },
+            {
+              "key": "quitamos-2",
+              "stem": "En la tienda había 18 dulces y se vendieron 12. ¿Cuántos quedan?",
+              "explanation": "18 − 12 = **6**. Comprueba: 6 + 12 = 18.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            },
+            {
+              "key": "quitamos-3",
+              "stem": "En la tienda había 51 marcadores y se vendieron 41. ¿Cuántos quedan?",
+              "explanation": "51 − 41 = **10**. Comprueba: 10 + 41 = 51.",
+              "difficulty": 1,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 10,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Sumas y restas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "sumas-y-restas-r1",
+            "stem": "Resuelve: 1 + 60",
+            "explanation": "1 + 60 = **61**. Suma primero las unidades.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 61,
+            "tolerance": 0
+          },
+          {
+            "key": "sumas-y-restas-r2",
+            "stem": "Resuelve: 71 − 60",
+            "explanation": "71 − 60 = **11**. Comprueba: 11 + 60 = 71.",
+            "difficulty": 1,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 11,
+            "tolerance": 0
+          },
+          {
+            "key": "sumas-y-restas-r3",
+            "stem": "Martín tenía 3 mangos y le regalaron 52 más. ¿Cuántos tiene ahora?",
+            "explanation": "3 + 52 = **55**. Suma primero las unidades.",
+            "difficulty": 2,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 55,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "figuras-y-patrones",
+      "title": "Figuras y patrones",
+      "lessons": [
+        {
+          "key": "figuras-planas",
+          "title": "Figuras a mi alrededor",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "figuras-planas-1",
+              "stem": "¿Qué figura tiene 3 lados?",
+              "explanation": "El **triángulo** tiene 3 lados y 3 esquinas.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cuadrado"
+                },
+                {
+                  "key": "b",
+                  "label": "Círculo"
+                },
+                {
+                  "key": "c",
+                  "label": "Triángulo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "figuras-planas-2",
+              "stem": "¿Qué figura no tiene esquinas?",
+              "explanation": "El **círculo** es redondo: no tiene lados rectos ni esquinas.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Rectángulo"
+                },
+                {
+                  "key": "b",
+                  "label": "Triángulo"
+                },
+                {
+                  "key": "c",
+                  "label": "Círculo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "figuras-planas-3",
+              "stem": "Un cuadrado tiene 4 lados iguales.",
+              "explanation": "Sí: el cuadrado tiene **4 lados iguales** y 4 esquinas.",
+              "difficulty": 1,
+              "competency": "MAT-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "patrones",
+          "title": "¿Qué sigue?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "patrones-1",
+              "stem": "¿Qué número sigue? 12, 14, 16, 18, __",
+              "explanation": "La secuencia aumenta de 2 en 2: 18 + 2 = **20**.",
+              "difficulty": 1,
+              "competency": "MAT-3",
+              "type": "numeric",
+              "value": 20,
+              "tolerance": 0
+            },
+            {
+              "key": "patrones-2",
+              "stem": "¿Qué número sigue? 14, 16, 18, 20, __",
+              "explanation": "La secuencia aumenta de 2 en 2: 20 + 2 = **22**.",
+              "difficulty": 1,
+              "competency": "MAT-3",
+              "type": "numeric",
+              "value": 22,
+              "tolerance": 0
+            },
+            {
+              "key": "patrones-3",
+              "stem": "¿Qué número sigue? 8, 18, 28, 38, __",
+              "explanation": "La secuencia aumenta de 10 en 10: 38 + 10 = **48**.",
+              "difficulty": 1,
+              "competency": "MAT-3",
+              "type": "numeric",
+              "value": 48,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Figuras y patrones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "figuras-y-patrones-r1",
+            "stem": "Relaciona cada objeto con su forma.",
+            "explanation": "La moneda es redonda, la ventana tiene 4 lados iguales y el trozo de pizza tiene 3 lados.",
+            "difficulty": 1,
+            "competency": "MAT-1",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "Una moneda",
+                "right": "Círculo"
+              },
+              {
+                "key": "p2",
+                "left": "Una ventana",
+                "right": "Cuadrado"
+              },
+              {
+                "key": "p3",
+                "left": "Un trozo de pizza",
+                "right": "Triángulo"
+              }
+            ]
+          },
+          {
+            "key": "figuras-y-patrones-r2",
+            "stem": "¿Cuántos lados tiene un rectángulo?",
+            "explanation": "El rectángulo tiene **4 lados**: dos largos y dos cortos.",
+            "difficulty": 1,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "3"
+              },
+              {
+                "key": "b",
+                "label": "4",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "5"
+              }
+            ]
+          },
+          {
+            "key": "figuras-y-patrones-r3",
+            "stem": "Un balón tiene forma de cubo.",
+            "explanation": "El balón es una **esfera**: es redondo por todos lados.",
+            "difficulty": 2,
+            "competency": "MAT-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 1.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Luciana tiene 2 bolsas de 10 buñuelos y 8 sueltos. ¿Cuántos tiene en total?",
+        "explanation": "2 decenas = 20 y 8 unidades: **28**.",
+        "difficulty": 1,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 28,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué símbolo va en el espacio?  70 __ 23",
+        "explanation": "70 > 23. Compara primero la cantidad de cifras y luego cifra por cifra desde la izquierda.",
+        "difficulty": 1,
+        "competency": "MAT-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "<"
+          },
+          {
+            "key": "b",
+            "label": ">",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "="
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Salomé tenía 29 colores y le regalaron 20 más. ¿Cuántos tiene ahora?",
+        "explanation": "29 + 20 = **49**. Suma primero las unidades.",
+        "difficulty": 1,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 49,
+        "tolerance": 0
+      },
+      {
+        "key": "final-4",
+        "stem": "Resuelve: 4 − 1",
+        "explanation": "4 − 1 = **3**. Comprueba: 3 + 1 = 4.",
+        "difficulty": 2,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 3,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué número sigue? 16, 21, 26, 31, __",
+        "explanation": "La secuencia aumenta de 5 en 5: 31 + 5 = **36**.",
+        "difficulty": 2,
+        "competency": "MAT-3",
+        "type": "numeric",
+        "value": 36,
+        "tolerance": 0
+      },
+      {
+        "key": "final-6",
+        "stem": "Ordena de **menor a mayor**:",
+        "explanation": "De menor a mayor: 23 < 82 < 86 < 99.",
+        "difficulty": 2,
+        "competency": "MAT-1",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "23"
+          },
+          {
+            "key": "i2",
+            "label": "82"
+          },
+          {
+            "key": "i3",
+            "label": "86"
+          },
+          {
+            "key": "i4",
+            "label": "99"
+          }
+        ]
+      }
+    ]
+  }
+}

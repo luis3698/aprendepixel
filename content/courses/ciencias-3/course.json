@@ -1,0 +1,1015 @@
+{
+  "slug": "ciencias-3",
+  "title": "Ciencias Naturales 3.º: Plantas, animales y el sistema solar",
+  "summary": "Fotosíntesis y reproducción de las plantas, vertebrados e invertebrados, mezclas y el sistema solar para 3.º.",
+  "description": "Un curso para **3.º** que explica cómo las plantas **fabrican su alimento**, cómo se clasifican los animales en **vertebrados e invertebrados**, cómo se forman y separan las **mezclas**, y cómo es nuestro **sistema solar**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **3.º**. Tiene 41 actividades.",
+  "area": "ciencias",
+  "grades": [
+    3
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 79,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-1"
+  ],
+  "prerequisites": [
+    "ciencias-2"
+  ],
+  "objectives": [
+    "Explicar de forma sencilla la fotosíntesis.",
+    "Describir cómo se reproducen las plantas.",
+    "Clasificar animales vertebrados e invertebrados.",
+    "Reconocer mezclas y formas de separarlas.",
+    "Describir el Sol, los planetas y la Luna."
+  ],
+  "glossary": [
+    {
+      "term": "fotosíntesis",
+      "definition": "Proceso con el que las plantas fabrican su alimento usando luz, agua y dióxido de carbono."
+    },
+    {
+      "term": "vertebrado",
+      "definition": "Animal con columna vertebral."
+    },
+    {
+      "term": "mezcla",
+      "definition": "Unión de dos o más sustancias que no se transforman."
+    },
+    {
+      "term": "planeta",
+      "definition": "Cuerpo que gira alrededor de una estrella."
+    }
+  ],
+  "modules": [
+    {
+      "key": "las-plantas",
+      "title": "Las plantas",
+      "lessons": [
+        {
+          "key": "fotosintesis",
+          "title": "Las plantas fabrican su alimento",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "fotosintesis-1",
+              "stem": "¿En qué parte de la planta ocurre principalmente la fotosíntesis?",
+              "explanation": "En las **hojas**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En la raíz"
+                },
+                {
+                  "key": "b",
+                  "label": "En las hojas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "En la semilla"
+                }
+              ]
+            },
+            {
+              "key": "fotosintesis-2",
+              "stem": "¿Qué necesita una planta para hacer la fotosíntesis? (marca todos)",
+              "explanation": "Luz, agua y **dióxido de carbono**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Luz del sol",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Dióxido de carbono",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Leche"
+                },
+                {
+                  "key": "d",
+                  "label": "Agua",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "fotosintesis-3",
+              "stem": "¿Qué gas liberan las plantas en la fotosíntesis?",
+              "explanation": "Liberan **oxígeno**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Gas de cocina"
+                },
+                {
+                  "key": "b",
+                  "label": "Oxígeno",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Humo"
+                }
+              ]
+            },
+            {
+              "key": "fotosintesis-4",
+              "stem": "La clorofila da el color verde a las hojas.",
+              "explanation": "Y **atrapa la luz** del sol.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "reproduccion-de-plantas",
+          "title": "¿Cómo nacen nuevas plantas?",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "reproduccion-de-plantas-1",
+              "stem": "¿Qué animales ayudan a polinizar las flores?",
+              "explanation": "Abejas y colibríes **llevan el polen**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los peces"
+                },
+                {
+                  "key": "b",
+                  "label": "Las abejas y los colibríes",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Las vacas"
+                }
+              ]
+            },
+            {
+              "key": "reproduccion-de-plantas-2",
+              "stem": "¿Cómo se siembra la yuca?",
+              "explanation": "La yuca se siembra con **estacas**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Con un pedazo del tallo (estaca)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Con hojas secas"
+                },
+                {
+                  "key": "c",
+                  "label": "Con semillas de colores"
+                }
+              ]
+            },
+            {
+              "key": "reproduccion-de-plantas-3",
+              "stem": "Sin polinización, muchas plantas no producirían frutos.",
+              "explanation": "Por eso los **polinizadores** son tan importantes.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "reproduccion-de-plantas-4",
+              "stem": "Ordena cómo se forma una nueva planta por semilla.",
+              "explanation": "Así se **reproducen** muchas plantas.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "La flor es polinizada"
+                },
+                {
+                  "key": "i2",
+                  "label": "Se forma el fruto"
+                },
+                {
+                  "key": "i3",
+                  "label": "La semilla cae a la tierra"
+                },
+                {
+                  "key": "i4",
+                  "label": "Germina una nueva planta"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Las plantas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "las-plantas-r1",
+            "stem": "¿Qué producen las plantas como alimento en la fotosíntesis?",
+            "explanation": "Producen **azúcar**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Sal"
+              },
+              {
+                "key": "b",
+                "label": "Azúcar",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Agua salada"
+              }
+            ]
+          },
+          {
+            "key": "las-plantas-r2",
+            "stem": "¿Cuál planta se reproduce por tubérculos?",
+            "explanation": "La **papa**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El mango"
+              },
+              {
+                "key": "b",
+                "label": "El frijol"
+              },
+              {
+                "key": "c",
+                "label": "La papa",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "las-plantas-r3",
+            "stem": "Las plantas toman el dióxido de carbono del aire.",
+            "explanation": "Entra por las **hojas**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "los-animales",
+      "title": "Vertebrados e invertebrados",
+      "lessons": [
+        {
+          "key": "vertebrados",
+          "title": "Los vertebrados",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "vertebrados-1",
+              "stem": "¿A qué grupo de vertebrados pertenece **la ballena**?",
+              "explanation": "La ballena pertenece a los **mamíferos**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Peces"
+                },
+                {
+                  "key": "b",
+                  "label": "Reptiles"
+                },
+                {
+                  "key": "c",
+                  "label": "Anfibios"
+                },
+                {
+                  "key": "d",
+                  "label": "Mamíferos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "vertebrados-2",
+              "stem": "¿A qué grupo de vertebrados pertenece **la iguana**?",
+              "explanation": "La iguana pertenece a los **reptiles**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Reptiles",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Peces"
+                },
+                {
+                  "key": "c",
+                  "label": "Anfibios"
+                },
+                {
+                  "key": "d",
+                  "label": "Mamíferos"
+                }
+              ]
+            },
+            {
+              "key": "vertebrados-3",
+              "stem": "¿A qué grupo de vertebrados pertenece **la rana**?",
+              "explanation": "La rana pertenece a los **anfibios**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Peces"
+                },
+                {
+                  "key": "b",
+                  "label": "Anfibios",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Mamíferos"
+                },
+                {
+                  "key": "d",
+                  "label": "Reptiles"
+                }
+              ]
+            },
+            {
+              "key": "vertebrados-4",
+              "stem": "¿A qué grupo de vertebrados pertenece **el bocachico**?",
+              "explanation": "El bocachico pertenece a los **peces**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mamíferos"
+                },
+                {
+                  "key": "b",
+                  "label": "Peces",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Anfibios"
+                },
+                {
+                  "key": "d",
+                  "label": "Reptiles"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "invertebrados",
+          "title": "Los invertebrados",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "invertebrados-1",
+              "stem": "¿Cuántas patas tiene un insecto?",
+              "explanation": "Los insectos tienen **6 patas**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "4"
+                },
+                {
+                  "key": "b",
+                  "label": "6",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "8"
+                }
+              ]
+            },
+            {
+              "key": "invertebrados-2",
+              "stem": "¿A qué grupo pertenece la araña?",
+              "explanation": "Tiene 8 patas: **arácnido**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Arácnidos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Insectos"
+                },
+                {
+                  "key": "c",
+                  "label": "Mamíferos"
+                }
+              ]
+            },
+            {
+              "key": "invertebrados-3",
+              "stem": "¿Cuáles son invertebrados? (marca todos)",
+              "explanation": "El perro y el cóndor tienen **columna vertebral**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Caracol",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Perro"
+                },
+                {
+                  "key": "c",
+                  "label": "Cóndor"
+                },
+                {
+                  "key": "d",
+                  "label": "Cangrejo",
+                  "correct": true
+                },
+                {
+                  "key": "e",
+                  "label": "Lombriz",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "invertebrados-4",
+              "stem": "Hay más especies de invertebrados que de vertebrados.",
+              "explanation": "La mayoría de los animales son **invertebrados**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Vertebrados e invertebrados",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "los-animales-r1",
+            "stem": "¿Qué tienen todos los vertebrados?",
+            "explanation": "Tienen **columna vertebral**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Plumas"
+              },
+              {
+                "key": "b",
+                "label": "Ocho patas"
+              },
+              {
+                "key": "c",
+                "label": "Columna vertebral",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "los-animales-r2",
+            "stem": "¿Qué animal es un mamífero que vuela?",
+            "explanation": "El **murciélago** es mamífero.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El murciélago",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La mariposa"
+              },
+              {
+                "key": "c",
+                "label": "La paloma"
+              }
+            ]
+          },
+          {
+            "key": "los-animales-r3",
+            "stem": "El pulpo es un molusco.",
+            "explanation": "Tiene cuerpo **blando**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "materia-y-espacio",
+      "title": "Mezclas y el sistema solar",
+      "lessons": [
+        {
+          "key": "mezclas",
+          "title": "Mezclas y cómo separarlas",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "mezclas-1",
+              "stem": "¿Cómo separas la sal del agua?",
+              "explanation": "Al **evaporar** el agua, queda la sal.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Con un imán"
+                },
+                {
+                  "key": "b",
+                  "label": "Con un tamiz"
+                },
+                {
+                  "key": "c",
+                  "label": "Evaporando el agua",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mezclas-2",
+              "stem": "¿Cómo separas limaduras de hierro mezcladas con arena?",
+              "explanation": "El **imán** atrae el hierro.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Soplando"
+                },
+                {
+                  "key": "b",
+                  "label": "Evaporando"
+                },
+                {
+                  "key": "c",
+                  "label": "Con un imán",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mezclas-3",
+              "stem": "Une cada mezcla con la forma de separarla.",
+              "explanation": "Cada mezcla tiene un **método** adecuado.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Arena y piedras",
+                  "right": "tamizar"
+                },
+                {
+                  "key": "p2",
+                  "left": "Agua y arena",
+                  "right": "filtrar"
+                },
+                {
+                  "key": "p3",
+                  "left": "Agua y sal",
+                  "right": "evaporar"
+                }
+              ]
+            },
+            {
+              "key": "mezclas-4",
+              "stem": "En el agua con azúcar no se distinguen las partes.",
+              "explanation": "Es una mezcla **homogénea**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "sistema-solar",
+          "title": "El sistema solar",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "sistema-solar-1",
+              "stem": "¿Qué es el Sol?",
+              "explanation": "El Sol es una **estrella**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una estrella",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un planeta"
+                },
+                {
+                  "key": "c",
+                  "label": "Un satélite"
+                }
+              ]
+            },
+            {
+              "key": "sistema-solar-2",
+              "stem": "Ordena los cuatro planetas más cercanos al Sol.",
+              "explanation": "Del más cercano al más lejano de estos cuatro.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Mercurio"
+                },
+                {
+                  "key": "i2",
+                  "label": "Venus"
+                },
+                {
+                  "key": "i3",
+                  "label": "Tierra"
+                },
+                {
+                  "key": "i4",
+                  "label": "Marte"
+                }
+              ]
+            },
+            {
+              "key": "sistema-solar-3",
+              "stem": "¿Cuál es el planeta más grande del sistema solar?",
+              "explanation": "**Júpiter**.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mercurio"
+                },
+                {
+                  "key": "b",
+                  "label": "Júpiter",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La Tierra"
+                }
+              ]
+            },
+            {
+              "key": "sistema-solar-4",
+              "stem": "La Luna produce su propia luz.",
+              "explanation": "La Luna **refleja** la luz del Sol.",
+              "difficulty": 2,
+              "competency": "CN-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mezclas y el sistema solar",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "materia-y-espacio-r1",
+            "stem": "¿Qué tipo de mezcla es arroz con lentejas?",
+            "explanation": "Se ven las partes: **heterogénea**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Homogénea"
+              },
+              {
+                "key": "b",
+                "label": "Heterogénea",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "No es mezcla"
+              }
+            ]
+          },
+          {
+            "key": "materia-y-espacio-r2",
+            "stem": "¿Qué planeta tiene anillos muy visibles?",
+            "explanation": "**Saturno**.",
+            "difficulty": 2,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Venus"
+              },
+              {
+                "key": "b",
+                "label": "Saturno",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Marte"
+              }
+            ]
+          },
+          {
+            "key": "materia-y-espacio-r3",
+            "stem": "¿Qué es la Luna?",
+            "explanation": "Es nuestro **satélite**.",
+            "difficulty": 3,
+            "competency": "CN-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un planeta"
+              },
+              {
+                "key": "b",
+                "label": "Una estrella"
+              },
+              {
+                "key": "c",
+                "label": "El satélite natural de la Tierra",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 3.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué gas necesitamos para respirar que producen las plantas?",
+        "explanation": "El **oxígeno**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Dióxido de carbono"
+          },
+          {
+            "key": "b",
+            "label": "Humo"
+          },
+          {
+            "key": "c",
+            "label": "Oxígeno",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué animal ayuda a polinizar las flores?",
+        "explanation": "La **abeja**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El tiburón"
+          },
+          {
+            "key": "b",
+            "label": "La abeja",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La babilla"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué grupo de vertebrados tiene plumas?",
+        "explanation": "Las **aves**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Aves",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Peces"
+          },
+          {
+            "key": "c",
+            "label": "Reptiles"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Cuántas patas tiene una araña?",
+        "explanation": "Tiene **8 patas**.",
+        "difficulty": 2,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "4"
+          },
+          {
+            "key": "b",
+            "label": "6"
+          },
+          {
+            "key": "c",
+            "label": "8",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Cómo separas agua y arena?",
+        "explanation": "**Filtrando**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Filtrando",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Con un imán"
+          },
+          {
+            "key": "c",
+            "label": "Soplando"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuántos planetas tiene el sistema solar?",
+        "explanation": "Tiene **8 planetas**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "12"
+          },
+          {
+            "key": "b",
+            "label": "8",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "5"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Los reptiles tienen la piel cubierta de escamas.",
+        "explanation": "Como la **babilla** y la **iguana**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuáles son vertebrados? (marca todos)",
+        "explanation": "La mariposa y la lombriz son **invertebrados**.",
+        "difficulty": 3,
+        "competency": "CN-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gallina",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Tortuga",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Lombriz"
+          },
+          {
+            "key": "d",
+            "label": "Delfín",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "Mariposa"
+          }
+        ]
+      }
+    ]
+  }
+}

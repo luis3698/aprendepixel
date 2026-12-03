@@ -1,0 +1,1049 @@
+{
+  "slug": "matematicas-6",
+  "title": "Matemáticas 6.º: Divisibilidad, potencias y razones",
+  "summary": "Números primos, m.c.d. y m.c.m., potencias y raíces, multiplicación y división de fracciones, razones, triángulos y frecuencias.",
+  "description": "Un curso para **6.º** que profundiza en los números naturales (primos, divisibilidad, potencias), completa las operaciones con fracciones y empieza a razonar con **razones** y datos estadísticos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Matemáticas de **6.º**. Tiene 60 actividades.",
+  "area": "matematicas",
+  "grades": [
+    6
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "MAT-1",
+    "MAT-2",
+    "MAT-3"
+  ],
+  "prerequisites": [
+    "matematicas-5"
+  ],
+  "objectives": [
+    "Identificar números primos y descomponer en factores.",
+    "Calcular el m.c.d. y el m.c.m. en problemas.",
+    "Calcular potencias y raíces cuadradas exactas.",
+    "Multiplicar y dividir fracciones.",
+    "Usar razones, ángulos de un triángulo y frecuencias."
+  ],
+  "glossary": [
+    {
+      "term": "número primo",
+      "definition": "Número natural mayor que 1 que solo es divisible por 1 y por sí mismo."
+    },
+    {
+      "term": "m.c.d.",
+      "definition": "Máximo común divisor: el mayor número que divide exactamente a varios números."
+    },
+    {
+      "term": "m.c.m.",
+      "definition": "Mínimo común múltiplo: el menor múltiplo común (distinto de 0) de varios números."
+    },
+    {
+      "term": "razón",
+      "definition": "Comparación entre dos cantidades por medio de un cociente."
+    }
+  ],
+  "modules": [
+    {
+      "key": "primos-y-divisibilidad",
+      "title": "Primos y divisibilidad",
+      "lessons": [
+        {
+          "key": "numeros-primos",
+          "title": "Números primos y compuestos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "numeros-primos-1",
+              "stem": "¿Cuál de estos números es primo?",
+              "explanation": "Un primo solo tiene dos divisores (1 y él mismo). **37** es primo; los demás tienen otros divisores.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "37",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "25"
+                },
+                {
+                  "key": "c",
+                  "label": "49"
+                },
+                {
+                  "key": "d",
+                  "label": "51"
+                }
+              ]
+            },
+            {
+              "key": "numeros-primos-2",
+              "stem": "Halla el máximo común divisor de 21 y 27.",
+              "explanation": "Descompón en factores primos y toma los comunes con el menor exponente: m.c.d.(21, 27) = **3**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0
+            },
+            {
+              "key": "numeros-primos-3",
+              "stem": "¿Cuál de estos números es primo?",
+              "explanation": "Un primo solo tiene dos divisores (1 y él mismo). **37** es primo; los demás tienen otros divisores.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "33"
+                },
+                {
+                  "key": "b",
+                  "label": "37",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "25"
+                },
+                {
+                  "key": "d",
+                  "label": "51"
+                }
+              ]
+            },
+            {
+              "key": "numeros-primos-4",
+              "stem": "Halla el máximo común divisor de 54 y 42.",
+              "explanation": "Descompón en factores primos y toma los comunes con el menor exponente: m.c.d.(54, 42) = **6**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "mcd-y-mcm",
+          "title": "m.c.d. y m.c.m.",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "mcd-y-mcm-1",
+              "stem": "Halla el máximo común divisor de 30 y 36.",
+              "explanation": "Descompón en factores primos y toma los comunes con el menor exponente: m.c.d.(30, 36) = **6**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0
+            },
+            {
+              "key": "mcd-y-mcm-2",
+              "stem": "Un bus pasa cada 11 minutos y otro cada 10. Si salen juntos, ¿en cuántos minutos vuelven a coincidir?",
+              "explanation": "Se busca el mínimo común múltiplo: m.c.m.(11, 10) = **110** minutos.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 110,
+              "tolerance": 0,
+              "unit": "min"
+            },
+            {
+              "key": "mcd-y-mcm-3",
+              "stem": "Halla el máximo común divisor de 28 y 36.",
+              "explanation": "Descompón en factores primos y toma los comunes con el menor exponente: m.c.d.(28, 36) = **4**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "mcd-y-mcm-4",
+              "stem": "Un bus pasa cada 10 minutos y otro cada 3. Si salen juntos, ¿en cuántos minutos vuelven a coincidir?",
+              "explanation": "Se busca el mínimo común múltiplo: m.c.m.(10, 3) = **30** minutos.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 30,
+              "tolerance": 0,
+              "unit": "min"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Primos y divisibilidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "primos-y-divisibilidad-r1",
+            "stem": "¿Cuál de estos números es primo?",
+            "explanation": "Un primo solo tiene dos divisores (1 y él mismo). **13** es primo; los demás tienen otros divisores.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "21"
+              },
+              {
+                "key": "b",
+                "label": "25"
+              },
+              {
+                "key": "c",
+                "label": "9"
+              },
+              {
+                "key": "d",
+                "label": "13",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "primos-y-divisibilidad-r2",
+            "stem": "Halla el máximo común divisor de 8 y 32.",
+            "explanation": "Descompón en factores primos y toma los comunes con el menor exponente: m.c.d.(8, 32) = **8**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 8,
+            "tolerance": 0
+          },
+          {
+            "key": "primos-y-divisibilidad-r3",
+            "stem": "Un bus pasa cada 13 minutos y otro cada 12. Si salen juntos, ¿en cuántos minutos vuelven a coincidir?",
+            "explanation": "Se busca el mínimo común múltiplo: m.c.m.(13, 12) = **156** minutos.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 156,
+            "tolerance": 0,
+            "unit": "min"
+          },
+          {
+            "key": "primos-y-divisibilidad-r4",
+            "stem": "¿Cuál de estos números es primo?",
+            "explanation": "Un primo solo tiene dos divisores (1 y él mismo). **11** es primo; los demás tienen otros divisores.",
+            "difficulty": 4,
+            "competency": "MAT-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "4"
+              },
+              {
+                "key": "b",
+                "label": "11",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "6"
+              },
+              {
+                "key": "d",
+                "label": "33"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "potencias-y-raices",
+      "title": "Potencias y raíces",
+      "lessons": [
+        {
+          "key": "potenciacion",
+          "title": "Potenciación",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "potenciacion-1",
+              "stem": "Calcula 5^2 (5 elevado a la 2).",
+              "explanation": "5 × 5 = **25**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 25,
+              "tolerance": 0
+            },
+            {
+              "key": "potenciacion-2",
+              "stem": "Calcula 2^5 (2 elevado a la 5).",
+              "explanation": "2 × 2 × 2 × 2 × 2 = **32**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 32,
+              "tolerance": 0
+            },
+            {
+              "key": "potenciacion-3",
+              "stem": "Calcula 8^3 (8 elevado a la 3).",
+              "explanation": "8 × 8 × 8 = **512**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 512,
+              "tolerance": 0
+            },
+            {
+              "key": "potenciacion-4",
+              "stem": "Calcula 9^3 (9 elevado a la 3).",
+              "explanation": "9 × 9 × 9 = **729**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 729,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "key": "radicacion",
+          "title": "Raíz cuadrada",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "radicacion-1",
+              "stem": "Calcula √49.",
+              "explanation": "√49 = **7**, porque 7² = 49.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 7,
+              "tolerance": 0
+            },
+            {
+              "key": "radicacion-2",
+              "stem": "Calcula 9^2 (9 elevado a la 2).",
+              "explanation": "9 × 9 = **81**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 81,
+              "tolerance": 0
+            },
+            {
+              "key": "radicacion-3",
+              "stem": "Calcula √121.",
+              "explanation": "√121 = **11**, porque 11² = 121.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 11,
+              "tolerance": 0
+            },
+            {
+              "key": "radicacion-4",
+              "stem": "Calcula 5^3 (5 elevado a la 3).",
+              "explanation": "5 × 5 × 5 = **125**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 125,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Potencias y raíces",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "potencias-y-raices-r1",
+            "stem": "Calcula 5^3 (5 elevado a la 3).",
+            "explanation": "5 × 5 × 5 = **125**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 125,
+            "tolerance": 0
+          },
+          {
+            "key": "potencias-y-raices-r2",
+            "stem": "Calcula √64.",
+            "explanation": "√64 = **8**, porque 8² = 64.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 8,
+            "tolerance": 0
+          },
+          {
+            "key": "potencias-y-raices-r3",
+            "stem": "Calcula 10^3 (10 elevado a la 3).",
+            "explanation": "10 × 10 × 10 = **1.000**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 1000,
+            "tolerance": 0
+          },
+          {
+            "key": "potencias-y-raices-r4",
+            "stem": "Calcula √4.",
+            "explanation": "√4 = **2**, porque 2² = 4.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 2,
+            "tolerance": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "fracciones-y-razones",
+      "title": "Fracciones y razones",
+      "lessons": [
+        {
+          "key": "multiplicar-dividir-fracciones",
+          "title": "Multiplicar y dividir fracciones",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "multiplicar-dividir-fracciones-1",
+              "stem": "Resuelve: 1/4 × 3/6 (simplificado)",
+              "explanation": "Se multiplican numeradores y denominadores: 3/24 = **1/8**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/6"
+                },
+                {
+                  "key": "b",
+                  "label": "2/5"
+                },
+                {
+                  "key": "c",
+                  "label": "1/2"
+                },
+                {
+                  "key": "d",
+                  "label": "1/8",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "multiplicar-dividir-fracciones-2",
+              "stem": "Resuelve: 1/6 ÷ 4/3 (simplificado)",
+              "explanation": "Dividir es multiplicar por el inverso: 1/6 × 3/4 = 3/24 = **1/8**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "8"
+                },
+                {
+                  "key": "b",
+                  "label": "1/6"
+                },
+                {
+                  "key": "c",
+                  "label": "1/8",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "2/9"
+                }
+              ]
+            },
+            {
+              "key": "multiplicar-dividir-fracciones-3",
+              "stem": "Resuelve: 2/7 × 5/2 (simplificado)",
+              "explanation": "Se multiplican numeradores y denominadores: 10/14 = **5/7**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "5/7",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "4/35"
+                },
+                {
+                  "key": "c",
+                  "label": "11/14"
+                },
+                {
+                  "key": "d",
+                  "label": "7/9"
+                }
+              ]
+            },
+            {
+              "key": "multiplicar-dividir-fracciones-4",
+              "stem": "Resuelve: 4/3 ÷ 2/4 (simplificado)",
+              "explanation": "Dividir es multiplicar por el inverso: 4/3 × 4/2 = 16/6 = **8/3**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "17/6"
+                },
+                {
+                  "key": "b",
+                  "label": "3/8"
+                },
+                {
+                  "key": "c",
+                  "label": "8/3",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "2/3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "razones",
+          "title": "Razones",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "razones-1",
+              "stem": "En una receta, por cada 9 tazas de harina van 6 huevos. ¿Cuántos huevos se necesitan para 27 tazas de harina?",
+              "explanation": "La razón se conserva: 27 es 3 veces 9, así que se usan 6 × 3 = **18** huevos.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 18,
+              "tolerance": 0
+            },
+            {
+              "key": "razones-2",
+              "stem": "En una receta, por cada 6 tazas de harina van 2 huevos. ¿Cuántos huevos se necesitan para 12 tazas de harina?",
+              "explanation": "La razón se conserva: 12 es 2 veces 6, así que se usan 2 × 2 = **4** huevos.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 4,
+              "tolerance": 0
+            },
+            {
+              "key": "razones-3",
+              "stem": "En una receta, por cada 2 tazas de harina van 2 huevos. ¿Cuántos huevos se necesitan para 12 tazas de harina?",
+              "explanation": "La razón se conserva: 12 es 6 veces 2, así que se usan 2 × 6 = **12** huevos.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0
+            },
+            {
+              "key": "razones-4",
+              "stem": "En una receta, por cada 4 tazas de harina van 6 huevos. ¿Cuántos huevos se necesitan para 16 tazas de harina?",
+              "explanation": "La razón se conserva: 16 es 4 veces 4, así que se usan 6 × 4 = **24** huevos.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 24,
+              "tolerance": 0
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Fracciones y razones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "fracciones-y-razones-r1",
+            "stem": "Resuelve: 2/4 × 1/7 (simplificado)",
+            "explanation": "Se multiplican numeradores y denominadores: 2/28 = **1/14**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "3/11"
+              },
+              {
+                "key": "b",
+                "label": "1/14",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "7/2"
+              },
+              {
+                "key": "d",
+                "label": "3/28"
+              }
+            ]
+          },
+          {
+            "key": "fracciones-y-razones-r2",
+            "stem": "Resuelve: 4/2 ÷ 3/6 (simplificado)",
+            "explanation": "Dividir es multiplicar por el inverso: 4/2 × 6/3 = 24/6 = **4**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "25/6"
+              },
+              {
+                "key": "b",
+                "label": "1/4"
+              },
+              {
+                "key": "c",
+                "label": "4",
+                "correct": true
+              },
+              {
+                "key": "d",
+                "label": "1"
+              }
+            ]
+          },
+          {
+            "key": "fracciones-y-razones-r3",
+            "stem": "En una receta, por cada 9 tazas de harina van 4 huevos. ¿Cuántos huevos se necesitan para 45 tazas de harina?",
+            "explanation": "La razón se conserva: 45 es 5 veces 9, así que se usan 4 × 5 = **20** huevos.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 20,
+            "tolerance": 0
+          },
+          {
+            "key": "fracciones-y-razones-r4",
+            "stem": "Resuelve: 4/4 × 2/2 (simplificado)",
+            "explanation": "Se multiplican numeradores y denominadores: 8/8 = **1**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "9/8"
+              },
+              {
+                "key": "b",
+                "label": "1",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "geometria-y-estadistica",
+      "title": "Triángulos y estadística",
+      "lessons": [
+        {
+          "key": "angulos-del-triangulo",
+          "title": "Ángulos de un triángulo",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "angulos-del-triangulo-1",
+              "stem": "Dos ángulos de un triángulo miden 78° y 38°. ¿Cuánto mide el tercero?",
+              "explanation": "Los ángulos de un triángulo suman 180°: 180 − 78 − 38 = **64°**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 64,
+              "tolerance": 0,
+              "unit": "°"
+            },
+            {
+              "key": "angulos-del-triangulo-2",
+              "stem": "Dos ángulos de un triángulo miden 33° y 87°. ¿Cuánto mide el tercero?",
+              "explanation": "Los ángulos de un triángulo suman 180°: 180 − 33 − 87 = **60°**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 60,
+              "tolerance": 0,
+              "unit": "°"
+            },
+            {
+              "key": "angulos-del-triangulo-3",
+              "stem": "Dos ángulos de un triángulo miden 72° y 53°. ¿Cuánto mide el tercero?",
+              "explanation": "Los ángulos de un triángulo suman 180°: 180 − 72 − 53 = **55°**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 55,
+              "tolerance": 0,
+              "unit": "°"
+            },
+            {
+              "key": "angulos-del-triangulo-4",
+              "stem": "Dos ángulos de un triángulo miden 28° y 71°. ¿Cuánto mide el tercero?",
+              "explanation": "Los ángulos de un triángulo suman 180°: 180 − 28 − 71 = **81°**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 81,
+              "tolerance": 0,
+              "unit": "°"
+            }
+          ]
+        },
+        {
+          "key": "frecuencias",
+          "title": "Frecuencias y probabilidad",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "frecuencias-1",
+              "stem": "En una encuesta a 25 estudiantes, 19 prefieren el fútbol. ¿Qué porcentaje es?",
+              "explanation": "Frecuencia relativa = 19/25 = 0,76 → **76 %**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 76,
+              "tolerance": 0.01,
+              "unit": "%"
+            },
+            {
+              "key": "frecuencias-2",
+              "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un número primo?",
+              "explanation": "Casos favorables: 3 de 6. P = 3/6 = **1/2**.",
+              "difficulty": 3,
+              "competency": "MAT-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1/2",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "2/3"
+                },
+                {
+                  "key": "c",
+                  "label": "1/6"
+                }
+              ]
+            },
+            {
+              "key": "frecuencias-3",
+              "stem": "Los puntajes de Juan José en 5 pruebas fueron 43, 40, 15, 8, 44. ¿Cuál es el promedio?",
+              "explanation": "Suma: 150; dividido entre 5: **30**.",
+              "difficulty": 3,
+              "competency": "MAT-2",
+              "type": "numeric",
+              "value": 30,
+              "tolerance": 0
+            },
+            {
+              "key": "frecuencias-4",
+              "stem": "En una encuesta a 40 estudiantes, 34 prefieren el fútbol. ¿Qué porcentaje es?",
+              "explanation": "Frecuencia relativa = 34/40 = 0,85 → **85 %**.",
+              "difficulty": 3,
+              "competency": "MAT-1",
+              "type": "numeric",
+              "value": 85,
+              "tolerance": 0.01,
+              "unit": "%"
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Triángulos y estadística",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "geometria-y-estadistica-r1",
+            "stem": "Dos ángulos de un triángulo miden 65° y 92°. ¿Cuánto mide el tercero?",
+            "explanation": "Los ángulos de un triángulo suman 180°: 180 − 65 − 92 = **23°**.",
+            "difficulty": 3,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 23,
+            "tolerance": 0,
+            "unit": "°"
+          },
+          {
+            "key": "geometria-y-estadistica-r2",
+            "stem": "En una encuesta a 50 estudiantes, 14 prefieren el fútbol. ¿Qué porcentaje es?",
+            "explanation": "Frecuencia relativa = 14/50 = 0,28 → **28 %**.",
+            "difficulty": 3,
+            "competency": "MAT-1",
+            "type": "numeric",
+            "value": 28,
+            "tolerance": 0.01,
+            "unit": "%"
+          },
+          {
+            "key": "geometria-y-estadistica-r3",
+            "stem": "Al lanzar un dado de 6 caras, ¿cuál es la probabilidad de obtener un 6?",
+            "explanation": "Casos favorables: 1 de 6. P = 1/6 = **1/6**.",
+            "difficulty": 4,
+            "competency": "MAT-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1/6",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "1/2"
+              },
+              {
+                "key": "c",
+                "label": "1/3"
+              },
+              {
+                "key": "d",
+                "label": "5/6"
+              }
+            ]
+          },
+          {
+            "key": "geometria-y-estadistica-r4",
+            "stem": "Dos ángulos de un triángulo miden 77° y 40°. ¿Cuánto mide el tercero?",
+            "explanation": "Los ángulos de un triángulo suman 180°: 180 − 77 − 40 = **63°**.",
+            "difficulty": 4,
+            "competency": "MAT-2",
+            "type": "numeric",
+            "value": 63,
+            "tolerance": 0,
+            "unit": "°"
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Matemáticas 6.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "Halla el máximo común divisor de 48 y 24.",
+        "explanation": "Descompón en factores primos y toma los comunes con el menor exponente: m.c.d.(48, 24) = **24**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 24,
+        "tolerance": 0
+      },
+      {
+        "key": "final-2",
+        "stem": "Un bus pasa cada 13 minutos y otro cada 9. Si salen juntos, ¿en cuántos minutos vuelven a coincidir?",
+        "explanation": "Se busca el mínimo común múltiplo: m.c.m.(13, 9) = **117** minutos.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 117,
+        "tolerance": 0,
+        "unit": "min"
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Cuál de estos números es primo?",
+        "explanation": "Un primo solo tiene dos divisores (1 y él mismo). **5** es primo; los demás tienen otros divisores.",
+        "difficulty": 3,
+        "competency": "MAT-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "49"
+          },
+          {
+            "key": "b",
+            "label": "5",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "6"
+          },
+          {
+            "key": "d",
+            "label": "4"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "Calcula 8^2 (8 elevado a la 2).",
+        "explanation": "8 × 8 = **64**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 64,
+        "tolerance": 0
+      },
+      {
+        "key": "final-5",
+        "stem": "Calcula √100.",
+        "explanation": "√100 = **10**, porque 10² = 100.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 10,
+        "tolerance": 0
+      },
+      {
+        "key": "final-6",
+        "stem": "Resuelve: 1/5 × 3/3 (simplificado)",
+        "explanation": "Se multiplican numeradores y denominadores: 3/15 = **1/5**.",
+        "difficulty": 3,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "4/15"
+          },
+          {
+            "key": "b",
+            "label": "1/5",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "1/2"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Resuelve: 1/5 ÷ 5/4 (simplificado)",
+        "explanation": "Dividir es multiplicar por el inverso: 1/5 × 4/5 = 4/25 = **4/25**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "1/5"
+          },
+          {
+            "key": "b",
+            "label": "25/4"
+          },
+          {
+            "key": "c",
+            "label": "4/25",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "1/4"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "En una receta, por cada 6 tazas de harina van 3 huevos. ¿Cuántos huevos se necesitan para 36 tazas de harina?",
+        "explanation": "La razón se conserva: 36 es 6 veces 6, así que se usan 3 × 6 = **18** huevos.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 18,
+        "tolerance": 0
+      },
+      {
+        "key": "final-9",
+        "stem": "Dos ángulos de un triángulo miden 73° y 73°. ¿Cuánto mide el tercero?",
+        "explanation": "Los ángulos de un triángulo suman 180°: 180 − 73 − 73 = **34°**.",
+        "difficulty": 4,
+        "competency": "MAT-2",
+        "type": "numeric",
+        "value": 34,
+        "tolerance": 0,
+        "unit": "°"
+      },
+      {
+        "key": "final-10",
+        "stem": "En una encuesta a 50 estudiantes, 26 prefieren el fútbol. ¿Qué porcentaje es?",
+        "explanation": "Frecuencia relativa = 26/50 = 0,52 → **52 %**.",
+        "difficulty": 4,
+        "competency": "MAT-1",
+        "type": "numeric",
+        "value": 52,
+        "tolerance": 0.01,
+        "unit": "%"
+      },
+      {
+        "key": "final-11",
+        "stem": "Se quieren empacar 24 mangos y 36 naranjas en bolsas iguales, sin mezclar y con la mayor cantidad posible por bolsa. ¿Qué se debe calcular?",
+        "explanation": "Repartir en grupos iguales lo más grandes posible es el **m.c.d.**: m.c.d.(24, 36) = 12.",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El m.c.m. de 24 y 36"
+          },
+          {
+            "key": "b",
+            "label": "La suma 24 + 36"
+          },
+          {
+            "key": "c",
+            "label": "El producto 24 × 36"
+          },
+          {
+            "key": "d",
+            "label": "El m.c.d. de 24 y 36",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Todo número primo es impar.",
+        "explanation": "El **2** es primo y es par. Es el único primo par.",
+        "difficulty": 4,
+        "competency": "MAT-3",
+        "type": "true_false",
+        "answer": false
+      }
+    ]
+  }
+}

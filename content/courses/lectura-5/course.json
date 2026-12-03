@@ -1,0 +1,1268 @@
+{
+  "slug": "lectura-5",
+  "title": "Lectura 5.º: Opinar, informar y crear",
+  "summary": "Textos de opinión, noticias y reportajes, infografías, lenguaje figurado en poemas, inferencias y tilde diacrítica para 5.º.",
+  "description": "Un curso para **5.º** que aprende a distinguir **hechos de opiniones**, a leer textos que combinan imágenes y datos, a descubrir lo que un texto dice sin decirlo (inferencias) y a disfrutar el lenguaje figurado de la poesía.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **5.º**. Tiene 54 actividades.",
+  "area": "lectura",
+  "grades": [
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-2"
+  ],
+  "prerequisites": [
+    "lectura-4"
+  ],
+  "objectives": [
+    "Identificar la opinión y los argumentos de un texto.",
+    "Diferenciar hechos de opiniones.",
+    "Leer infografías y relacionar sus partes.",
+    "Reconocer comparaciones, metáforas y personificaciones.",
+    "Hacer inferencias y usar la tilde diacrítica."
+  ],
+  "glossary": [
+    {
+      "term": "argumento",
+      "definition": "Razón que apoya una opinión."
+    },
+    {
+      "term": "inferencia",
+      "definition": "Conclusión que se saca a partir de pistas del texto."
+    },
+    {
+      "term": "metáfora",
+      "definition": "Figura que nombra una cosa con el nombre de otra por su parecido: \"tus ojos son luceros\"."
+    },
+    {
+      "term": "tilde diacrítica",
+      "definition": "Tilde que distingue palabras que se escriben igual: él / el, tú / tu."
+    }
+  ],
+  "modules": [
+    {
+      "key": "textos-de-opinion",
+      "title": "Textos de opinión",
+      "lessons": [
+        {
+          "key": "opinion-y-argumentos",
+          "title": "Opinión y argumentos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "opinion-y-argumentos-1",
+              "stem": "> **¿Celulares en el descanso?**\n>\n> En mi colegio se discute si los estudiantes pueden usar el celular en el descanso. Yo creo que no deberían permitirlo. En primer lugar, el descanso es el único momento del día para jugar y hablar con los amigos cara a cara. En segundo lugar, varios estudios muestran que pasar muchas horas frente a una pantalla afecta el sueño y la atención. Por último, si algunos tienen celular y otros no, se pueden presentar burlas o robos. Por estas razones, pienso que el descanso debe ser un tiempo sin pantallas.\n>\n> *Daniela, grado quinto*\n\n¿Cuál es la opinión de Daniela?",
+              "explanation": "Daniela dice: \"**Yo creo que no deberían permitirlo**\".",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El celular no debería permitirse en el descanso.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El descanso debe ser más largo."
+                },
+                {
+                  "key": "c",
+                  "label": "Todos deben tener celular."
+                }
+              ]
+            },
+            {
+              "key": "opinion-y-argumentos-2",
+              "stem": "> **¿Celulares en el descanso?**\n>\n> En mi colegio se discute si los estudiantes pueden usar el celular en el descanso. Yo creo que no deberían permitirlo. En primer lugar, el descanso es el único momento del día para jugar y hablar con los amigos cara a cara. En segundo lugar, varios estudios muestran que pasar muchas horas frente a una pantalla afecta el sueño y la atención. Por último, si algunos tienen celular y otros no, se pueden presentar burlas o robos. Por estas razones, pienso que el descanso debe ser un tiempo sin pantallas.\n>\n> *Daniela, grado quinto*\n\n¿Cuáles son argumentos de Daniela? (marca todos)",
+              "explanation": "Esas dos razones aparecen en el texto; las otras no.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los profesores también usan celular."
+                },
+                {
+                  "key": "b",
+                  "label": "Los celulares son muy caros."
+                },
+                {
+                  "key": "c",
+                  "label": "Las pantallas afectan el sueño y la atención.",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "El descanso es para jugar y hablar cara a cara.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "opinion-y-argumentos-3",
+              "stem": "> **¿Celulares en el descanso?**\n>\n> En mi colegio se discute si los estudiantes pueden usar el celular en el descanso. Yo creo que no deberían permitirlo. En primer lugar, el descanso es el único momento del día para jugar y hablar con los amigos cara a cara. En segundo lugar, varios estudios muestran que pasar muchas horas frente a una pantalla afecta el sueño y la atención. Por último, si algunos tienen celular y otros no, se pueden presentar burlas o robos. Por estas razones, pienso que el descanso debe ser un tiempo sin pantallas.\n>\n> *Daniela, grado quinto*\n\n¿Para qué usa Daniela \"en primer lugar\", \"en segundo lugar\" y \"por último\"?",
+              "explanation": "Son conectores que **ordenan** las razones.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para dar una receta."
+                },
+                {
+                  "key": "b",
+                  "label": "Para ordenar sus argumentos.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Para contar un cuento."
+                }
+              ]
+            },
+            {
+              "key": "opinion-y-argumentos-4",
+              "stem": "> **¿Celulares en el descanso?**\n>\n> En mi colegio se discute si los estudiantes pueden usar el celular en el descanso. Yo creo que no deberían permitirlo. En primer lugar, el descanso es el único momento del día para jugar y hablar con los amigos cara a cara. En segundo lugar, varios estudios muestran que pasar muchas horas frente a una pantalla afecta el sueño y la atención. Por último, si algunos tienen celular y otros no, se pueden presentar burlas o robos. Por estas razones, pienso que el descanso debe ser un tiempo sin pantallas.\n>\n> *Daniela, grado quinto*\n\nEl texto busca convencer al lector.",
+              "explanation": "Un texto de opinión busca **convencer** con argumentos.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "hechos-y-opiniones",
+          "title": "Hechos y opiniones",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "hechos-y-opiniones-1",
+              "stem": "¿Cuál es un **hecho**?",
+              "explanation": "Se puede comprobar: **Bogotá es la capital**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Bogotá es la ciudad más bonita."
+                },
+                {
+                  "key": "b",
+                  "label": "Creo que en Bogotá hace demasiado frío."
+                },
+                {
+                  "key": "c",
+                  "label": "Bogotá es la capital de Colombia.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "hechos-y-opiniones-2",
+              "stem": "¿Cuál es una **opinión**?",
+              "explanation": "\"El más divertido\" depende de cada quien: es **opinión**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El fútbol es el deporte más divertido.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cada equipo tiene 11 jugadores."
+                },
+                {
+                  "key": "c",
+                  "label": "Un partido de fútbol dura 90 minutos."
+                }
+              ]
+            },
+            {
+              "key": "hechos-y-opiniones-3",
+              "stem": "Clasifica cada frase.",
+              "explanation": "Lo que se comprueba es **hecho**; lo que se piensa, **opinión**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "El agua hierve a 100 °C al nivel del mar.",
+                  "right": "hecho"
+                },
+                {
+                  "key": "p2",
+                  "left": "La música de ahora es mejor.",
+                  "right": "opinión"
+                }
+              ]
+            },
+            {
+              "key": "hechos-y-opiniones-4",
+              "stem": "La palabra \"creo\" suele indicar una opinión.",
+              "explanation": "\"Creo\" muestra lo que **alguien piensa**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos de opinión",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-de-opinion-r1",
+            "stem": "¿Cómo se llaman las razones que apoyan una opinión?",
+            "explanation": "Son los **argumentos**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Personajes"
+              },
+              {
+                "key": "b",
+                "label": "Argumentos",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Versos"
+              }
+            ]
+          },
+          {
+            "key": "textos-de-opinion-r2",
+            "stem": "¿Cuál es un hecho?",
+            "explanation": "Se puede comprobar en un mapa: **es un hecho**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Colombia tiene la mejor comida."
+              },
+              {
+                "key": "b",
+                "label": "Colombia tiene costas en dos océanos.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El mar Caribe es el más hermoso."
+              }
+            ]
+          },
+          {
+            "key": "textos-de-opinion-r3",
+            "stem": "Un texto de opinión no necesita argumentos.",
+            "explanation": "Sin **argumentos**, una opinión no convence.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-informativos",
+      "title": "Textos informativos",
+      "lessons": [
+        {
+          "key": "noticia-y-reportaje",
+          "title": "Noticia y reportaje",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "noticia-y-reportaje-1",
+              "stem": "\"Ayer se inauguró la biblioteca del municipio\" es un titular de…",
+              "explanation": "Informa un hecho **reciente y puntual**: es noticia.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "reportaje"
+                },
+                {
+                  "key": "b",
+                  "label": "noticia",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "cuento"
+                }
+              ]
+            },
+            {
+              "key": "noticia-y-reportaje-2",
+              "stem": "¿Qué caracteriza a un reportaje?",
+              "explanation": "El reportaje **profundiza** en un tema.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tiene rima."
+                },
+                {
+                  "key": "b",
+                  "label": "Investiga un tema a fondo con entrevistas y datos.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Termina con moraleja."
+                }
+              ]
+            },
+            {
+              "key": "noticia-y-reportaje-3",
+              "stem": "Las noticias y los reportajes deben basarse en hechos reales.",
+              "explanation": "Ambos son textos **informativos**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "noticia-y-reportaje-4",
+              "stem": "¿Qué parte de una noticia resume el hecho en una frase?",
+              "explanation": "El **titular**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El párrafo final"
+                },
+                {
+                  "key": "b",
+                  "label": "La firma"
+                },
+                {
+                  "key": "c",
+                  "label": "El titular",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "infografias",
+          "title": "Infografías",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "infografias-1",
+              "stem": "> **El agua en tu casa** (infografía)\n>\n> 🚿 Una ducha de 10 minutos gasta unos **100 litros**.\n> 🪥 Dejar la llave abierta al cepillarse: **12 litros** por minuto.\n> 🚽 Cada descarga del sanitario: entre **6 y 12 litros**.\n>\n> **Consejo**: cierra la llave mientras te enjabonas y báñate en 5 minutos. ¡Puedes ahorrar la mitad!\n\n¿Cuánta agua gasta una ducha de 10 minutos?",
+              "explanation": "La infografía dice **unos 100 litros**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Unos 100 litros",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "6 litros"
+                },
+                {
+                  "key": "c",
+                  "label": "12 litros"
+                }
+              ]
+            },
+            {
+              "key": "infografias-2",
+              "stem": "> **El agua en tu casa** (infografía)\n>\n> 🚿 Una ducha de 10 minutos gasta unos **100 litros**.\n> 🪥 Dejar la llave abierta al cepillarse: **12 litros** por minuto.\n> 🚽 Cada descarga del sanitario: entre **6 y 12 litros**.\n>\n> **Consejo**: cierra la llave mientras te enjabonas y báñate en 5 minutos. ¡Puedes ahorrar la mitad!\n\nSi dejas la llave abierta 3 minutos al cepillarte, ¿cuánta agua gastas?",
+              "explanation": "12 litros × 3 minutos = **36 litros**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "12 litros"
+                },
+                {
+                  "key": "b",
+                  "label": "100 litros"
+                },
+                {
+                  "key": "c",
+                  "label": "36 litros",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "infografias-3",
+              "stem": "> **El agua en tu casa** (infografía)\n>\n> 🚿 Una ducha de 10 minutos gasta unos **100 litros**.\n> 🪥 Dejar la llave abierta al cepillarse: **12 litros** por minuto.\n> 🚽 Cada descarga del sanitario: entre **6 y 12 litros**.\n>\n> **Consejo**: cierra la llave mientras te enjabonas y báñate en 5 minutos. ¡Puedes ahorrar la mitad!\n\n¿Cuál es el propósito de la infografía?",
+              "explanation": "Termina con un **consejo para ahorrar**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vender duchas."
+                },
+                {
+                  "key": "b",
+                  "label": "Contar una leyenda."
+                },
+                {
+                  "key": "c",
+                  "label": "Invitar a ahorrar agua en casa.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "infografias-4",
+              "stem": "> **El agua en tu casa** (infografía)\n>\n> 🚿 Una ducha de 10 minutos gasta unos **100 litros**.\n> 🪥 Dejar la llave abierta al cepillarse: **12 litros** por minuto.\n> 🚽 Cada descarga del sanitario: entre **6 y 12 litros**.\n>\n> **Consejo**: cierra la llave mientras te enjabonas y báñate en 5 minutos. ¡Puedes ahorrar la mitad!\n\nSegún la infografía, bañarse en 5 minutos en vez de 10 puede ahorrar la mitad del agua de la ducha.",
+              "explanation": "El consejo dice que **puedes ahorrar la mitad**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos informativos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-informativos-r1",
+            "stem": "¿Qué texto combina íconos, datos y textos cortos?",
+            "explanation": "Es la **infografía**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La fábula"
+              },
+              {
+                "key": "b",
+                "label": "La infografía",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El poema"
+              }
+            ]
+          },
+          {
+            "key": "textos-informativos-r2",
+            "stem": "¿Qué texto profundiza en un tema con entrevistas?",
+            "explanation": "El **reportaje**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El reportaje",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La receta"
+              },
+              {
+                "key": "c",
+                "label": "El aviso"
+              }
+            ]
+          },
+          {
+            "key": "textos-informativos-r3",
+            "stem": "> **El agua en tu casa** (infografía)\n>\n> 🚿 Una ducha de 10 minutos gasta unos **100 litros**.\n> 🪥 Dejar la llave abierta al cepillarse: **12 litros** por minuto.\n> 🚽 Cada descarga del sanitario: entre **6 y 12 litros**.\n>\n> **Consejo**: cierra la llave mientras te enjabonas y báñate en 5 minutos. ¡Puedes ahorrar la mitad!\n\n¿Cuánto gasta como mínimo una descarga del sanitario?",
+            "explanation": "Entre 6 y 12 litros: el mínimo es **6**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "12 litros"
+              },
+              {
+                "key": "b",
+                "label": "6 litros",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "100 litros"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "lenguaje-figurado",
+      "title": "Poesía y lenguaje figurado",
+      "lessons": [
+        {
+          "key": "figuras-literarias",
+          "title": "Comparación, metáfora y personificación",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "figuras-literarias-1",
+              "stem": "¿Qué figura literaria hay en: \"El árbol es un abuelo\"?",
+              "explanation": "\"El árbol es un abuelo\" es una **metáfora**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Personificación"
+                },
+                {
+                  "key": "b",
+                  "label": "Metáfora",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Comparación"
+                }
+              ]
+            },
+            {
+              "key": "figuras-literarias-2",
+              "stem": "¿Qué figura literaria hay en: \"Corre como un rayo\"?",
+              "explanation": "\"Corre como un rayo\" es una **comparación**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Personificación"
+                },
+                {
+                  "key": "b",
+                  "label": "Comparación",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Metáfora"
+                }
+              ]
+            },
+            {
+              "key": "figuras-literarias-3",
+              "stem": "¿Qué figura literaria hay en: \"La luna sonríe desde el cielo\"?",
+              "explanation": "\"La luna sonríe desde el cielo\" es una **personificación**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Metáfora"
+                },
+                {
+                  "key": "b",
+                  "label": "Comparación"
+                },
+                {
+                  "key": "c",
+                  "label": "Personificación",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "figuras-literarias-4",
+              "stem": "> **Canción del árbol**\n>\n> El árbol es un abuelo\n> que cuenta historias al viento,\n> sus brazos tocan el cielo,\n> sus raíces, el silencio.\n>\n> Las hojas son mariposas\n> que no se quieren marchar;\n> la sombra, una manta fresca\n> para el que quiere soñar.\n\n¿Qué son las hojas en el poema?",
+              "explanation": "\"Las hojas son **mariposas**\": es una metáfora.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mariposas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Abuelos"
+                },
+                {
+                  "key": "c",
+                  "label": "Mantas"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sentido-del-poema",
+          "title": "El sentido del poema",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sentido-del-poema-1",
+              "stem": "> **Canción del árbol**\n>\n> El árbol es un abuelo\n> que cuenta historias al viento,\n> sus brazos tocan el cielo,\n> sus raíces, el silencio.\n>\n> Las hojas son mariposas\n> que no se quieren marchar;\n> la sombra, una manta fresca\n> para el que quiere soñar.\n\n¿Qué sentimiento transmite el poema hacia el árbol?",
+              "explanation": "Lo compara con un abuelo y una manta fresca: **admiración y cariño**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Enojo"
+                },
+                {
+                  "key": "b",
+                  "label": "Miedo"
+                },
+                {
+                  "key": "c",
+                  "label": "Admiración y cariño",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sentido-del-poema-2",
+              "stem": "> **Canción del árbol**\n>\n> El árbol es un abuelo\n> que cuenta historias al viento,\n> sus brazos tocan el cielo,\n> sus raíces, el silencio.\n>\n> Las hojas son mariposas\n> que no se quieren marchar;\n> la sombra, una manta fresca\n> para el que quiere soñar.\n\n¿Por qué el poeta dice que la sombra es \"una manta fresca\"?",
+              "explanation": "La **sombra protege y refresca**, como una manta.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque hace frío."
+                },
+                {
+                  "key": "b",
+                  "label": "Porque protege y da descanso.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Porque la sombra es de tela."
+                }
+              ]
+            },
+            {
+              "key": "sentido-del-poema-3",
+              "stem": "> **Canción del árbol**\n>\n> El árbol es un abuelo\n> que cuenta historias al viento,\n> sus brazos tocan el cielo,\n> sus raíces, el silencio.\n>\n> Las hojas son mariposas\n> que no se quieren marchar;\n> la sombra, una manta fresca\n> para el que quiere soñar.\n\n¿Cuántas estrofas tiene el poema?",
+              "explanation": "Hay **2** grupos de versos (estrofas).",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "8"
+                },
+                {
+                  "key": "c",
+                  "label": "4"
+                }
+              ]
+            },
+            {
+              "key": "sentido-del-poema-4",
+              "stem": "> **Canción del árbol**\n>\n> El árbol es un abuelo\n> que cuenta historias al viento,\n> sus brazos tocan el cielo,\n> sus raíces, el silencio.\n>\n> Las hojas son mariposas\n> que no se quieren marchar;\n> la sombra, una manta fresca\n> para el que quiere soñar.\n\nEn \"cuenta historias al viento\" hay una personificación.",
+              "explanation": "Contar historias es una acción humana dada al árbol: **personificación**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Poesía y lenguaje figurado",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "lenguaje-figurado-r1",
+            "stem": "\"Tus dientes son perlas\" es una…",
+            "explanation": "Nombra los dientes como perlas sin \"como\": **metáfora**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "noticia"
+              },
+              {
+                "key": "b",
+                "label": "metáfora",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "comparación"
+              }
+            ]
+          },
+          {
+            "key": "lenguaje-figurado-r2",
+            "stem": "\"Es fuerte como un roble\" es una…",
+            "explanation": "Usa **como**: es comparación.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "comparación",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "metáfora"
+              },
+              {
+                "key": "c",
+                "label": "personificación"
+              }
+            ]
+          },
+          {
+            "key": "lenguaje-figurado-r3",
+            "stem": "La personificación da características humanas a objetos o animales.",
+            "explanation": "Sí: así se define la **personificación**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "inferencias-y-ortografia",
+      "title": "Inferencias y ortografía",
+      "lessons": [
+        {
+          "key": "inferir",
+          "title": "Leer entre líneas",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "inferir-1",
+              "stem": "Lee: \"Camila miró el reloj, tomó su maleta y corrió hacia el bus que ya arrancaba.\" ¿Qué se puede inferir?",
+              "explanation": "Mira el reloj y corre porque el bus arranca: **iba tarde**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Camila no tiene reloj."
+                },
+                {
+                  "key": "b",
+                  "label": "Camila odia los buses."
+                },
+                {
+                  "key": "c",
+                  "label": "Camila iba tarde.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "inferir-2",
+              "stem": "Lee: \"El perro movía la cola y saltaba cuando escuchó la llave en la puerta.\" ¿Qué se infiere?",
+              "explanation": "La alegría del perro al oír la llave indica que **llega alguien querido**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Llegaba alguien que el perro quiere.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El perro estaba enfermo."
+                },
+                {
+                  "key": "c",
+                  "label": "Se perdió la llave."
+                }
+              ]
+            },
+            {
+              "key": "inferir-3",
+              "stem": "> **¿Celulares en el descanso?**\n>\n> En mi colegio se discute si los estudiantes pueden usar el celular en el descanso. Yo creo que no deberían permitirlo. En primer lugar, el descanso es el único momento del día para jugar y hablar con los amigos cara a cara. En segundo lugar, varios estudios muestran que pasar muchas horas frente a una pantalla afecta el sueño y la atención. Por último, si algunos tienen celular y otros no, se pueden presentar burlas o robos. Por estas razones, pienso que el descanso debe ser un tiempo sin pantallas.\n>\n> *Daniela, grado quinto*\n\n¿Qué se puede inferir sobre Daniela?",
+              "explanation": "Defiende el tiempo para \"hablar con los amigos **cara a cara**\".",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Nunca ha usado un celular."
+                },
+                {
+                  "key": "b",
+                  "label": "Le importa compartir con sus amigos en persona.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No tiene amigos."
+                }
+              ]
+            },
+            {
+              "key": "inferir-4",
+              "stem": "Una inferencia puede contradecir lo que dice el texto.",
+              "explanation": "Una inferencia debe **apoyarse** en el texto, no contradecirlo.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "tilde-diacritica",
+          "title": "La tilde diacrítica",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "tilde-diacritica-1",
+              "stem": "Completa: \"___ trajo ___ balón.\" (Juan trajo su balón)",
+              "explanation": "**Él** es pronombre (persona) y **el** acompaña a balón.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El – él"
+                },
+                {
+                  "key": "b",
+                  "label": "Él – él"
+                },
+                {
+                  "key": "c",
+                  "label": "Él – el",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tilde-diacritica-2",
+              "stem": "¿Cuál oración está bien escrita?",
+              "explanation": "**Tú** (persona) y **tu** (de quién es el cuaderno).",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tu tienes tú cuaderno."
+                },
+                {
+                  "key": "b",
+                  "label": "Tú tienes tú cuaderno."
+                },
+                {
+                  "key": "c",
+                  "label": "Tú tienes tu cuaderno.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tilde-diacritica-3",
+              "stem": "Completa: \"___ estudias, te irá bien.\"",
+              "explanation": "Es una condición: **si** sin tilde.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Si",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Sé"
+                },
+                {
+                  "key": "c",
+                  "label": "Sí"
+                }
+              ]
+            },
+            {
+              "key": "tilde-diacritica-4",
+              "stem": "¿En cuáles oraciones la tilde está bien usada? (marca todas)",
+              "explanation": "**Mí** (pronombre) y **sí** (afirmación) llevan tilde; \"el perro\" y \"mi casa\", no.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Él perro ladra."
+                },
+                {
+                  "key": "b",
+                  "label": "Ella dijo que sí.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Mí casa es azul."
+                },
+                {
+                  "key": "d",
+                  "label": "Ese regalo es para mí.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Inferencias y ortografía",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "inferencias-y-ortografia-r1",
+            "stem": "Lee: \"Todos aplaudieron de pie cuando Sara terminó de cantar.\" ¿Qué se infiere?",
+            "explanation": "Un aplauso de pie indica que **cantó muy bien**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Sara olvidó la letra."
+              },
+              {
+                "key": "b",
+                "label": "Sara cantó muy bien.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "No había público."
+              }
+            ]
+          },
+          {
+            "key": "inferencias-y-ortografia-r2",
+            "stem": "Completa: \"Quiero ___ jugo, por favor.\"",
+            "explanation": "Es cantidad: **más** con tilde.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "más",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "mas"
+              },
+              {
+                "key": "c",
+                "label": "mes"
+              }
+            ]
+          },
+          {
+            "key": "inferencias-y-ortografia-r3",
+            "stem": "\"Tu\" sin tilde indica que algo pertenece a alguien.",
+            "explanation": "**Tu** es posesivo: tu casa, tu libro.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 5.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Cuál es una opinión?",
+        "explanation": "Es lo que alguien **piensa**; no se puede comprobar.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Amazonas es un río de Suramérica."
+          },
+          {
+            "key": "b",
+            "label": "Una semana tiene 7 días."
+          },
+          {
+            "key": "c",
+            "label": "Los videojuegos son una pérdida de tiempo.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> **¿Celulares en el descanso?**\n>\n> En mi colegio se discute si los estudiantes pueden usar el celular en el descanso. Yo creo que no deberían permitirlo. En primer lugar, el descanso es el único momento del día para jugar y hablar con los amigos cara a cara. En segundo lugar, varios estudios muestran que pasar muchas horas frente a una pantalla afecta el sueño y la atención. Por último, si algunos tienen celular y otros no, se pueden presentar burlas o robos. Por estas razones, pienso que el descanso debe ser un tiempo sin pantallas.\n>\n> *Daniela, grado quinto*\n\n¿Qué palabra introduce el último argumento?",
+        "explanation": "**Por último** introduce el tercer argumento.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Yo creo"
+          },
+          {
+            "key": "b",
+            "label": "Por último",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "En primer lugar"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué texto investiga a fondo un tema con entrevistas?",
+        "explanation": "El **reportaje**.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Reportaje",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Aviso"
+          },
+          {
+            "key": "c",
+            "label": "Noticia breve"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> **El agua en tu casa** (infografía)\n>\n> 🚿 Una ducha de 10 minutos gasta unos **100 litros**.\n> 🪥 Dejar la llave abierta al cepillarse: **12 litros** por minuto.\n> 🚽 Cada descarga del sanitario: entre **6 y 12 litros**.\n>\n> **Consejo**: cierra la llave mientras te enjabonas y báñate en 5 minutos. ¡Puedes ahorrar la mitad!\n\n¿Qué acción ahorra agua según la infografía?",
+        "explanation": "El consejo es **cerrar la llave mientras te enjabonas**.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Descargar dos veces el sanitario."
+          },
+          {
+            "key": "b",
+            "label": "Bañarte 20 minutos."
+          },
+          {
+            "key": "c",
+            "label": "Cerrar la llave mientras te enjabonas.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "\"El sol se escondió cansado detrás de la montaña\" es una…",
+        "explanation": "Esconderse cansado es una acción humana: **personificación**.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "personificación",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "comparación"
+          },
+          {
+            "key": "c",
+            "label": "noticia"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "> **Canción del árbol**\n>\n> El árbol es un abuelo\n> que cuenta historias al viento,\n> sus brazos tocan el cielo,\n> sus raíces, el silencio.\n>\n> Las hojas son mariposas\n> que no se quieren marchar;\n> la sombra, una manta fresca\n> para el que quiere soñar.\n\n¿Qué compara el poeta con un abuelo?",
+        "explanation": "\"**El árbol** es un abuelo\".",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La sombra"
+          },
+          {
+            "key": "b",
+            "label": "El árbol",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El viento"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Lee: \"Mateo guardó el paraguas, se quitó las botas y miró el arcoíris.\" ¿Qué se infiere?",
+        "explanation": "Guarda el paraguas y hay arcoíris: **ya paró de llover**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Era de noche."
+          },
+          {
+            "key": "b",
+            "label": "Ya había dejado de llover.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Iba a empezar a llover."
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"No sé ___ ___ vendrá.\"",
+        "explanation": "\"**Si**\" introduce la duda y \"**él**\" es la persona.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "si él",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "sí el"
+          },
+          {
+            "key": "c",
+            "label": "si el"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Un hecho es algo que se puede comprobar.",
+        "explanation": "Eso define a un **hecho**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-10",
+        "stem": "Ordena las partes de un texto de opinión.",
+        "explanation": "Tesis, argumentos y conclusión.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Presentar la opinión"
+          },
+          {
+            "key": "i2",
+            "label": "Dar los argumentos"
+          },
+          {
+            "key": "i3",
+            "label": "Cerrar con una conclusión"
+          }
+        ]
+      }
+    ]
+  }
+}

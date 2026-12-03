@@ -1,0 +1,1914 @@
+{
+  "slug": "ciencias-11",
+  "title": "Ciencias Naturales 11.º: Ciencias Naturales para Saber 11",
+  "summary": "Química orgánica, ondas, electricidad, genética molecular y biotecnología, ecología y ciencia, tecnología y sociedad, con práctica de indagación como en Saber 11.",
+  "description": "Un curso para **11.º** que integra biología, química y física con las tres competencias de la prueba de **Ciencias Naturales** de Saber 11: **uso comprensivo del conocimiento científico**, **explicación de fenómenos** e **indagación** (la de mayor peso, 40 %). Incluye el componente **Ciencia, Tecnología y Sociedad**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **11.º**. Tiene 91 actividades.",
+  "area": "ciencias",
+  "grades": [
+    11
+  ],
+  "difficulty": 5,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-3"
+  ],
+  "prerequisites": [
+    "ciencias-10"
+  ],
+  "objectives": [
+    "Reconocer grupos funcionales de la química orgánica.",
+    "Explicar fenómenos ondulatorios: sonido y luz.",
+    "Aplicar la ley de Ohm en circuitos.",
+    "Explicar la síntesis de proteínas y aplicaciones de la biotecnología.",
+    "Diseñar y analizar experimentos y evaluar el impacto social de la ciencia."
+  ],
+  "glossary": [
+    {
+      "term": "hidrocarburo",
+      "definition": "Compuesto formado solo por carbono e hidrógeno."
+    },
+    {
+      "term": "frecuencia",
+      "definition": "Número de oscilaciones de una onda por segundo (hercios, Hz)."
+    },
+    {
+      "term": "resistencia eléctrica",
+      "definition": "Oposición de un material al paso de la corriente; se mide en ohmios (Ω)."
+    },
+    {
+      "term": "transgénico",
+      "definition": "Organismo al que se le ha introducido un gen de otra especie."
+    }
+  ],
+  "modules": [
+    {
+      "key": "quimica-organica",
+      "title": "Química orgánica",
+      "lessons": [
+        {
+          "key": "el-carbono",
+          "title": "El carbono y los hidrocarburos",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "el-carbono-1",
+              "stem": "¿Cuántos enlaces forma normalmente un átomo de carbono?",
+              "explanation": "El carbono es **tetravalente**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "2"
+                },
+                {
+                  "key": "b",
+                  "label": "1"
+                },
+                {
+                  "key": "c",
+                  "label": "4",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "el-carbono-2",
+              "stem": "¿Qué terminación tienen los alcanos?",
+              "explanation": "Metano, etano, propano: **-ano**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "-ano",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "-ino"
+                },
+                {
+                  "key": "c",
+                  "label": "-eno"
+                }
+              ]
+            },
+            {
+              "key": "el-carbono-3",
+              "stem": "¿Qué hidrocarburo se usa en los cilindros de gas de cocina?",
+              "explanation": "El **propano** (y butano).",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Benceno"
+                },
+                {
+                  "key": "b",
+                  "label": "Etino"
+                },
+                {
+                  "key": "c",
+                  "label": "Propano",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "el-carbono-4",
+              "stem": "Une cada tipo de hidrocarburo con su enlace característico.",
+              "explanation": "Así se clasifican los **hidrocarburos**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Alcano",
+                  "right": "enlaces simples"
+                },
+                {
+                  "key": "p2",
+                  "left": "Alqueno",
+                  "right": "un doble enlace"
+                },
+                {
+                  "key": "p3",
+                  "left": "Alquino",
+                  "right": "un triple enlace"
+                }
+              ]
+            },
+            {
+              "key": "el-carbono-5",
+              "stem": "El petróleo es una fuente de hidrocarburos.",
+              "explanation": "Es una mezcla de **hidrocarburos**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "grupos-funcionales",
+          "title": "Grupos funcionales y biomoléculas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "grupos-funcionales-1",
+              "stem": "¿Qué grupo funcional tiene el etanol?",
+              "explanation": "El etanol: **Alcohol (–OH)**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Amina (–NH₂)"
+                },
+                {
+                  "key": "b",
+                  "label": "Ácido carboxílico (–COOH)"
+                },
+                {
+                  "key": "c",
+                  "label": "Alcohol (–OH)",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grupos-funcionales-2",
+              "stem": "¿Qué grupo funcional tiene el ácido acético del vinagre?",
+              "explanation": "El ácido acético del vinagre: **Ácido carboxílico (–COOH)**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Amina (–NH₂)"
+                },
+                {
+                  "key": "b",
+                  "label": "Alcohol (–OH)"
+                },
+                {
+                  "key": "c",
+                  "label": "Ácido carboxílico (–COOH)",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grupos-funcionales-3",
+              "stem": "¿Qué grupo funcional tiene un aminoácido (en su grupo amino)?",
+              "explanation": "Un aminoácido (en su grupo amino): **Amina (–NH₂)**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Alcohol (–OH)"
+                },
+                {
+                  "key": "b",
+                  "label": "Ácido carboxílico (–COOH)"
+                },
+                {
+                  "key": "c",
+                  "label": "Amina (–NH₂)",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grupos-funcionales-4",
+              "stem": "¿Qué biomolécula forma las enzimas?",
+              "explanation": "Las enzimas son **proteínas**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Carbohidratos"
+                },
+                {
+                  "key": "b",
+                  "label": "Lípidos"
+                },
+                {
+                  "key": "c",
+                  "label": "Proteínas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grupos-funcionales-5",
+              "stem": "Los carbohidratos son la principal fuente de energía inmediata de los seres vivos.",
+              "explanation": "Como la **glucosa**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Química orgánica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "quimica-organica-r1",
+            "stem": "¿Qué estudia la química orgánica?",
+            "explanation": "Los compuestos del **carbono**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Los compuestos del carbono",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Los gases nobles"
+              },
+              {
+                "key": "c",
+                "label": "Solo los metales"
+              }
+            ]
+          },
+          {
+            "key": "quimica-organica-r2",
+            "stem": "¿Qué compuesto orgánico se obtiene de la caña y se mezcla con la gasolina?",
+            "explanation": "El **etanol**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Metano"
+              },
+              {
+                "key": "b",
+                "label": "Etanol",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Acetileno"
+              }
+            ]
+          },
+          {
+            "key": "quimica-organica-r3",
+            "stem": "¿Qué hidrocarburo es el principal componente del gas natural?",
+            "explanation": "El **metano**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Metano",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Propino"
+              },
+              {
+                "key": "c",
+                "label": "Benceno"
+              }
+            ]
+          },
+          {
+            "key": "quimica-organica-r4",
+            "stem": "El ADN es un ácido nucleico.",
+            "explanation": "Junto con el **ARN**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "quimica-organica-r5",
+            "stem": "¿Qué gas se produce al quemar hidrocarburos?",
+            "explanation": "**CO₂** (y agua).",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Helio"
+              },
+              {
+                "key": "b",
+                "label": "Oxígeno"
+              },
+              {
+                "key": "c",
+                "label": "Dióxido de carbono",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "ondas",
+      "title": "Ondas: sonido y luz",
+      "lessons": [
+        {
+          "key": "caracteristicas-de-las-ondas",
+          "title": "Características de las ondas",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "caracteristicas-de-las-ondas-1",
+              "stem": "Una onda tiene longitud de 3 m y frecuencia de 50 Hz. ¿Cuál es su velocidad?",
+              "explanation": "v = 3 × 50 = **150 m/s**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 150,
+              "tolerance": 0,
+              "unit": "m/s"
+            },
+            {
+              "key": "caracteristicas-de-las-ondas-2",
+              "stem": "El sonido viaja a 340 m/s. Si su frecuencia es 680 Hz, ¿cuál es su longitud de onda?",
+              "explanation": "λ = 340 / 680 = **0,5 m**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 0.5,
+              "tolerance": 0.001,
+              "unit": "m"
+            },
+            {
+              "key": "caracteristicas-de-las-ondas-3",
+              "stem": "¿Qué tipo de onda puede viajar en el vacío?",
+              "explanation": "La **luz** viaja en el vacío.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Electromagnética, como la luz",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Mecánica, como el sonido"
+                },
+                {
+                  "key": "c",
+                  "label": "Ninguna"
+                }
+              ]
+            },
+            {
+              "key": "caracteristicas-de-las-ondas-4",
+              "stem": "¿Por qué en el espacio no se escucha el sonido?",
+              "explanation": "El sonido es una onda **mecánica**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque el sonido necesita un medio material",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque hace frío"
+                },
+                {
+                  "key": "c",
+                  "label": "Porque no hay luz"
+                }
+              ]
+            },
+            {
+              "key": "caracteristicas-de-las-ondas-5",
+              "stem": "Las ondas transportan energía, no materia.",
+              "explanation": "Así se definen.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "fenomenos-ondulatorios",
+          "title": "Fenómenos ondulatorios",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "fenomenos-ondulatorios-1",
+              "stem": "¿Qué fenómeno ondulatorio explica que se escuche el eco en una montaña?",
+              "explanation": "Lo explica la **reflexión**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Efecto Doppler"
+                },
+                {
+                  "key": "b",
+                  "label": "Reflexión",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Difracción"
+                },
+                {
+                  "key": "d",
+                  "label": "Refracción"
+                }
+              ]
+            },
+            {
+              "key": "fenomenos-ondulatorios-2",
+              "stem": "¿Qué fenómeno ondulatorio explica que un lápiz parezca quebrado dentro de un vaso con agua?",
+              "explanation": "Lo explica la **refracción**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Efecto Doppler"
+                },
+                {
+                  "key": "b",
+                  "label": "Difracción"
+                },
+                {
+                  "key": "c",
+                  "label": "Reflexión"
+                },
+                {
+                  "key": "d",
+                  "label": "Refracción",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "fenomenos-ondulatorios-3",
+              "stem": "¿Qué fenómeno ondulatorio explica que se oiga a alguien que habla detrás de una pared?",
+              "explanation": "Lo explica la **difracción**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Efecto Doppler"
+                },
+                {
+                  "key": "b",
+                  "label": "Refracción"
+                },
+                {
+                  "key": "c",
+                  "label": "Reflexión"
+                },
+                {
+                  "key": "d",
+                  "label": "Difracción",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "fenomenos-ondulatorios-4",
+              "stem": "¿Qué fenómeno ondulatorio explica que la sirena de una ambulancia suene más aguda al acercarse?",
+              "explanation": "Lo explica la **efecto doppler**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Reflexión"
+                },
+                {
+                  "key": "b",
+                  "label": "Efecto Doppler",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Refracción"
+                },
+                {
+                  "key": "d",
+                  "label": "Difracción"
+                }
+              ]
+            },
+            {
+              "key": "fenomenos-ondulatorios-5",
+              "stem": "¿De qué depende que un sonido sea agudo o grave?",
+              "explanation": "El **tono** depende de la frecuencia.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "De su frecuencia",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "De su color"
+                },
+                {
+                  "key": "c",
+                  "label": "De su amplitud"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ondas: sonido y luz",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ondas-r1",
+            "stem": "¿Qué fenómeno forma el arcoíris?",
+            "explanation": "La luz se **refracta** y se separa en colores.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La reflexión del viento"
+              },
+              {
+                "key": "b",
+                "label": "La difracción del sonido"
+              },
+              {
+                "key": "c",
+                "label": "La refracción y dispersión de la luz en las gotas de agua",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "ondas-r2",
+            "stem": "Una onda de radio tiene f = 100.000.000 Hz y viaja a 300.000.000 m/s. ¿Cuál es su longitud de onda?",
+            "explanation": "λ = 3 × 10⁸ / 10⁸ = **3 m**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "numeric",
+            "value": 3,
+            "tolerance": 0,
+            "unit": "m"
+          },
+          {
+            "key": "ondas-r3",
+            "stem": "¿En qué unidad se mide la frecuencia?",
+            "explanation": "En **hercios**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ohmios"
+              },
+              {
+                "key": "b",
+                "label": "Hercios (Hz)",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Julios"
+              }
+            ]
+          },
+          {
+            "key": "ondas-r4",
+            "stem": "El volumen de un sonido depende de su amplitud.",
+            "explanation": "Se mide en **decibeles**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "ondas-r5",
+            "stem": "¿Qué tipo de onda es el sonido?",
+            "explanation": "Necesita un **medio**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Electromagnética"
+              },
+              {
+                "key": "b",
+                "label": "Gravitacional"
+              },
+              {
+                "key": "c",
+                "label": "Mecánica",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "electricidad",
+      "title": "Electricidad",
+      "lessons": [
+        {
+          "key": "ley-de-ohm",
+          "title": "La ley de Ohm",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "ley-de-ohm-1",
+              "stem": "Una resistencia de 10 Ω se conecta a 120 V. ¿Qué corriente circula?",
+              "explanation": "I = 120 / 10 = **12 A**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 12,
+              "tolerance": 0,
+              "unit": "A"
+            },
+            {
+              "key": "ley-de-ohm-2",
+              "stem": "Por un bombillo pasan 0,5 A cuando se conecta a 120 V. ¿Cuál es su resistencia?",
+              "explanation": "R = 120 / 0,5 = **240 Ω**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 240,
+              "tolerance": 0,
+              "unit": "Ω"
+            },
+            {
+              "key": "ley-de-ohm-3",
+              "stem": "¿Qué potencia consume un aparato de 120 V por el que circulan 5 A?",
+              "explanation": "P = 120 × 5 = **600 W**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 600,
+              "tolerance": 0,
+              "unit": "W"
+            },
+            {
+              "key": "ley-de-ohm-4",
+              "stem": "Si aumenta la resistencia y el voltaje no cambia, ¿qué pasa con la corriente?",
+              "explanation": "I = V/R: **disminuye**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aumenta"
+                },
+                {
+                  "key": "b",
+                  "label": "No cambia"
+                },
+                {
+                  "key": "c",
+                  "label": "Disminuye",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "ley-de-ohm-5",
+              "stem": "La corriente eléctrica se mide en amperios.",
+              "explanation": "Con un **amperímetro**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "circuitos-serie-paralelo",
+          "title": "Circuitos en serie y en paralelo",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "circuitos-serie-paralelo-1",
+              "stem": "> Una batería de 12 V alimenta dos resistencias de 4 Ω y 2 Ω conectadas **en serie**.\n\n¿Cuál es la resistencia total?",
+              "explanation": "En serie se suman: 4 + 2 = **6 Ω**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 6,
+              "tolerance": 0,
+              "unit": "Ω"
+            },
+            {
+              "key": "circuitos-serie-paralelo-2",
+              "stem": "> Una batería de 12 V alimenta dos resistencias de 4 Ω y 2 Ω conectadas **en serie**.\n\n¿Qué corriente circula por el circuito?",
+              "explanation": "I = 12 / 6 = **2 A**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 2,
+              "tolerance": 0,
+              "unit": "A"
+            },
+            {
+              "key": "circuitos-serie-paralelo-3",
+              "stem": "Dos resistencias de 6 Ω están en paralelo. ¿Cuál es la resistencia total?",
+              "explanation": "1/R = 1/6 + 1/6 = 2/6 → R = **3 Ω**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 3,
+              "tolerance": 0,
+              "unit": "Ω"
+            },
+            {
+              "key": "circuitos-serie-paralelo-4",
+              "stem": "¿Cómo están conectados los aparatos de una casa?",
+              "explanation": "Así cada uno funciona **independiente**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En serie"
+                },
+                {
+                  "key": "b",
+                  "label": "No están conectados"
+                },
+                {
+                  "key": "c",
+                  "label": "En paralelo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "circuitos-serie-paralelo-5",
+              "stem": "En un circuito en serie, si un bombillo se funde, los demás se apagan.",
+              "explanation": "Se **interrumpe** el único camino.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Electricidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "electricidad-r1",
+            "stem": "Una corriente de 3 A pasa por una resistencia de 40 Ω. ¿Qué voltaje hay?",
+            "explanation": "V = 3 × 40 = **120 V**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "numeric",
+            "value": 120,
+            "tolerance": 0,
+            "unit": "V"
+          },
+          {
+            "key": "electricidad-r2",
+            "stem": "Tres resistencias de 2 Ω, 3 Ω y 5 Ω están en serie. ¿Cuál es la resistencia total?",
+            "explanation": "2 + 3 + 5 = **10 Ω**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "numeric",
+            "value": 10,
+            "tolerance": 0,
+            "unit": "Ω"
+          },
+          {
+            "key": "electricidad-r3",
+            "stem": "En un circuito en paralelo, ¿qué magnitud es igual en todas las ramas?",
+            "explanation": "El **voltaje**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El voltaje",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La resistencia"
+              },
+              {
+                "key": "c",
+                "label": "La corriente"
+              }
+            ]
+          },
+          {
+            "key": "electricidad-r4",
+            "stem": "En paralelo, la resistencia total es menor que la menor de las resistencias.",
+            "explanation": "Hay **más caminos** para la corriente.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "electricidad-r5",
+            "stem": "¿Qué ley relaciona voltaje, corriente y resistencia?",
+            "explanation": "La **ley de Ohm**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La ley de Mendel"
+              },
+              {
+                "key": "b",
+                "label": "La ley de Ohm",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La ley de Boyle"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "genetica-molecular",
+      "title": "Genética molecular y biotecnología",
+      "lessons": [
+        {
+          "key": "sintesis-de-proteinas",
+          "title": "Del ADN a la proteína",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "sintesis-de-proteinas-1",
+              "stem": "Ordena el flujo de la información genética.",
+              "explanation": "Es el **dogma central** de la biología.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "ADN"
+                },
+                {
+                  "key": "i2",
+                  "label": "ARN mensajero"
+                },
+                {
+                  "key": "i3",
+                  "label": "Proteína"
+                }
+              ]
+            },
+            {
+              "key": "sintesis-de-proteinas-2",
+              "stem": "¿Dónde ocurre la traducción?",
+              "explanation": "En los **ribosomas**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En los ribosomas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En la mitocondria"
+                },
+                {
+                  "key": "c",
+                  "label": "En el núcleo"
+                }
+              ]
+            },
+            {
+              "key": "sintesis-de-proteinas-3",
+              "stem": "En el ADN, ¿con qué base se empareja la adenina (A)?",
+              "explanation": "A con **T**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Timina (T)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Uracilo (U)"
+                },
+                {
+                  "key": "c",
+                  "label": "Guanina (G)"
+                }
+              ]
+            },
+            {
+              "key": "sintesis-de-proteinas-4",
+              "stem": "¿Qué base tiene el ARN en lugar de la timina?",
+              "explanation": "El **uracilo**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Uracilo (U)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Adenina (A)"
+                },
+                {
+                  "key": "c",
+                  "label": "Citosina (C)"
+                }
+              ]
+            },
+            {
+              "key": "sintesis-de-proteinas-5",
+              "stem": "Una mutación es un cambio en la secuencia del ADN.",
+              "explanation": "Puede tener efectos **variados**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "biotecnologia",
+          "title": "Biotecnología y bioética",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "biotecnologia-1",
+              "stem": "¿Qué produce hoy una bacteria modificada genéticamente para tratar la diabetes?",
+              "explanation": "Produce **insulina humana**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Insulina humana",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Penicilina natural"
+                },
+                {
+                  "key": "c",
+                  "label": "Glucosa"
+                }
+              ]
+            },
+            {
+              "key": "biotecnologia-2",
+              "stem": "¿Qué es un organismo transgénico?",
+              "explanation": "Tiene un **gen de otra especie**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un organismo clonado"
+                },
+                {
+                  "key": "b",
+                  "label": "Un organismo extinto"
+                },
+                {
+                  "key": "c",
+                  "label": "Un organismo con un gen de otra especie",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "biotecnologia-3",
+              "stem": "¿Qué proceso biotecnológico tradicional produce el yogur?",
+              "explanation": "La **fermentación**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La meiosis"
+                },
+                {
+                  "key": "b",
+                  "label": "La fotosíntesis"
+                },
+                {
+                  "key": "c",
+                  "label": "La fermentación",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "biotecnologia-4",
+              "stem": "¿Cuáles son aplicaciones de la biotecnología? (marca todas)",
+              "explanation": "Las demás usan **seres vivos o su ADN**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Fabricar ladrillos de arcilla"
+                },
+                {
+                  "key": "b",
+                  "label": "Cultivos resistentes a plagas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Pruebas de identificación por ADN",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Producir insulina",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "biotecnologia-5",
+              "stem": "La bioética analiza las implicaciones morales de los avances en biología.",
+              "explanation": "Une **ciencia y sociedad**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Genética molecular y biotecnología",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "genetica-molecular-r1",
+            "stem": "¿Cómo se llama el proceso de copiar ADN en ARN?",
+            "explanation": "La **transcripción**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Transcripción",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Replicación"
+              },
+              {
+                "key": "c",
+                "label": "Traducción"
+              }
+            ]
+          },
+          {
+            "key": "genetica-molecular-r2",
+            "stem": "¿Qué es un codón?",
+            "explanation": "Tres bases que codifican un **aminoácido**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una proteína"
+              },
+              {
+                "key": "b",
+                "label": "Un tipo de célula"
+              },
+              {
+                "key": "c",
+                "label": "Un grupo de tres bases del ARNm",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "genetica-molecular-r3",
+            "stem": "¿Qué herramienta permite editar genes con precisión?",
+            "explanation": "**CRISPR**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La centrífuga"
+              },
+              {
+                "key": "b",
+                "label": "CRISPR",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El microscopio óptico"
+              }
+            ]
+          },
+          {
+            "key": "genetica-molecular-r4",
+            "stem": "Las pruebas de ADN ayudan en la identificación de personas desaparecidas.",
+            "explanation": "Es un uso **humanitario** de la genética.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "genetica-molecular-r5",
+            "stem": "¿Qué moléculas forman las proteínas?",
+            "explanation": "Los **aminoácidos**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Nucleótidos"
+              },
+              {
+                "key": "b",
+                "label": "Aminoácidos",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Ácidos grasos"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "indagacion-y-cts",
+      "title": "Indagación y Ciencia, Tecnología y Sociedad",
+      "lessons": [
+        {
+          "key": "disenos-experimentales",
+          "title": "Analizar un experimento",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "disenos-experimentales-1",
+              "stem": "> Para saber si un fertilizante aumenta la producción de tomate, un agricultor dividió su cultivo en dos lotes iguales en suelo, riego y variedad. Al lote A le aplicó el fertilizante y al lote B no. Tras tres meses cosechó:\n>\n> | Lote | Kilogramos de tomate |\n> |---|---|\n> | A (con fertilizante) | 420 |\n> | B (sin fertilizante) | 300 |\n\n¿Cuál es la variable independiente?",
+              "explanation": "Es lo que el agricultor **cambia a propósito**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El uso del fertilizante",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La variedad de tomate"
+                },
+                {
+                  "key": "c",
+                  "label": "Los kilogramos de tomate"
+                }
+              ]
+            },
+            {
+              "key": "disenos-experimentales-2",
+              "stem": "> Para saber si un fertilizante aumenta la producción de tomate, un agricultor dividió su cultivo en dos lotes iguales en suelo, riego y variedad. Al lote A le aplicó el fertilizante y al lote B no. Tras tres meses cosechó:\n>\n> | Lote | Kilogramos de tomate |\n> |---|---|\n> | A (con fertilizante) | 420 |\n> | B (sin fertilizante) | 300 |\n\n¿Qué función cumple el lote B?",
+              "explanation": "Sirve de **referencia**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Es el grupo control",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Es la variable dependiente"
+                },
+                {
+                  "key": "c",
+                  "label": "No tiene función"
+                }
+              ]
+            },
+            {
+              "key": "disenos-experimentales-3",
+              "stem": "> Para saber si un fertilizante aumenta la producción de tomate, un agricultor dividió su cultivo en dos lotes iguales en suelo, riego y variedad. Al lote A le aplicó el fertilizante y al lote B no. Tras tres meses cosechó:\n>\n> | Lote | Kilogramos de tomate |\n> |---|---|\n> | A (con fertilizante) | 420 |\n> | B (sin fertilizante) | 300 |\n\n¿En qué porcentaje aumentó la producción con el fertilizante respecto al lote B?",
+              "explanation": "(420 − 300)/300 × 100 = **40 %**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "numeric",
+              "value": 40,
+              "tolerance": 0,
+              "unit": "%"
+            },
+            {
+              "key": "disenos-experimentales-4",
+              "stem": "> Para saber si un fertilizante aumenta la producción de tomate, un agricultor dividió su cultivo en dos lotes iguales en suelo, riego y variedad. Al lote A le aplicó el fertilizante y al lote B no. Tras tres meses cosechó:\n>\n> | Lote | Kilogramos de tomate |\n> |---|---|\n> | A (con fertilizante) | 420 |\n> | B (sin fertilizante) | 300 |\n\n¿Qué limitación tiene el experimento?",
+              "explanation": "Faltan **repeticiones** para confiar en el resultado.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Solo se hizo una vez, con un lote por condición",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Usó dos lotes"
+                },
+                {
+                  "key": "c",
+                  "label": "Midió en kilogramos"
+                }
+              ]
+            },
+            {
+              "key": "disenos-experimentales-5",
+              "stem": "> Para saber si un fertilizante aumenta la producción de tomate, un agricultor dividió su cultivo en dos lotes iguales en suelo, riego y variedad. Al lote A le aplicó el fertilizante y al lote B no. Tras tres meses cosechó:\n>\n> | Lote | Kilogramos de tomate |\n> |---|---|\n> | A (con fertilizante) | 420 |\n> | B (sin fertilizante) | 300 |\n\nMantener igual el suelo, el riego y la variedad hace que el experimento sea más confiable.",
+              "explanation": "Son las **variables controladas**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "ciencia-tecnologia-sociedad",
+          "title": "Ciencia, tecnología y sociedad",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "ciencia-tecnologia-sociedad-1",
+              "stem": "¿Qué riesgo ambiental se discute sobre el fracking?",
+              "explanation": "Riesgos para el **agua subterránea**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La reducción de emisiones a cero"
+                },
+                {
+                  "key": "b",
+                  "label": "El aumento de la biodiversidad"
+                },
+                {
+                  "key": "c",
+                  "label": "La contaminación de acuíferos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "ciencia-tecnologia-sociedad-2",
+              "stem": "¿Qué es la inmunidad de rebaño?",
+              "explanation": "Protege incluso a quienes **no pueden vacunarse**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La protección de una comunidad cuando gran parte está vacunada",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un tipo de alergia"
+                },
+                {
+                  "key": "c",
+                  "label": "La resistencia de las vacas"
+                }
+              ]
+            },
+            {
+              "key": "ciencia-tecnologia-sociedad-3",
+              "stem": "¿Qué son los microplásticos?",
+              "explanation": "Son **fragmentos diminutos** de plástico.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Plásticos biodegradables"
+                },
+                {
+                  "key": "b",
+                  "label": "Fragmentos diminutos de plástico que contaminan agua y seres vivos",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Juguetes pequeños"
+                }
+              ]
+            },
+            {
+              "key": "ciencia-tecnologia-sociedad-4",
+              "stem": "¿Cuál es la mejor forma de evaluar una tecnología?",
+              "explanation": "Con **evidencia** y equilibrio.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Analizar beneficios y riesgos con evidencia",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Rechazarla siempre"
+                },
+                {
+                  "key": "c",
+                  "label": "Aceptarla siempre"
+                }
+              ]
+            },
+            {
+              "key": "ciencia-tecnologia-sociedad-5",
+              "stem": "Las decisiones sobre tecnología también tienen dimensiones éticas y sociales.",
+              "explanation": "Es el enfoque **CTS**.",
+              "difficulty": 4,
+              "competency": "CN-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Indagación y Ciencia, Tecnología y Sociedad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "indagacion-y-cts-r1",
+            "stem": "¿Qué competencia tiene más peso en la prueba de Ciencias Naturales?",
+            "explanation": "La **indagación** (40 %).",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Uso del conocimiento"
+              },
+              {
+                "key": "b",
+                "label": "Explicación de fenómenos"
+              },
+              {
+                "key": "c",
+                "label": "Indagación",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "indagacion-y-cts-r2",
+            "stem": "¿Qué es una hipótesis?",
+            "explanation": "Es una explicación **comprobable**.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una opinión sin base"
+              },
+              {
+                "key": "b",
+                "label": "Una posible explicación que se puede poner a prueba",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un resultado definitivo"
+              }
+            ]
+          },
+          {
+            "key": "indagacion-y-cts-r3",
+            "stem": "¿Por qué conviene repetir un experimento varias veces?",
+            "explanation": "Las **repeticiones** dan confiabilidad.",
+            "difficulty": 4,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Para gastar más materiales"
+              },
+              {
+                "key": "b",
+                "label": "No conviene"
+              },
+              {
+                "key": "c",
+                "label": "Para que los resultados sean más confiables",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "indagacion-y-cts-r4",
+            "stem": "Una conclusión válida debe apoyarse en los datos obtenidos.",
+            "explanation": "Es la base de la **indagación**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "indagacion-y-cts-r5",
+            "stem": "¿Qué componente de Saber 11 evalúa el impacto social de la ciencia?",
+            "explanation": "El componente **CTS**.",
+            "difficulty": 5,
+            "competency": "CN-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Lectura literal"
+              },
+              {
+                "key": "b",
+                "label": "Ciencia, Tecnología y Sociedad (CTS)",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Gramática"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 11.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué terminación tienen los alquenos?",
+        "explanation": "Un doble enlace: **-eno**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "-ano"
+          },
+          {
+            "key": "b",
+            "label": "-ino"
+          },
+          {
+            "key": "c",
+            "label": "-eno",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué grupo funcional tienen los alcoholes?",
+        "explanation": "El grupo **hidroxilo (–OH)**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "–COOH"
+          },
+          {
+            "key": "b",
+            "label": "–OH",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "–NH₂"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "Una onda viaja a 20 m/s con frecuencia de 4 Hz. ¿Cuál es su longitud de onda?",
+        "explanation": "λ = 20 / 4 = **5 m**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "numeric",
+        "value": 5,
+        "tolerance": 0,
+        "unit": "m"
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué fenómeno explica el eco?",
+        "explanation": "La **reflexión**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La difracción del calor"
+          },
+          {
+            "key": "b",
+            "label": "La refracción de la luz"
+          },
+          {
+            "key": "c",
+            "label": "La reflexión del sonido",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Un calentador de 24 Ω se conecta a 120 V. ¿Qué corriente circula?",
+        "explanation": "I = 120 / 24 = **5 A**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "numeric",
+        "value": 5,
+        "tolerance": 0,
+        "unit": "A"
+      },
+      {
+        "key": "final-6",
+        "stem": "Dos resistencias de 4 Ω y 12 Ω están en paralelo. ¿Cuál es la resistencia total?",
+        "explanation": "1/R = 1/4 + 1/12 = 4/12 → R = **3 Ω**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "numeric",
+        "value": 3,
+        "tolerance": 0,
+        "unit": "Ω"
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué molécula lleva la información del núcleo a los ribosomas?",
+        "explanation": "El **ARNm**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La insulina"
+          },
+          {
+            "key": "b",
+            "label": "El ARN mensajero",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La glucosa"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Si una cadena de ADN es ATCG, ¿cuál es su complementaria?",
+        "explanation": "A–T y C–G: **TAGC**.",
+        "difficulty": 4,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "TAGC",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "ATCG"
+          },
+          {
+            "key": "c",
+            "label": "UAGC"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué ventaja tienen los cultivos transgénicos resistentes a plagas?",
+        "explanation": "Pueden reducir **plaguicidas**, aunque tienen riesgos a evaluar.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Aumentan siempre la biodiversidad"
+          },
+          {
+            "key": "b",
+            "label": "Reducen el uso de algunos plaguicidas",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "No tienen ningún riesgo"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> Para saber si un fertilizante aumenta la producción de tomate, un agricultor dividió su cultivo en dos lotes iguales en suelo, riego y variedad. Al lote A le aplicó el fertilizante y al lote B no. Tras tres meses cosechó:\n>\n> | Lote | Kilogramos de tomate |\n> |---|---|\n> | A (con fertilizante) | 420 |\n> | B (sin fertilizante) | 300 |\n\n¿Qué conclusión es válida?",
+        "explanation": "Solo se puede concluir **para estas condiciones**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El fertilizante funciona igual en cualquier cultivo del mundo"
+          },
+          {
+            "key": "b",
+            "label": "El riego no importa"
+          },
+          {
+            "key": "c",
+            "label": "En estas condiciones, el fertilizante se asoció con mayor producción",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "Un estudio dice que un medicamento funciona, pero solo se probó en 5 personas sin grupo control. ¿Qué problema tiene?",
+        "explanation": "Faltan **muestra suficiente** y **control**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Ninguno"
+          },
+          {
+            "key": "b",
+            "label": "Que usó personas"
+          },
+          {
+            "key": "c",
+            "label": "La muestra es muy pequeña y no hay comparación",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Qué tipo de onda es la luz?",
+        "explanation": "Es **electromagnética**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Mecánica"
+          },
+          {
+            "key": "b",
+            "label": "Sonora"
+          },
+          {
+            "key": "c",
+            "label": "Electromagnética",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "¿Qué potencia consume un televisor de 120 V que usa 0,5 A?",
+        "explanation": "P = 120 × 0,5 = **60 W**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "numeric",
+        "value": 60,
+        "tolerance": 0,
+        "unit": "W"
+      },
+      {
+        "key": "final-14",
+        "stem": "Las vacunas ayudan a proteger a toda la comunidad, no solo a quien se vacuna.",
+        "explanation": "Por la **inmunidad de rebaño**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-15",
+        "stem": "¿Cuáles son biomoléculas? (marca todas)",
+        "explanation": "El cuarzo es un **mineral**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cuarzo"
+          },
+          {
+            "key": "b",
+            "label": "Ácidos nucleicos",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Carbohidratos",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Proteínas",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "Lípidos",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-16",
+        "stem": "Ordena los pasos del método científico.",
+        "explanation": "Así se **indaga**.",
+        "difficulty": 5,
+        "competency": "CN-3",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Observar y preguntar"
+          },
+          {
+            "key": "i2",
+            "label": "Plantear una hipótesis"
+          },
+          {
+            "key": "i3",
+            "label": "Experimentar"
+          },
+          {
+            "key": "i4",
+            "label": "Analizar datos y concluir"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -4,17 +4,12 @@ import type { CourseSummary } from '~/types/learning'
 useSeoMeta({ title: 'Mapa de mundos', description: 'Explora cada área como un mundo pixel art con estaciones por grado.' })
 
 /**
- * Mapa de mundos: cada área es un "mundo" y cada banda de grados una estación.
+ * Mapa de mundos: cada área es un "mundo" y cada grado una estación (un curso por grado y área).
  * Visualmente es un camino pixel art; semánticamente es una lista ordenada de enlaces (accesible con teclado y lector de pantalla).
  */
 const { data: courses, error, refresh } = await useFetch<CourseSummary[]>('/api/courses', { default: () => [] })
 
-const BANDS = [
-  { label: '1.º a 3.º', from: 1, to: 3 },
-  { label: '4.º a 5.º', from: 4, to: 5 },
-  { label: '6.º a 8.º', from: 6, to: 8 },
-  { label: '9.º a 11.º', from: 9, to: 11 },
-]
+const BANDS = Array.from({ length: 11 }, (_, i) => ({ label: `${i + 1}.º`, from: i + 1, to: i + 1 }))
 
 const worlds = computed(() =>
   AREAS.map((area) => {
@@ -71,7 +66,7 @@ const stateLabel = { done: 'completado', progress: 'en progreso', new: 'sin empe
                 aria-hidden="true"
               >{{ i + 1 }}</span>
               <div class="flex-1">
-                <p class="text-xs font-bold text-muted">Estación {{ i + 1 }} · {{ s.band.label }} grado</p>
+                <p class="text-xs font-bold text-muted">Estación {{ i + 1 }} · grado {{ s.band.label }}</p>
                 <ul v-if="s.courses.length" class="mt-1 flex flex-col gap-1">
                   <li v-for="c in s.courses" :key="c.slug">
                     <NuxtLink :to="`/cursos/${c.slug}`" class="group flex items-center gap-2 rounded px-2 py-1 hover:bg-surface-2">

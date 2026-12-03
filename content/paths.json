@@ -1,37 +1,168 @@
 [
   {
-    "slug": "primeros-pasos",
-    "title": "Primeros pasos",
-    "summary": "Bases de lectura, números e inglés para primaria. Ideal para empezar en AprendePixel.",
-    "description": "Una ruta para **1.º a 5.º** que combina comprensión de cuentos, fracciones y el inglés de la rutina diaria. Puedes tomar los cursos en orden o saltar al que más te interese.",
-    "courses": ["lectura-cuentos-1-3", "fracciones-4-5", "ingles-rutina-4-5"]
+    "slug": "grado-1",
+    "title": "Grado 1.º",
+    "summary": "Los cursos de 1.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **1.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-1",
+      "matematicas-1",
+      "sociales-1",
+      "ciencias-1",
+      "ingles-1"
+    ]
   },
   {
-    "slug": "exploradores-1-3",
-    "title": "Exploradores de 1.º a 3.º",
-    "summary": "Todos los cursos de 1.º a 3.º: lectura, números, ciencias, convivencia e inglés.",
-    "description": "Una ruta para **1.º a 3.º** que recorre las cinco áreas: leer cuentos y avisos, contar y sumar, descubrir los seres vivos y el agua, convivir con respeto, conocer tu municipio y dar los primeros pasos en inglés.",
-    "courses": ["lectura-cuentos-1-3", "numeros-1-3", "seres-vivos-1-3", "convivencia-1-3", "ingles-colores-1-3", "lectura-avisos-1-3", "suma-resta-1-3", "agua-1-3", "mi-municipio-1-3", "ingles-familia-1-3"]
+    "slug": "grado-2",
+    "title": "Grado 2.º",
+    "summary": "Los cursos de 2.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **2.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 1.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-2",
+      "matematicas-2",
+      "sociales-2",
+      "ciencias-2",
+      "ingles-2"
+    ]
   },
   {
-    "slug": "primaria-4-5",
-    "title": "Aventura de 4.º y 5.º",
-    "summary": "Fábulas, noticias, operaciones, fracciones, regiones, derechos, ecosistemas, cuerpo humano e inglés.",
-    "description": "Una ruta para **4.º y 5.º** con los diez cursos de las cinco áreas. Es una buena preparación gradual para la prueba de práctica tipo Saber 5.º.",
-    "courses": ["lectura-fabulas-4-5", "multiplicacion-division-4-5", "regiones-4-5", "ecosistemas-4-5", "ingles-rutina-4-5", "lectura-noticias-4-5", "fracciones-4-5", "derechos-ninos-4-5", "cuerpo-humano-4-5", "ingles-comida-4-5"]
+    "slug": "grado-3",
+    "title": "Grado 3.º",
+    "summary": "Los cursos de 3.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **3.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 2.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-3",
+      "matematicas-3",
+      "sociales-3",
+      "ciencias-3",
+      "ingles-3"
+    ]
   },
   {
-    "slug": "secundaria-6-8",
-    "title": "Secundaria de 6.º a 8.º",
-    "summary": "Argumentos, poesía, proporcionalidad, enteros, democracia, historia, célula, materia e inglés.",
-    "description": "Una ruta para **6.º a 8.º** que fortalece las competencias de las cinco áreas con los diez cursos de esta etapa.",
-    "courses": ["lectura-argumentos-6-8", "proporcionalidad-6-8", "democracia-escolar-6-8", "ciencias-celula-6-8", "ingles-pasado-6-8", "lectura-poesia-6-8", "enteros-6-8", "independencia-6-8", "materia-6-8", "ingles-lugares-6-8"]
+    "slug": "grado-4",
+    "title": "Grado 4.º",
+    "summary": "Los cursos de 4.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **4.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 3.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-4",
+      "matematicas-4",
+      "sociales-4",
+      "ciencias-4",
+      "ingles-4"
+    ]
+  },
+  {
+    "slug": "grado-5",
+    "title": "Grado 5.º",
+    "summary": "Los cursos de 5.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **5.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 4.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-5",
+      "matematicas-5",
+      "sociales-5",
+      "ciencias-5",
+      "ingles-5"
+    ]
+  },
+  {
+    "slug": "grado-6",
+    "title": "Grado 6.º",
+    "summary": "Los cursos de 6.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **6.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 5.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-6",
+      "matematicas-6",
+      "sociales-6",
+      "ciencias-6",
+      "ingles-6"
+    ]
+  },
+  {
+    "slug": "grado-7",
+    "title": "Grado 7.º",
+    "summary": "Los cursos de 7.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **7.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 6.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-7",
+      "matematicas-7",
+      "sociales-7",
+      "ciencias-7",
+      "ingles-7"
+    ]
+  },
+  {
+    "slug": "grado-8",
+    "title": "Grado 8.º",
+    "summary": "Los cursos de 8.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **8.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 7.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-8",
+      "matematicas-8",
+      "sociales-8",
+      "ciencias-8",
+      "ingles-8"
+    ]
+  },
+  {
+    "slug": "grado-9",
+    "title": "Grado 9.º",
+    "summary": "Los cursos de 9.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **9.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 8.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-9",
+      "matematicas-9",
+      "sociales-9",
+      "ciencias-9",
+      "ingles-9"
+    ]
+  },
+  {
+    "slug": "grado-10",
+    "title": "Grado 10.º",
+    "summary": "Los cursos de 10.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **10.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 9.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-10",
+      "matematicas-10",
+      "sociales-10",
+      "ciencias-10",
+      "ingles-10"
+    ]
+  },
+  {
+    "slug": "grado-11",
+    "title": "Grado 11.º",
+    "summary": "Los cursos de 11.º en las cinco áreas: lectura, matemáticas, sociales, ciencias naturales e inglés.",
+    "description": "Una ruta para **11.º** con un curso por área. Cada curso sigue los referentes del Ministerio de Educación Nacional para este grado y continúa lo aprendido en 10.º. Puedes tomarlos en el orden que prefieras.",
+    "courses": [
+      "lectura-11",
+      "matematicas-11",
+      "sociales-11",
+      "ciencias-11",
+      "ingles-11"
+    ]
   },
   {
     "slug": "rumbo-a-saber-11",
     "title": "Rumbo a Saber 11",
-    "summary": "Los diez cursos de 9.º a 11.º para preparar las cinco pruebas de Saber 11 de forma gradual.",
-    "description": "Una ruta para **9.º a 11.º** que trabaja Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés. Es práctica de preparación gradual: **no es material oficial del ICFES** ni predice resultados.",
-    "courses": ["lectura-critica-9-11", "funciones-9-11", "sociales-constitucion-9-11", "energia-9-11", "ingles-lectura-9-11", "lectura-discontinuos-9-11", "estadistica-9-11", "economia-9-11", "quimica-9-11", "ingles-futuro-9-11"]
+    "summary": "Los cursos de 9.º, 10.º y 11.º de las cinco áreas para prepararte de forma gradual para Saber 11.",
+    "description": "Una ruta de **9.º a 11.º** que recorre Lectura Crítica, Matemáticas, Sociales y Ciudadanas, Ciencias Naturales e Inglés. Complétala con los simulacros. Es práctica de preparación: **no es material oficial del ICFES** ni predice resultados.",
+    "courses": [
+      "lectura-9",
+      "matematicas-9",
+      "sociales-9",
+      "ciencias-9",
+      "ingles-9",
+      "lectura-10",
+      "matematicas-10",
+      "sociales-10",
+      "ciencias-10",
+      "ingles-10",
+      "lectura-11",
+      "matematicas-11",
+      "sociales-11",
+      "ciencias-11",
+      "ingles-11"
+    ]
   }
 ]

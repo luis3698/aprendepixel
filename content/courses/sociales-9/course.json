@@ -1,0 +1,1838 @@
+{
+  "slug": "sociales-9",
+  "title": "Sociales 9.º: Siglo XX: mundo y Colombia",
+  "summary": "Guerras mundiales y Guerra Fría, Colombia en el siglo XX (la Violencia y el Frente Nacional), economía básica, Estado social de derecho y ambiente para 9.º.",
+  "description": "Un curso para **9.º** que recorre el **siglo XX**: las guerras mundiales y la Guerra Fría, y en Colombia la **Violencia**, el **Frente Nacional** y el camino a la Constitución de 1991. Además introduce conceptos de **economía** y la relación entre sociedad y ambiente.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **9.º**. Tiene 79 actividades.",
+  "area": "sociales",
+  "grades": [
+    9
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-2"
+  ],
+  "prerequisites": [
+    "sociales-8"
+  ],
+  "objectives": [
+    "Explicar causas y consecuencias de las guerras mundiales.",
+    "Analizar la Guerra Fría y su impacto en América Latina.",
+    "Comprender la Violencia y el Frente Nacional en Colombia.",
+    "Usar conceptos básicos de economía.",
+    "Relacionar el Estado social de derecho con la protección del ambiente."
+  ],
+  "glossary": [
+    {
+      "term": "Guerra Fría",
+      "definition": "Enfrentamiento político, económico e ideológico entre Estados Unidos y la Unión Soviética (1947–1991)."
+    },
+    {
+      "term": "Frente Nacional",
+      "definition": "Acuerdo (1958–1974) en el que liberales y conservadores se turnaron la presidencia."
+    },
+    {
+      "term": "inflación",
+      "definition": "Aumento generalizado y sostenido de los precios."
+    },
+    {
+      "term": "Estado social de derecho",
+      "definition": "Estado que se somete a la ley y busca garantizar condiciones de vida digna."
+    }
+  ],
+  "modules": [
+    {
+      "key": "guerras-mundiales",
+      "title": "Las guerras mundiales",
+      "lessons": [
+        {
+          "key": "primera-guerra-mundial",
+          "title": "La Primera Guerra Mundial",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "primera-guerra-mundial-1",
+              "stem": "¿Qué hecho detonó la Primera Guerra Mundial?",
+              "explanation": "Fue asesinado en **Sarajevo** en 1914.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La caída del Muro de Berlín"
+                },
+                {
+                  "key": "b",
+                  "label": "El ataque a Pearl Harbor"
+                },
+                {
+                  "key": "c",
+                  "label": "El asesinato del archiduque Francisco Fernando",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "primera-guerra-mundial-2",
+              "stem": "¿Qué tratado puso fin a la Primera Guerra Mundial y castigó a Alemania?",
+              "explanation": "El **Tratado de Versalles** (1919).",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El Tratado de Versalles",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El Tratado de Rionegro"
+                },
+                {
+                  "key": "c",
+                  "label": "El Tratado de Tordesillas"
+                }
+              ]
+            },
+            {
+              "key": "primera-guerra-mundial-3",
+              "stem": "¿Cuáles fueron causas de la Primera Guerra Mundial? (marca todas)",
+              "explanation": "Internet es muy **posterior**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Carrera armamentista",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La invención de internet"
+                },
+                {
+                  "key": "c",
+                  "label": "Nacionalismos",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Rivalidades imperialistas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "primera-guerra-mundial-4",
+              "stem": "La Sociedad de Naciones fue creada después de la Primera Guerra Mundial.",
+              "explanation": "Fue el antecedente de la **ONU**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "segunda-guerra-mundial",
+          "title": "La Segunda Guerra Mundial",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "segunda-guerra-mundial-1",
+              "stem": "¿Qué hecho inició la Segunda Guerra Mundial en 1939?",
+              "explanation": "Alemania **invadió Polonia**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Revolución rusa"
+                },
+                {
+                  "key": "b",
+                  "label": "La invasión alemana de Polonia",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El asesinato de Francisco Fernando"
+                }
+              ]
+            },
+            {
+              "key": "segunda-guerra-mundial-2",
+              "stem": "¿Qué fue el Holocausto?",
+              "explanation": "Fue un **genocidio**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El genocidio de millones de judíos y otros grupos por el régimen nazi",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Una batalla naval"
+                },
+                {
+                  "key": "c",
+                  "label": "Un tratado de paz"
+                }
+              ]
+            },
+            {
+              "key": "segunda-guerra-mundial-3",
+              "stem": "¿Qué organización se creó en 1945?",
+              "explanation": "La **ONU**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La OTAN únicamente"
+                },
+                {
+                  "key": "b",
+                  "label": "La Sociedad de Naciones"
+                },
+                {
+                  "key": "c",
+                  "label": "La ONU",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "segunda-guerra-mundial-4",
+              "stem": "Une cada país con su líder durante la Segunda Guerra Mundial.",
+              "explanation": "Alemania e Italia formaban el **Eje**; el Reino Unido estaba con los **Aliados**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Alemania",
+                  "right": "Adolf Hitler"
+                },
+                {
+                  "key": "p2",
+                  "left": "Italia",
+                  "right": "Benito Mussolini"
+                },
+                {
+                  "key": "p3",
+                  "left": "Reino Unido",
+                  "right": "Winston Churchill"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Las guerras mundiales",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "guerras-mundiales-r1",
+            "stem": "¿Qué crisis económica favoreció el ascenso de los totalitarismos?",
+            "explanation": "La **crisis de 1929**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La crisis del petróleo de 1973"
+              },
+              {
+                "key": "b",
+                "label": "La crisis de 2008"
+              },
+              {
+                "key": "c",
+                "label": "La Gran Depresión de 1929",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "guerras-mundiales-r2",
+            "stem": "¿Quién lideró el nazismo en Alemania?",
+            "explanation": "**Adolf Hitler**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Adolf Hitler",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Benito Mussolini"
+              },
+              {
+                "key": "c",
+                "label": "Winston Churchill"
+              }
+            ]
+          },
+          {
+            "key": "guerras-mundiales-r3",
+            "stem": "¿En qué ciudades se lanzaron bombas atómicas en 1945?",
+            "explanation": "**Hiroshima y Nagasaki**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Hiroshima y Nagasaki",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Berlín y Roma"
+              },
+              {
+                "key": "c",
+                "label": "Londres y París"
+              }
+            ]
+          },
+          {
+            "key": "guerras-mundiales-r4",
+            "stem": "La Segunda Guerra Mundial causó más muertes que la Primera.",
+            "explanation": "Más de **60 millones** de muertos.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "guerras-mundiales-r5",
+            "stem": "¿Qué documento se aprobó en 1948 como respuesta a los horrores de la guerra?",
+            "explanation": "La **Declaración Universal de los Derechos Humanos**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Declaración Universal de los Derechos Humanos",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El Tratado de Versalles"
+              },
+              {
+                "key": "c",
+                "label": "El Código de Hammurabi"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "guerra-fria",
+      "title": "La Guerra Fría",
+      "lessons": [
+        {
+          "key": "dos-bloques",
+          "title": "Dos bloques enfrentados",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "dos-bloques-1",
+              "stem": "¿Qué potencias encabezaron la Guerra Fría?",
+              "explanation": "**Estados Unidos y la URSS**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "China y Japón"
+                },
+                {
+                  "key": "b",
+                  "label": "Estados Unidos y la Unión Soviética",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Francia e Inglaterra"
+                }
+              ]
+            },
+            {
+              "key": "dos-bloques-2",
+              "stem": "¿Qué símbolo de la Guerra Fría cayó en 1989?",
+              "explanation": "El **Muro de Berlín**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las Torres Gemelas"
+                },
+                {
+                  "key": "b",
+                  "label": "La Bastilla"
+                },
+                {
+                  "key": "c",
+                  "label": "El Muro de Berlín",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "dos-bloques-3",
+              "stem": "¿Por qué se llamó \"fría\"?",
+              "explanation": "No hubo **enfrentamiento directo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque las superpotencias no se enfrentaron directamente en guerra",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque fue en la Antártida"
+                },
+                {
+                  "key": "c",
+                  "label": "Porque ocurrió en invierno"
+                }
+              ]
+            },
+            {
+              "key": "dos-bloques-4",
+              "stem": "La Unión Soviética se disolvió en 1991.",
+              "explanation": "Así terminó la **Guerra Fría**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "america-latina-guerra-fria",
+          "title": "América Latina en la Guerra Fría",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "america-latina-guerra-fria-1",
+              "stem": "¿Qué revolución de 1959 instauró un gobierno socialista en América?",
+              "explanation": "La **Revolución cubana**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Revolución industrial"
+                },
+                {
+                  "key": "b",
+                  "label": "La Revolución francesa"
+                },
+                {
+                  "key": "c",
+                  "label": "La Revolución cubana",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "america-latina-guerra-fria-2",
+              "stem": "¿Qué crisis de 1962 llevó al mundo al borde de una guerra nuclear?",
+              "explanation": "La **crisis de los misiles**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La crisis de 1929"
+                },
+                {
+                  "key": "b",
+                  "label": "La peste negra"
+                },
+                {
+                  "key": "c",
+                  "label": "La crisis de los misiles en Cuba",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "america-latina-guerra-fria-3",
+              "stem": "¿En qué países hubo dictaduras militares durante la Guerra Fría? (marca todos)",
+              "explanation": "Canadá **no** tuvo dictadura militar.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Argentina",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Chile",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Canadá"
+                },
+                {
+                  "key": "d",
+                  "label": "Brasil",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "america-latina-guerra-fria-4",
+              "stem": "Las guerrillas colombianas FARC y ELN surgieron en los años sesenta.",
+              "explanation": "En **1964–1965**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La Guerra Fría",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "guerra-fria-r1",
+            "stem": "¿Qué alianza militar encabezaba Estados Unidos?",
+            "explanation": "La **OTAN**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Triple Entente"
+              },
+              {
+                "key": "b",
+                "label": "La OTAN",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El Pacto de Varsovia"
+              }
+            ]
+          },
+          {
+            "key": "guerra-fria-r2",
+            "stem": "¿Qué sistema económico defendía la URSS?",
+            "explanation": "El **comunismo**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Capitalismo"
+              },
+              {
+                "key": "b",
+                "label": "Comunismo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Feudalismo"
+              }
+            ]
+          },
+          {
+            "key": "guerra-fria-r3",
+            "stem": "¿Quién lideró la Revolución cubana?",
+            "explanation": "**Fidel Castro**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Simón Bolívar"
+              },
+              {
+                "key": "b",
+                "label": "Fidel Castro",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Augusto Pinochet"
+              }
+            ]
+          },
+          {
+            "key": "guerra-fria-r4",
+            "stem": "Durante la Guerra Fría hubo una carrera espacial entre las superpotencias.",
+            "explanation": "Culminó con la llegada a la **Luna** en 1969.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "guerra-fria-r5",
+            "stem": "¿Qué periodo abarcó la Guerra Fría?",
+            "explanation": "**1947–1991**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1810–1819"
+              },
+              {
+                "key": "b",
+                "label": "1947–1991",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "1914–1918"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "colombia-siglo-xx",
+      "title": "Colombia en el siglo XX",
+      "lessons": [
+        {
+          "key": "la-violencia",
+          "title": "La Violencia",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "la-violencia-1",
+              "stem": "¿Qué hecho desató el Bogotazo en 1948?",
+              "explanation": "El asesinato de **Gaitán**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La separación de Panamá"
+                },
+                {
+                  "key": "b",
+                  "label": "La Batalla de Boyacá"
+                },
+                {
+                  "key": "c",
+                  "label": "El asesinato de Jorge Eliécer Gaitán",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "la-violencia-2",
+              "stem": "¿Quiénes se enfrentaron en la Violencia?",
+              "explanation": "Fue una violencia **bipartidista**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Liberales y conservadores",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Españoles y criollos"
+                },
+                {
+                  "key": "c",
+                  "label": "Colombia y Perú"
+                }
+              ]
+            },
+            {
+              "key": "la-violencia-3",
+              "stem": "¿Quién dio un golpe militar en 1953?",
+              "explanation": "**Gustavo Rojas Pinilla**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Alberto Lleras Camargo"
+                },
+                {
+                  "key": "b",
+                  "label": "Gustavo Rojas Pinilla",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Rafael Núñez"
+                }
+              ]
+            },
+            {
+              "key": "la-violencia-4",
+              "stem": "Las mujeres colombianas votaron por primera vez en el plebiscito de 1957.",
+              "explanation": "Tras el reconocimiento del **voto femenino** en 1954.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "frente-nacional",
+          "title": "El Frente Nacional",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "frente-nacional-1",
+              "stem": "¿Qué acordaron liberales y conservadores en el Frente Nacional?",
+              "explanation": "**Alternancia y paridad**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Alternarse la presidencia y repartirse los cargos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Unirse a Venezuela"
+                },
+                {
+                  "key": "c",
+                  "label": "Disolver los partidos"
+                }
+              ]
+            },
+            {
+              "key": "frente-nacional-2",
+              "stem": "¿Cuál fue una crítica al Frente Nacional?",
+              "explanation": "Cerró espacios a **otras fuerzas**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Creó la Gran Colombia"
+                },
+                {
+                  "key": "b",
+                  "label": "Aumentó la violencia bipartidista"
+                },
+                {
+                  "key": "c",
+                  "label": "Excluyó a otras fuerzas políticas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "frente-nacional-3",
+              "stem": "Ordena estos hechos.",
+              "explanation": "Ese es el orden **cronológico**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Bogotazo (1948)"
+                },
+                {
+                  "key": "i2",
+                  "label": "Gobierno de Rojas Pinilla (1953)"
+                },
+                {
+                  "key": "i3",
+                  "label": "Frente Nacional (1958)"
+                },
+                {
+                  "key": "i4",
+                  "label": "Constitución de 1991"
+                }
+              ]
+            },
+            {
+              "key": "frente-nacional-4",
+              "stem": "El Frente Nacional duró de 1958 a 1974.",
+              "explanation": "Fueron **cuatro gobiernos**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Colombia en el siglo XX",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "colombia-siglo-xx-r1",
+            "stem": "¿En qué fecha fue asesinado Gaitán?",
+            "explanation": "El **9 de abril de 1948**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "7 de agosto de 1819"
+              },
+              {
+                "key": "b",
+                "label": "9 de abril de 1948",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "20 de julio de 1810"
+              }
+            ]
+          },
+          {
+            "key": "colombia-siglo-xx-r2",
+            "stem": "¿Qué periodo de violencia bipartidista vivió Colombia a mediados del siglo XX?",
+            "explanation": "La **Violencia**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Regeneración"
+              },
+              {
+                "key": "b",
+                "label": "La Violencia",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La Patria Boba"
+              }
+            ]
+          },
+          {
+            "key": "colombia-siglo-xx-r3",
+            "stem": "¿Qué mecanismo puso fin a la Violencia bipartidista?",
+            "explanation": "El **Frente Nacional**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Reconquista"
+              },
+              {
+                "key": "b",
+                "label": "El Frente Nacional",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La Gran Colombia"
+              }
+            ]
+          },
+          {
+            "key": "colombia-siglo-xx-r4",
+            "stem": "El Frente Nacional permitió la participación de todos los partidos políticos.",
+            "explanation": "Solo incluyó a **liberales y conservadores**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "colombia-siglo-xx-r5",
+            "stem": "¿Qué nueva Constitución adoptó Colombia en 1991?",
+            "explanation": "El **Estado social de derecho**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una que define al país como Estado social de derecho",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Una monarquía"
+              },
+              {
+                "key": "c",
+                "label": "Una federación con Panamá"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "economia",
+      "title": "Economía básica",
+      "lessons": [
+        {
+          "key": "oferta-y-demanda",
+          "title": "Oferta y demanda",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "oferta-y-demanda-1",
+              "stem": "Una helada daña las cosechas de papa. ¿Qué pasa con su precio?",
+              "explanation": "Menos oferta → **precio más alto**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Baja, porque sube la oferta"
+                },
+                {
+                  "key": "b",
+                  "label": "Sube, porque baja la oferta",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No cambia"
+                }
+              ]
+            },
+            {
+              "key": "oferta-y-demanda-2",
+              "stem": "Si el precio de un producto sube, ¿qué suele pasar con la demanda?",
+              "explanation": "La gente **compra menos**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se duplica"
+                },
+                {
+                  "key": "b",
+                  "label": "Sube"
+                },
+                {
+                  "key": "c",
+                  "label": "Baja",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "oferta-y-demanda-3",
+              "stem": "¿Dónde se forma el precio de equilibrio?",
+              "explanation": "En el **cruce** de oferta y demanda.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Donde el vendedor diga"
+                },
+                {
+                  "key": "b",
+                  "label": "Donde se igualan la oferta y la demanda",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Donde el gobierno quiera"
+                }
+              ]
+            },
+            {
+              "key": "oferta-y-demanda-4",
+              "stem": "Si muchos productores llevan mangos al mercado al mismo tiempo, el precio del mango tiende a bajar.",
+              "explanation": "Aumenta la **oferta**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "indicadores-economicos",
+          "title": "Inflación, PIB y desempleo",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "indicadores-economicos-1",
+              "stem": "¿Qué mide el PIB?",
+              "explanation": "Mide la **producción** del país.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El valor de los bienes y servicios producidos en un país",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La cantidad de ríos"
+                },
+                {
+                  "key": "c",
+                  "label": "El número de habitantes"
+                }
+              ]
+            },
+            {
+              "key": "indicadores-economicos-2",
+              "stem": "¿Qué efecto tiene una inflación alta?",
+              "explanation": "Se pierde **poder adquisitivo**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El dinero compra menos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Todo se vuelve más barato"
+                },
+                {
+                  "key": "c",
+                  "label": "Desaparecen los impuestos"
+                }
+              ]
+            },
+            {
+              "key": "indicadores-economicos-3",
+              "stem": "¿Qué entidad controla la inflación en Colombia?",
+              "explanation": "El **Banco de la República**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El ICBF"
+                },
+                {
+                  "key": "b",
+                  "label": "La Registraduría"
+                },
+                {
+                  "key": "c",
+                  "label": "El Banco de la República",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "indicadores-economicos-4",
+              "stem": "Une cada indicador con lo que mide.",
+              "explanation": "Indicadores **económicos** básicos.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Inflación",
+                  "right": "aumento general de precios"
+                },
+                {
+                  "key": "p2",
+                  "left": "Desempleo",
+                  "right": "personas que buscan trabajo sin encontrarlo"
+                },
+                {
+                  "key": "p3",
+                  "left": "PIB",
+                  "right": "producción total del país"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Economía básica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "economia-r1",
+            "stem": "Si sube mucho la demanda de un producto y la oferta no cambia, el precio…",
+            "explanation": "Más demanda → **precio más alto**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "baja"
+              },
+              {
+                "key": "b",
+                "label": "desaparece"
+              },
+              {
+                "key": "c",
+                "label": "sube",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "economia-r2",
+            "stem": "¿Qué entidad mide el desempleo en Colombia?",
+            "explanation": "El **DANE**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Defensoría"
+              },
+              {
+                "key": "b",
+                "label": "El DANE",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La Corte Constitucional"
+              }
+            ]
+          },
+          {
+            "key": "economia-r3",
+            "stem": "La inflación es el aumento general y sostenido de los precios.",
+            "explanation": "Así se define.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "economia-r4",
+            "stem": "¿Qué sector de la economía produce materias primas?",
+            "explanation": "El sector **primario**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Primario",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Terciario"
+              },
+              {
+                "key": "c",
+                "label": "Cuaternario"
+              }
+            ]
+          },
+          {
+            "key": "economia-r5",
+            "stem": "¿Qué pasa con el poder de compra si los salarios suben menos que la inflación?",
+            "explanation": "El salario **alcanza para menos**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Aumenta"
+              },
+              {
+                "key": "b",
+                "label": "No cambia"
+              },
+              {
+                "key": "c",
+                "label": "Disminuye",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "estado-y-ambiente",
+      "title": "Estado social de derecho y ambiente",
+      "lessons": [
+        {
+          "key": "estado-social-de-derecho",
+          "title": "Estado social de derecho",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "estado-social-de-derecho-1",
+              "stem": "¿Qué artículo de la Constitución define a Colombia como Estado social de derecho?",
+              "explanation": "El **artículo 1**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El artículo 86"
+                },
+                {
+                  "key": "b",
+                  "label": "El artículo 1",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El artículo 103"
+                }
+              ]
+            },
+            {
+              "key": "estado-social-de-derecho-2",
+              "stem": "¿Qué significa \"estado de derecho\"?",
+              "explanation": "Nadie está **por encima de la ley**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Todos, incluidos los gobernantes, están sometidos a la ley",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "No hay leyes"
+                },
+                {
+                  "key": "c",
+                  "label": "El presidente está por encima de la ley"
+                }
+              ]
+            },
+            {
+              "key": "estado-social-de-derecho-3",
+              "stem": "¿Qué agrega el carácter \"social\" del Estado?",
+              "explanation": "Garantizar **vida digna**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El deber de garantizar condiciones de vida digna",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que no se pagan impuestos"
+                },
+                {
+                  "key": "c",
+                  "label": "Que solo hay redes sociales"
+                }
+              ]
+            },
+            {
+              "key": "estado-social-de-derecho-4",
+              "stem": "La dignidad humana es un principio fundamental de la Constitución de 1991.",
+              "explanation": "Es la **base** de todos los derechos.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "ambiente-y-desarrollo",
+          "title": "Ambiente y desarrollo sostenible",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "ambiente-y-desarrollo-1",
+              "stem": "¿Qué es el desarrollo sostenible?",
+              "explanation": "Esa es la **definición clásica**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Producir lo máximo sin importar el ambiente"
+                },
+                {
+                  "key": "b",
+                  "label": "Satisfacer las necesidades actuales sin comprometer las de las futuras generaciones",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Detener toda actividad económica"
+                }
+              ]
+            },
+            {
+              "key": "ambiente-y-desarrollo-2",
+              "stem": "¿Qué región colombiana fue reconocida como sujeto de derechos en 2018?",
+              "explanation": "La **Amazonía**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Amazonía",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La región Andina"
+                },
+                {
+                  "key": "c",
+                  "label": "La Orinoquía"
+                }
+              ]
+            },
+            {
+              "key": "ambiente-y-desarrollo-3",
+              "stem": "¿Cuáles son causas de deforestación en la Amazonía? (marca todas)",
+              "explanation": "Las lluvias no causan deforestación.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ganadería extensiva",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Acaparamiento de tierras",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El aumento de lluvias"
+                }
+              ]
+            },
+            {
+              "key": "ambiente-y-desarrollo-4",
+              "stem": "La Constitución de 1991 reconoce el derecho a un ambiente sano.",
+              "explanation": "Está en el **artículo 79**.",
+              "difficulty": 4,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Estado social de derecho y ambiente",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "estado-y-ambiente-r1",
+            "stem": "¿Qué principio prioriza el bienestar colectivo sobre intereses particulares?",
+            "explanation": "La **prevalencia del interés general**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La prevalencia del interés general",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El feudalismo"
+              },
+              {
+                "key": "c",
+                "label": "El absolutismo"
+              }
+            ]
+          },
+          {
+            "key": "estado-y-ambiente-r2",
+            "stem": "¿Qué sustancia contamina los ríos por la minería ilegal de oro?",
+            "explanation": "El **mercurio**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La sal"
+              },
+              {
+                "key": "b",
+                "label": "El oxígeno"
+              },
+              {
+                "key": "c",
+                "label": "El mercurio",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "estado-y-ambiente-r3",
+            "stem": "El cambio climático está reduciendo los glaciares de Colombia.",
+            "explanation": "Colombia ha perdido gran parte de sus **glaciares**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "estado-y-ambiente-r4",
+            "stem": "¿Por qué a la Constitución de 1991 se le llama \"ecológica\"?",
+            "explanation": "Incluye **derechos y deberes ambientales**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Porque incluye muchos derechos y deberes ambientales",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Porque se imprimió en papel reciclado"
+              },
+              {
+                "key": "c",
+                "label": "Porque prohíbe las ciudades"
+              }
+            ]
+          },
+          {
+            "key": "estado-y-ambiente-r5",
+            "stem": "¿Qué artículo reconoce el derecho a un ambiente sano?",
+            "explanation": "El **artículo 79**.",
+            "difficulty": 5,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El 13"
+              },
+              {
+                "key": "b",
+                "label": "El 1"
+              },
+              {
+                "key": "c",
+                "label": "El 79",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 9.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué tratado castigó a Alemania después de la Primera Guerra Mundial?",
+        "explanation": "El **Tratado de Versalles**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Tratado de Tordesillas"
+          },
+          {
+            "key": "b",
+            "label": "El Acuerdo de Paz de 2016"
+          },
+          {
+            "key": "c",
+            "label": "El Tratado de Versalles",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué régimen lideró Hitler?",
+        "explanation": "El **nazismo**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El comunismo soviético"
+          },
+          {
+            "key": "b",
+            "label": "El nazismo",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La democracia liberal"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué organización internacional se creó en 1945?",
+        "explanation": "La **ONU**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La ONU",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El Pacto de Varsovia"
+          },
+          {
+            "key": "c",
+            "label": "La Sociedad de Naciones"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué símbolo de la división de Europa cayó en 1989?",
+        "explanation": "El **Muro de Berlín**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Coliseo"
+          },
+          {
+            "key": "b",
+            "label": "La Torre Eiffel"
+          },
+          {
+            "key": "c",
+            "label": "El Muro de Berlín",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué país de América tuvo una revolución socialista en 1959?",
+        "explanation": "**Cuba**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cuba",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "México"
+          },
+          {
+            "key": "c",
+            "label": "Chile"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué hecho de 1948 se conoce como el Bogotazo?",
+        "explanation": "Tras el asesinato de **Gaitán**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un terremoto"
+          },
+          {
+            "key": "b",
+            "label": "Los disturbios tras el asesinato de Gaitán",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La fundación de Bogotá"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué excluyó el Frente Nacional?",
+        "explanation": "Excluyó a **otras fuerzas**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "A los conservadores"
+          },
+          {
+            "key": "b",
+            "label": "A las fuerzas políticas distintas de liberales y conservadores",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "A los liberales"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Si baja mucho la oferta de café en el mundo, el precio del café…",
+        "explanation": "Menos oferta → **mayor precio**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "sube",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "baja"
+          },
+          {
+            "key": "c",
+            "label": "desaparece"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué mide la inflación?",
+        "explanation": "El **aumento de precios**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La producción de petróleo"
+          },
+          {
+            "key": "b",
+            "label": "El aumento general de los precios",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El número de habitantes"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué define el artículo 1 de la Constitución?",
+        "explanation": "El **Estado social de derecho**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El himno nacional"
+          },
+          {
+            "key": "b",
+            "label": "Los colores de la bandera"
+          },
+          {
+            "key": "c",
+            "label": "Que Colombia es un Estado social de derecho",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "El desarrollo sostenible busca equilibrar economía, sociedad y ambiente.",
+        "explanation": "Pensando en las **futuras generaciones**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Qué hechos ocurrieron en Colombia en el siglo XX? (marca todos)",
+        "explanation": "La Batalla de Boyacá fue en **1819**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Batalla de Boyacá"
+          },
+          {
+            "key": "b",
+            "label": "El reconocimiento del voto femenino",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El Frente Nacional",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "El Bogotazo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Une cada periodo con sus fechas.",
+        "explanation": "Fechas clave del **siglo XX**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Primera Guerra Mundial",
+            "right": "1914–1918"
+          },
+          {
+            "key": "p2",
+            "left": "Segunda Guerra Mundial",
+            "right": "1939–1945"
+          },
+          {
+            "key": "p3",
+            "left": "Frente Nacional",
+            "right": "1958–1974"
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena estos hechos.",
+        "explanation": "Ese es el orden **cronológico**.",
+        "difficulty": 5,
+        "competency": "SC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Primera Guerra Mundial"
+          },
+          {
+            "key": "i2",
+            "label": "Crisis de 1929"
+          },
+          {
+            "key": "i3",
+            "label": "Segunda Guerra Mundial"
+          },
+          {
+            "key": "i4",
+            "label": "Caída del Muro de Berlín"
+          }
+        ]
+      }
+    ]
+  }
+}

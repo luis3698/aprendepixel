@@ -3,7 +3,7 @@
 ## Objetivo y estado
 Plataforma educativa retro (oscura/verde, pixel art) para primaria y secundaria en Colombia (5 áreas Saber 11).
 Requerimientos: `requerimientos-plataforma-educativa.md` (documento interno, excluido del repositorio). Plan aprobado: 8 fases (1–4 = MVP; 5–7 = mejoras; 8 = producción).
-**Estado (2026-12-02):** Fases 1–7 funcionales, más las funciones posteriores (ver «Funciones posteriores a la fase 7»). Contenido: 40 cursos, 165 lecciones, 5 rutas, 4 diagnósticos y 11 simulacros (904 preguntas). Base de datos: 77 tablas y 28 migraciones (0000–0027). Verificado hoy: 122 pruebas, `nuxt typecheck` y `content:check` sin errores, y el sitio funcionando con el proyecto real de Firebase. Repositorio privado: github.com/luis3698/aprendepixel (rama `main`); `.env` y `secrets/` nunca se suben (están en `.gitignore`).
+**Estado (2026-12-02):** Fases 1–7 funcionales, más las funciones posteriores (ver «Funciones posteriores a la fase 7»). Contenido: 55 cursos (uno por grado y área), 450 lecciones, 12 rutas, 4 diagnósticos y 11 simulacros (3.984 preguntas en los archivos; ver «Catálogo actual»). Base de datos: 77 tablas y 28 migraciones (0000–0027). Verificado hoy: 122 pruebas, `nuxt typecheck` y `content:check` sin errores, y el sitio funcionando con el proyecto real de Firebase. Repositorio privado: github.com/luis3698/aprendepixel (rama `main`); `.env` y `secrets/` nunca se suben (están en `.gitignore`).
 
 ## Mejoras seleccionadas por el usuario (en orden de implementación)
 - [x] 1. Cambiar correo y eliminar cuenta: en Perfil → Cuenta. El cambio exige la contraseña, se confirma desde el correo nuevo (enlace de 24 h), avisa al correo anterior y cierra todas las sesiones. La eliminación exige contraseña + escribir ELIMINAR y borra en cascada todos los datos.
@@ -82,7 +82,7 @@ Detalle de uso en [MANUAL.md](MANUAL.md); aquí solo las decisiones técnicas.
 ## Fase 5A — Repaso, rutas y mapa
 - Repaso Leitner (`shared/utils/review.ts`, pruebas en `tests/unit/review.test.ts`): cajas 1–5, intervalos 1/3/7/14/30 días; acierto en caja 5 = dominada. Tabla `review_items` (migración 0006). Entran: primer intento fallido en práctica y respuestas incorrectas de retos/finales (`server/utils/review-queue.ts`). `GET /api/review` (máx. 10 para hoy), `POST /api/review/answer` (409 si aún no toca; no da puntos). Página `/repaso`; aviso en `/perfil` (`reviewDue` en `/api/me/learning`). `npm run review:backfill` carga errores anteriores.
 - Rutas: `content/paths.json` → `learning_paths` + `learning_path_courses` (las importa `db:seed:content`; valida que los cursos existan). `GET /api/paths`, `GET /api/paths/:slug` (continuar = curso empezado sin terminar, si no el primero pendiente). Páginas `/cursos/rutas`, `/cursos/rutas/:slug`.
-- Mapa de mundos `/cursos/mapa`: 5 mundos × 4 estaciones (bandas de grado), "Próximamente" donde falta curso; lista ordenada accesible con estado de cada curso.
+- Mapa de mundos `/cursos/mapa`: 5 mundos × 11 estaciones (una por grado desde 2026-12-02; antes 4 bandas), "Próximamente" donde falta curso; lista ordenada accesible con estado de cada curso.
 - Subnavegación `CursosNav` (Catálogo, Rutas, Mapa, Repaso) para mantener la navegación principal en 4 opciones.
 - `getPublicQuestionsByIds` y `courseProgressMap` en `server/utils/learning.ts`.
 
@@ -95,16 +95,38 @@ Detalle de uso en [MANUAL.md](MANUAL.md); aquí solo las decisiones técnicas.
 - UI: `motivacion/StatsPanel` en /perfil (nivel, racha, calendario 5 semanas, retos, insignias, últimos puntos), /puntajes (periodo, medida puntos/constancia, ámbito, selectores de ubicación, estados ocultos/privados), `RewardToasts` (avisos aria-live).
 - Scripts: `npm run gamification:sync` (recalcula a todos), `npm run db:seed:demo` (14 estudiantes DEMO_ sin acceso, @example.com, con estudio simulado; solo desarrollo).
 
-## Catálogo actual (completo: 5 áreas × 4 bandas × 2 = 40)
-| Área | 1.º–3.º | 4.º–5.º | 6.º–8.º | 9.º–11.º |
-|---|---|---|---|---|
-| Lectura | lectura-cuentos-1-3, lectura-avisos-1-3 | lectura-fabulas-4-5, lectura-noticias-4-5 | lectura-argumentos-6-8, lectura-poesia-6-8 | lectura-critica-9-11, lectura-discontinuos-9-11 |
-| Matemáticas | numeros-1-3, suma-resta-1-3 | fracciones-4-5, multiplicacion-division-4-5 | proporcionalidad-6-8, enteros-6-8 | funciones-9-11, estadistica-9-11 |
-| Sociales | convivencia-1-3, mi-municipio-1-3 | regiones-4-5, derechos-ninos-4-5 | democracia-escolar-6-8, independencia-6-8 | sociales-constitucion-9-11, economia-9-11 |
-| Ciencias | seres-vivos-1-3, agua-1-3 | ecosistemas-4-5, cuerpo-humano-4-5 | ciencias-celula-6-8, materia-6-8 | energia-9-11, quimica-9-11 |
-| Inglés | ingles-colores-1-3, ingles-familia-1-3 | ingles-rutina-4-5, ingles-comida-4-5 | ingles-pasado-6-8, ingles-lugares-6-8 | ingles-lectura-9-11, ingles-futuro-9-11 |
+## Catálogo actual: un curso por grado y área (2026-12-02)
 
-Contenido de demostración original. Antes de producción, revisar con docentes los datos legales (Constitución art. 44 y 86, Leyes 115/1994, 1620/2013, 1098/2006), históricos (1781, 1810, 1819, 1851) y económicos (IVA 19 %).
+Reorganización pedida por el usuario: los 40 cursos por bandas de grado (1–3, 4–5, 6–8, 9–11) se reemplazaron por **55 cursos, uno por cada grado (1.º a 11.º) y área**, con slug `<área>-<grado>` (por ejemplo `matematicas-2`). Cada curso recomienda como prerrequisito el del grado anterior de la misma área. Los 40 cursos anteriores quedaron **archivados** en la base de datos (fuera del catálogo; se conservan progreso, puntos y certificados).
+
+**Referentes**: Derechos Básicos de Aprendizaje (DBA) y Estándares Básicos de Competencias del MEN (Lenguaje, Matemáticas, Ciencias Sociales, Ciencias Naturales), Currículo Sugerido de Inglés y niveles del MCER (A1 en 6.º, A2 en 7.º–8.º, B1 en 10.º–11.º), y competencias de la Guía de orientación Saber 11 en los cursos de 10.º y 11.º. En Matemáticas, la **multiplicación y la división empiezan en 2.º** (tablas del 2, 3, 4, 5 y 10, y división como reparto), como indica el DBA de 2.º.
+
+**Progresión de actividades** (`scripts/contenido/plan.mjs`): la cantidad aumenta con cada grado y la dificultad base sube de 1 a 4 (cursos de dificultad 1 a 5).
+
+| Grado | Módulos × lecciones | Prácticas por lección | Reto por módulo | Evaluación final | Actividades |
+|---|---|---|---|---|---|
+| 1.º | 3 × 2 | 3 | 3 | 6 | 33 |
+| 2.º | 3 × 2 | 3 | 3 | 8 | 35 |
+| 3.º | 3 × 2 | 4 | 3 | 8 | 41 |
+| 4.º | 4 × 2 | 3 | 4 | 10 | 50 |
+| 5.º | 4 × 2 | 4 | 3 | 10 | 54 |
+| 6.º | 4 × 2 | 4 | 4 | 12 | 60 |
+| 7.º | 4 × 2 | 5 | 4 | 12 | 68 |
+| 8.º | 5 × 2 | 4 | 4 | 14 | 74 |
+| 9.º | 5 × 2 | 4 | 5 | 14 | 79 |
+| 10.º | 5 × 2 | 5 | 4 | 15 | 85 |
+| 11.º | 5 × 2 | 5 | 5 | 16 | 91 |
+
+Total: 55 cursos, 450 lecciones y 3.350 actividades (antes: 40 cursos, 165 lecciones y 688 actividades). Rutas: una por grado (`grado-1` … `grado-11`) y «Rumbo a Saber 11» (cursos de 9.º a 11.º); las 5 rutas anteriores quedaron archivadas.
+
+**Generador** (`scripts/contenido/`): cada curso se escribe en `cursos/<área>/<grado>.mjs` con un formato compacto (`dsl.mjs`) y `generar.mjs` produce `content/courses/*`, `content/paths.json` y los simulacros de Saber 11; valida que cada curso cumpla exactamente el plan. En Matemáticas, `cursos/matematicas/_gen.mjs` genera actividades con la respuesta **calculada** (semilla fija: siempre las mismas). `revisar.ts` valida todo con el esquema del importador.
+
+**Simulacros de Saber 11 con la cantidad real de preguntas** (Guía de orientación Saber 11 del ICFES, 2026, cuadernillo estándar: LC 41, MAT 50, SC 50, CN 58, ING 55 = 254 en dos sesiones de 4 h 30 min):
+- Por área (`saber11-<área>-1`, formulario A): 41, 50, 50, 58 y 55 preguntas, con unos 2,2 minutos por pregunta (95 a 130 min).
+- Completo (formulario B, preguntas distintas): `simulacro-saber11-sesion-1` (MAT 25, LC 41, SC 25, CN 29 = 120) y `simulacro-saber11-sesion-2` (MAT 25, SC 25, CN 29, ING 55 = 134), cada una de 4 h 30 min. Reemplazan a `simulacro-saber11-1` y `-2` (25 preguntas), que quedaron sin publicar.
+- 508 preguntas: se reutilizaron las 58 anteriores y se escribieron o generaron 450. Competencias aproximadas a la Guía: Matemáticas 31/47/22 %, Sociales 35/40/25 %, Ciencias 34/34/33 %. Los textos compartidos llevan el encabezado «Responda las preguntas N a M…» con la numeración real; el límite de tiempo del esquema subió a 4 h 30 min (16.200 s).
+
+Contenido de demostración original. Antes de producción, revisar con docentes los datos legales, históricos y económicos (por ejemplo, artículos de la Constitución, fechas de la Independencia y del siglo XX, cifras de población y biodiversidad) y la pertinencia de cada curso para su grado.
 
 ## Stack
 - Nuxt 4.7 + Vue 3 + TypeScript; Tailwind CSS 4; Zod (validación compartida en `shared/utils`); markdown-it (html deshabilitado).
@@ -134,7 +156,7 @@ Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de co
 
 ## Contenido (cómo crear cursos)
 - `content/competencies.json`: competencias por área (códigos LC-, MAT-, SC-, CN-, ING-). Referencia ICFES a validar contra la guía vigente.
-- `content/courses/<slug>/course.json` + `lessons/<clave>.md`. Esquema Zod en `server/content/schema.ts` (valida claves únicas, 1 correcta en single_choice, etc.).
+- `content/courses/<slug>/course.json` + `lessons/<clave>.md`. Esquema Zod en `server/content/schema.ts` (valida claves únicas, 1 correcta en single_choice, etc.). **Desde 2026-12-02 estos archivos (y los simulacros de Saber 11) se generan** con `npm run content:generar` a partir de `scripts/contenido/`: se editan las fuentes, no los JSON.
 - 7 tipos de pregunta: single_choice, multi_choice, true_false (`answer`), matching (`pairs`), ordering (`items` en orden correcto), numeric (`value`, `tolerance`, `unit`), short_text (`accepted`).
 - Ejercicio interactivo opcional en cualquier pregunta: `widget` con `kind` = `number_line` (`min`, `max`, `step`, `labelEvery`, `fractions`, `point` solo si no es numérica), `fraction` (`shape`: circle/bar/grid, `parts`, `shaded` solo si no es numérica) o `bar_chart` (`max`, `step`, `bars`, `ask` = barra que construye el estudiante, sin valor). En preguntas numéricas la respuesta es el número que se forma con la figura.
 - El importador usa claves estables: reimportar NO duplica ni borra progreso (verificado). Lecciones/módulos eliminados del JSON se borran (cascada a su progreso); preguntas eliminadas pasan a `retired`.
@@ -157,7 +179,7 @@ Cuentas de prueba (emulador): `tests/fixtures/demo-accounts.json`. Enlaces de co
 Decisiones u operaciones que **no** son huecos de código (todo lo planeado está implementado):
 - **Firebase local listo, con una salvedad por el túnel**: la clave VAPID y App Check (reCAPTCHA Enterprise, protección de referencia aplicada y protección contra repetición inhabilitada) ya están configurados, y el chat Tutor Pixel y las notificaciones push con portada funcionan con el proyecto real (2026-12-02). Para usar el chat por el túnel de Cloudflare, la clave de reCAPTCHA debe incluir el dominio `trycloudflare.com`.
 - **Revisión legal** del tratamiento de datos de menores (Ley 1581 de 2012) antes de operar públicamente.
-- **Revisión del contenido con docentes**: los cursos son de demostración (datos legales, históricos y económicos, ver «Catálogo actual»).
+- **Revisión del contenido con docentes**: los 55 cursos y los 508 ítems de los simulacros de Saber 11 son de demostración (datos legales, históricos y económicos, y adecuación a cada grado; ver «Catálogo actual»). Los simulacros siguen la estructura del ICFES, pero no son preguntas oficiales ni predicen el puntaje.
 - **Cuentas docentes**: verificarlas con la institución antes de producción. Opcional: que un administrador confirme a los docentes de cada colegio (hoy el colegio del grupo sale del perfil del docente).
 - **Escala**: el ranking se calcula al consultar; si crece el volumen, precalcularlo con una tarea programada.
 - **`npm audit`**: los avisos son de paquetes internos de Firebase que el proyecto no usa; revisar al actualizar Firebase (MANUAL §11).
@@ -173,3 +195,4 @@ Decisiones u operaciones que **no** son huecos de código (todo lo planeado est�
 - Fase 4 (2026-11-29): Vitest 21/21 (racha con protectores, semanas ISO, zona horaria, niveles); sync idempotente (2.ª ejecución 0 puntos; 15 usuarios); ranking por API: privados excluidos, "solo colegio" solo en colegio, Antioquia (4) y Cali (3) ocultos por umbral, empates correctos, sin correo/ids/colegio en la respuesta; navegador: panel de perfil, cambio de privacidad → aparece en colegio y no en nacional, avisos "+7 (acierto + reto diario)" y "+10 lección"; total 97 = 78+7+2+10.
 - No verificado: `prefers-reduced-motion` en navegador real (regla CSS presente, sin emulación disponible).
 - Revisión completa (2026-12-02): `npm test` 19 archivos / 122 pruebas; `nuxt typecheck` sin errores; `content:check` 904 preguntas coherentes. Búsqueda de código sin uso (componentes, composables, utilidades, endpoints, imágenes públicas, dependencias): sin hallazgos. Sitio levantado con el proyecto real de Firebase (`/api/health` con base de datos conectada; `/acceso` y `/cursos` responden 200). Después se probó en navegador, con Firebase real: inicio de sesión, chat Tutor Pixel (App Check con reCAPTCHA Enterprise), portadas de anuncios y el túnel de Cloudflare (`/api/health` por el enlace público). Los anuncios se actualizan solos (al cambiar de página, al volver a la pestaña y cada minuto). También se probó una notificación push con portada enviada desde el panel: Firebase la entregó y llegó al navegador con la imagen, con el sitio abierto.
+- Reorganización académica (2026-12-02): `content:generar` en modo estricto (55 cursos, 3.350 actividades, 12 rutas, 7 simulacros de Saber 11 con 41/50/50/58/55 y 120 + 134 preguntas); `content:revisar` sin errores de esquema; `db:seed:content` importó los 55 cursos, archivó los 40 anteriores y despublicó los 2 simulacros reemplazados; `content:check` 4.722 preguntas coherentes; `npm test` 122/122; `nuxt typecheck` sin errores. En el navegador: catálogo con 5 cursos por grado, mapa con 11 estaciones por mundo, rutas por grado (30 a 50 lecciones) y `/simulacros` con los nuevos tamaños. No se presentó un simulacro completo de principio a fin en el navegador.

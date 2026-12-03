@@ -1,0 +1,1752 @@
+{
+  "slug": "sociales-8",
+  "title": "Sociales 8.º: Revoluciones y participación",
+  "summary": "Ilustración y Revolución francesa, Revolución industrial, independencias americanas, Colombia en el siglo XIX, mecanismos de participación y población para 8.º.",
+  "description": "Un curso para **8.º** que analiza las **revoluciones** que crearon el mundo moderno (política e industrial), las **independencias** de América y la construcción de Colombia en el siglo XIX. También estudia los **mecanismos de participación** ciudadana y la dinámica de la población.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **8.º**. Tiene 74 actividades.",
+  "area": "sociales",
+  "grades": [
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-2"
+  ],
+  "prerequisites": [
+    "sociales-7"
+  ],
+  "objectives": [
+    "Explicar las ideas de la Ilustración y la Revolución francesa.",
+    "Analizar las consecuencias de la Revolución industrial.",
+    "Comparar procesos de independencia en América.",
+    "Relacionar las constituciones del siglo XIX con los conflictos del país.",
+    "Usar los mecanismos de participación ciudadana."
+  ],
+  "glossary": [
+    {
+      "term": "Ilustración",
+      "definition": "Movimiento del siglo XVIII que confiaba en la razón, la ciencia y la libertad."
+    },
+    {
+      "term": "soberanía popular",
+      "definition": "Idea de que el poder reside en el pueblo."
+    },
+    {
+      "term": "Revolución industrial",
+      "definition": "Cambio de la producción artesanal a la producción con máquinas y fábricas."
+    },
+    {
+      "term": "mecanismo de participación",
+      "definition": "Herramienta para que los ciudadanos intervengan en las decisiones públicas."
+    }
+  ],
+  "modules": [
+    {
+      "key": "ilustracion-y-revolucion-francesa",
+      "title": "Ilustración y Revolución francesa",
+      "lessons": [
+        {
+          "key": "ideas-de-la-ilustracion",
+          "title": "Las ideas de la Ilustración",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "ideas-de-la-ilustracion-1",
+              "stem": "¿Qué idea se asocia principalmente con **Montesquieu**?",
+              "explanation": "Montesquieu: **división de poderes**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Derechos naturales a la vida, la libertad y la propiedad"
+                },
+                {
+                  "key": "b",
+                  "label": "División de poderes",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Soberanía popular"
+                },
+                {
+                  "key": "d",
+                  "label": "Tolerancia y libertad de expresión"
+                }
+              ]
+            },
+            {
+              "key": "ideas-de-la-ilustracion-2",
+              "stem": "¿Qué idea se asocia principalmente con **Rousseau**?",
+              "explanation": "Rousseau: **soberanía popular**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "División de poderes"
+                },
+                {
+                  "key": "b",
+                  "label": "Soberanía popular",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Tolerancia y libertad de expresión"
+                },
+                {
+                  "key": "d",
+                  "label": "Derechos naturales a la vida, la libertad y la propiedad"
+                }
+              ]
+            },
+            {
+              "key": "ideas-de-la-ilustracion-3",
+              "stem": "¿Qué idea se asocia principalmente con **Voltaire**?",
+              "explanation": "Voltaire: **tolerancia y libertad de expresión**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Soberanía popular"
+                },
+                {
+                  "key": "b",
+                  "label": "Tolerancia y libertad de expresión",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Derechos naturales a la vida, la libertad y la propiedad"
+                },
+                {
+                  "key": "d",
+                  "label": "División de poderes"
+                }
+              ]
+            },
+            {
+              "key": "ideas-de-la-ilustracion-4",
+              "stem": "¿Qué idea se asocia principalmente con **Locke**?",
+              "explanation": "Locke: **derechos naturales a la vida, la libertad y la propiedad**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tolerancia y libertad de expresión"
+                },
+                {
+                  "key": "b",
+                  "label": "Derechos naturales a la vida, la libertad y la propiedad",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Soberanía popular"
+                },
+                {
+                  "key": "d",
+                  "label": "División de poderes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "revolucion-francesa",
+          "title": "La Revolución francesa (1789)",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "revolucion-francesa-1",
+              "stem": "¿Qué hecho simboliza el inicio de la Revolución francesa?",
+              "explanation": "El **14 de julio de 1789**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Batalla de Boyacá"
+                },
+                {
+                  "key": "b",
+                  "label": "La toma de la Bastilla",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La caída de Roma"
+                }
+              ]
+            },
+            {
+              "key": "revolucion-francesa-2",
+              "stem": "¿Cuál era el lema de la Revolución francesa?",
+              "explanation": "**Libertad, igualdad, fraternidad**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dios, patria y rey"
+                },
+                {
+                  "key": "b",
+                  "label": "Libertad, igualdad, fraternidad",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Orden y progreso"
+                }
+              ]
+            },
+            {
+              "key": "revolucion-francesa-3",
+              "stem": "¿Qué documento se aprobó en 1789?",
+              "explanation": "La **Declaración de los Derechos del Hombre**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Declaración de los Derechos del Hombre y del Ciudadano",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El Código de Hammurabi"
+                },
+                {
+                  "key": "c",
+                  "label": "La Constitución de 1991"
+                }
+              ]
+            },
+            {
+              "key": "revolucion-francesa-4",
+              "stem": "Antonio Nariño tradujo e imprimió en Santafé los Derechos del Hombre.",
+              "explanation": "Lo hizo en **1793/1794**, y fue encarcelado por ello.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ilustración y Revolución francesa",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ilustracion-y-revolucion-francesa-r1",
+            "stem": "¿Qué es el absolutismo?",
+            "explanation": "El rey tiene **todo el poder**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una religión"
+              },
+              {
+                "key": "b",
+                "label": "Un tipo de democracia"
+              },
+              {
+                "key": "c",
+                "label": "Un sistema en que el rey concentra todo el poder",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "ilustracion-y-revolucion-francesa-r2",
+            "stem": "¿Quién propuso la división de poderes?",
+            "explanation": "**Montesquieu**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Napoleón"
+              },
+              {
+                "key": "b",
+                "label": "Montesquieu",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Luis XVI"
+              }
+            ]
+          },
+          {
+            "key": "ilustracion-y-revolucion-francesa-r3",
+            "stem": "¿Qué grupo pagaba casi todos los impuestos en Francia antes de 1789?",
+            "explanation": "El **tercer estado**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La nobleza"
+              },
+              {
+                "key": "b",
+                "label": "El tercer estado",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El clero"
+              }
+            ]
+          },
+          {
+            "key": "ilustracion-y-revolucion-francesa-r4",
+            "stem": "La Revolución francesa influyó en las independencias de América.",
+            "explanation": "Sus ideas inspiraron a los **criollos**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "revolucion-industrial",
+      "title": "La Revolución industrial",
+      "lessons": [
+        {
+          "key": "maquinas-y-fabricas",
+          "title": "Máquinas y fábricas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "maquinas-y-fabricas-1",
+              "stem": "¿En qué país comenzó la Revolución industrial?",
+              "explanation": "En **Inglaterra**, hacia 1760.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Inglaterra",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Japón"
+                },
+                {
+                  "key": "c",
+                  "label": "Colombia"
+                }
+              ]
+            },
+            {
+              "key": "maquinas-y-fabricas-2",
+              "stem": "¿Qué invento fue clave en la Revolución industrial?",
+              "explanation": "La **máquina de vapor**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La máquina de vapor",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El celular"
+                },
+                {
+                  "key": "c",
+                  "label": "La imprenta"
+                }
+              ]
+            },
+            {
+              "key": "maquinas-y-fabricas-3",
+              "stem": "¿Qué industria se mecanizó primero?",
+              "explanation": "La **textil**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La aeronáutica"
+                },
+                {
+                  "key": "b",
+                  "label": "La informática"
+                },
+                {
+                  "key": "c",
+                  "label": "La textil",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "maquinas-y-fabricas-4",
+              "stem": "La Revolución industrial cambió la producción artesanal por la producción con máquinas.",
+              "explanation": "Ese es su **rasgo central**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "consecuencias-sociales",
+          "title": "Consecuencias sociales",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "consecuencias-sociales-1",
+              "stem": "¿Cómo se llamaba la clase de los obreros de las fábricas?",
+              "explanation": "El **proletariado**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Nobleza"
+                },
+                {
+                  "key": "b",
+                  "label": "Clero"
+                },
+                {
+                  "key": "c",
+                  "label": "Proletariado",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-sociales-2",
+              "stem": "¿Qué organizaciones crearon los obreros para defender sus derechos?",
+              "explanation": "Los **sindicatos**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Feudos"
+                },
+                {
+                  "key": "b",
+                  "label": "Monasterios"
+                },
+                {
+                  "key": "c",
+                  "label": "Sindicatos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-sociales-3",
+              "stem": "¿Cuáles fueron consecuencias de la Revolución industrial? (marca todas)",
+              "explanation": "Las ciudades **crecieron**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Desaparición de las ciudades"
+                },
+                {
+                  "key": "b",
+                  "label": "Contaminación",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Trabajo infantil en fábricas",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Crecimiento de las ciudades",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "consecuencias-sociales-4",
+              "stem": "Une cada pensador con su ideología.",
+              "explanation": "Respuestas distintas a la **industrialización**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Adam Smith",
+                  "right": "liberalismo económico"
+                },
+                {
+                  "key": "p2",
+                  "left": "Karl Marx",
+                  "right": "socialismo"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La Revolución industrial",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "revolucion-industrial-r1",
+            "stem": "¿Qué fenómeno ocurrió cuando la gente migró del campo a la ciudad?",
+            "explanation": "**Urbanización**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Desertificación"
+              },
+              {
+                "key": "b",
+                "label": "Urbanización",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Feudalización"
+              }
+            ]
+          },
+          {
+            "key": "revolucion-industrial-r2",
+            "stem": "¿Qué combustible fue clave en la Revolución industrial?",
+            "explanation": "El **carbón**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El hidrógeno"
+              },
+              {
+                "key": "b",
+                "label": "La energía solar"
+              },
+              {
+                "key": "c",
+                "label": "El carbón",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "revolucion-industrial-r3",
+            "stem": "Durante la Revolución industrial las jornadas laborales eran cortas.",
+            "explanation": "Eran de **14 a 16 horas**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "revolucion-industrial-r4",
+            "stem": "¿Qué medio de transporte se expandió con la Revolución industrial?",
+            "explanation": "El **ferrocarril**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El avión"
+              },
+              {
+                "key": "b",
+                "label": "El ferrocarril",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El cohete"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "independencias-americanas",
+      "title": "Independencias americanas",
+      "lessons": [
+        {
+          "key": "procesos-de-independencia",
+          "title": "Un continente que se libera",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "procesos-de-independencia-1",
+              "stem": "¿Qué país fue la primera república negra del mundo?",
+              "explanation": "**Haití**, en 1804.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Brasil"
+                },
+                {
+                  "key": "b",
+                  "label": "Cuba"
+                },
+                {
+                  "key": "c",
+                  "label": "Haití",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "procesos-de-independencia-2",
+              "stem": "¿Qué libertador cruzó los Andes para liberar Chile y Perú?",
+              "explanation": "**José de San Martín**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "José de San Martín",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Napoleón"
+                },
+                {
+                  "key": "c",
+                  "label": "Policarpa Salavarrieta"
+                }
+              ]
+            },
+            {
+              "key": "procesos-de-independencia-3",
+              "stem": "Ordena estas independencias.",
+              "explanation": "Ese es el orden **cronológico**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Estados Unidos (1776)"
+                },
+                {
+                  "key": "i2",
+                  "label": "Haití (1804)"
+                },
+                {
+                  "key": "i3",
+                  "label": "Colombia (1819)"
+                }
+              ]
+            },
+            {
+              "key": "procesos-de-independencia-4",
+              "stem": "La batalla de Ayacucho (1824) puso fin al dominio español en Suramérica.",
+              "explanation": "Fue la **última gran batalla**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "colombia-siglo-xix",
+          "title": "Colombia en el siglo XIX",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "colombia-siglo-xix-1",
+              "stem": "Une cada constitución con su característica.",
+              "explanation": "Así cambió la **organización del Estado**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Rionegro (1863)",
+                  "right": "federalismo radical"
+                },
+                {
+                  "key": "p2",
+                  "left": "1886",
+                  "right": "centralismo y Regeneración"
+                },
+                {
+                  "key": "p3",
+                  "left": "1991",
+                  "right": "Estado social de derecho"
+                }
+              ]
+            },
+            {
+              "key": "colombia-siglo-xix-2",
+              "stem": "¿Quién lideró la Regeneración?",
+              "explanation": "**Rafael Núñez**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Rafael Núñez",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Simón Bolívar"
+                },
+                {
+                  "key": "c",
+                  "label": "Jorge Eliécer Gaitán"
+                }
+              ]
+            },
+            {
+              "key": "colombia-siglo-xix-3",
+              "stem": "¿Hasta qué año rigió la Constitución de 1886?",
+              "explanation": "Hasta **1991**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1953"
+                },
+                {
+                  "key": "b",
+                  "label": "1910"
+                },
+                {
+                  "key": "c",
+                  "label": "1991",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "colombia-siglo-xix-4",
+              "stem": "El debate entre federalismo y centralismo causó conflictos en el siglo XIX.",
+              "explanation": "Fue uno de los **ejes** de las guerras civiles.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Independencias americanas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "independencias-americanas-r1",
+            "stem": "¿Qué país se independizó primero en América?",
+            "explanation": "**Estados Unidos** (1776).",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Colombia"
+              },
+              {
+                "key": "b",
+                "label": "Estados Unidos",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Perú"
+              }
+            ]
+          },
+          {
+            "key": "independencias-americanas-r2",
+            "stem": "¿Cómo se llamó Colombia con la Constitución de Rionegro?",
+            "explanation": "**Estados Unidos de Colombia**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Nueva Granada"
+              },
+              {
+                "key": "b",
+                "label": "Gran Colombia"
+              },
+              {
+                "key": "c",
+                "label": "Estados Unidos de Colombia",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "independencias-americanas-r3",
+            "stem": "¿Qué sistema estableció la Constitución de 1886?",
+            "explanation": "**Centralismo**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Monarquía"
+              },
+              {
+                "key": "b",
+                "label": "Federalismo radical"
+              },
+              {
+                "key": "c",
+                "label": "Centralismo",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "independencias-americanas-r4",
+            "stem": "La independencia de Haití fue liderada por personas que habían sido esclavizadas.",
+            "explanation": "Fue una **revolución de esclavizados**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "participacion-ciudadana",
+      "title": "Participación ciudadana",
+      "lessons": [
+        {
+          "key": "mecanismos-de-participacion",
+          "title": "Mecanismos de participación",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "mecanismos-de-participacion-1",
+              "stem": "¿Qué mecanismo permite quitarle el cargo a un alcalde que incumple?",
+              "explanation": "Ese mecanismo es la **revocatoria del mandato**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cabildo abierto"
+                },
+                {
+                  "key": "b",
+                  "label": "Iniciativa popular legislativa"
+                },
+                {
+                  "key": "c",
+                  "label": "Revocatoria del mandato",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Referendo"
+                }
+              ]
+            },
+            {
+              "key": "mecanismos-de-participacion-2",
+              "stem": "¿Qué mecanismo permite que los ciudadanos presenten un proyecto de ley?",
+              "explanation": "Ese mecanismo es la **iniciativa popular legislativa**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Revocatoria del mandato"
+                },
+                {
+                  "key": "b",
+                  "label": "Cabildo abierto"
+                },
+                {
+                  "key": "c",
+                  "label": "Iniciativa popular legislativa",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Referendo"
+                }
+              ]
+            },
+            {
+              "key": "mecanismos-de-participacion-3",
+              "stem": "¿Qué mecanismo permite aprobar o derogar una norma mediante votación?",
+              "explanation": "Ese mecanismo es la **referendo**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Revocatoria del mandato"
+                },
+                {
+                  "key": "b",
+                  "label": "Cabildo abierto"
+                },
+                {
+                  "key": "c",
+                  "label": "Referendo",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Iniciativa popular legislativa"
+                }
+              ]
+            },
+            {
+              "key": "mecanismos-de-participacion-4",
+              "stem": "¿Qué mecanismo permite discutir con el concejo un asunto del municipio?",
+              "explanation": "Ese mecanismo es la **cabildo abierto**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Referendo"
+                },
+                {
+                  "key": "b",
+                  "label": "Revocatoria del mandato"
+                },
+                {
+                  "key": "c",
+                  "label": "Iniciativa popular legislativa"
+                },
+                {
+                  "key": "d",
+                  "label": "Cabildo abierto",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "proteger-derechos",
+          "title": "Mecanismos para proteger derechos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "proteger-derechos-1",
+              "stem": "A un estudiante le niegan el cupo escolar sin razón. ¿Qué mecanismo protege su derecho a la educación?",
+              "explanation": "La educación es un derecho fundamental: **tutela**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El cabildo abierto"
+                },
+                {
+                  "key": "b",
+                  "label": "La acción de tutela",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El plebiscito"
+                }
+              ]
+            },
+            {
+              "key": "proteger-derechos-2",
+              "stem": "¿Qué mecanismo sirve para pedir información a una entidad pública?",
+              "explanation": "El **derecho de petición**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El referendo"
+                },
+                {
+                  "key": "b",
+                  "label": "El derecho de petición",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La revocatoria"
+                }
+              ]
+            },
+            {
+              "key": "proteger-derechos-3",
+              "stem": "Una empresa contamina un río del municipio. ¿Qué acción protege ese derecho colectivo?",
+              "explanation": "Los derechos **colectivos** se protegen con la **acción popular**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La acción popular",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La tutela individual"
+                },
+                {
+                  "key": "c",
+                  "label": "El voto"
+                }
+              ]
+            },
+            {
+              "key": "proteger-derechos-4",
+              "stem": "Para presentar una tutela es obligatorio tener abogado.",
+              "explanation": "Cualquier persona puede **presentarla directamente**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Participación ciudadana",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "participacion-ciudadana-r1",
+            "stem": "¿Qué artículo de la Constitución establece los mecanismos de participación?",
+            "explanation": "El **artículo 103**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El 1"
+              },
+              {
+                "key": "b",
+                "label": "El 500"
+              },
+              {
+                "key": "c",
+                "label": "El 103",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "participacion-ciudadana-r2",
+            "stem": "¿Cuánto tiempo tiene un juez para decidir una tutela?",
+            "explanation": "**10 días**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "1 año"
+              },
+              {
+                "key": "b",
+                "label": "6 meses"
+              },
+              {
+                "key": "c",
+                "label": "10 días",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "participacion-ciudadana-r3",
+            "stem": "El cabildo abierto permite discutir asuntos con el concejo municipal.",
+            "explanation": "Es un espacio de **deliberación**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "participacion-ciudadana-r4",
+            "stem": "¿Qué mecanismo permite al presidente consultar al pueblo sobre una decisión?",
+            "explanation": "El **plebiscito**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El plebiscito",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La acción popular"
+              },
+              {
+                "key": "c",
+                "label": "La tutela"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "poblacion",
+      "title": "La población",
+      "lessons": [
+        {
+          "key": "dinamica-de-la-poblacion",
+          "title": "Dinámica de la población",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "dinamica-de-la-poblacion-1",
+              "stem": "¿Cómo se calcula el crecimiento natural?",
+              "explanation": "**Natalidad − mortalidad**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Natalidad más mortalidad"
+                },
+                {
+                  "key": "b",
+                  "label": "Natalidad menos mortalidad",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Solo la migración"
+                }
+              ]
+            },
+            {
+              "key": "dinamica-de-la-poblacion-2",
+              "stem": "¿Qué entidad hace los censos de población en Colombia?",
+              "explanation": "El **DANE**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Fiscalía"
+                },
+                {
+                  "key": "b",
+                  "label": "El ICBF"
+                },
+                {
+                  "key": "c",
+                  "label": "El DANE",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "dinamica-de-la-poblacion-3",
+              "stem": "¿Dónde vive la mayoría de la población colombiana?",
+              "explanation": "Más del **75 %** vive en ciudades.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En zonas urbanas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "En zonas rurales"
+                },
+                {
+                  "key": "c",
+                  "label": "En islas"
+                }
+              ]
+            },
+            {
+              "key": "dinamica-de-la-poblacion-4",
+              "stem": "La emigración es la salida de personas de un país.",
+              "explanation": "La **inmigración** es la llegada.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "piramides-de-poblacion",
+          "title": "Pirámides de población",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "piramides-de-poblacion-1",
+              "stem": "¿Qué indica una pirámide de población con base ancha?",
+              "explanation": "Base ancha = **alta natalidad**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Población envejecida"
+                },
+                {
+                  "key": "b",
+                  "label": "Muchos nacimientos y población joven",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Que no hay niños"
+                }
+              ]
+            },
+            {
+              "key": "piramides-de-poblacion-2",
+              "stem": "¿Qué tendencia muestra Colombia?",
+              "explanation": "La población está **envejeciendo**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No hay cambios"
+                },
+                {
+                  "key": "b",
+                  "label": "Cada vez nacen más niños"
+                },
+                {
+                  "key": "c",
+                  "label": "Nacen menos niños y la población envejece",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "piramides-de-poblacion-3",
+              "stem": "Una pirámide de población muestra la cantidad de personas por edad y sexo.",
+              "explanation": "Así se lee una **pirámide poblacional**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "piramides-de-poblacion-4",
+              "stem": "¿Qué reto trae una población envejecida?",
+              "explanation": "Más adultos mayores demandan **pensiones y salud**.",
+              "difficulty": 3,
+              "competency": "SC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguno"
+                },
+                {
+                  "key": "b",
+                  "label": "Construir más colegios infantiles"
+                },
+                {
+                  "key": "c",
+                  "label": "Garantizar pensiones y salud para adultos mayores",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La población",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "poblacion-r1",
+            "stem": "¿Qué es la natalidad?",
+            "explanation": "Mide los **nacimientos**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El número de nacimientos en relación con la población",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La cantidad de ciudades"
+              },
+              {
+                "key": "c",
+                "label": "El número de migrantes"
+              }
+            ]
+          },
+          {
+            "key": "poblacion-r2",
+            "stem": "Una pirámide de base estrecha indica…",
+            "explanation": "Pocos nacimientos: **envejecida**.",
+            "difficulty": 3,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "población envejecida",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "alta natalidad"
+              },
+              {
+                "key": "c",
+                "label": "población muy joven"
+              }
+            ]
+          },
+          {
+            "key": "poblacion-r3",
+            "stem": "Colombia ha recibido millones de migrantes venezolanos en los últimos años.",
+            "explanation": "Es uno de los mayores **flujos migratorios** de la región.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "poblacion-r4",
+            "stem": "¿Qué fenómeno es la llegada de personas a un país?",
+            "explanation": "La **inmigración**.",
+            "difficulty": 4,
+            "competency": "SC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Inmigración",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Mortalidad"
+              },
+              {
+                "key": "c",
+                "label": "Emigración"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 8.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué pensador defendió la soberanía popular?",
+        "explanation": "**Rousseau**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Luis XVI"
+          },
+          {
+            "key": "b",
+            "label": "Adam Smith"
+          },
+          {
+            "key": "c",
+            "label": "Rousseau",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué hecho de 1789 marcó el inicio de la Revolución francesa?",
+        "explanation": "La **toma de la Bastilla**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Batalla de Boyacá"
+          },
+          {
+            "key": "b",
+            "label": "La toma de la Bastilla",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La invención del vapor"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué clase social trabajaba en las fábricas de la Revolución industrial?",
+        "explanation": "El **proletariado**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El proletariado",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Los encomenderos"
+          },
+          {
+            "key": "c",
+            "label": "La nobleza feudal"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué país logró su independencia mediante una revolución de personas esclavizadas?",
+        "explanation": "**Haití**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Argentina"
+          },
+          {
+            "key": "b",
+            "label": "Estados Unidos"
+          },
+          {
+            "key": "c",
+            "label": "Haití",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué constitución colombiana fue federalista radical?",
+        "explanation": "La de **Rionegro**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La de Rionegro (1863)",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La de 1886"
+          },
+          {
+            "key": "c",
+            "label": "La de 1991"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué guerra civil terminó en 1902?",
+        "explanation": "La **Guerra de los Mil Días**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Primera Guerra Mundial"
+          },
+          {
+            "key": "b",
+            "label": "La Guerra de los Mil Días",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La Guerra de Independencia"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué mecanismo protege los derechos fundamentales de forma rápida?",
+        "explanation": "La **tutela**.",
+        "difficulty": 3,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El plebiscito"
+          },
+          {
+            "key": "b",
+            "label": "La tutela",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El referendo"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué mecanismo permite quitarle el cargo a un gobernador?",
+        "explanation": "La **revocatoria del mandato**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La revocatoria del mandato",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El derecho de petición"
+          },
+          {
+            "key": "c",
+            "label": "El cabildo abierto"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué entidad realiza el censo en Colombia?",
+        "explanation": "El **DANE**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El Congreso"
+          },
+          {
+            "key": "b",
+            "label": "El DANE",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La Registraduría"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "Una pirámide con base ancha corresponde a una población…",
+        "explanation": "**Joven**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "envejecida"
+          },
+          {
+            "key": "b",
+            "label": "sin niños"
+          },
+          {
+            "key": "c",
+            "label": "joven",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "La Constitución de 1991 creó mecanismos de participación como el plebiscito y el referendo.",
+        "explanation": "Están en el **artículo 103**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles fueron consecuencias de la Revolución industrial? (marca todas)",
+        "explanation": "Crecieron las ciudades y los **obreros se organizaron**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Regreso al feudalismo"
+          },
+          {
+            "key": "b",
+            "label": "Fin de las fábricas"
+          },
+          {
+            "key": "c",
+            "label": "Nacimiento de los sindicatos",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Urbanización",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Une cada mecanismo con su uso.",
+        "explanation": "Herramientas de la **ciudadanía**.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Derecho de petición",
+            "right": "solicitar información a una entidad"
+          },
+          {
+            "key": "p2",
+            "left": "Acción popular",
+            "right": "proteger derechos colectivos"
+          },
+          {
+            "key": "p3",
+            "left": "Voto",
+            "right": "elegir gobernantes"
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena estos hechos.",
+        "explanation": "1776, 1789, 1819 y 1886.",
+        "difficulty": 4,
+        "competency": "SC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Independencia de Estados Unidos"
+          },
+          {
+            "key": "i2",
+            "label": "Revolución francesa"
+          },
+          {
+            "key": "i3",
+            "label": "Batalla de Boyacá"
+          },
+          {
+            "key": "i4",
+            "label": "Constitución de 1886"
+          }
+        ]
+      }
+    ]
+  }
+}

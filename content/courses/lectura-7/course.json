@@ -1,0 +1,1589 @@
+{
+  "slug": "lectura-7",
+  "title": "Lectura 7.º: Argumentar y analizar medios",
+  "summary": "Géneros literarios, texto argumentativo (tesis, argumentos, contraargumentos), publicidad y medios, cohesión textual y signos de puntuación para 7.º.",
+  "description": "Un curso para **7.º** que diferencia los géneros literarios, analiza cómo se construye un **argumento**, lee críticamente la **publicidad** y los medios, y practica la cohesión y la puntuación para escribir textos claros.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **7.º**. Tiene 68 actividades.",
+  "area": "lectura",
+  "grades": [
+    7
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 118,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-3"
+  ],
+  "prerequisites": [
+    "lectura-6"
+  ],
+  "objectives": [
+    "Distinguir los géneros narrativo, lírico y dramático.",
+    "Identificar tesis, argumentos y contraargumentos.",
+    "Analizar estrategias de la publicidad.",
+    "Reconocer mecanismos de cohesión.",
+    "Usar punto y coma, dos puntos y comillas."
+  ],
+  "glossary": [
+    {
+      "term": "tesis",
+      "definition": "Idea central que defiende un texto argumentativo."
+    },
+    {
+      "term": "contraargumento",
+      "definition": "Argumento contrario a la tesis que el autor presenta para refutarlo."
+    },
+    {
+      "term": "cohesión",
+      "definition": "Conexión entre las partes de un texto mediante conectores, sinónimos y pronombres."
+    },
+    {
+      "term": "género dramático",
+      "definition": "Obras escritas para ser representadas, con diálogos y acotaciones."
+    }
+  ],
+  "modules": [
+    {
+      "key": "generos-literarios",
+      "title": "Géneros literarios",
+      "lessons": [
+        {
+          "key": "tres-generos",
+          "title": "Narrativo, lírico y dramático",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tres-generos-1",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿A qué género pertenece este texto?",
+              "explanation": "Tiene narrador, personajes y una historia: **narrativo**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dramático"
+                },
+                {
+                  "key": "b",
+                  "label": "Narrativo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Lírico"
+                }
+              ]
+            },
+            {
+              "key": "tres-generos-2",
+              "stem": "Un texto escrito en diálogos con acotaciones como \"(Entra Pedro, enojado)\" pertenece al género…",
+              "explanation": "Las **acotaciones** y diálogos son propios del teatro.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "lírico"
+                },
+                {
+                  "key": "b",
+                  "label": "narrativo"
+                },
+                {
+                  "key": "c",
+                  "label": "dramático",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tres-generos-3",
+              "stem": "Un poema que expresa la tristeza de despedirse de un amigo es del género…",
+              "explanation": "Expresa sentimientos: **lírico**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "lírico",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "narrativo"
+                },
+                {
+                  "key": "c",
+                  "label": "dramático"
+                }
+              ]
+            },
+            {
+              "key": "tres-generos-4",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿Qué tipo de narrador tiene el cuento?",
+              "explanation": "Narra en tercera persona y conoce lo que Ramiro \"supo\": **omnisciente**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Protagonista"
+                },
+                {
+                  "key": "b",
+                  "label": "Testigo"
+                },
+                {
+                  "key": "c",
+                  "label": "Omnisciente",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tres-generos-5",
+              "stem": "Las acotaciones son indicaciones para los actores sobre gestos, movimientos o escenario.",
+              "explanation": "Así se usan en el **género dramático**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "interpretar-un-cuento",
+          "title": "Interpretar un cuento",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "interpretar-un-cuento-1",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿Qué representa el reloj para la niña?",
+              "explanation": "Dice: \"Suena como cuando **él me cargaba**\".",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un objeto de valor económico"
+                },
+                {
+                  "key": "b",
+                  "label": "El recuerdo de su abuelo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un regalo de Ramiro"
+                }
+              ]
+            },
+            {
+              "key": "interpretar-un-cuento-2",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿Cuál es el tema principal?",
+              "explanation": "El reloj conecta a la niña con el **recuerdo** de su abuelo.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La memoria y el afecto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La puntualidad"
+                },
+                {
+                  "key": "c",
+                  "label": "El comercio de relojes"
+                }
+              ]
+            },
+            {
+              "key": "interpretar-un-cuento-3",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿Por qué Ramiro trabajó toda la noche si sabía que el reloj no tenía arreglo?",
+              "explanation": "Ramiro comprende el **valor afectivo** del objeto.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque entendió lo que el reloj significaba para la niña.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Porque quería cobrar más."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque no tenía otros clientes."
+                }
+              ]
+            },
+            {
+              "key": "interpretar-un-cuento-4",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\nAl final el reloj vuelve a marcar la hora correctamente.",
+              "explanation": "El texto dice que **no marcaba la hora, pero sonaba**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "interpretar-un-cuento-5",
+              "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n\"Tic, tac, tic, tac\" es un ejemplo de…",
+              "explanation": "Imita el sonido del reloj: **onomatopeya**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "onomatopeya",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "hipérbole"
+                },
+                {
+                  "key": "c",
+                  "label": "metáfora"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Géneros literarios",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "generos-literarios-r1",
+            "stem": "Une cada texto con su género.",
+            "explanation": "Cada forma pertenece a un género.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "Novela",
+                "right": "narrativo"
+              },
+              {
+                "key": "p2",
+                "left": "Oda",
+                "right": "lírico"
+              },
+              {
+                "key": "p3",
+                "left": "Obra de teatro",
+                "right": "dramático"
+              }
+            ]
+          },
+          {
+            "key": "generos-literarios-r2",
+            "stem": "¿Qué género se escribe para ser representado?",
+            "explanation": "El **dramático**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Dramático",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Narrativo"
+              },
+              {
+                "key": "c",
+                "label": "Lírico"
+              }
+            ]
+          },
+          {
+            "key": "generos-literarios-r3",
+            "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿Dónde trabajaba Ramiro?",
+            "explanation": "En **la misma esquina de Popayán**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "En Cartagena"
+              },
+              {
+                "key": "b",
+                "label": "En una esquina de Popayán",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "En una fábrica"
+              }
+            ]
+          },
+          {
+            "key": "generos-literarios-r4",
+            "stem": "El tema de un cuento puede ser distinto de lo que literalmente pasa en la trama.",
+            "explanation": "La trama es lo que pasa; el **tema** es el sentido profundo.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "texto-argumentativo",
+      "title": "El texto argumentativo",
+      "lessons": [
+        {
+          "key": "tesis-y-argumentos",
+          "title": "Tesis y argumentos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tesis-y-argumentos-1",
+              "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\n¿Cuál es la tesis del autor?",
+              "explanation": "La propuesta final resume su postura: **una solución intermedia**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Se necesita una solución intermedia: uniforme solo en actividades oficiales.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los estudiantes no deben ir al colegio."
+                },
+                {
+                  "key": "c",
+                  "label": "El uniforme debe ser obligatorio siempre."
+                }
+              ]
+            },
+            {
+              "key": "tesis-y-argumentos-2",
+              "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\n¿Cuál es el contraargumento que el autor refuta?",
+              "explanation": "Lo presenta como lo que \"**quienes lo defienden afirman**\" y luego lo refuta.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La identidad se construye con la ropa."
+                },
+                {
+                  "key": "b",
+                  "label": "El uniforme cuesta mucho."
+                },
+                {
+                  "key": "c",
+                  "label": "El uniforme reduce las diferencias económicas.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tesis-y-argumentos-3",
+              "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\n¿Qué argumentos usa el autor? (marca todos)",
+              "explanation": "Esos dos argumentos aparecen en el texto.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La forma de vestir también construye identidad.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los uniformes son feos."
+                },
+                {
+                  "key": "c",
+                  "label": "Los profesores no usan uniforme."
+                },
+                {
+                  "key": "d",
+                  "label": "El uniforme es costoso para las familias.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tesis-y-argumentos-4",
+              "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\n¿Qué función cumple \"Sin embargo\" en el texto?",
+              "explanation": "**Sin embargo** marca el contraste con la idea anterior.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Suma un ejemplo."
+                },
+                {
+                  "key": "b",
+                  "label": "Introduce la refutación del contraargumento.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Cierra el texto."
+                }
+              ]
+            },
+            {
+              "key": "tesis-y-argumentos-5",
+              "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\nEl texto es una columna de opinión.",
+              "explanation": "Al final dice que es una **columna de opinión**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "tipos-de-argumento",
+          "title": "Tipos de argumentos",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "tipos-de-argumento-1",
+              "stem": "¿Qué tipo de argumento es: \"Según el DANE, el 40 % de los hogares tiene un solo computador\"?",
+              "explanation": "Es un argumento de **datos**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Datos",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Analogía"
+                },
+                {
+                  "key": "c",
+                  "label": "Causa–efecto"
+                },
+                {
+                  "key": "d",
+                  "label": "Autoridad"
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-argumento-2",
+              "stem": "¿Qué tipo de argumento es: \"El Ministerio de Salud recomienda dormir al menos 8 horas\"?",
+              "explanation": "Es un argumento de **autoridad**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Causa–efecto"
+                },
+                {
+                  "key": "b",
+                  "label": "Datos"
+                },
+                {
+                  "key": "c",
+                  "label": "Autoridad",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Analogía"
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-argumento-3",
+              "stem": "¿Qué tipo de argumento es: \"Si no reciclamos, los rellenos sanitarios se llenarán\"?",
+              "explanation": "Es un argumento de **causa–efecto**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Datos"
+                },
+                {
+                  "key": "b",
+                  "label": "Causa–efecto",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Autoridad"
+                },
+                {
+                  "key": "d",
+                  "label": "Analogía"
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-argumento-4",
+              "stem": "¿Qué tipo de argumento es: \"Leer es como entrenar un músculo: entre más lo haces, más fuerte es\"?",
+              "explanation": "Es un argumento de **analogía**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Analogía",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Causa–efecto"
+                },
+                {
+                  "key": "c",
+                  "label": "Autoridad"
+                },
+                {
+                  "key": "d",
+                  "label": "Datos"
+                }
+              ]
+            },
+            {
+              "key": "tipos-de-argumento-5",
+              "stem": "Un argumento basado en datos verificables suele ser más sólido que uno basado en gustos personales.",
+              "explanation": "Los datos verificables se pueden **comprobar**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El texto argumentativo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "texto-argumentativo-r1",
+            "stem": "¿Cómo se llama la postura que defiende un texto argumentativo?",
+            "explanation": "Es la **tesis**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Acotación"
+              },
+              {
+                "key": "b",
+                "label": "Moraleja"
+              },
+              {
+                "key": "c",
+                "label": "Tesis",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "texto-argumentativo-r2",
+            "stem": "\"Es como poner a un pez a trepar árboles\" es un argumento por…",
+            "explanation": "Compara dos situaciones: **analogía**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "analogía",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "datos"
+              },
+              {
+                "key": "c",
+                "label": "autoridad"
+              }
+            ]
+          },
+          {
+            "key": "texto-argumentativo-r3",
+            "stem": "¿Qué hace un autor con un contraargumento?",
+            "explanation": "Lo reconoce y lo **refuta** para fortalecer su tesis.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Lo esconde."
+              },
+              {
+                "key": "b",
+                "label": "Lo presenta y lo refuta.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Lo usa como título."
+              }
+            ]
+          },
+          {
+            "key": "texto-argumentativo-r4",
+            "stem": "La conclusión de un texto argumentativo puede incluir una propuesta.",
+            "explanation": "Como en la columna sobre uniformes.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "medios-y-publicidad",
+      "title": "Medios y publicidad",
+      "lessons": [
+        {
+          "key": "estrategias-publicitarias",
+          "title": "Estrategias de la publicidad",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "estrategias-publicitarias-1",
+              "stem": "> **¡Llegó Brillo Max!**\n>\n> ¿Tus zapatos se ven viejos? Con **Brillo Max** lucirán como nuevos en segundos. ⭐ *El 9 de cada 10 deportistas lo prefieren.* ⭐ No dejes que te miren raro: **¡sé el primero en brillar!** Disponible en todas las tiendas.\n\n¿Qué emoción explota la frase \"No dejes que te miren raro\"?",
+              "explanation": "Apela al **temor a ser rechazado**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La curiosidad científica"
+                },
+                {
+                  "key": "b",
+                  "label": "La alegría"
+                },
+                {
+                  "key": "c",
+                  "label": "El miedo al rechazo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "estrategias-publicitarias-2",
+              "stem": "> **¡Llegó Brillo Max!**\n>\n> ¿Tus zapatos se ven viejos? Con **Brillo Max** lucirán como nuevos en segundos. ⭐ *El 9 de cada 10 deportistas lo prefieren.* ⭐ No dejes que te miren raro: **¡sé el primero en brillar!** Disponible en todas las tiendas.\n\n¿Qué problema tiene el dato \"9 de cada 10 deportistas lo prefieren\"?",
+              "explanation": "No tiene **fuente verificable**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Es demasiado preciso."
+                },
+                {
+                  "key": "b",
+                  "label": "Habla de zapatos."
+                },
+                {
+                  "key": "c",
+                  "label": "No dice quién lo midió ni cómo.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "estrategias-publicitarias-3",
+              "stem": "> **¡Llegó Brillo Max!**\n>\n> ¿Tus zapatos se ven viejos? Con **Brillo Max** lucirán como nuevos en segundos. ⭐ *El 9 de cada 10 deportistas lo prefieren.* ⭐ No dejes que te miren raro: **¡sé el primero en brillar!** Disponible en todas las tiendas.\n\n¿Cuál es la intención del texto?",
+              "explanation": "Es publicidad: busca **vender**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Convencer de comprar un producto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Informar una noticia"
+                },
+                {
+                  "key": "c",
+                  "label": "Enseñar a limpiar zapatos"
+                }
+              ]
+            },
+            {
+              "key": "estrategias-publicitarias-4",
+              "stem": "> **¡Llegó Brillo Max!**\n>\n> ¿Tus zapatos se ven viejos? Con **Brillo Max** lucirán como nuevos en segundos. ⭐ *El 9 de cada 10 deportistas lo prefieren.* ⭐ No dejes que te miren raro: **¡sé el primero en brillar!** Disponible en todas las tiendas.\n\n¿Qué estrategias usa el aviso? (marca todas)",
+              "explanation": "Usa imperativos (\"¡sé el primero!\"), emociones y un dato sin fuente.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Verbos en imperativo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Apelar a emociones",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Citar un estudio científico con su fuente"
+                },
+                {
+                  "key": "d",
+                  "label": "Datos sin fuente",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "estrategias-publicitarias-5",
+              "stem": "Un lector crítico se pregunta quién produce un mensaje y qué gana con él.",
+              "explanation": "Esa es la base de la **lectura crítica de medios**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "informacion-confiable",
+          "title": "¿Es confiable esta información?",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "informacion-confiable-1",
+              "stem": "¿Cuál es una señal de que una noticia puede ser falsa?",
+              "explanation": "La **falta de fuente y el alarmismo** son señales de alerta.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un título alarmista sin fuente ni autor.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que tenga fecha."
+                },
+                {
+                  "key": "c",
+                  "label": "Que la publique un medio reconocido con autor."
+                }
+              ]
+            },
+            {
+              "key": "informacion-confiable-2",
+              "stem": "Ordena los pasos para verificar una noticia.",
+              "explanation": "Un orden útil para verificar.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Revisar la fuente"
+                },
+                {
+                  "key": "i2",
+                  "label": "Revisar la fecha y el autor"
+                },
+                {
+                  "key": "i3",
+                  "label": "Buscar la evidencia"
+                },
+                {
+                  "key": "i4",
+                  "label": "Comparar con otros medios"
+                }
+              ]
+            },
+            {
+              "key": "informacion-confiable-3",
+              "stem": "Una cadena de WhatsApp dice \"¡¡URGENTE!! El agua de limón cura todas las enfermedades\". ¿Qué debes hacer?",
+              "explanation": "Primero **verifica** en fuentes confiables.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Buscar fuentes confiables antes de creerlo o compartirlo.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Creerla porque la envió un familiar."
+                },
+                {
+                  "key": "c",
+                  "label": "Compartirla de inmediato."
+                }
+              ]
+            },
+            {
+              "key": "informacion-confiable-4",
+              "stem": "Si muchas personas comparten una noticia, eso prueba que es verdadera.",
+              "explanation": "La popularidad **no prueba** que algo sea cierto.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "informacion-confiable-5",
+              "stem": "¿Qué fuente es más confiable para un dato sobre población en Colombia?",
+              "explanation": "El **DANE** es la entidad oficial de estadísticas.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un meme"
+                },
+                {
+                  "key": "b",
+                  "label": "Un comentario anónimo"
+                },
+                {
+                  "key": "c",
+                  "label": "El DANE",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Medios y publicidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "medios-y-publicidad-r1",
+            "stem": "¿Qué busca principalmente la publicidad?",
+            "explanation": "Busca **persuadir** (convencer).",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Persuadir",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Narrar"
+              },
+              {
+                "key": "c",
+                "label": "Expresar sentimientos"
+              }
+            ]
+          },
+          {
+            "key": "medios-y-publicidad-r2",
+            "stem": "\"¡Últimas unidades, solo por hoy!\" es una estrategia de…",
+            "explanation": "Presiona a decidir rápido: **urgencia**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "analogía"
+              },
+              {
+                "key": "b",
+                "label": "urgencia",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "autoridad"
+              }
+            ]
+          },
+          {
+            "key": "medios-y-publicidad-r3",
+            "stem": "Una información sin autor, sin fecha y sin fuente debe verificarse antes de compartirse.",
+            "explanation": "Así se evita difundir **noticias falsas**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "medios-y-publicidad-r4",
+            "stem": "¿Qué debe hacer un lector crítico ante un anuncio?",
+            "explanation": "Analiza **intención y evidencia**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ignorar las imágenes."
+              },
+              {
+                "key": "b",
+                "label": "Preguntarse qué quiere lograr y si sus datos son verificables.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Creer todo lo que dice."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "cohesion-y-puntuacion",
+      "title": "Cohesión y puntuación",
+      "lessons": [
+        {
+          "key": "cohesion",
+          "title": "Un texto bien conectado",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "cohesion-1",
+              "stem": "En \"Los páramos producen agua. **Estos ecosistemas** están amenazados\", ¿qué mecanismo se usa?",
+              "explanation": "\"Estos ecosistemas\" reemplaza a \"los páramos\": **sinónimo/expresión equivalente**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hipérbole"
+                },
+                {
+                  "key": "b",
+                  "label": "Sinónimo o expresión equivalente",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Onomatopeya"
+                }
+              ]
+            },
+            {
+              "key": "cohesion-2",
+              "stem": "En \"Compré un libro y **lo** leí en dos días\", ¿a qué se refiere \"lo\"?",
+              "explanation": "\"Lo\" reemplaza a **el libro**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "A quien compró"
+                },
+                {
+                  "key": "b",
+                  "label": "A los días"
+                },
+                {
+                  "key": "c",
+                  "label": "Al libro",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "cohesion-3",
+              "stem": "Completa con el conector adecuado: \"Llovió toda la noche; ___, el río creció.\"",
+              "explanation": "Es una consecuencia: **por lo tanto**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "por lo tanto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "por ejemplo"
+                },
+                {
+                  "key": "c",
+                  "label": "sin embargo"
+                }
+              ]
+            },
+            {
+              "key": "cohesion-4",
+              "stem": "Completa: \"El plan era bueno; ___, nadie lo apoyó.\"",
+              "explanation": "Hay oposición: **sin embargo**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "por lo tanto"
+                },
+                {
+                  "key": "b",
+                  "label": "sin embargo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "además"
+                }
+              ]
+            },
+            {
+              "key": "cohesion-5",
+              "stem": "La cohesión ayuda a que un texto no repita las mismas palabras una y otra vez.",
+              "explanation": "Los sinónimos y pronombres evitan **repeticiones**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "signos-de-puntuacion",
+          "title": "Punto y coma, dos puntos y comillas",
+          "minutes": 11,
+          "practice": [
+            {
+              "key": "signos-de-puntuacion-1",
+              "stem": "¿Dónde van los dos puntos? \"Necesito tres cosas___ papel, tijeras y pegante.\"",
+              "explanation": "Antes de la enumeración: \"tres cosas**:** papel…\"",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Después de \"papel\""
+                },
+                {
+                  "key": "b",
+                  "label": "Al final"
+                },
+                {
+                  "key": "c",
+                  "label": "Después de \"cosas\"",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "signos-de-puntuacion-2",
+              "stem": "¿Para qué sirven las comillas en: Ramiro dijo: \"No tiene arreglo\"?",
+              "explanation": "Indican las **palabras exactas** de alguien.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para citar palabras textuales",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Para hacer una pregunta"
+                },
+                {
+                  "key": "c",
+                  "label": "Para separar una enumeración"
+                }
+              ]
+            },
+            {
+              "key": "signos-de-puntuacion-3",
+              "stem": "¿Qué signo separa estas oraciones relacionadas? \"Unos llegaron temprano___ otros, tarde.\"",
+              "explanation": "Oraciones muy relacionadas: **punto y coma**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dos puntos"
+                },
+                {
+                  "key": "b",
+                  "label": "Punto y coma",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Comillas"
+                }
+              ]
+            },
+            {
+              "key": "signos-de-puntuacion-4",
+              "stem": "Los puntos suspensivos pueden indicar duda o una idea sin terminar.",
+              "explanation": "Ese es uno de sus usos.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            },
+            {
+              "key": "signos-de-puntuacion-5",
+              "stem": "Une cada signo con su uso.",
+              "explanation": "Cada signo tiene funciones propias.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Dos puntos",
+                  "right": "antes de una enumeración"
+                },
+                {
+                  "key": "p2",
+                  "left": "Comillas",
+                  "right": "citar palabras textuales"
+                },
+                {
+                  "key": "p3",
+                  "left": "Punto y coma",
+                  "right": "separar oraciones relacionadas"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Cohesión y puntuación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "cohesion-y-puntuacion-r1",
+            "stem": "¿Qué mecanismo de cohesión hay en \"Mi hermana llegó. **Ella** trajo flores\"?",
+            "explanation": "\"Ella\" reemplaza a \"mi hermana\": **pronombre**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Onomatopeya"
+              },
+              {
+                "key": "b",
+                "label": "Pronombre",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Conector"
+              }
+            ]
+          },
+          {
+            "key": "cohesion-y-puntuacion-r2",
+            "stem": "¿Qué signo va antes de una cita textual?",
+            "explanation": "Se escriben **dos puntos** y luego la cita entre comillas.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Punto y coma"
+              },
+              {
+                "key": "b",
+                "label": "Coma"
+              },
+              {
+                "key": "c",
+                "label": "Dos puntos",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "cohesion-y-puntuacion-r3",
+            "stem": "¿Cuál conector expresa conclusión?",
+            "explanation": "**En conclusión** cierra un texto.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Sin embargo"
+              },
+              {
+                "key": "b",
+                "label": "En conclusión",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Por ejemplo"
+              }
+            ]
+          },
+          {
+            "key": "cohesion-y-puntuacion-r4",
+            "stem": "Un texto sin conectores puede perder claridad.",
+            "explanation": "Los conectores muestran **cómo se relacionan** las ideas.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 7.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué género expresa sentimientos y emociones del autor?",
+        "explanation": "El género **lírico**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Dramático"
+          },
+          {
+            "key": "b",
+            "label": "Narrativo"
+          },
+          {
+            "key": "c",
+            "label": "Lírico",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> El viejo Ramiro llevaba cuarenta años arreglando relojes en la misma esquina de Popayán. Una tarde, una niña le llevó un reloj de bolsillo sin manecillas. \"Era de mi abuelo\", dijo. Ramiro lo abrió, miró sus engranajes oxidados y supo que no tenía arreglo. Aun así, trabajó toda la noche. Al día siguiente, el reloj no marcaba la hora, pero sonaba: tic, tac, tic, tac. La niña lo acercó a su oído y lloró de alegría. \"Suena como cuando él me cargaba\", susurró.\n\n¿Cuál es el clímax (momento de mayor emoción) del cuento?",
+        "explanation": "El momento más intenso es cuando **escucha el reloj**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Cuando Ramiro abre el taller."
+          },
+          {
+            "key": "b",
+            "label": "Cuando la niña escucha el reloj y llora de alegría.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Cuando la niña llega a Popayán."
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\n¿Qué tipo de argumento es \"una familia con tres hijos puede gastar más de medio salario mínimo\"?",
+        "explanation": "Usa una **cifra concreta**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "De datos o ejemplo concreto",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Analogía"
+          },
+          {
+            "key": "c",
+            "label": "De autoridad"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> **Uniformes: ¿igualdad o imposición?**\n>\n> Cada año vuelve la discusión sobre el uniforme escolar. Quienes lo defienden afirman que reduce las diferencias económicas entre estudiantes, porque todos se visten igual. Sin embargo, esta idea olvida que el uniforme también cuesta: una familia con tres hijos puede gastar más de medio salario mínimo cada enero. Además, la identidad se construye también a través de la forma de vestir. Propongo, entonces, una solución intermedia: uniforme solo para actividades oficiales y libertad, con normas básicas, el resto de los días.\n>\n> *Columna de opinión, periódico escolar \"La Voz del Patio\"*\n\n¿Qué propone el autor al final?",
+        "explanation": "Es su **propuesta intermedia**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Uniformes más caros."
+          },
+          {
+            "key": "b",
+            "label": "Eliminar los colegios."
+          },
+          {
+            "key": "c",
+            "label": "Uniforme solo para actividades oficiales y libertad con normas el resto de días.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué es un contraargumento?",
+        "explanation": "Es la **objeción** que el autor reconoce y responde.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una idea contraria a la tesis que el autor refuta.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El título del texto."
+          },
+          {
+            "key": "c",
+            "label": "Un argumento repetido."
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "> **¡Llegó Brillo Max!**\n>\n> ¿Tus zapatos se ven viejos? Con **Brillo Max** lucirán como nuevos en segundos. ⭐ *El 9 de cada 10 deportistas lo prefieren.* ⭐ No dejes que te miren raro: **¡sé el primero en brillar!** Disponible en todas las tiendas.\n\n¿Qué recurso usa la frase \"¡sé el primero en brillar!\"?",
+        "explanation": "Da una orden y apela al **deseo de destacar**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Una cita de autoridad verificable"
+          },
+          {
+            "key": "b",
+            "label": "Imperativo y apelación al deseo de destacar",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Un dato científico"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Cuál es una buena práctica ante una noticia dudosa?",
+        "explanation": "**Contrastar** con fuentes confiables.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Creerla si tiene muchas reacciones."
+          },
+          {
+            "key": "b",
+            "label": "Contrastarla con otros medios confiables.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Compartirla para que otros decidan."
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "En \"Laura perdió su lápiz, pero **lo** encontró\", ¿qué mecanismo de cohesión es \"lo\"?",
+        "explanation": "\"Lo\" sustituye a \"su lápiz\": **pronombre**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pronombre",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Sinónimo"
+          },
+          {
+            "key": "c",
+            "label": "Elipsis"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "¿Qué signo de puntuación falta? \"El profesor dijo___ mañana hay examen.\"",
+        "explanation": "Para una cita textual: **dos puntos y comillas**: dijo: \"Mañana hay examen\".",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Puntos suspensivos"
+          },
+          {
+            "key": "b",
+            "label": "Dos puntos y comillas",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Punto y coma"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Cuáles son mecanismos de cohesión? (marca todos)",
+        "explanation": "Conectores, pronombres y sinónimos **unen** las partes del texto.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pronombres",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Sinónimos",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Rima"
+          },
+          {
+            "key": "d",
+            "label": "Acotaciones"
+          },
+          {
+            "key": "e",
+            "label": "Conectores",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "El género dramático usa acotaciones.",
+        "explanation": "Las **acotaciones** orientan la representación.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-12",
+        "stem": "Ordena la estructura típica de un texto argumentativo.",
+        "explanation": "Así se construye un texto argumentativo.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Tesis"
+          },
+          {
+            "key": "i2",
+            "label": "Argumentos"
+          },
+          {
+            "key": "i3",
+            "label": "Contraargumento y refutación"
+          },
+          {
+            "key": "i4",
+            "label": "Conclusión"
+          }
+        ]
+      }
+    ]
+  }
+}

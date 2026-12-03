@@ -1,0 +1,2168 @@
+{
+  "slug": "ingles-11",
+  "title": "Inglés 11.º: Inglés para Saber 11",
+  "summary": "Las siete partes de la prueba de inglés de Saber 11: avisos, definiciones, conversaciones, textos para completar y comprensión de lectura literal, inferencial y crítica (A2–B1).",
+  "description": "Un curso para **11.º** que entrena cada parte de la prueba de **Inglés** de Saber 11 (55 preguntas): significado de **avisos**, relación de **palabras con definiciones**, **conversaciones** cortas, textos para **completar** (gramática y léxico) y **comprensión de lectura** literal, inferencial y de la intención del autor.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **11.º**. Tiene 91 actividades.",
+  "area": "ingles",
+  "grades": [
+    11
+  ],
+  "difficulty": 5,
+  "estimatedMinutes": 165,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-1"
+  ],
+  "prerequisites": [
+    "ingles-10"
+  ],
+  "objectives": [
+    "Reconocer el propósito y el lugar de un aviso.",
+    "Relacionar palabras con sus definiciones.",
+    "Elegir la intervención adecuada en una conversación.",
+    "Completar textos con la forma gramatical y la palabra adecuadas.",
+    "Comprender textos de forma literal, inferencial y crítica."
+  ],
+  "glossary": [
+    {
+      "term": "notice",
+      "definition": "Aviso corto con un propósito."
+    },
+    {
+      "term": "cloze",
+      "definition": "Texto con espacios para completar."
+    },
+    {
+      "term": "purpose",
+      "definition": "Propósito o intención."
+    },
+    {
+      "term": "skim / scan",
+      "definition": "Leer rápido para la idea general / buscar un dato específico."
+    }
+  ],
+  "modules": [
+    {
+      "key": "notices-and-definitions",
+      "title": "Partes 1 y 2: definiciones y avisos",
+      "lessons": [
+        {
+          "key": "word-definitions",
+          "title": "Words and definitions",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "word-definitions-1",
+              "stem": "Which word matches this description? **\"A person who designs buildings.\"**",
+              "explanation": "\"A person who designs buildings.\" → **architect**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "architect",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "library"
+                },
+                {
+                  "key": "c",
+                  "label": "microscope"
+                },
+                {
+                  "key": "d",
+                  "label": "vet"
+                }
+              ]
+            },
+            {
+              "key": "word-definitions-2",
+              "stem": "Which word matches this description? **\"You use it to see things that are very small.\"**",
+              "explanation": "\"You use it to see things that are very small.\" → **microscope**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "microscope",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "passport"
+                },
+                {
+                  "key": "c",
+                  "label": "library"
+                },
+                {
+                  "key": "d",
+                  "label": "vet"
+                }
+              ]
+            },
+            {
+              "key": "word-definitions-3",
+              "stem": "Which word matches this description? **\"A place where you can borrow books.\"**",
+              "explanation": "\"A place where you can borrow books.\" → **library**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "library",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "vet"
+                },
+                {
+                  "key": "c",
+                  "label": "passport"
+                },
+                {
+                  "key": "d",
+                  "label": "architect"
+                }
+              ]
+            },
+            {
+              "key": "word-definitions-4",
+              "stem": "Which word matches this description? **\"A person who takes care of animals' health.\"**",
+              "explanation": "\"A person who takes care of animals' health.\" → **vet**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "microscope"
+                },
+                {
+                  "key": "b",
+                  "label": "vet",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "architect"
+                },
+                {
+                  "key": "d",
+                  "label": "passport"
+                }
+              ]
+            },
+            {
+              "key": "word-definitions-5",
+              "stem": "Which word matches this description? **\"You need it to enter another country.\"**",
+              "explanation": "\"You need it to enter another country.\" → **passport**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "passport",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "architect"
+                },
+                {
+                  "key": "c",
+                  "label": "library"
+                },
+                {
+                  "key": "d",
+                  "label": "microscope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "notices",
+          "title": "Where can you see these notices?",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "notices-1",
+              "stem": "**\"Passengers must show their tickets before boarding.\"** Where can you see this?",
+              "explanation": "*Passengers, tickets, boarding* → **station**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In a classroom"
+                },
+                {
+                  "key": "b",
+                  "label": "In a library"
+                },
+                {
+                  "key": "c",
+                  "label": "At a bus or train station",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "notices-2",
+              "stem": "**\"Medicines only with a doctor's prescription.\"** Where can you see this?",
+              "explanation": "*Prescription* → **pharmacy**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In a supermarket"
+                },
+                {
+                  "key": "b",
+                  "label": "In a cinema"
+                },
+                {
+                  "key": "c",
+                  "label": "In a pharmacy",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "notices-3",
+              "stem": "**\"Do not swim when the lifeguard is not present.\"** Where can you see this?",
+              "explanation": "*Lifeguard* → **swimming pool**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "In a museum"
+                },
+                {
+                  "key": "b",
+                  "label": "At a swimming pool",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "At a restaurant"
+                }
+              ]
+            },
+            {
+              "key": "notices-4",
+              "stem": "**\"Please do not feed the animals.\"** Where can you see this?",
+              "explanation": "Animales → **zoo**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "At a zoo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "In a hospital"
+                },
+                {
+                  "key": "c",
+                  "label": "At a bank"
+                }
+              ]
+            },
+            {
+              "key": "notices-5",
+              "stem": "**\"Out of order. Please use the stairs.\"** What does it mean?",
+              "explanation": "*Out of order* = **no funciona**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "The stairs are closed."
+                },
+                {
+                  "key": "b",
+                  "label": "The elevator is not working.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "The building is new."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Partes 1 y 2: definiciones y avisos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "notices-and-definitions-r1",
+            "stem": "\"A person who serves food in a restaurant.\" Which word?",
+            "explanation": "**waiter** (mesero).",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "farmer"
+              },
+              {
+                "key": "b",
+                "label": "chef"
+              },
+              {
+                "key": "c",
+                "label": "waiter",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "notices-and-definitions-r2",
+            "stem": "**\"Silence, please. Exam in progress.\"** Where can you see this?",
+            "explanation": "Examen → **school**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "In a school",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "At a party"
+              },
+              {
+                "key": "c",
+                "label": "At a market"
+              }
+            ]
+          },
+          {
+            "key": "notices-and-definitions-r3",
+            "stem": "**\"Check-in closes 40 minutes before departure.\"** Where can you see this?",
+            "explanation": "*Check-in, departure* → **airport**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "At a bakery"
+              },
+              {
+                "key": "b",
+                "label": "At an airport",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "In a park"
+              }
+            ]
+          },
+          {
+            "key": "notices-and-definitions-r4",
+            "stem": "En la parte 2 de la prueba hay que reconocer el propósito y el lugar de un aviso.",
+            "explanation": "Es la estrategia de **avisos**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "notices-and-definitions-r5",
+            "stem": "\"You use it to cut paper.\" Which word?",
+            "explanation": "**scissors** (tijeras).",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "ruler"
+              },
+              {
+                "key": "b",
+                "label": "glue"
+              },
+              {
+                "key": "c",
+                "label": "scissors",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "conversations",
+      "title": "Parte 3: conversaciones",
+      "lessons": [
+        {
+          "key": "everyday-exchanges",
+          "title": "Everyday exchanges",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "everyday-exchanges-1",
+              "stem": "**\"Do you mind if I sit here?\"**",
+              "explanation": "*Do you mind…?* → **Not at all** (no me molesta).",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I mind my business."
+                },
+                {
+                  "key": "b",
+                  "label": "No, not at all. Go ahead.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Yes, I sit here every day."
+                }
+              ]
+            },
+            {
+              "key": "everyday-exchanges-2",
+              "stem": "**\"I failed my driving test.\"**",
+              "explanation": "Ante una mala noticia: **empatía**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Oh, I'm sorry. You'll pass next time.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, I drive a car."
+                },
+                {
+                  "key": "c",
+                  "label": "Congratulations!"
+                }
+              ]
+            },
+            {
+              "key": "everyday-exchanges-3",
+              "stem": "**\"How long does the trip take?\"**",
+              "explanation": "*How long* pregunta **duración**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "By bus."
+                },
+                {
+                  "key": "b",
+                  "label": "Two times."
+                },
+                {
+                  "key": "c",
+                  "label": "About two hours.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "everyday-exchanges-4",
+              "stem": "**\"Could you tell me the way to the station?\"**",
+              "explanation": "Pide indicaciones: **da la dirección**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Yes, I could."
+                },
+                {
+                  "key": "b",
+                  "label": "Sure. Go straight and turn left.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "The station is old."
+                }
+              ]
+            },
+            {
+              "key": "everyday-exchanges-5",
+              "stem": "**\"Shall we go to the cinema tonight?\"**",
+              "explanation": "Invitación: **Sounds great!**",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sounds great!",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, I shall cinema."
+                },
+                {
+                  "key": "c",
+                  "label": "Last night."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "functions-of-language",
+          "title": "Functions of language",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "functions-of-language-1",
+              "stem": "Une cada expresión con su función.",
+              "explanation": "Funciones del **lenguaje**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Why don't we go to the park?",
+                  "right": "sugerir"
+                },
+                {
+                  "key": "p2",
+                  "left": "May I use your computer?",
+                  "right": "pedir permiso"
+                },
+                {
+                  "key": "p3",
+                  "left": "Shall I carry your bag?",
+                  "right": "ofrecer ayuda"
+                }
+              ]
+            },
+            {
+              "key": "functions-of-language-2",
+              "stem": "**\"I think homework should be banned.\"** — Respond with polite disagreement:",
+              "explanation": "Desacuerdo cortés: **I'm not sure about that**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "You're welcome."
+                },
+                {
+                  "key": "b",
+                  "label": "I'm not sure about that. It helps us practice.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Never mind."
+                }
+              ]
+            },
+            {
+              "key": "functions-of-language-3",
+              "stem": "**\"Would you like me to help you?\"**",
+              "explanation": "Aceptar ayuda: **That's very kind of you**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "That's very kind of you, thanks.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, I would like me."
+                },
+                {
+                  "key": "c",
+                  "label": "No, I don't like you."
+                }
+              ]
+            },
+            {
+              "key": "functions-of-language-4",
+              "stem": "**\"I'm sorry I forgot your birthday.\"**",
+              "explanation": "A una disculpa: **Never mind**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Never mind. It doesn't matter.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Happy birthday!"
+                },
+                {
+                  "key": "c",
+                  "label": "I forgot it too."
+                }
+              ]
+            },
+            {
+              "key": "functions-of-language-5",
+              "stem": "\"How about…?\" sirve para hacer una sugerencia.",
+              "explanation": "*How about going to the beach?*",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Parte 3: conversaciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "conversations-r1",
+            "stem": "**\"Can you lend me some money?\"**",
+            "explanation": "Respuesta **natural**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "I lent it yesterday you."
+              },
+              {
+                "key": "b",
+                "label": "Yes, I can money."
+              },
+              {
+                "key": "c",
+                "label": "Sorry, I don't have any.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "conversations-r2",
+            "stem": "**\"What do you do?\"**",
+            "explanation": "*What do you do?* pregunta por la **profesión**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "I'm a nurse.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "I'm doing my homework."
+              },
+              {
+                "key": "c",
+                "label": "I do it."
+              }
+            ]
+          },
+          {
+            "key": "conversations-r3",
+            "stem": "**\"Let's order a pizza.\"**",
+            "explanation": "Acepta la **sugerencia**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Pizza is Italy."
+              },
+              {
+                "key": "b",
+                "label": "Yes, I order."
+              },
+              {
+                "key": "c",
+                "label": "Good idea! I'm hungry.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "conversations-r4",
+            "stem": "\"Do you mind if I…?\" se responde \"Not at all\" para dar permiso.",
+            "explanation": "Significa **no me molesta**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "conversations-r5",
+            "stem": "**\"I passed all my exams!\"**",
+            "explanation": "Felicitación: **Well done!**",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Well done!",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Never mind."
+              },
+              {
+                "key": "c",
+                "label": "What a pity!"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "cloze",
+      "title": "Partes 4 y 7: completar textos",
+      "lessons": [
+        {
+          "key": "grammar-cloze",
+          "title": "Grammar in context",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "grammar-cloze-1",
+              "stem": "> Learning a second language has many advantages. (1) ___ example, bilingual people often find it easier to concentrate. Studies (2) ___ that they also switch between tasks more quickly. In addition, speaking another language (3) ___ more job opportunities. (4) ___, learning a language takes time and effort, so it is important to practice every day.\n\nWhich word goes in (1)?",
+              "explanation": "Colocación: **For example**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "For",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "In"
+                },
+                {
+                  "key": "c",
+                  "label": "By"
+                }
+              ]
+            },
+            {
+              "key": "grammar-cloze-2",
+              "stem": "> Learning a second language has many advantages. (1) ___ example, bilingual people often find it easier to concentrate. Studies (2) ___ that they also switch between tasks more quickly. In addition, speaking another language (3) ___ more job opportunities. (4) ___, learning a language takes time and effort, so it is important to practice every day.\n\nWhich word goes in (2)?",
+              "explanation": "Sujeto plural (studies): **show**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "showing"
+                },
+                {
+                  "key": "b",
+                  "label": "shows"
+                },
+                {
+                  "key": "c",
+                  "label": "show",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "grammar-cloze-3",
+              "stem": "> Learning a second language has many advantages. (1) ___ example, bilingual people often find it easier to concentrate. Studies (2) ___ that they also switch between tasks more quickly. In addition, speaking another language (3) ___ more job opportunities. (4) ___, learning a language takes time and effort, so it is important to practice every day.\n\nWhich word goes in (3)?",
+              "explanation": "*Speaking another language* es singular: **gives**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "give"
+                },
+                {
+                  "key": "b",
+                  "label": "gives",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "giving"
+                }
+              ]
+            },
+            {
+              "key": "grammar-cloze-4",
+              "stem": "> Learning a second language has many advantages. (1) ___ example, bilingual people often find it easier to concentrate. Studies (2) ___ that they also switch between tasks more quickly. In addition, speaking another language (3) ___ more job opportunities. (4) ___, learning a language takes time and effort, so it is important to practice every day.\n\nWhich word goes in (4)?",
+              "explanation": "Contrasta ventajas con esfuerzo: **However**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "For instance"
+                },
+                {
+                  "key": "b",
+                  "label": "However",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Because"
+                }
+              ]
+            },
+            {
+              "key": "grammar-cloze-5",
+              "stem": "> Learning a second language has many advantages. (1) ___ example, bilingual people often find it easier to concentrate. Studies (2) ___ that they also switch between tasks more quickly. In addition, speaking another language (3) ___ more job opportunities. (4) ___, learning a language takes time and effort, so it is important to practice every day.\n\nThe text says that learning a language is quick and easy.",
+              "explanation": "Dice que **takes time and effort**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "lexical-cloze",
+          "title": "Choosing the right word",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "lexical-cloze-1",
+              "stem": "Completa: \"Hurry up or we'll ___ the bus!\"",
+              "explanation": "*Miss the bus* = perder el bus.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "loose"
+                },
+                {
+                  "key": "b",
+                  "label": "miss",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "lose"
+                }
+              ]
+            },
+            {
+              "key": "lexical-cloze-2",
+              "stem": "Completa: \"Can you ___ me the truth?\"",
+              "explanation": "*Tell someone something*.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "say"
+                },
+                {
+                  "key": "b",
+                  "label": "tell",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "speak"
+                }
+              ]
+            },
+            {
+              "key": "lexical-cloze-3",
+              "stem": "Completa: \"It's hard to ___ a decision when you're tired.\"",
+              "explanation": "*Make a decision*.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "take part"
+                },
+                {
+                  "key": "b",
+                  "label": "do"
+                },
+                {
+                  "key": "c",
+                  "label": "make",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "lexical-cloze-4",
+              "stem": "Completa: \"Please ___ your hand if you have a question.\"",
+              "explanation": "*Raise your hand*.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "raise",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "rise"
+                },
+                {
+                  "key": "c",
+                  "label": "grow"
+                }
+              ]
+            },
+            {
+              "key": "lexical-cloze-5",
+              "stem": "Completa: \"The documentary was really ___ .\"",
+              "explanation": "Describe el documental: **interesting**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "interest"
+                },
+                {
+                  "key": "b",
+                  "label": "interested"
+                },
+                {
+                  "key": "c",
+                  "label": "interesting",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Partes 4 y 7: completar textos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "cloze-r1",
+            "stem": "Completa: \"She has lived in Manizales ___ 2015.\"",
+            "explanation": "Punto de inicio: **since**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "since",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "for"
+              },
+              {
+                "key": "c",
+                "label": "during"
+              }
+            ]
+          },
+          {
+            "key": "cloze-r2",
+            "stem": "Completa: \"If I ___ you, I would accept the job.\"",
+            "explanation": "Segundo condicional: **were**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "will be"
+              },
+              {
+                "key": "b",
+                "label": "were",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "am"
+              }
+            ]
+          },
+          {
+            "key": "cloze-r3",
+            "stem": "Completa: \"The new hospital ___ next year.\"",
+            "explanation": "Pasiva futura: **will be built**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "is building"
+              },
+              {
+                "key": "b",
+                "label": "builds"
+              },
+              {
+                "key": "c",
+                "label": "will be built",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "cloze-r4",
+            "stem": "En los textos para completar importan la forma gramatical y el significado.",
+            "explanation": "Ambos **deciden** la respuesta.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "cloze-r5",
+            "stem": "Completa: \"I didn't go to the party ___ I was sick.\"",
+            "explanation": "Causa: **because**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "so"
+              },
+              {
+                "key": "b",
+                "label": "because",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "although"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "reading-comprehension",
+      "title": "Partes 5 y 6: comprensión de lectura",
+      "lessons": [
+        {
+          "key": "literal-reading",
+          "title": "Literal comprehension",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "literal-reading-1",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat do volunteers usually do abroad, according to the text?",
+              "explanation": "Lo dice la segunda oración.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Build schools, teach English or work in hospitals",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Only travel as tourists"
+                },
+                {
+                  "key": "c",
+                  "label": "Sell products"
+                }
+              ]
+            },
+            {
+              "key": "literal-reading-2",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat happens when untrained volunteers take local jobs?",
+              "explanation": "Pueden **reducir oportunidades de empleo**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "They may reduce employment opportunities in the community.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "They improve the hospitals immediately."
+                },
+                {
+                  "key": "c",
+                  "label": "They create more jobs."
+                }
+              ]
+            },
+            {
+              "key": "literal-reading-3",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhy may children in orphanages suffer?",
+              "explanation": "Se encariñan y **los voluntarios se van**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Volunteers don't speak to them."
+                },
+                {
+                  "key": "b",
+                  "label": "Volunteers form close relationships and then leave.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "They don't like English."
+                }
+              ]
+            },
+            {
+              "key": "literal-reading-4",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat do the experts recommend?",
+              "explanation": "Recomiendan **elegir bien las organizaciones**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Volunteering for one day only"
+                },
+                {
+                  "key": "b",
+                  "label": "Choosing organizations that work with local communities",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Stopping all volunteering"
+                }
+              ]
+            },
+            {
+              "key": "literal-reading-5",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nThe experts say people should stop volunteering.",
+              "explanation": "\"The experts **do not say** that people should stop volunteering.\"",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "inferential-reading",
+          "title": "Inference and author’s purpose",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "inferential-reading-1",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat is the main purpose of the text?",
+              "explanation": "Presenta riesgos y una **recomendación equilibrada**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "To convince everyone to stop traveling"
+                },
+                {
+                  "key": "b",
+                  "label": "To show that volunteering can have negative effects if it is not done well",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "To advertise a specific organization"
+                }
+              ]
+            },
+            {
+              "key": "inferential-reading-2",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat does \"harm\" mean in \"do more harm than good\"?",
+              "explanation": "**harm** = daño.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Money"
+                },
+                {
+                  "key": "b",
+                  "label": "Damage",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Happiness"
+                }
+              ]
+            },
+            {
+              "key": "inferential-reading-3",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat is the best title for the text?",
+              "explanation": "Resume la **idea global**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "How to learn English fast"
+                },
+                {
+                  "key": "b",
+                  "label": "Volunteering abroad: helpful, but with risks",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "The best hospitals in the world"
+                }
+              ]
+            },
+            {
+              "key": "inferential-reading-4",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat can we infer about \"specific skills\"?",
+              "explanation": "Las habilidades específicas **evitan los problemas** mencionados.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Only doctors can travel."
+                },
+                {
+                  "key": "b",
+                  "label": "Skills are not important."
+                },
+                {
+                  "key": "c",
+                  "label": "Volunteers are more useful when they have training related to the job.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "inferential-reading-5",
+              "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat is the function of \"Moreover\" in the text?",
+              "explanation": "Agrega **otro problema**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "It contrasts two ideas."
+                },
+                {
+                  "key": "b",
+                  "label": "It introduces a solution."
+                },
+                {
+                  "key": "c",
+                  "label": "It adds another problem.",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Partes 5 y 6: comprensión de lectura",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "reading-comprehension-r1",
+            "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nHow do many volunteers feel when they come back?",
+            "explanation": "\"Unforgettable memories and a new view of the world\".",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "They have unforgettable memories.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "They regret everything."
+              },
+              {
+                "key": "c",
+                "label": "They feel bored."
+              }
+            ]
+          },
+          {
+            "key": "reading-comprehension-r2",
+            "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat word introduces the experts' warning?",
+            "explanation": "**However** introduce la advertencia.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Instead"
+              },
+              {
+                "key": "b",
+                "label": "Moreover"
+              },
+              {
+                "key": "c",
+                "label": "However",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "reading-comprehension-r3",
+            "stem": "¿Qué estrategia sirve para encontrar un dato específico en un texto?",
+            "explanation": "**Scan**: buscar el dato.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Scan",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Translate every word"
+              },
+              {
+                "key": "c",
+                "label": "Read only the title"
+              }
+            ]
+          },
+          {
+            "key": "reading-comprehension-r4",
+            "stem": "La respuesta correcta en comprensión de lectura suele ser una paráfrasis del texto.",
+            "explanation": "Dice lo mismo **con otras palabras**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "reading-comprehension-r5",
+            "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat does \"Instead\" introduce?",
+            "explanation": "Introduce una **alternativa**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "An alternative recommendation",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "An example of a school"
+              },
+              {
+                "key": "c",
+                "label": "A new problem"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "exam-strategies",
+      "title": "Estrategias para la prueba",
+      "lessons": [
+        {
+          "key": "test-structure",
+          "title": "Structure of the test",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "test-structure-1",
+              "stem": "¿Cuántas preguntas tiene la prueba de inglés de Saber 11?",
+              "explanation": "**55** preguntas.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "55",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "100"
+                },
+                {
+                  "key": "c",
+                  "label": "41"
+                }
+              ]
+            },
+            {
+              "key": "test-structure-2",
+              "stem": "¿Qué nivel es la meta para los estudiantes de 11.º según el Programa Nacional de Bilingüismo?",
+              "explanation": "La meta es **B1**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "B1",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "A−"
+                },
+                {
+                  "key": "c",
+                  "label": "C2"
+                }
+              ]
+            },
+            {
+              "key": "test-structure-3",
+              "stem": "Ordena los niveles del MCER que reporta la prueba, de menor a mayor.",
+              "explanation": "De **A−** a **B+**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "A−"
+                },
+                {
+                  "key": "i2",
+                  "label": "A1"
+                },
+                {
+                  "key": "i3",
+                  "label": "A2"
+                },
+                {
+                  "key": "i4",
+                  "label": "B1"
+                },
+                {
+                  "key": "i5",
+                  "label": "B+"
+                }
+              ]
+            },
+            {
+              "key": "test-structure-4",
+              "stem": "¿Qué evalúa la parte 3 de la prueba?",
+              "explanation": "La parte 3 son **conversaciones**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Definiciones"
+                },
+                {
+                  "key": "b",
+                  "label": "Ensayos escritos"
+                },
+                {
+                  "key": "c",
+                  "label": "Conversaciones cortas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "test-structure-5",
+              "stem": "La prueba de inglés se presenta en la segunda sesión del examen.",
+              "explanation": "Junto con Matemáticas, Sociales y Ciencias.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "time-and-strategies",
+          "title": "Time management and strategies",
+          "minutes": 13,
+          "practice": [
+            {
+              "key": "time-and-strategies-1",
+              "stem": "¿Qué conviene hacer antes de leer un texto largo?",
+              "explanation": "Así sabes **qué buscar**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Leer primero las preguntas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Saltarlo"
+                },
+                {
+                  "key": "c",
+                  "label": "Traducir todo el texto"
+                }
+              ]
+            },
+            {
+              "key": "time-and-strategies-2",
+              "stem": "Si una pregunta te bloquea, ¿qué haces?",
+              "explanation": "**Administra el tiempo**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Me quedo hasta resolverla"
+                },
+                {
+                  "key": "b",
+                  "label": "La marco y sigo; regreso al final",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Dejo la prueba"
+                }
+              ]
+            },
+            {
+              "key": "time-and-strategies-3",
+              "stem": "Una opción repite muchas palabras del texto, pero cambia el sentido. ¿Qué haces?",
+              "explanation": "Puede ser un **distractor**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Desconfío y verifico con el texto",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La elijo sin pensar"
+                },
+                {
+                  "key": "c",
+                  "label": "La ignoro siempre"
+                }
+              ]
+            },
+            {
+              "key": "time-and-strategies-4",
+              "stem": "¿Cuáles son buenas estrategias para la prueba? (marca todas)",
+              "explanation": "Las demás son estrategias **útiles**.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Descartar opciones incorrectas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Practicar a diario",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Leer la oración completa en los textos para completar",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Responder al azar sin leer"
+                }
+              ]
+            },
+            {
+              "key": "time-and-strategies-5",
+              "stem": "Practicar con series, canciones y lecturas ayuda a mejorar en inglés.",
+              "explanation": "La **exposición diaria** al idioma ayuda.",
+              "difficulty": 4,
+              "competency": "ING-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Estrategias para la prueba",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "exam-strategies-r1",
+            "stem": "¿Cuántas partes tiene la prueba de inglés?",
+            "explanation": "**7 partes**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "3"
+              },
+              {
+                "key": "b",
+                "label": "7",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "10"
+              }
+            ]
+          },
+          {
+            "key": "exam-strategies-r2",
+            "stem": "¿Qué parte evalúa la comprensión inferencial?",
+            "explanation": "La **parte 6**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Parte 6",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Parte 2"
+              },
+              {
+                "key": "c",
+                "label": "Parte 1"
+              }
+            ]
+          },
+          {
+            "key": "exam-strategies-r3",
+            "stem": "Leer primero las preguntas ayuda a enfocar la lectura.",
+            "explanation": "Es una estrategia **eficaz**.",
+            "difficulty": 4,
+            "competency": "ING-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "exam-strategies-r4",
+            "stem": "¿Qué nivel del MCER está por encima de B1 en la prueba?",
+            "explanation": "**B+**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "A2"
+              },
+              {
+                "key": "b",
+                "label": "A1"
+              },
+              {
+                "key": "c",
+                "label": "B+",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "exam-strategies-r5",
+            "stem": "¿Qué parte evalúa la relación entre palabras y definiciones?",
+            "explanation": "La **parte 1**.",
+            "difficulty": 5,
+            "competency": "ING-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Parte 5"
+              },
+              {
+                "key": "b",
+                "label": "Parte 1",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Parte 7"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 11.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "\"A person who repairs cars.\" Which word?",
+        "explanation": "**mechanic**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "pilot"
+          },
+          {
+            "key": "b",
+            "label": "lawyer"
+          },
+          {
+            "key": "c",
+            "label": "mechanic",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "\"You use it to protect yourself from the rain.\" Which word?",
+        "explanation": "**umbrella**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "sunglasses"
+          },
+          {
+            "key": "b",
+            "label": "umbrella",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "scarf"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "**\"Mind the gap between the train and the platform.\"** Where can you see this?",
+        "explanation": "*Train, platform* → **train station**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "At a train station",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "At a beach"
+          },
+          {
+            "key": "c",
+            "label": "In a bakery"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "**\"Keep refrigerated after opening.\"** Where can you see this?",
+        "explanation": "Instrucción de **un alimento**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "On a door"
+          },
+          {
+            "key": "b",
+            "label": "On a bus"
+          },
+          {
+            "key": "c",
+            "label": "On a food product",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "**\"Would you mind closing the door?\"**",
+        "explanation": "*Would you mind…?* → **Of course not** (con gusto).",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Of course not.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Yes, I close."
+          },
+          {
+            "key": "c",
+            "label": "The door is brown."
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "**\"I've got a terrible headache.\"**",
+        "explanation": "Ofrece un **consejo**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Me too, I love it."
+          },
+          {
+            "key": "b",
+            "label": "Why don't you take a rest?",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Congratulations!"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Completa: \"By the time we arrived, the movie ___ .\"",
+        "explanation": "Acción anterior a otra en pasado: **had started**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "starts"
+          },
+          {
+            "key": "b",
+            "label": "had started",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "has started"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Completa: \"She asked me where I ___ .\"",
+        "explanation": "Estilo indirecto: **lived**.",
+        "difficulty": 4,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "lived",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "live"
+          },
+          {
+            "key": "c",
+            "label": "did live"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Completa: \"Despite ___ tired, he kept working.\"",
+        "explanation": "*Despite* + -ing: **being**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "was"
+          },
+          {
+            "key": "b",
+            "label": "being",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "be"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhat is the author's attitude toward volunteering?",
+        "explanation": "Actitud **equilibrada**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Completely negative"
+          },
+          {
+            "key": "b",
+            "label": "Completely positive with no risks"
+          },
+          {
+            "key": "c",
+            "label": "Balanced: it can help but must be done carefully",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "> **Volunteering abroad: is it always helpful?**\n>\n> Every year, thousands of young people travel to other countries to volunteer. They build schools, teach English or work in hospitals. Many of them come back with unforgettable memories and a new view of the world. However, some experts warn that short-term volunteering can sometimes do more harm than good. When volunteers without training take jobs that local workers could do, they may reduce employment opportunities in the community. Moreover, children in orphanages may suffer when volunteers form close relationships with them and then leave after a few weeks. The experts do not say that people should stop volunteering. Instead, they recommend choosing organizations that work with local communities and that ask volunteers for specific skills.\n\nWhich sentence best summarizes the text?",
+        "explanation": "Resume la **idea global**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Volunteering is a waste of time."
+          },
+          {
+            "key": "b",
+            "label": "All volunteers are doctors."
+          },
+          {
+            "key": "c",
+            "label": "Volunteering abroad should be done through responsible organizations to avoid harm.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "> Learning a second language has many advantages. (1) ___ example, bilingual people often find it easier to concentrate. Studies (2) ___ that they also switch between tasks more quickly. In addition, speaking another language (3) ___ more job opportunities. (4) ___, learning a language takes time and effort, so it is important to practice every day.\n\nWhat is the main idea of the text?",
+        "explanation": "Ventajas y **esfuerzo**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Languages are useless."
+          },
+          {
+            "key": "b",
+            "label": "Only children can learn languages."
+          },
+          {
+            "key": "c",
+            "label": "Learning a second language has advantages but requires effort.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Completa: \"Prices usually ___ during the holidays.\"",
+        "explanation": "*Prices rise* (suben solos).",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "rise",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "arise up"
+          },
+          {
+            "key": "c",
+            "label": "raise"
+          }
+        ]
+      },
+      {
+        "key": "final-14",
+        "stem": "La prueba de inglés de Saber 11 tiene 55 preguntas.",
+        "explanation": "Según la **Guía de orientación** del ICFES.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-15",
+        "stem": "¿Qué evalúa la prueba de inglés? (marca todo)",
+        "explanation": "La prueba es de **selección múltiple**: no evalúa habla.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Gramática y vocabulario en contexto",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Producción oral grabada"
+          },
+          {
+            "key": "c",
+            "label": "Comprensión de lectura",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Uso del lenguaje en conversaciones",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-16",
+        "stem": "Une cada parte de la prueba con lo que evalúa.",
+        "explanation": "Estructura de la **prueba de inglés**.",
+        "difficulty": 5,
+        "competency": "ING-1",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Parte 2",
+            "right": "avisos"
+          },
+          {
+            "key": "p2",
+            "left": "Parte 3",
+            "right": "conversaciones"
+          },
+          {
+            "key": "p3",
+            "left": "Parte 5",
+            "right": "comprensión literal"
+          }
+        ]
+      }
+    ]
+  }
+}

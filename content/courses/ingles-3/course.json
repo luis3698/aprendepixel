@@ -1,0 +1,1056 @@
+{
+  "slug": "ingles-3",
+  "title": "Inglés 3.º: Food, clothes and the week",
+  "summary": "Comida y gustos (I like), ropa y clima, días de la semana, there is / there are y can para habilidades, en inglés para 3.º.",
+  "description": "Un curso para **3.º** que habla en inglés de la **comida** que nos gusta, la **ropa** según el **clima**, los **días de la semana**, lo que hay en un lugar (**there is / there are**) y lo que sabemos hacer (**can**).\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **3.º**. Tiene 41 actividades.",
+  "area": "ingles",
+  "grades": [
+    3
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 79,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [
+    "ingles-2"
+  ],
+  "objectives": [
+    "Expresar gustos con I like / I don’t like.",
+    "Nombrar prendas de vestir y describir el clima.",
+    "Decir los días de la semana.",
+    "Usar there is / there are.",
+    "Expresar habilidades con can / can’t."
+  ],
+  "glossary": [
+    {
+      "term": "I like",
+      "definition": "Me gusta."
+    },
+    {
+      "term": "weather",
+      "definition": "Clima, tiempo atmosférico."
+    },
+    {
+      "term": "there is",
+      "definition": "Hay (singular)."
+    },
+    {
+      "term": "can",
+      "definition": "Poder, saber hacer algo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "food-and-likes",
+      "title": "Comida y gustos",
+      "lessons": [
+        {
+          "key": "food",
+          "title": "Food",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "food-1",
+              "stem": "¿Qué significa **bread**?",
+              "explanation": "**bread** = pan.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Leche"
+                },
+                {
+                  "key": "b",
+                  "label": "Huevos"
+                },
+                {
+                  "key": "c",
+                  "label": "Pan",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "food-2",
+              "stem": "¿Qué significa **milk**?",
+              "explanation": "**milk** = leche.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Leche",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Huevos"
+                },
+                {
+                  "key": "c",
+                  "label": "Pan"
+                }
+              ]
+            },
+            {
+              "key": "food-3",
+              "stem": "¿Qué significa **eggs**?",
+              "explanation": "**eggs** = huevos.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Leche"
+                },
+                {
+                  "key": "b",
+                  "label": "Pan"
+                },
+                {
+                  "key": "c",
+                  "label": "Huevos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "food-4",
+              "stem": "Escribe en inglés la palabra **agua**.",
+              "explanation": "Agua = **water**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "short_text",
+              "accepted": [
+                "water"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "i-like",
+          "title": "I like / I don’t like",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "i-like-1",
+              "stem": "¿Qué significa **I like apples**?",
+              "explanation": "**I like** = me gusta(n).",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Me gustan las manzanas",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "No me gustan las manzanas"
+                },
+                {
+                  "key": "c",
+                  "label": "Tengo manzanas"
+                }
+              ]
+            },
+            {
+              "key": "i-like-2",
+              "stem": "¿Cómo dices \"No me gusta la leche\"?",
+              "explanation": "Negativo: **I don't like**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "I like milk."
+                },
+                {
+                  "key": "b",
+                  "label": "I don't like milk.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "I am milk."
+                }
+              ]
+            },
+            {
+              "key": "i-like-3",
+              "stem": "**Do you like chicken?** — Respuesta afirmativa:",
+              "explanation": "Afirmativo: **Yes, I do.**",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Yes, I am."
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, I do.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No, I don't."
+                }
+              ]
+            },
+            {
+              "key": "i-like-4",
+              "stem": "**don't** es la forma corta de **do not**.",
+              "explanation": "**don't** = do not.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Comida y gustos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "food-and-likes-r1",
+            "stem": "¿Cómo se dice **arroz** en inglés?",
+            "explanation": "Arroz = **rice**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "rice",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "bread"
+              },
+              {
+                "key": "c",
+                "label": "egg"
+              }
+            ]
+          },
+          {
+            "key": "food-and-likes-r2",
+            "stem": "Completa: \"I ___ like broccoli. It's horrible!\"",
+            "explanation": "Negativo: **don't**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "am"
+              },
+              {
+                "key": "b",
+                "label": "do"
+              },
+              {
+                "key": "c",
+                "label": "don't",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "food-and-likes-r3",
+            "stem": "Une cada comida con su significado.",
+            "explanation": "Vocabulario de **comida**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "chicken",
+                "right": "pollo"
+              },
+              {
+                "key": "p2",
+                "left": "banana",
+                "right": "banano"
+              },
+              {
+                "key": "p3",
+                "left": "apple",
+                "right": "manzana"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "clothes-and-weather",
+      "title": "Ropa y clima",
+      "lessons": [
+        {
+          "key": "clothes",
+          "title": "Clothes",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "clothes-1",
+              "stem": "Une cada prenda con su significado.",
+              "explanation": "Vocabulario de **ropa**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "shoes",
+                  "right": "zapatos"
+                },
+                {
+                  "key": "p2",
+                  "left": "hat",
+                  "right": "sombrero"
+                },
+                {
+                  "key": "p3",
+                  "left": "jacket",
+                  "right": "chaqueta"
+                }
+              ]
+            },
+            {
+              "key": "clothes-2",
+              "stem": "¿Qué significa **dress**?",
+              "explanation": "**dress** = vestido.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vestido",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Zapato"
+                },
+                {
+                  "key": "c",
+                  "label": "Camisa"
+                }
+              ]
+            },
+            {
+              "key": "clothes-3",
+              "stem": "¿Qué significa **I am wearing a red hat**?",
+              "explanation": "**wearing** = llevar puesto.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Me gusta el sombrero"
+                },
+                {
+                  "key": "b",
+                  "label": "Tengo puesto un sombrero rojo",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Compro un sombrero"
+                }
+              ]
+            },
+            {
+              "key": "clothes-4",
+              "stem": "¿Cómo se dice **pantalón** en inglés?",
+              "explanation": "Pantalón = **pants**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "pants",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "shirt"
+                },
+                {
+                  "key": "c",
+                  "label": "socks"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "weather",
+          "title": "What's the weather like?",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "weather-1",
+              "stem": "¿Qué significa **It's sunny**?",
+              "explanation": "**sunny** = soleado.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Está soleado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Está lloviendo"
+                },
+                {
+                  "key": "c",
+                  "label": "Hace frío"
+                }
+              ]
+            },
+            {
+              "key": "weather-2",
+              "stem": "Hace mucho frío. ¿Qué te pones?",
+              "explanation": "Con frío: **a jacket** (chaqueta).",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "a jacket",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "a swimsuit"
+                },
+                {
+                  "key": "c",
+                  "label": "sunglasses"
+                }
+              ]
+            },
+            {
+              "key": "weather-3",
+              "stem": "**It's rainy.** ¿Qué necesitas?",
+              "explanation": "Con lluvia: **umbrella** (paraguas).",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "A hat for the sun"
+                },
+                {
+                  "key": "b",
+                  "label": "An umbrella",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "A ball"
+                }
+              ]
+            },
+            {
+              "key": "weather-4",
+              "stem": "**It's cold** significa \"hace calor\".",
+              "explanation": "**cold** = frío; **hot** = calor.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ropa y clima",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "clothes-and-weather-r1",
+            "stem": "¿Qué significa **It's cloudy**?",
+            "explanation": "**cloudy** = nublado.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Está soleado"
+              },
+              {
+                "key": "b",
+                "label": "Está nublado",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Hace viento"
+              }
+            ]
+          },
+          {
+            "key": "clothes-and-weather-r2",
+            "stem": "¿Cómo se dice **zapatos** en inglés?",
+            "explanation": "Zapatos = **shoes**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "socks"
+              },
+              {
+                "key": "b",
+                "label": "shoes",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "shirts"
+              }
+            ]
+          },
+          {
+            "key": "clothes-and-weather-r3",
+            "stem": "En Cartagena hace mucho calor. **It's…**",
+            "explanation": "**hot** = calor.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "snowy"
+              },
+              {
+                "key": "b",
+                "label": "cold"
+              },
+              {
+                "key": "c",
+                "label": "hot",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "week-there-is-can",
+      "title": "La semana, there is y can",
+      "lessons": [
+        {
+          "key": "days-of-the-week",
+          "title": "Days of the week",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "days-of-the-week-1",
+              "stem": "Ordena los días de la semana.",
+              "explanation": "Lunes, martes, miércoles, jueves.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Monday"
+                },
+                {
+                  "key": "i2",
+                  "label": "Tuesday"
+                },
+                {
+                  "key": "i3",
+                  "label": "Wednesday"
+                },
+                {
+                  "key": "i4",
+                  "label": "Thursday"
+                }
+              ]
+            },
+            {
+              "key": "days-of-the-week-2",
+              "stem": "¿Qué día es **Friday**?",
+              "explanation": "**Friday** = viernes.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Viernes",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Lunes"
+                },
+                {
+                  "key": "c",
+                  "label": "Domingo"
+                }
+              ]
+            },
+            {
+              "key": "days-of-the-week-3",
+              "stem": "Completa: \"There ___ two books on the table.\"",
+              "explanation": "Varios libros: **There are**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "is"
+                },
+                {
+                  "key": "b",
+                  "label": "are",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "am"
+                }
+              ]
+            },
+            {
+              "key": "days-of-the-week-4",
+              "stem": "Completa: \"There ___ a dog in the park.\"",
+              "explanation": "Un perro: **There is**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "are"
+                },
+                {
+                  "key": "b",
+                  "label": "is",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "be"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "can-cant",
+          "title": "I can / I can’t",
+          "minutes": 9,
+          "practice": [
+            {
+              "key": "can-cant-1",
+              "stem": "¿Qué significa **I can swim**?",
+              "explanation": "**can** = poder / saber.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sé nadar",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "No sé nadar"
+                },
+                {
+                  "key": "c",
+                  "label": "Me gusta nadar"
+                }
+              ]
+            },
+            {
+              "key": "can-cant-2",
+              "stem": "Un pez no puede caminar. **A fish ___ walk.**",
+              "explanation": "No puede: **can't**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "can't",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "can"
+                },
+                {
+                  "key": "c",
+                  "label": "is"
+                }
+              ]
+            },
+            {
+              "key": "can-cant-3",
+              "stem": "Une cada verbo con su significado.",
+              "explanation": "Verbos de **acción**.",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "jump",
+                  "right": "saltar"
+                },
+                {
+                  "key": "p2",
+                  "left": "sing",
+                  "right": "cantar"
+                },
+                {
+                  "key": "p3",
+                  "left": "run",
+                  "right": "correr"
+                }
+              ]
+            },
+            {
+              "key": "can-cant-4",
+              "stem": "**Can you ride a bike?** — Sí:",
+              "explanation": "Con can se responde **Yes, I can.**",
+              "difficulty": 2,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Yes, I can.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Yes, I am."
+                },
+                {
+                  "key": "c",
+                  "label": "Yes, I do."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La semana, there is y can",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "week-there-is-can-r1",
+            "stem": "¿Qué día viene después de **Saturday**?",
+            "explanation": "Después del sábado: **Sunday**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Monday"
+              },
+              {
+                "key": "b",
+                "label": "Friday"
+              },
+              {
+                "key": "c",
+                "label": "Sunday",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "week-there-is-can-r2",
+            "stem": "Completa: \"There ___ five apples.\"",
+            "explanation": "Plural: **are**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "am"
+              },
+              {
+                "key": "b",
+                "label": "are",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "is"
+              }
+            ]
+          },
+          {
+            "key": "week-there-is-can-r3",
+            "stem": "Un pájaro sabe volar. **A bird ___ fly.**",
+            "explanation": "Sí puede: **can**.",
+            "difficulty": 3,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "can't"
+              },
+              {
+                "key": "b",
+                "label": "don't"
+              },
+              {
+                "key": "c",
+                "label": "can",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 3.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué significa **I don't like fish**?",
+        "explanation": "**don't like** = no me gusta.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Me gusta el pescado"
+          },
+          {
+            "key": "b",
+            "label": "Tengo un pez"
+          },
+          {
+            "key": "c",
+            "label": "No me gusta el pescado",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué significa **eggs**?",
+        "explanation": "**eggs** = huevos.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Uvas"
+          },
+          {
+            "key": "b",
+            "label": "Huevos",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Arroz"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué te pones para el sol en la playa?",
+        "explanation": "Un **hat** (sombrero).",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "a hat",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "boots for snow"
+          },
+          {
+            "key": "c",
+            "label": "a jacket"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué significa **It's windy**?",
+        "explanation": "**windy** = con viento.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Hace calor"
+          },
+          {
+            "key": "b",
+            "label": "Está nublado"
+          },
+          {
+            "key": "c",
+            "label": "Hace viento",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué día es **Wednesday**?",
+        "explanation": "**Wednesday** = miércoles.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Miércoles",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Martes"
+          },
+          {
+            "key": "c",
+            "label": "Jueves"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "Completa: \"There ___ a teacher in the classroom.\"",
+        "explanation": "Uno: **is**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "am"
+          },
+          {
+            "key": "b",
+            "label": "is",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "are"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Completa: \"I ___ swim. I don't know how.\"",
+        "explanation": "No sabe: **can't**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "do"
+          },
+          {
+            "key": "b",
+            "label": "can't",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "can"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Cuáles son prendas de vestir? (marca todas)",
+        "explanation": "Bread y milk son **comida**.",
+        "difficulty": 3,
+        "competency": "ING-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "skirt",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "shirt",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "milk"
+          },
+          {
+            "key": "d",
+            "label": "shoes",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "bread"
+          }
+        ]
+      }
+    ]
+  }
+}

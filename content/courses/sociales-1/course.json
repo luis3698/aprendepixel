@@ -1,0 +1,770 @@
+{
+  "slug": "sociales-1",
+  "title": "Sociales 1.º: Yo, mi familia y mi escuela",
+  "summary": "Quién soy, mi familia, mi escuela, normas de convivencia y mi barrio, para 1.º.",
+  "description": "Un curso para **1.º** que empieza por lo más cercano: **quién soy**, cómo es mi familia, cómo convivo en la escuela y qué hay en mi barrio o vereda. Aprenderás que todos somos distintos y que las normas nos ayudan a vivir juntos.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **1.º**. Tiene 33 actividades.",
+  "area": "sociales",
+  "grades": [
+    1
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-1"
+  ],
+  "prerequisites": [],
+  "objectives": [
+    "Reconocerme como una persona única con derechos.",
+    "Identificar los tipos de familia y sus roles.",
+    "Conocer las personas y espacios de la escuela.",
+    "Seguir normas de convivencia.",
+    "Reconocer lugares de mi barrio o vereda."
+  ],
+  "glossary": [
+    {
+      "term": "familia",
+      "definition": "Grupo de personas que se cuidan y viven unidas por el cariño."
+    },
+    {
+      "term": "norma",
+      "definition": "Regla que nos ayuda a convivir."
+    },
+    {
+      "term": "vereda",
+      "definition": "Parte de un municipio en el campo."
+    }
+  ],
+  "modules": [
+    {
+      "key": "yo-y-mi-familia",
+      "title": "Yo y mi familia",
+      "lessons": [
+        {
+          "key": "quien-soy",
+          "title": "¿Quién soy?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "quien-soy-1",
+              "stem": "Todas las personas son exactamente iguales.",
+              "explanation": "Cada persona es **única**: tiene su nombre, sus gustos y su historia.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "quien-soy-2",
+              "stem": "¿Qué me identifica ante los demás?",
+              "explanation": "El **nombre** nos identifica.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mi nombre",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El color de mi maleta"
+                },
+                {
+                  "key": "c",
+                  "label": "Mi juguete favorito"
+                }
+              ]
+            },
+            {
+              "key": "quien-soy-3",
+              "stem": "¿Cuáles son derechos de los niños y las niñas? (marca todos)",
+              "explanation": "Los niños tienen derecho a **jugar, estudiar y ser cuidados**, no a trabajar.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ser cuidado",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Estudiar",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Trabajar en una fábrica"
+                },
+                {
+                  "key": "d",
+                  "label": "Jugar",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mi-familia",
+          "title": "Mi familia",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "mi-familia-1",
+              "stem": "Todas las familias tienen el mismo número de personas.",
+              "explanation": "Hay familias **grandes y pequeñas**, y todas son valiosas.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": false
+            },
+            {
+              "key": "mi-familia-2",
+              "stem": "¿Qué es lo más importante en una familia?",
+              "explanation": "Lo importante es **el cariño y el cuidado**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tener muchos juguetes"
+                },
+                {
+                  "key": "b",
+                  "label": "Tener una casa grande"
+                },
+                {
+                  "key": "c",
+                  "label": "Cuidarnos y querernos",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "mi-familia-3",
+              "stem": "¿Cómo puedes ayudar en casa?",
+              "explanation": "Todos podemos ayudar con **tareas sencillas**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Dejando todo tirado"
+                },
+                {
+                  "key": "b",
+                  "label": "Gritando"
+                },
+                {
+                  "key": "c",
+                  "label": "Recogiendo mis juguetes",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Yo y mi familia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "yo-y-mi-familia-r1",
+            "stem": "¿Quiénes pueden formar una familia?",
+            "explanation": "Una familia se une por **el cariño y el cuidado**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Solo personas del mismo color"
+              },
+              {
+                "key": "b",
+                "label": "Personas que se cuidan y se quieren",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Solo vecinos"
+              }
+            ]
+          },
+          {
+            "key": "yo-y-mi-familia-r2",
+            "stem": "Tener gustos distintos a los de mis amigos está bien.",
+            "explanation": "Las diferencias **nos hacen especiales**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "yo-y-mi-familia-r3",
+            "stem": "¿Cuál es un deber en casa?",
+            "explanation": "Ayudar es un **deber** de todos.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Ayudar a poner la mesa",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Romper los platos"
+              },
+              {
+                "key": "c",
+                "label": "No hablar con nadie"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "mi-escuela",
+      "title": "Mi escuela",
+      "lessons": [
+        {
+          "key": "personas-de-la-escuela",
+          "title": "Las personas de mi escuela",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "personas-de-la-escuela-1",
+              "stem": "Une cada persona con lo que hace.",
+              "explanation": "Cada persona tiene un trabajo importante.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Profesora",
+                  "right": "enseña"
+                },
+                {
+                  "key": "p2",
+                  "left": "Rector",
+                  "right": "dirige la escuela"
+                },
+                {
+                  "key": "p3",
+                  "left": "Personal de aseo",
+                  "right": "mantiene limpia la escuela"
+                }
+              ]
+            },
+            {
+              "key": "personas-de-la-escuela-2",
+              "stem": "¿Cómo debemos tratar a las personas de la escuela?",
+              "explanation": "Todos merecen **respeto**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Con gritos"
+                },
+                {
+                  "key": "b",
+                  "label": "Con respeto",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ignorándolas"
+                }
+              ]
+            },
+            {
+              "key": "personas-de-la-escuela-3",
+              "stem": "Los compañeros de clase también son parte de la escuela.",
+              "explanation": "Los **compañeros** aprenden y juegan contigo.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "normas-de-convivencia",
+          "title": "Normas para convivir",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "normas-de-convivencia-1",
+              "stem": "Quieres decir algo en clase. ¿Qué haces?",
+              "explanation": "Levantar la mano permite que **todos** podamos hablar.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Levanto la mano",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Interrumpo a la profesora"
+                },
+                {
+                  "key": "c",
+                  "label": "Grito fuerte"
+                }
+              ]
+            },
+            {
+              "key": "normas-de-convivencia-2",
+              "stem": "Un compañero tomó tu lápiz sin permiso. ¿Qué es lo mejor?",
+              "explanation": "Los problemas se resuelven **hablando**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Hablar con él con calma",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Romper su cuaderno"
+                },
+                {
+                  "key": "c",
+                  "label": "Pegarle"
+                }
+              ]
+            },
+            {
+              "key": "normas-de-convivencia-3",
+              "stem": "Las normas ayudan a que todos convivamos mejor.",
+              "explanation": "Esa es su **razón de ser**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mi escuela",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "mi-escuela-r1",
+            "stem": "¿Quién dirige la escuela?",
+            "explanation": "El **rector** dirige la escuela.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un estudiante"
+              },
+              {
+                "key": "b",
+                "label": "El vigilante"
+              },
+              {
+                "key": "c",
+                "label": "El rector o la rectora",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "mi-escuela-r2",
+            "stem": "¿Cuál es una norma del salón?",
+            "explanation": "Escuchar es una norma de **respeto**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Escuchar cuando otro habla",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Correr por las mesas"
+              },
+              {
+                "key": "c",
+                "label": "Hablar todos a la vez"
+              }
+            ]
+          },
+          {
+            "key": "mi-escuela-r3",
+            "stem": "Si alguien me molesta, puedo pegarle.",
+            "explanation": "Los problemas se resuelven **hablando** o pidiendo ayuda a un adulto.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "mi-barrio-o-vereda",
+      "title": "Mi barrio o mi vereda",
+      "lessons": [
+        {
+          "key": "lugares-de-mi-barrio",
+          "title": "Lugares de mi barrio",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "lugares-de-mi-barrio-1",
+              "stem": "Une cada lugar con para qué sirve.",
+              "explanation": "Cada lugar presta un **servicio** a la comunidad.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Puesto de salud",
+                  "right": "curarnos"
+                },
+                {
+                  "key": "p2",
+                  "left": "Parque",
+                  "right": "jugar"
+                },
+                {
+                  "key": "p3",
+                  "left": "Tienda",
+                  "right": "comprar alimentos"
+                }
+              ]
+            },
+            {
+              "key": "lugares-de-mi-barrio-2",
+              "stem": "¿Dónde hay más fincas y potreros?",
+              "explanation": "Las fincas están en el **campo**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En un centro comercial"
+                },
+                {
+                  "key": "b",
+                  "label": "En el centro de la ciudad"
+                },
+                {
+                  "key": "c",
+                  "label": "En el campo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "lugares-de-mi-barrio-3",
+              "stem": "El parque es un lugar que todos debemos cuidar.",
+              "explanation": "Los lugares **públicos** son de todos.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "cuidar-lo-publico",
+          "title": "Cuidamos lo de todos",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "cuidar-lo-publico-1",
+              "stem": "Ordena lo que debes hacer con un empaque vacío en el parque.",
+              "explanation": "Así mantenemos **limpio** el parque.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Guardarlo"
+                },
+                {
+                  "key": "i2",
+                  "label": "Buscar una caneca"
+                },
+                {
+                  "key": "i3",
+                  "label": "Botarlo en la caneca"
+                }
+              ]
+            },
+            {
+              "key": "cuidar-lo-publico-2",
+              "stem": "¿Cuál acción cuida lo público?",
+              "explanation": "Botar la basura en la caneca **cuida** lo de todos.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Botar la basura en la caneca",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Rayar las paredes"
+                },
+                {
+                  "key": "c",
+                  "label": "Arrancar las flores del parque"
+                }
+              ]
+            },
+            {
+              "key": "cuidar-lo-publico-3",
+              "stem": "¿De quién son los parques y las calles?",
+              "explanation": "Los lugares públicos son **de todos**.",
+              "difficulty": 1,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "De nadie"
+                },
+                {
+                  "key": "b",
+                  "label": "Solo del alcalde"
+                },
+                {
+                  "key": "c",
+                  "label": "De todos",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mi barrio o mi vereda",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "mi-barrio-o-vereda-r1",
+            "stem": "¿Para qué sirve el puesto de salud?",
+            "explanation": "Allí nos **curan**.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Para jugar fútbol"
+              },
+              {
+                "key": "b",
+                "label": "Para comprar ropa"
+              },
+              {
+                "key": "c",
+                "label": "Para atender a los enfermos",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "mi-barrio-o-vereda-r2",
+            "stem": "Rayar las paredes de la escuela está bien.",
+            "explanation": "Debemos **cuidar** lo que es de todos.",
+            "difficulty": 1,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "mi-barrio-o-vereda-r3",
+            "stem": "¿Cómo se llaman las partes de un municipio en el campo?",
+            "explanation": "En el campo hay **veredas**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Veredas",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Barrios"
+              },
+              {
+                "key": "c",
+                "label": "Edificios"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 1.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué hace única a cada persona?",
+        "explanation": "Cada persona es **única**.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Su ropa"
+          },
+          {
+            "key": "b",
+            "label": "Su maleta"
+          },
+          {
+            "key": "c",
+            "label": "Su nombre, sus gustos y su historia",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué une a una familia?",
+        "explanation": "La familia se une por **el cariño**.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El dinero"
+          },
+          {
+            "key": "b",
+            "label": "El cariño y el cuidado",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "El tamaño de la casa"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué haces si quieres hablar en clase?",
+        "explanation": "Levantar la mano es una **norma**.",
+        "difficulty": 1,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Levantar la mano",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Interrumpir"
+          },
+          {
+            "key": "c",
+            "label": "Gritar"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Quién enseña en la escuela?",
+        "explanation": "El **profesor** enseña.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El rector"
+          },
+          {
+            "key": "b",
+            "label": "El vigilante"
+          },
+          {
+            "key": "c",
+            "label": "El profesor o la profesora",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Los lugares públicos, como el parque, son de todos.",
+        "explanation": "Por eso todos los **cuidamos**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Dónde compramos los alimentos?",
+        "explanation": "En la **tienda** o la **plaza de mercado**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "En la escuela"
+          },
+          {
+            "key": "b",
+            "label": "En la tienda o la plaza de mercado",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "En el puesto de salud"
+          }
+        ]
+      }
+    ]
+  }
+}

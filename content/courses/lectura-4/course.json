@@ -1,0 +1,1182 @@
+{
+  "slug": "lectura-4",
+  "title": "Lectura 4.º: Mitos, leyendas y textos que explican",
+  "summary": "Mitos y leyendas colombianas, textos expositivos, idea principal y secundaria, conectores, acentuación y tablas para 4.º.",
+  "description": "Un curso para **4.º** que recorre relatos de la tradición oral colombiana, lee textos que **explican** un tema, encuentra la idea principal de cada párrafo, usa conectores y aplica las reglas de acentuación.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **4.º**. Tiene 50 actividades.",
+  "area": "lectura",
+  "grades": [
+    4
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-2"
+  ],
+  "prerequisites": [
+    "lectura-3"
+  ],
+  "objectives": [
+    "Diferenciar mito y leyenda y reconocer relatos colombianos.",
+    "Identificar la idea principal y las secundarias de un texto expositivo.",
+    "Usar conectores para unir ideas.",
+    "Clasificar palabras en agudas, graves y esdrújulas.",
+    "Leer información en tablas."
+  ],
+  "glossary": [
+    {
+      "term": "leyenda",
+      "definition": "Relato tradicional que mezcla hechos y lugares reales con elementos fantásticos."
+    },
+    {
+      "term": "mito",
+      "definition": "Relato tradicional que explica el origen del mundo o de la naturaleza con dioses o seres sobrenaturales."
+    },
+    {
+      "term": "idea principal",
+      "definition": "Lo más importante que dice un texto o un párrafo."
+    },
+    {
+      "term": "conector",
+      "definition": "Palabra que une ideas: además, pero, porque, por eso."
+    }
+  ],
+  "modules": [
+    {
+      "key": "tradicion-oral",
+      "title": "Mitos y leyendas",
+      "lessons": [
+        {
+          "key": "leyendas-colombianas",
+          "title": "Leyendas de Colombia",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "leyendas-colombianas-1",
+              "stem": "> **La leyenda de la Madremonte**\n>\n> En las montañas de Antioquia y del Eje Cafetero, los abuelos cuentan que en lo profundo del bosque vive la Madremonte, una mujer cubierta de musgo y hojas, con un sombrero de ramas que le tapa la cara. Dicen que protege los ríos y los árboles. Cuando alguien tala sin necesidad, ensucia las quebradas o caza por diversión, la Madremonte desata tormentas y hace que el culpable se pierda en el monte. Por eso, los campesinos de antes pedían permiso al bosque antes de entrar.\n\n¿Qué protege la Madremonte?",
+              "explanation": "El texto dice que **protege los ríos y los árboles**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los ríos y los árboles",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Los animales de la casa"
+                },
+                {
+                  "key": "c",
+                  "label": "Las ciudades"
+                }
+              ]
+            },
+            {
+              "key": "leyendas-colombianas-2",
+              "stem": "> **La leyenda de la Madremonte**\n>\n> En las montañas de Antioquia y del Eje Cafetero, los abuelos cuentan que en lo profundo del bosque vive la Madremonte, una mujer cubierta de musgo y hojas, con un sombrero de ramas que le tapa la cara. Dicen que protege los ríos y los árboles. Cuando alguien tala sin necesidad, ensucia las quebradas o caza por diversión, la Madremonte desata tormentas y hace que el culpable se pierda en el monte. Por eso, los campesinos de antes pedían permiso al bosque antes de entrar.\n\n¿Qué enseñanza transmite esta leyenda?",
+              "explanation": "Castiga a quien daña el bosque: enseña a **cuidar la naturaleza**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las tormentas son buenas."
+                },
+                {
+                  "key": "b",
+                  "label": "Hay que respetar y cuidar la naturaleza.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Hay que cazar en el bosque."
+                }
+              ]
+            },
+            {
+              "key": "leyendas-colombianas-3",
+              "stem": "> **La leyenda de la Madremonte**\n>\n> En las montañas de Antioquia y del Eje Cafetero, los abuelos cuentan que en lo profundo del bosque vive la Madremonte, una mujer cubierta de musgo y hojas, con un sombrero de ramas que le tapa la cara. Dicen que protege los ríos y los árboles. Cuando alguien tala sin necesidad, ensucia las quebradas o caza por diversión, la Madremonte desata tormentas y hace que el culpable se pierda en el monte. Por eso, los campesinos de antes pedían permiso al bosque antes de entrar.\n\nLa leyenda menciona lugares reales de Colombia.",
+              "explanation": "Habla de las montañas de **Antioquia y del Eje Cafetero**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "mito-y-leyenda",
+          "title": "Mito o leyenda",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "mito-y-leyenda-1",
+              "stem": "Un relato muisca cuenta que Bachué salió de una laguna para poblar la Tierra. ¿Qué tipo de relato es?",
+              "explanation": "Explica el **origen** de las personas con un ser sobrenatural: es un **mito**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Receta"
+                },
+                {
+                  "key": "b",
+                  "label": "Mito",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Noticia"
+                }
+              ]
+            },
+            {
+              "key": "mito-y-leyenda-2",
+              "stem": "¿Qué tienen en común el mito y la leyenda?",
+              "explanation": "Los dos se transmiten **de boca en boca** en una cultura.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ambos son relatos de la tradición oral.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ambos dan instrucciones."
+                },
+                {
+                  "key": "c",
+                  "label": "Ambos son textos científicos."
+                }
+              ]
+            },
+            {
+              "key": "mito-y-leyenda-3",
+              "stem": "Une cada relato con su tipo.",
+              "explanation": "El **mito** explica orígenes; la **leyenda** ocurre en lugares conocidos.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Explica cómo se creó el Sol",
+                  "right": "mito"
+                },
+                {
+                  "key": "p2",
+                  "left": "Un espanto en un camino de Boyacá",
+                  "right": "leyenda"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mitos y leyendas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "tradicion-oral-r1",
+            "stem": "¿Cuál de estos personajes pertenece a una leyenda colombiana?",
+            "explanation": "La **Patasola** es un personaje de las leyendas del campo colombiano.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Pinocho"
+              },
+              {
+                "key": "b",
+                "label": "Caperucita Roja"
+              },
+              {
+                "key": "c",
+                "label": "La Patasola",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "tradicion-oral-r2",
+            "stem": "Un relato explica por qué existe el arcoíris con dioses que pelean. ¿Qué es?",
+            "explanation": "Explica un **origen** con dioses: es un **mito**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Una noticia"
+              },
+              {
+                "key": "b",
+                "label": "Una leyenda"
+              },
+              {
+                "key": "c",
+                "label": "Un mito",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "tradicion-oral-r3",
+            "stem": "Las leyendas se transmiten de generación en generación.",
+            "explanation": "Son parte de la **tradición oral**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "tradicion-oral-r4",
+            "stem": "> **La leyenda de la Madremonte**\n>\n> En las montañas de Antioquia y del Eje Cafetero, los abuelos cuentan que en lo profundo del bosque vive la Madremonte, una mujer cubierta de musgo y hojas, con un sombrero de ramas que le tapa la cara. Dicen que protege los ríos y los árboles. Cuando alguien tala sin necesidad, ensucia las quebradas o caza por diversión, la Madremonte desata tormentas y hace que el culpable se pierda en el monte. Por eso, los campesinos de antes pedían permiso al bosque antes de entrar.\n\n¿Qué hacían los campesinos antes de entrar al bosque?",
+            "explanation": "El texto dice que **pedían permiso al bosque**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Encendían fuego"
+              },
+              {
+                "key": "b",
+                "label": "Pedían permiso",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Cantaban"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-expositivos",
+      "title": "Textos que explican",
+      "lessons": [
+        {
+          "key": "idea-principal",
+          "title": "La idea principal",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "idea-principal-1",
+              "stem": "> **Los colibríes**\n>\n> Los colibríes son las aves más pequeñas del mundo. Colombia es uno de los países con más especies: se han registrado más de 160.\n>\n> Para mantenerse en el aire, baten sus alas muy rápido: algunas especies llegan a 80 aleteos por segundo. Además, son las únicas aves que pueden volar hacia atrás.\n>\n> Se alimentan sobre todo del néctar de las flores. Al pasar de flor en flor, llevan el polen de una a otra, por lo que ayudan a que las plantas se reproduzcan.\n\n¿Cuál es el tema del texto?",
+              "explanation": "Todo el texto habla de **los colibríes**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los aviones"
+                },
+                {
+                  "key": "b",
+                  "label": "Las flores"
+                },
+                {
+                  "key": "c",
+                  "label": "Los colibríes",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "idea-principal-2",
+              "stem": "> **Los colibríes**\n>\n> Los colibríes son las aves más pequeñas del mundo. Colombia es uno de los países con más especies: se han registrado más de 160.\n>\n> Para mantenerse en el aire, baten sus alas muy rápido: algunas especies llegan a 80 aleteos por segundo. Además, son las únicas aves que pueden volar hacia atrás.\n>\n> Se alimentan sobre todo del néctar de las flores. Al pasar de flor en flor, llevan el polen de una a otra, por lo que ayudan a que las plantas se reproduzcan.\n\n¿Cuál es la idea principal del tercer párrafo?",
+              "explanation": "El tercer párrafo trata de su **alimentación y su papel con el polen**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los colibríes vuelan hacia atrás."
+                },
+                {
+                  "key": "b",
+                  "label": "Los colibríes se alimentan de néctar y ayudan a las plantas.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Colombia tiene 160 especies."
+                }
+              ]
+            },
+            {
+              "key": "idea-principal-3",
+              "stem": "> **Los colibríes**\n>\n> Los colibríes son las aves más pequeñas del mundo. Colombia es uno de los países con más especies: se han registrado más de 160.\n>\n> Para mantenerse en el aire, baten sus alas muy rápido: algunas especies llegan a 80 aleteos por segundo. Además, son las únicas aves que pueden volar hacia atrás.\n>\n> Se alimentan sobre todo del néctar de las flores. Al pasar de flor en flor, llevan el polen de una a otra, por lo que ayudan a que las plantas se reproduzcan.\n\nEl texto cuenta una historia con personajes inventados.",
+              "explanation": "Es un texto **expositivo**: explica datos reales.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "conectores",
+          "title": "Conectores",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "conectores-1",
+              "stem": "Completa: \"Quería salir a jugar, ___ estaba lloviendo.\"",
+              "explanation": "**Pero** une dos ideas opuestas.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "además"
+                },
+                {
+                  "key": "b",
+                  "label": "pero",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "por eso"
+                }
+              ]
+            },
+            {
+              "key": "conectores-2",
+              "stem": "Completa: \"Estudié mucho; ___ me fue bien en la prueba.\"",
+              "explanation": "**Por eso** muestra la consecuencia.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "pero"
+                },
+                {
+                  "key": "b",
+                  "label": "aunque"
+                },
+                {
+                  "key": "c",
+                  "label": "por eso",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "conectores-3",
+              "stem": "Une cada conector con su uso.",
+              "explanation": "Cada conector expresa una relación distinta.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "además",
+                  "right": "sumar ideas"
+                },
+                {
+                  "key": "p2",
+                  "left": "porque",
+                  "right": "explicar la causa"
+                },
+                {
+                  "key": "p3",
+                  "left": "sin embargo",
+                  "right": "oponer ideas"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Textos que explican",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-expositivos-r1",
+            "stem": "> **Los colibríes**\n>\n> Los colibríes son las aves más pequeñas del mundo. Colombia es uno de los países con más especies: se han registrado más de 160.\n>\n> Para mantenerse en el aire, baten sus alas muy rápido: algunas especies llegan a 80 aleteos por segundo. Además, son las únicas aves que pueden volar hacia atrás.\n>\n> Se alimentan sobre todo del néctar de las flores. Al pasar de flor en flor, llevan el polen de una a otra, por lo que ayudan a que las plantas se reproduzcan.\n\n¿Qué dato del texto es verdadero?",
+            "explanation": "El texto dice que son **las únicas aves que vuelan hacia atrás**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Son las aves más grandes."
+              },
+              {
+                "key": "b",
+                "label": "Comen solo insectos."
+              },
+              {
+                "key": "c",
+                "label": "Pueden volar hacia atrás.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "textos-expositivos-r2",
+            "stem": "¿Qué conector expresa una causa?",
+            "explanation": "**Porque** explica la causa.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "además"
+              },
+              {
+                "key": "b",
+                "label": "porque",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "pero"
+              }
+            ]
+          },
+          {
+            "key": "textos-expositivos-r3",
+            "stem": "¿Qué tipo de texto explica un tema con datos reales?",
+            "explanation": "El texto **expositivo** explica.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Expositivo",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Poético"
+              },
+              {
+                "key": "c",
+                "label": "Narrativo"
+              }
+            ]
+          },
+          {
+            "key": "textos-expositivos-r4",
+            "stem": "Cada párrafo de un texto suele tener una idea principal.",
+            "explanation": "Sí: cada párrafo desarrolla una **idea principal**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "acentuacion",
+      "title": "Acentuación",
+      "lessons": [
+        {
+          "key": "silaba-tonica",
+          "title": "La sílaba tónica",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "silaba-tonica-1",
+              "stem": "¿Qué tipo de palabra es **camión**?",
+              "explanation": "Ca-**mión**: la fuerza está en la última sílaba → **aguda**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Grave"
+                },
+                {
+                  "key": "b",
+                  "label": "Aguda",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Esdrújula"
+                }
+              ]
+            },
+            {
+              "key": "silaba-tonica-2",
+              "stem": "¿Qué tipo de palabra es **pájaro**?",
+              "explanation": "**Pá**-ja-ro: antepenúltima sílaba → **esdrújula**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aguda"
+                },
+                {
+                  "key": "b",
+                  "label": "Grave"
+                },
+                {
+                  "key": "c",
+                  "label": "Esdrújula",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "silaba-tonica-3",
+              "stem": "¿Qué tipo de palabra es **mesa**?",
+              "explanation": "**Me**-sa: penúltima sílaba → **grave**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aguda"
+                },
+                {
+                  "key": "b",
+                  "label": "Esdrújula"
+                },
+                {
+                  "key": "c",
+                  "label": "Grave",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reglas-de-tilde",
+          "title": "¿Cuándo lleva tilde?",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "reglas-de-tilde-1",
+              "stem": "¿Cuál palabra está bien escrita?",
+              "explanation": "Es grave y termina en **l**: lleva tilde → **árbol**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "arbol"
+                },
+                {
+                  "key": "b",
+                  "label": "árbol",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "arból"
+                }
+              ]
+            },
+            {
+              "key": "reglas-de-tilde-2",
+              "stem": "¿Cuáles palabras deben llevar tilde? (marca todas)",
+              "explanation": "**Música** es esdrújula (siempre tilde) y **canción** es aguda terminada en n.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "música",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "pared"
+                },
+                {
+                  "key": "c",
+                  "label": "casa"
+                },
+                {
+                  "key": "d",
+                  "label": "canción",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "reglas-de-tilde-3",
+              "stem": "Todas las palabras esdrújulas llevan tilde.",
+              "explanation": "Las **esdrújulas siempre** llevan tilde.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Acentuación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "acentuacion-r1",
+            "stem": "¿Por qué **sofá** lleva tilde?",
+            "explanation": "So-**fá** es aguda terminada en vocal.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Es grave y termina en a."
+              },
+              {
+                "key": "b",
+                "label": "Es aguda y termina en vocal.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Es esdrújula."
+              }
+            ]
+          },
+          {
+            "key": "acentuacion-r2",
+            "stem": "¿Cuál palabra es grave sin tilde?",
+            "explanation": "**Jo**-ven es grave y termina en **n**: no lleva tilde.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "camión"
+              },
+              {
+                "key": "b",
+                "label": "joven",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "lápiz"
+              }
+            ]
+          },
+          {
+            "key": "acentuacion-r3",
+            "stem": "¿Qué tipo de palabra es **brújula**?",
+            "explanation": "**Brú**-ju-la: esdrújula.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Esdrújula",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Aguda"
+              },
+              {
+                "key": "c",
+                "label": "Grave"
+              }
+            ]
+          },
+          {
+            "key": "acentuacion-r4",
+            "stem": "La palabra \"reloj\" lleva tilde porque es aguda.",
+            "explanation": "Es aguda, pero termina en **j** (no en n, s o vocal): no lleva tilde.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-discontinuos",
+      "title": "Tablas y textos con datos",
+      "lessons": [
+        {
+          "key": "leer-tablas",
+          "title": "Leer una tabla",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "leer-tablas-1",
+              "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\n¿Qué deporte prefieren menos estudiantes?",
+              "explanation": "**Natación** tiene el número más bajo: 4.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Baloncesto"
+                },
+                {
+                  "key": "b",
+                  "label": "Patinaje"
+                },
+                {
+                  "key": "c",
+                  "label": "Natación",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "leer-tablas-2",
+              "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\n¿Cuántos estudiantes más prefieren fútbol que patinaje?",
+              "explanation": "14 − 8 = **6**.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "14"
+                },
+                {
+                  "key": "b",
+                  "label": "6",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "8"
+                }
+              ]
+            },
+            {
+              "key": "leer-tablas-3",
+              "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\nEl baloncesto es el segundo deporte más votado.",
+              "explanation": "El segundo es **patinaje** (8); el baloncesto tiene 6.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "integrar-texto-y-datos",
+          "title": "Texto y datos juntos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "integrar-texto-y-datos-1",
+              "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\nUn estudiante concluye: \"Al curso le gustan más los deportes de balón\". ¿Por qué tiene sentido?",
+              "explanation": "Fútbol (14) + baloncesto (6) = **20**, más de la mitad de 32.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque la natación es en piscina."
+                },
+                {
+                  "key": "b",
+                  "label": "Fútbol y baloncesto suman 20 de 32 votos.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Porque el patinaje tiene 8 votos."
+                }
+              ]
+            },
+            {
+              "key": "integrar-texto-y-datos-2",
+              "stem": "¿Qué debes mirar primero en una tabla?",
+              "explanation": "Los **títulos** dicen qué significa cada dato.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El color"
+                },
+                {
+                  "key": "b",
+                  "label": "El último número"
+                },
+                {
+                  "key": "c",
+                  "label": "Los títulos de las columnas",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "integrar-texto-y-datos-3",
+              "stem": "Una infografía combina texto, imágenes y datos.",
+              "explanation": "La **infografía** integra varios tipos de información.",
+              "difficulty": 2,
+              "competency": "LC-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Tablas y textos con datos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-discontinuos-r1",
+            "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\n¿Cuántos estudiantes respondieron en total?",
+            "explanation": "14 + 6 + 8 + 4 = **32**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "28"
+              },
+              {
+                "key": "b",
+                "label": "32",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "14"
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r2",
+            "stem": "¿Cómo se llama un texto que combina imágenes, datos y textos cortos para explicar un tema?",
+            "explanation": "Es una **infografía**.",
+            "difficulty": 2,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Poema"
+              },
+              {
+                "key": "b",
+                "label": "Infografía",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Fábula"
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r3",
+            "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\nMás de la mitad del curso prefiere el fútbol.",
+            "explanation": "14 de 32 es **menos de la mitad** (la mitad sería 16).",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "textos-discontinuos-r4",
+            "stem": "Al leer un gráfico, ¿qué conclusión es válida?",
+            "explanation": "Una conclusión válida **se apoya en los datos**.",
+            "difficulty": 3,
+            "competency": "LC-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La que más me gusta."
+              },
+              {
+                "key": "b",
+                "label": "Cualquiera, si suena bien."
+              },
+              {
+                "key": "c",
+                "label": "La que se apoya en los datos que muestra.",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 4.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué tipo de relato explica el origen del mundo con dioses?",
+        "explanation": "Eso es un **mito**.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Noticia"
+          },
+          {
+            "key": "b",
+            "label": "Instructivo"
+          },
+          {
+            "key": "c",
+            "label": "Mito",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> **La leyenda de la Madremonte**\n>\n> En las montañas de Antioquia y del Eje Cafetero, los abuelos cuentan que en lo profundo del bosque vive la Madremonte, una mujer cubierta de musgo y hojas, con un sombrero de ramas que le tapa la cara. Dicen que protege los ríos y los árboles. Cuando alguien tala sin necesidad, ensucia las quebradas o caza por diversión, la Madremonte desata tormentas y hace que el culpable se pierda en el monte. Por eso, los campesinos de antes pedían permiso al bosque antes de entrar.\n\n¿Cómo describe el texto a la Madremonte?",
+        "explanation": "Es una mujer **cubierta de musgo y hojas**.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Con alas de colibrí"
+          },
+          {
+            "key": "b",
+            "label": "Cubierta de musgo y hojas",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Vestida de blanco"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> **Los colibríes**\n>\n> Los colibríes son las aves más pequeñas del mundo. Colombia es uno de los países con más especies: se han registrado más de 160.\n>\n> Para mantenerse en el aire, baten sus alas muy rápido: algunas especies llegan a 80 aleteos por segundo. Además, son las únicas aves que pueden volar hacia atrás.\n>\n> Se alimentan sobre todo del néctar de las flores. Al pasar de flor en flor, llevan el polen de una a otra, por lo que ayudan a que las plantas se reproduzcan.\n\n¿Por qué los colibríes ayudan a las plantas?",
+        "explanation": "Al pasar de flor en flor **llevan el polen**.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque llevan el polen de flor en flor.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Porque vuelan hacia atrás."
+          },
+          {
+            "key": "c",
+            "label": "Porque comen insectos."
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> **Los colibríes**\n>\n> Los colibríes son las aves más pequeñas del mundo. Colombia es uno de los países con más especies: se han registrado más de 160.\n>\n> Para mantenerse en el aire, baten sus alas muy rápido: algunas especies llegan a 80 aleteos por segundo. Además, son las únicas aves que pueden volar hacia atrás.\n>\n> Se alimentan sobre todo del néctar de las flores. Al pasar de flor en flor, llevan el polen de una a otra, por lo que ayudan a que las plantas se reproduzcan.\n\n¿Cuántas especies de colibrí se han registrado en Colombia?",
+        "explanation": "Más de **160** especies.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "16"
+          },
+          {
+            "key": "b",
+            "label": "80"
+          },
+          {
+            "key": "c",
+            "label": "Más de 160",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "Completa: \"Me gusta leer; ___, voy a la biblioteca cada semana.\"",
+        "explanation": "**Por eso** introduce una consecuencia.",
+        "difficulty": 2,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "por eso",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "pero"
+          },
+          {
+            "key": "c",
+            "label": "aunque"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuál palabra es esdrújula?",
+        "explanation": "**Mé**-di-co: esdrújula.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "papel"
+          },
+          {
+            "key": "b",
+            "label": "médico",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "mesa"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Cuáles palabras están bien escritas? (marca todas)",
+        "explanation": "**Lápiz** (grave terminada en z) y **café** (aguda terminada en vocal). Árbol y música necesitan tilde.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "musica"
+          },
+          {
+            "key": "b",
+            "label": "arbol"
+          },
+          {
+            "key": "c",
+            "label": "lápiz",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "café",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "| Deporte favorito | Estudiantes |\n|---|---|\n| Fútbol | 14 |\n| Baloncesto | 6 |\n| Patinaje | 8 |\n| Natación | 4 |\n\nSi 4 estudiantes cambian de natación a baloncesto, ¿cuántos preferirían baloncesto?",
+        "explanation": "6 + 4 = **10**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "10",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "8"
+          },
+          {
+            "key": "c",
+            "label": "6"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Las leyendas solo cuentan hechos que de verdad pasaron.",
+        "explanation": "Las leyendas mezclan lugares reales con **elementos fantásticos**.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "true_false",
+        "answer": false
+      },
+      {
+        "key": "final-10",
+        "stem": "Ordena los pasos para leer una tabla.",
+        "explanation": "Primero el contexto, luego los datos y al final la conclusión.",
+        "difficulty": 3,
+        "competency": "LC-2",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Leer el título"
+          },
+          {
+            "key": "i2",
+            "label": "Leer los títulos de las columnas"
+          },
+          {
+            "key": "i3",
+            "label": "Buscar la fila del dato"
+          },
+          {
+            "key": "i4",
+            "label": "Sacar una conclusión"
+          }
+        ]
+      }
+    ]
+  }
+}

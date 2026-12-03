@@ -1,0 +1,3104 @@
+{
+ "key": "simulacro-saber11-sesion-2",
+ "type": "mock_exam",
+ "title": "Simulacro completo Saber 11 · Sesión 2",
+ "description": "**Segunda sesión** del simulacro completo, con la estructura del examen real: **134 preguntas en 4 h 30 min** — Matemáticas (25), Sociales y Ciudadanas (25), Ciencias Naturales (29) e Inglés (55). Junto con la primera sesión suma las 254 preguntas del examen.\n\n**Importante:** es un simulacro de práctica creado por AprendePixel. No usa preguntas del ICFES, no usa su escala de puntaje y **no predice tu resultado oficial**. Al terminar verás tus aciertos por competencia y la explicación de cada pregunta.",
+ "minGrade": 10,
+ "maxGrade": 11,
+ "timeLimitSeconds": 16200,
+ "passingScorePct": 0,
+ "questions": [
+  {
+   "key": "mtb-arg-01",
+   "stem": "Un estudiante dice: \"Como el precio subió 50 % y luego bajó 50 %, volvió al precio original\". ¿Es correcto?",
+   "explanation": "1,5 × 0,5 = **0,75**.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Sí, porque 50 − 50 = 0"
+    },
+    {
+     "key": "b",
+     "label": "Sí, volvió al original"
+    },
+    {
+     "key": "c",
+     "label": "No, quedó más caro"
+    },
+    {
+     "key": "d",
+     "label": "No, quedó en el 75 % del original",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-arg-02",
+   "stem": "Se lanza una moneda 5 veces y sale cara todas las veces. Alguien afirma: \"La próxima vez seguro saldrá sello\". ¿Qué se puede decir?",
+   "explanation": "Es la **falacia del jugador**.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Es verdadero"
+    },
+    {
+     "key": "b",
+     "label": "La moneda dejó de ser justa"
+    },
+    {
+     "key": "c",
+     "label": "La probabilidad de sello ahora es 5/6"
+    },
+    {
+     "key": "d",
+     "label": "Es falso: cada lanzamiento es independiente y la probabilidad sigue siendo 1/2",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-arg-03",
+   "stem": "Un mapa a escala 1:100.000 muestra dos pueblos separados 6 cm. Un estudiante dice que la distancia real es 60 km. ¿Es correcto?",
+   "explanation": "6 cm × 100.000 = 600.000 cm = **6 km**.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No, es 6 km",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "No, es 600 m"
+    },
+    {
+     "key": "c",
+     "label": "Sí, es 60 km"
+    },
+    {
+     "key": "d",
+     "label": "No, es 0,6 km"
+    }
+   ]
+  },
+  {
+   "key": "mtb-arg-04",
+   "stem": "Si a + b = 10 y a − b = 4, entonces a = 7.",
+   "explanation": "Sumando: 2a = 14 → **a = 7**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "true_false",
+   "answer": true
+  },
+  {
+   "key": "mtb-gen-01",
+   "stem": "¿Cuál es la pendiente de la recta que pasa por (−5, −1) y (−2, 11)?",
+   "explanation": "m = (y₂ − y₁)/(x₂ − x₁) = (11 − -1)/(-2 − -5) = **4**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "numeric",
+   "value": 4,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-02",
+   "stem": "¿Cuál es el radio de la circunferencia (x − 6)² + (y + 4)² = 49?",
+   "explanation": "La ecuación (x − h)² + (y − k)² = r² tiene r² = 49, así que **r = 7** y el centro es (6, -4).",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "numeric",
+   "value": 7,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-03",
+   "stem": "¿Cuál es el rango de estos puntajes? 25, 88, 44, 71, 79, 22",
+   "explanation": "Rango = mayor − menor = 88 − 22 = **66**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "numeric",
+   "value": 66,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-04",
+   "stem": "Halla la mediana de: 21, 14, 8, 27, 18",
+   "explanation": "Ordenados: 8, 14, 18, 21, 27. El dato central es **18**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "numeric",
+   "value": 18,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-05",
+   "stem": "En una encuesta a 20 estudiantes, 9 prefieren el fútbol. ¿Qué porcentaje es?",
+   "explanation": "Frecuencia relativa = 9/20 = 0,45 → **45 %**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "numeric",
+   "value": 45,
+   "tolerance": 0.01,
+   "unit": "%"
+  },
+  {
+   "key": "mtb-gen-06",
+   "stem": "¿Cuántos radianes son 180°?",
+   "explanation": "rad = grados × π/180 = 180π/180 = **π**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "π",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "1π"
+    },
+    {
+     "key": "c",
+     "label": "π/180"
+    },
+    {
+     "key": "d",
+     "label": "180π"
+    }
+   ]
+  },
+  {
+   "key": "mtb-gen-07",
+   "stem": "¿Cuál número es mayor: 2,58 o 5,4?",
+   "explanation": "Compara cifra a cifra: 2,58 y 5,40. Mayor: **5,4**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "2,58"
+    },
+    {
+     "key": "b",
+     "label": "Son iguales"
+    },
+    {
+     "key": "c",
+     "label": "5,4",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "mtb-gen-08",
+   "stem": "La biblioteca prestó 6 libros el jueves. Construye esa barra en la gráfica.",
+   "explanation": "La barra del jueves debe llegar hasta **6**.",
+   "difficulty": 3,
+   "competency": "MAT-1",
+   "widget": {
+    "kind": "bar_chart",
+    "title": "Libros prestados",
+    "unit": "libros",
+    "max": 10,
+    "step": 1,
+    "bars": [
+     {
+      "label": "Lunes",
+      "value": 4
+     },
+     {
+      "label": "Martes",
+      "value": 4
+     },
+     {
+      "label": "Miércoles",
+      "value": 2
+     },
+     {
+      "label": "Jueves"
+     }
+    ],
+    "ask": 3
+   },
+   "type": "numeric",
+   "value": 6,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-09",
+   "stem": "Si f(x) = 4x − 3, ¿cuánto es f(0)?",
+   "explanation": "f(0) = 4(0) − 3 = **-3**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": -3,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-10",
+   "stem": "Resuelve: 3(x + 3) − 6 = −9",
+   "explanation": "3x + 9 − 6 = −9 → 3x = −12 → x = **−4**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": -4,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-11",
+   "stem": "Resuelve x² + 6x + 8 = 0 y escribe la solución **mayor**.",
+   "explanation": "Factorizando: (x + 2)(x + 4) = 0 → x = -2 o x = -4. Mayor: **-2**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": -2,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-12",
+   "stem": "Un arriendo de $250.000 sube 5 %. ¿Cuál es el nuevo valor?",
+   "explanation": "$250.000 × 1,05 = **$262.500**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 262500,
+   "tolerance": 0,
+   "unit": "pesos"
+  },
+  {
+   "key": "mtb-gen-13",
+   "stem": "¿Cuál es el volumen de un cilindro de radio 4 cm y altura 13 cm? Usa π ≈ 3,14 y redondea a dos decimales.",
+   "explanation": "V = π·r²·h = 3,14 × 16 × 13 = **653,12 cm³**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 653.12,
+   "tolerance": 0.01,
+   "unit": "cm³"
+  },
+  {
+   "key": "mtb-gen-14",
+   "stem": "Desde un punto a 36 m de la base de un árbol, se ve la copa con un ángulo de elevación de 30°. ¿Cuánto mide el árbol? (tan 30° ≈ 0,577; redondea a una cifra decimal)",
+   "explanation": "h = d · tan 30° = 36 × 0,577 ≈ **20,8 m**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 20.8,
+   "tolerance": 0.1,
+   "unit": "m"
+  },
+  {
+   "key": "mtb-gen-15",
+   "stem": "Halla la desviación estándar (poblacional) de: 10, 14, 10, 14",
+   "explanation": "Media = 12. Cada dato se aleja 2 de la media: varianza = 4, desviación = **2**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 2,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-16",
+   "stem": "Se prestan $1.200.000 al 5 % anual de interés simple durante 5 años. ¿Cuánto interés se paga?",
+   "explanation": "I = C·i·t = 1.200.000 × 5/100 × 5 = **$300.000**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 300000,
+   "tolerance": 0,
+   "unit": "pesos"
+  },
+  {
+   "key": "mtb-gen-17",
+   "stem": "Una población de 300 bacterias se duplica cada hora. ¿Cuántas habrá en 5 horas?",
+   "explanation": "P(t) = 300·2^t → P(5) = 300 × 32 = **9.600**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 9600,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-18",
+   "stem": "En una encuesta a 200 estudiantes elegidos al azar de un colegio de 2.000, 122 dicen que leen cada semana. ¿Cuántos estudiantes del colegio se estima que leen cada semana?",
+   "explanation": "Proporción en la muestra: 122/200. Estimación: 122/200 × 2.000 = **1.220**.",
+   "difficulty": 3,
+   "competency": "MAT-3",
+   "type": "numeric",
+   "value": 1220,
+   "tolerance": 1
+  },
+  {
+   "key": "mtb-gen-19",
+   "stem": "En la sucesión 4, 8, 16, … ¿cuál es el término 8?",
+   "explanation": "aₙ = a₁·rⁿ⁻¹ = 4·2^7 = **512**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 512,
+   "tolerance": 0
+  },
+  {
+   "key": "mtb-gen-20",
+   "stem": "Un bus pasa cada 13 minutos y otro cada 7. Si salen juntos, ¿en cuántos minutos vuelven a coincidir?",
+   "explanation": "Se busca el mínimo común múltiplo: m.c.m.(13, 7) = **91** minutos.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 91,
+   "tolerance": 0,
+   "unit": "min"
+  },
+  {
+   "key": "mtb-gen-21",
+   "stem": "Los puntajes de Antonella en 5 pruebas fueron 45, 14, 14, 16, 46. ¿Cuál es el promedio?",
+   "explanation": "Suma: 135; dividido entre 5: **27**.",
+   "difficulty": 3,
+   "competency": "MAT-2",
+   "type": "numeric",
+   "value": 27,
+   "tolerance": 0
+  },
+  {
+   "key": "scb-sueltas-02",
+   "stem": "¿Qué institución investiga y acusa a quienes cometen delitos?",
+   "explanation": "La **Fiscalía**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La Registraduría"
+    },
+    {
+     "key": "b",
+     "label": "La Contraloría"
+    },
+    {
+     "key": "c",
+     "label": "La Fiscalía General de la Nación",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El Congreso"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-03",
+   "stem": "¿Qué significa la separación de poderes?",
+   "explanation": "Evita **abusos de poder**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que el poder público se divide en ramas que se controlan entre sí",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Que no existen leyes"
+    },
+    {
+     "key": "c",
+     "label": "Que los jueces hacen las leyes"
+    },
+    {
+     "key": "d",
+     "label": "Que el presidente concentra todo el poder"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-04",
+   "stem": "¿Qué derecho colectivo se protege con la acción popular?",
+   "explanation": "La acción popular protege **derechos colectivos**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El derecho a un ambiente sano",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La herencia familiar"
+    },
+    {
+     "key": "c",
+     "label": "El derecho al voto individual"
+    },
+    {
+     "key": "d",
+     "label": "El salario de una persona"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-05",
+   "stem": "Un estudiante afirma: \"Los pueblos indígenas frenan el desarrollo\". Un compañero responde que sus territorios conservan bosques y agua para todos. ¿Qué hace el compañero?",
+   "explanation": "Ofrece **otra perspectiva** con argumentos.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ataca al estudiante"
+    },
+    {
+     "key": "b",
+     "label": "Cambia de tema"
+    },
+    {
+     "key": "c",
+     "label": "Refuerza el prejuicio"
+    },
+    {
+     "key": "d",
+     "label": "Presenta otra perspectiva sobre el aporte de los pueblos indígenas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-06",
+   "stem": "¿Qué causa estructural del conflicto armado colombiano aborda el punto 1 del Acuerdo de Paz?",
+   "explanation": "La **reforma rural integral**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La falta de estadios"
+    },
+    {
+     "key": "b",
+     "label": "La música popular"
+    },
+    {
+     "key": "c",
+     "label": "El turismo"
+    },
+    {
+     "key": "d",
+     "label": "La concentración de la tierra y la pobreza rural",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-07",
+   "stem": "¿Qué entidad registra y atiende a las víctimas del conflicto armado?",
+   "explanation": "La **Unidad para la Atención y Reparación Integral a las Víctimas**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La Unidad para las Víctimas",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El Banco de la República"
+    },
+    {
+     "key": "c",
+     "label": "La FIFA"
+    },
+    {
+     "key": "d",
+     "label": "La DIAN"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-08",
+   "stem": "La globalización ha permitido importar alimentos más baratos. ¿Qué efecto podría tener en pequeños productores locales?",
+   "explanation": "Compiten **en desventaja**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Mayor competencia que afecta sus ingresos",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Aumento automático de sus ganancias"
+    },
+    {
+     "key": "c",
+     "label": "Ninguno"
+    },
+    {
+     "key": "d",
+     "label": "Desaparición de las importaciones"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-09",
+   "stem": "En un debate, alguien dice: \"Si no apoyas esta reforma, estás en contra del progreso\". ¿Qué error de razonamiento comete?",
+   "explanation": "Reduce todo a **dos opciones**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguno"
+    },
+    {
+     "key": "b",
+     "label": "Argumento de datos"
+    },
+    {
+     "key": "c",
+     "label": "Falso dilema",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Analogía válida"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-10",
+   "stem": "¿Qué caracteriza a un Estado social de derecho?",
+   "explanation": "Así lo define el **artículo 1**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No tiene Constitución"
+    },
+    {
+     "key": "b",
+     "label": "Elimina los derechos sociales"
+    },
+    {
+     "key": "c",
+     "label": "Somete a todos a la ley y busca garantizar condiciones de vida digna",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Concentra el poder en el ejército"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-11",
+   "stem": "Una represa genera energía para una región, pero inunda tierras de cultivo. ¿Qué tipo de análisis exige esta situación?",
+   "explanation": "Es un análisis **sistémico**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Considerar solo los cultivos"
+    },
+    {
+     "key": "b",
+     "label": "Valorar beneficios y costos para distintos actores",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Considerar solo la energía"
+    },
+    {
+     "key": "d",
+     "label": "No analizarla"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-12",
+   "stem": "Una columna dice que los manifestantes son \"delincuentes\"; otra, que son \"ciudadanos que reclaman\". ¿Qué muestra la diferencia?",
+   "explanation": "El **léxico** revela posturas.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que una columna tiene datos y la otra no"
+    },
+    {
+     "key": "b",
+     "label": "Que el lenguaje refleja la postura del autor",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Que los hechos son distintos"
+    },
+    {
+     "key": "d",
+     "label": "Nada relevante"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-13",
+   "stem": "¿Qué fenómeno global explica en parte la llegada de millones de venezolanos a Colombia?",
+   "explanation": "Es una **migración** por crisis.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El fin de la Guerra Fría"
+    },
+    {
+     "key": "b",
+     "label": "La Revolución industrial"
+    },
+    {
+     "key": "c",
+     "label": "Una crisis económica y política en Venezuela",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Un terremoto en Colombia"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-14",
+   "stem": "¿Qué derecho tienen las víctimas según la justicia transicional?",
+   "explanation": "Son sus **cuatro derechos**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Verdad, justicia, reparación y no repetición",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Venganza"
+    },
+    {
+     "key": "c",
+     "label": "Olvido obligatorio"
+    },
+    {
+     "key": "d",
+     "label": "Ninguno"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-15",
+   "stem": "Un municipio construye una vía sin estudios ambientales y luego se presentan deslizamientos. ¿Qué enseña este caso?",
+   "explanation": "Pensamiento **sistémico** antes de decidir.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Las vías siempre causan deslizamientos"
+    },
+    {
+     "key": "b",
+     "label": "Las decisiones públicas deben prever consecuencias en varias dimensiones",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Los estudios no sirven"
+    },
+    {
+     "key": "d",
+     "label": "No hay relación"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-16",
+   "stem": "¿Qué institución puede investigar disciplinariamente a un alcalde?",
+   "explanation": "La **Procuraduría**.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El Banco de la República"
+    },
+    {
+     "key": "b",
+     "label": "La Registraduría"
+    },
+    {
+     "key": "c",
+     "label": "La Procuraduría",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "El Congreso"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-17",
+   "stem": "Un grupo de vecinos reúne firmas para que el concejo discuta la construcción de un parque. ¿Qué derecho ejercen?",
+   "explanation": "Ejercen la **participación**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El derecho a la participación ciudadana",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El derecho a la propiedad"
+    },
+    {
+     "key": "c",
+     "label": "El derecho a la huelga"
+    },
+    {
+     "key": "d",
+     "label": "Ninguno"
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-18",
+   "stem": "Las lenguas de los grupos étnicos son oficiales en sus territorios.",
+   "explanation": "Lo establece el **artículo 10** de la Constitución.",
+   "difficulty": 3,
+   "competency": "SC-1",
+   "type": "true_false",
+   "answer": true
+  },
+  {
+   "key": "scb-sueltas-19",
+   "stem": "Para comprender la Violencia de mediados del siglo XX, ¿qué fuente aportaría la perspectiva de las víctimas?",
+   "explanation": "Los **testimonios** recogen su voz.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Un comercial de televisión"
+    },
+    {
+     "key": "b",
+     "label": "Un mapa político actual"
+    },
+    {
+     "key": "c",
+     "label": "Un discurso de un líder de partido"
+    },
+    {
+     "key": "d",
+     "label": "Testimonios de campesinos desplazados en esa época",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-sueltas-20",
+   "stem": "Si un país depende mucho de exportar un solo producto, ¿qué riesgo enfrenta?",
+   "explanation": "Es **dependencia económica**.",
+   "difficulty": 3,
+   "competency": "SC-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Exceso de diversidad económica"
+    },
+    {
+     "key": "b",
+     "label": "Aumento seguro del empleo"
+    },
+    {
+     "key": "c",
+     "label": "Ningún riesgo"
+    },
+    {
+     "key": "d",
+     "label": "Una crisis si cae el precio internacional de ese producto",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "scb-perspectivas-01",
+   "stem": "Un alcalde propone instalar cámaras en todo el municipio por seguridad; una organización advierte sobre la privacidad. ¿Qué derechos están en tensión?",
+   "explanation": "Es una tensión entre **seguridad e intimidad**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Seguridad frente a intimidad",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Trabajo frente a deporte"
+    },
+    {
+     "key": "c",
+     "label": "Voto frente a propiedad"
+    },
+    {
+     "key": "d",
+     "label": "Educación frente a salud"
+    }
+   ]
+  },
+  {
+   "key": "scb-perspectivas-02",
+   "stem": "Para un turista, el carnaval de Barranquilla es una fiesta; para un portador de la tradición, es un patrimonio que hay que proteger. ¿Qué muestra esta diferencia?",
+   "explanation": "Son **perspectivas** distintas.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que el carnaval no existe"
+    },
+    {
+     "key": "b",
+     "label": "Que un mismo hecho cultural se valora de forma distinta según quién lo vive",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Que la tradición no importa"
+    },
+    {
+     "key": "d",
+     "label": "Que los turistas tienen razón"
+    }
+   ]
+  },
+  {
+   "key": "scb-perspectivas-03",
+   "stem": "Un empresario dice que una reforma laboral \"acabará con el empleo\"; un sindicato, que \"dignificará el trabajo\". ¿Qué debe hacer un ciudadano para formarse una opinión?",
+   "explanation": "Hay que **contrastar** con evidencia.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Contrastar ambas posturas con datos y fuentes independientes",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "No informarse"
+    },
+    {
+     "key": "c",
+     "label": "Creerle al que hable más fuerte"
+    },
+    {
+     "key": "d",
+     "label": "Apoyar al que tenga más seguidores"
+    }
+   ]
+  },
+  {
+   "key": "scb-perspectivas-04",
+   "stem": "\"Los migrantes vienen a vivir de los subsidios\". Un estudio muestra que la mayoría trabaja en la informalidad. ¿Qué hace el estudio?",
+   "explanation": "Usa **evidencia** frente a un prejuicio.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Cuestiona una generalización con evidencia",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "No tiene relación"
+    },
+    {
+     "key": "c",
+     "label": "Ataca a los migrantes"
+    },
+    {
+     "key": "d",
+     "label": "Confirma el prejuicio"
+    }
+   ]
+  },
+  {
+   "key": "scb-perspectivas-05",
+   "stem": "En la discusión sobre el fracking, ¿qué perspectiva enfatizaría la seguridad energética?",
+   "explanation": "Priorizan la **producción energética**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguna"
+    },
+    {
+     "key": "b",
+     "label": "La de quienes señalan la necesidad de producir gas y petróleo propios",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La de quienes priorizan el agua subterránea"
+    },
+    {
+     "key": "d",
+     "label": "La de los turistas"
+    }
+   ]
+  },
+  {
+   "key": "scb-perspectivas-06",
+   "stem": "Una ley prohíbe el uso de pólvora en diciembre. Los fabricantes protestan y los médicos la apoyan. ¿Qué explica la diferencia?",
+   "explanation": "Son **intereses distintos**.",
+   "difficulty": 3,
+   "competency": "SC-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Que la pólvora no causa quemaduras"
+    },
+    {
+     "key": "b",
+     "label": "Nada"
+    },
+    {
+     "key": "c",
+     "label": "Que los médicos fabrican pólvora"
+    },
+    {
+     "key": "d",
+     "label": "Intereses económicos frente a la protección de la salud",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-01",
+   "stem": "¿Qué organelo produce la energía de la célula?",
+   "explanation": "La **mitocondria**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La vacuola"
+    },
+    {
+     "key": "b",
+     "label": "La mitocondria",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La pared celular"
+    },
+    {
+     "key": "d",
+     "label": "El cloroplasto"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-02",
+   "stem": "Se empuja una caja con 50 N a lo largo de 6 m. ¿Qué trabajo se realiza?",
+   "explanation": "W = 50 × 6 = **300 J**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "numeric",
+   "value": 300,
+   "tolerance": 0,
+   "unit": "J"
+  },
+  {
+   "key": "cnb-sueltas-03",
+   "stem": "¿Por qué se forman gotas por fuera de un vaso con hielo?",
+   "explanation": "Es **condensación**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Llueve dentro del vaso"
+    },
+    {
+     "key": "b",
+     "label": "El hielo atraviesa el vidrio"
+    },
+    {
+     "key": "c",
+     "label": "El vaso suda agua"
+    },
+    {
+     "key": "d",
+     "label": "El vapor de agua del aire se condensa al enfriarse",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-04",
+   "stem": "En un ecosistema desaparecen las abejas. ¿Qué consecuencia es más probable?",
+   "explanation": "Sin polinizadores, **menos frutos**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "No pasa nada"
+    },
+    {
+     "key": "b",
+     "label": "Aumentan los frutos"
+    },
+    {
+     "key": "c",
+     "label": "Aumentan las abejas"
+    },
+    {
+     "key": "d",
+     "label": "Disminuye la producción de frutos de muchas plantas",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-05",
+   "stem": "¿Qué tipo de célula no tiene núcleo definido?",
+   "explanation": "Las **procariotas** (bacterias).",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Eucariota vegetal"
+    },
+    {
+     "key": "b",
+     "label": "Neurona"
+    },
+    {
+     "key": "c",
+     "label": "Procariota",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Eucariota animal"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-06",
+   "stem": "Un gas ocupa 8 L a 1 atm. Si la presión sube a 2 atm a temperatura constante, ¿qué volumen ocupa?",
+   "explanation": "Boyle: 8 × 1 = 2 × V → **4 L**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "numeric",
+   "value": 4,
+   "tolerance": 0,
+   "unit": "L"
+  },
+  {
+   "key": "cnb-sueltas-07",
+   "stem": "Un estudiante quiere saber si la luz de colores afecta la fotosíntesis. ¿Qué variable debe medir?",
+   "explanation": "Mide el **efecto** de la luz.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El nombre de la planta"
+    },
+    {
+     "key": "b",
+     "label": "El color de la maceta"
+    },
+    {
+     "key": "c",
+     "label": "La hora del día solamente"
+    },
+    {
+     "key": "d",
+     "label": "La cantidad de oxígeno producido o el crecimiento",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-08",
+   "stem": "¿Por qué un barco de acero flota?",
+   "explanation": "Es el **principio de Arquímedes**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Desaloja un volumen de agua cuyo peso es igual a su propio peso",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "El acero es menos denso que el agua"
+    },
+    {
+     "key": "c",
+     "label": "El agua es magnética"
+    },
+    {
+     "key": "d",
+     "label": "Los barcos no pesan"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-09",
+   "stem": "¿Qué proceso realizan las levaduras al hacer pan?",
+   "explanation": "La **fermentación** libera CO₂.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Condensación"
+    },
+    {
+     "key": "b",
+     "label": "Meiosis"
+    },
+    {
+     "key": "c",
+     "label": "Fermentación",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Fotosíntesis"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-10",
+   "stem": "Un estudiante observa que el pan se enmohece más rápido fuera de la nevera. ¿Qué hipótesis es más adecuada?",
+   "explanation": "Los hongos crecen mejor con **calor y humedad**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La temperatura alta favorece el crecimiento de hongos",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La nevera produce moho"
+    },
+    {
+     "key": "c",
+     "label": "El pan se enmohece por la luz de la nevera"
+    },
+    {
+     "key": "d",
+     "label": "El moho no es un ser vivo"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-11",
+   "stem": "¿Qué tipo de energía tiene un objeto en lo alto de una montaña?",
+   "explanation": "Por su **altura**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Sonora"
+    },
+    {
+     "key": "b",
+     "label": "Potencial gravitatoria",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Química únicamente"
+    },
+    {
+     "key": "d",
+     "label": "Cinética únicamente"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-12",
+   "stem": "¿Qué sucede con la presión de un gas en un recipiente cerrado si se calienta?",
+   "explanation": "Ley de **Gay-Lussac**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Aumenta",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "No cambia"
+    },
+    {
+     "key": "c",
+     "label": "Se vuelve cero"
+    },
+    {
+     "key": "d",
+     "label": "Disminuye"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-13",
+   "stem": "¿Qué determina el sexo biológico en los seres humanos?",
+   "explanation": "XX o **XY**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La edad del padre"
+    },
+    {
+     "key": "b",
+     "label": "La alimentación de la madre"
+    },
+    {
+     "key": "c",
+     "label": "La temperatura del ambiente"
+    },
+    {
+     "key": "d",
+     "label": "Los cromosomas sexuales X y Y",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-14",
+   "stem": "Para comparar la dureza de dos tipos de agua, un grupo usa la misma cantidad de jabón y mide la espuma. ¿Qué debe mantener igual además del jabón?",
+   "explanation": "Controlar **variables**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La cantidad de agua y la forma de agitar",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Nada más"
+    },
+    {
+     "key": "c",
+     "label": "El color del recipiente"
+    },
+    {
+     "key": "d",
+     "label": "La hora del día"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-15",
+   "stem": "¿Qué fenómeno ondulatorio explica el eco?",
+   "explanation": "El sonido **rebota**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La reflexión",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "La refracción"
+    },
+    {
+     "key": "c",
+     "label": "La polarización"
+    },
+    {
+     "key": "d",
+     "label": "La difracción"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-16",
+   "stem": "¿Cuál es la densidad de un objeto de 120 g que ocupa 40 cm³?",
+   "explanation": "d = 120/40 = **3 g/cm³**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "numeric",
+   "value": 3,
+   "tolerance": 0,
+   "unit": "g/cm³"
+  },
+  {
+   "key": "cnb-sueltas-17",
+   "stem": "¿Qué proceso del ciclo del carbono retira CO₂ de la atmósfera?",
+   "explanation": "Las plantas **fijan** CO₂.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La combustión"
+    },
+    {
+     "key": "b",
+     "label": "La fotosíntesis",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "La respiración"
+    },
+    {
+     "key": "d",
+     "label": "La descomposición"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-18",
+   "stem": "Un estudio dice que un suplemento mejora la memoria, pero se probó en 5 personas sin grupo de comparación. ¿Qué problema tiene?",
+   "explanation": "No permite **concluir**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguno"
+    },
+    {
+     "key": "b",
+     "label": "Usó personas"
+    },
+    {
+     "key": "c",
+     "label": "Midió la memoria"
+    },
+    {
+     "key": "d",
+     "label": "Muestra muy pequeña y sin control",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-19",
+   "stem": "¿Por qué el hielo flota en el agua líquida?",
+   "explanation": "El agua sólida es **menos densa**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Tiene aire por dentro siempre"
+    },
+    {
+     "key": "b",
+     "label": "Es más denso"
+    },
+    {
+     "key": "c",
+     "label": "Es menos denso que el agua líquida",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "No flota"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-20",
+   "stem": "¿Qué tipo de reacción es la combustión del gas natural?",
+   "explanation": "Libera **calor**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Ninguna"
+    },
+    {
+     "key": "b",
+     "label": "Endotérmica, absorbe calor"
+    },
+    {
+     "key": "c",
+     "label": "Exotérmica, libera calor",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Nuclear"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-21",
+   "stem": "Se mide el crecimiento de un mismo cultivo con 0, 10 y 20 g de fertilizante, cada uno en 5 parcelas. ¿Por qué usar 5 parcelas por tratamiento?",
+   "explanation": "Las **repeticiones** dan confiabilidad.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Para reducir el efecto del azar y obtener resultados confiables",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Para gastar más fertilizante"
+    },
+    {
+     "key": "c",
+     "label": "Para cambiar varias variables"
+    },
+    {
+     "key": "d",
+     "label": "Porque es obligatorio"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-22",
+   "stem": "¿Qué pasa con la corriente en un circuito si aumenta la resistencia y el voltaje no cambia?",
+   "explanation": "I = V/R: **disminuye**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Aumenta"
+    },
+    {
+     "key": "b",
+     "label": "Se duplica"
+    },
+    {
+     "key": "c",
+     "label": "Disminuye",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "No cambia"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-23",
+   "stem": "¿Qué componente de la sangre ayuda a la coagulación?",
+   "explanation": "Las **plaquetas**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El plasma únicamente"
+    },
+    {
+     "key": "b",
+     "label": "Los glóbulos rojos"
+    },
+    {
+     "key": "c",
+     "label": "Las plaquetas",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Los glóbulos blancos"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-24",
+   "stem": "Una población de mariposas claras vive en árboles que se oscurecen por el hollín. Con el tiempo aumentan las mariposas oscuras. ¿Qué lo explica?",
+   "explanation": "Es un ejemplo clásico de **selección natural**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "El hollín cambia los genes a propósito"
+    },
+    {
+     "key": "b",
+     "label": "Las mariposas se pintan"
+    },
+    {
+     "key": "c",
+     "label": "La selección natural: las oscuras se camuflan mejor y sobreviven más",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "Ninguna explicación"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-25",
+   "stem": "¿Qué afirmación sobre el cambio climático se apoya en la evidencia científica?",
+   "explanation": "Es el **consenso científico**.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Solo los volcanes producen CO₂"
+    },
+    {
+     "key": "b",
+     "label": "La temperatura global está bajando"
+    },
+    {
+     "key": "c",
+     "label": "El clima nunca cambia"
+    },
+    {
+     "key": "d",
+     "label": "Las emisiones humanas de gases de efecto invernadero están calentando el planeta",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-26",
+   "stem": "En un circuito en paralelo, si se funde un bombillo, los demás siguen encendidos.",
+   "explanation": "Cada uno tiene su **propio camino**.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "true_false",
+   "answer": true
+  },
+  {
+   "key": "cnb-sueltas-27",
+   "stem": "Un estudiante concluye que un medicamento funciona porque su abuela mejoró al tomarlo. ¿Qué limitación tiene esta conclusión?",
+   "explanation": "Una **anécdota** no es evidencia suficiente.",
+   "difficulty": 3,
+   "competency": "CN-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Usa demasiados datos"
+    },
+    {
+     "key": "b",
+     "label": "Se basa en un solo caso y no considera otras causas",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Ninguna"
+    },
+    {
+     "key": "d",
+     "label": "Es una conclusión científica sólida"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-28",
+   "stem": "¿Qué tipo de energía usan las hidroeléctricas?",
+   "explanation": "Energía **hidráulica**.",
+   "difficulty": 3,
+   "competency": "CN-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "La energía del viento"
+    },
+    {
+     "key": "b",
+     "label": "La quema de carbón"
+    },
+    {
+     "key": "c",
+     "label": "La energía del agua en movimiento",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "La energía nuclear"
+    }
+   ]
+  },
+  {
+   "key": "cnb-sueltas-29",
+   "stem": "¿Qué sucede con la temperatura de ebullición del agua si se le agrega sal?",
+   "explanation": "Los solutos **elevan** el punto de ebullición.",
+   "difficulty": 3,
+   "competency": "CN-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Disminuye mucho"
+    },
+    {
+     "key": "b",
+     "label": "El agua ya no hierve"
+    },
+    {
+     "key": "c",
+     "label": "Aumenta ligeramente",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "No cambia nunca"
+    }
+   ]
+  },
+  {
+   "key": "i1-notice",
+   "type": "single_choice",
+   "stem": "Where can you see this notice?\n\n> **Please keep your seatbelt fastened.**",
+   "options": [
+    {
+     "key": "a",
+     "label": "On a plane",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "In a library"
+    },
+    {
+     "key": "c",
+     "label": "In a supermarket"
+    }
+   ],
+   "explanation": "A *seatbelt* (cinturón de seguridad) is used in vehicles such as **planes** and cars.",
+   "difficulty": 2,
+   "competency": "ING-3"
+  },
+  {
+   "key": "i2-present-perfect",
+   "type": "single_choice",
+   "stem": "Complete: *My brother ___ in Cali since 2020.*",
+   "options": [
+    {
+     "key": "a",
+     "label": "has lived",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "lives"
+    },
+    {
+     "key": "c",
+     "label": "is living"
+    },
+    {
+     "key": "d",
+     "label": "live"
+    }
+   ],
+   "explanation": "*Since* + a point in time requires the present perfect: **has lived**.",
+   "difficulty": 3,
+   "competency": "ING-2"
+  },
+  {
+   "key": "i3-superlative",
+   "type": "single_choice",
+   "stem": "Complete: *This is the ___ book I have ever read.*",
+   "options": [
+    {
+     "key": "a",
+     "label": "most interesting",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "more interesting"
+    },
+    {
+     "key": "c",
+     "label": "interestingest"
+    },
+    {
+     "key": "d",
+     "label": "much interesting"
+    }
+   ],
+   "explanation": "Long adjectives form the superlative with **the most**: the most interesting.",
+   "difficulty": 3,
+   "competency": "ING-2"
+  },
+  {
+   "key": "i4-birdwatching",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 83 a 84 de acuerdo con la siguiente información.**\n\n> Colombia is one of the most biodiverse countries in the world. It has more bird species than any other country. For this reason, many tourists visit Colombia to watch birds in their natural habitats, an activity called *birdwatching*.\n\nWhat is *birdwatching*?",
+   "options": [
+    {
+     "key": "a",
+     "label": "The activity of observing birds in nature.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Hunting birds."
+    },
+    {
+     "key": "c",
+     "label": "Selling birds to tourists."
+    },
+    {
+     "key": "d",
+     "label": "A species of bird."
+    }
+   ],
+   "explanation": "The text defines it: to **watch birds** in their natural habitats.",
+   "difficulty": 2,
+   "competency": "ING-1"
+  },
+  {
+   "key": "i5-why",
+   "type": "single_choice",
+   "stem": "According to the text, why do many tourists visit Colombia?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Because it has more bird species than any other country.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Because birds are cheap in Colombia."
+    },
+    {
+     "key": "c",
+     "label": "Because it is the largest country in the world."
+    },
+    {
+     "key": "d",
+     "label": "Because they want to study English."
+    }
+   ],
+   "explanation": "\"**For this reason**\" connects the tourists' visits with Colombia's great number of bird species.",
+   "difficulty": 2,
+   "competency": "ING-1"
+  },
+  {
+   "key": "in1-why",
+   "type": "single_choice",
+   "stem": "**Responda las preguntas 85 a 86 de acuerdo con la siguiente información.**\n\n> **NOTICE — CITY LIBRARY**\n>\n> From Monday, the library will open at 9 a.m. instead of 8 a.m. because of repairs in the main hall. Students can still borrow books online and pick them up at the side entrance. We apologize for any inconvenience.\n\nWhy will the library open later?",
+   "options": [
+    {
+     "key": "a",
+     "label": "Because there are repairs in the main hall.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Because students borrow books online."
+    },
+    {
+     "key": "c",
+     "label": "Because the side entrance is closed."
+    },
+    {
+     "key": "d",
+     "label": "Because it is Monday."
+    }
+   ],
+   "explanation": "The notice says: «because of repairs in the main hall».",
+   "difficulty": 2,
+   "competency": "ING-1"
+  },
+  {
+   "key": "in2-where",
+   "type": "single_choice",
+   "stem": "Where can students pick up the books they borrow online?",
+   "options": [
+    {
+     "key": "a",
+     "label": "At the side entrance.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "In the main hall."
+    },
+    {
+     "key": "c",
+     "label": "Online."
+    },
+    {
+     "key": "d",
+     "label": "At 8 a.m."
+    }
+   ],
+   "explanation": "«…pick them up at the side entrance».",
+   "difficulty": 2,
+   "competency": "ING-1"
+  },
+  {
+   "key": "in3-goes",
+   "type": "single_choice",
+   "stem": "Complete: «She ___ to school by bus every day.»",
+   "options": [
+    {
+     "key": "a",
+     "label": "goes",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "go"
+    },
+    {
+     "key": "c",
+     "label": "going"
+    },
+    {
+     "key": "d",
+     "label": "gone"
+    }
+   ],
+   "explanation": "Present simple, third person singular (she): **goes**.",
+   "difficulty": 1,
+   "competency": "ING-2"
+  },
+  {
+   "key": "in4-coffee",
+   "type": "single_choice",
+   "stem": "A: «Would you like some coffee?» B: «___»",
+   "options": [
+    {
+     "key": "a",
+     "label": "No, thanks. I'm fine.",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Yes, I'm twenty years old."
+    },
+    {
+     "key": "c",
+     "label": "I like it yesterday."
+    },
+    {
+     "key": "d",
+     "label": "At the library."
+    }
+   ],
+   "explanation": "It is an offer; the natural answer accepts or politely refuses it.",
+   "difficulty": 2,
+   "competency": "ING-3"
+  },
+  {
+   "key": "in5-if",
+   "type": "single_choice",
+   "stem": "Complete: «If it rains tomorrow, we ___ the match.»",
+   "options": [
+    {
+     "key": "a",
+     "label": "will cancel",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "cancelled"
+    },
+    {
+     "key": "c",
+     "label": "cancel would"
+    },
+    {
+     "key": "d",
+     "label": "are cancel"
+    }
+   ],
+   "explanation": "First conditional: if + present simple, **will** + verb.",
+   "difficulty": 3,
+   "competency": "ING-2"
+  },
+  {
+   "key": "inb-p1-01",
+   "stem": "Which word matches this description? **\"A person who takes care of sick people in a hospital.\"**",
+   "explanation": "\"A person who takes care of sick people in a hospital.\" → **nurse**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "architect"
+    },
+    {
+     "key": "b",
+     "label": "cinema"
+    },
+    {
+     "key": "c",
+     "label": "key"
+    },
+    {
+     "key": "d",
+     "label": "nurse",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p1-02",
+   "stem": "Which word matches this description? **\"A place where you can watch films on a big screen.\"**",
+   "explanation": "\"A place where you can watch films on a big screen.\" → **cinema**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "architect"
+    },
+    {
+     "key": "b",
+     "label": "cinema",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "key"
+    },
+    {
+     "key": "d",
+     "label": "watch"
+    }
+   ]
+  },
+  {
+   "key": "inb-p1-03",
+   "stem": "Which word matches this description? **\"You need it to open a door.\"**",
+   "explanation": "\"You need it to open a door.\" → **key**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "key",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "watch"
+    },
+    {
+     "key": "c",
+     "label": "architect"
+    },
+    {
+     "key": "d",
+     "label": "nurse"
+    }
+   ]
+  },
+  {
+   "key": "inb-p1-04",
+   "stem": "Which word matches this description? **\"A person who designs houses and buildings.\"**",
+   "explanation": "\"A person who designs houses and buildings.\" → **architect**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "cinema"
+    },
+    {
+     "key": "b",
+     "label": "watch"
+    },
+    {
+     "key": "c",
+     "label": "architect",
+     "correct": true
+    },
+    {
+     "key": "d",
+     "label": "nurse"
+    }
+   ]
+  },
+  {
+   "key": "inb-p1-05",
+   "stem": "Which word matches this description? **\"Something you wear on your wrist to know the time.\"**",
+   "explanation": "\"Something you wear on your wrist to know the time.\" → **watch**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "watch",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "cinema"
+    },
+    {
+     "key": "c",
+     "label": "key"
+    },
+    {
+     "key": "d",
+     "label": "nurse"
+    }
+   ]
+  },
+  {
+   "key": "inb-p2-01",
+   "stem": "**\"Wet paint. Do not touch.\"** Where can you see this notice?",
+   "explanation": "Advertencia de **pintura fresca**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "On a menu"
+    },
+    {
+     "key": "b",
+     "label": "On a recently painted wall or bench",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "On a book"
+    }
+   ]
+  },
+  {
+   "key": "inb-p2-02",
+   "stem": "**\"Return your trays here.\"** Where can you see this notice?",
+   "explanation": "*Trays* → **cafeteria**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "In a cafeteria",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "On a bus"
+    },
+    {
+     "key": "c",
+     "label": "In a classroom"
+    }
+   ]
+  },
+  {
+   "key": "inb-p2-03",
+   "stem": "**\"Visiting hours: 2 p.m. to 6 p.m.\"** Where can you see this notice?",
+   "explanation": "Horario de visitas → **hospital**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "At a hospital",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "In a forest"
+    },
+    {
+     "key": "c",
+     "label": "At a beach"
+    }
+   ]
+  },
+  {
+   "key": "inb-p2-04",
+   "stem": "**\"Mind your head.\"** What does it mean?",
+   "explanation": "Advierte de un **techo bajo**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Wear a hat"
+    },
+    {
+     "key": "b",
+     "label": "Be careful, the ceiling or door is low",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Think carefully"
+    },
+    {
+     "key": "d",
+     "label": "Turn your head"
+    }
+   ]
+  },
+  {
+   "key": "inb-p2-05",
+   "stem": "**\"Tickets cannot be refunded.\"** What does it mean?",
+   "explanation": "*Refund* = **devolver el dinero**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "You can change the ticket for free"
+    },
+    {
+     "key": "b",
+     "label": "Tickets are free"
+    },
+    {
+     "key": "c",
+     "label": "Tickets are sold out"
+    },
+    {
+     "key": "d",
+     "label": "You will not get your money back",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-01",
+   "stem": "**\"Would you like to come to my party on Saturday?\"**",
+   "explanation": "Aceptar una invitación: **I'd love to**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "I'd love to, thanks!",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "It's Saturday."
+    },
+    {
+     "key": "c",
+     "label": "Yes, I like parties yesterday."
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-02",
+   "stem": "**\"I can't find my keys anywhere.\"**",
+   "explanation": "Ofrece una **sugerencia**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Have you looked in your bag?",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "You're welcome."
+    },
+    {
+     "key": "c",
+     "label": "Nice to meet you."
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-03",
+   "stem": "**\"How much does this T-shirt cost?\"**",
+   "explanation": "*How much* = precio.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "It's from Bogotá."
+    },
+    {
+     "key": "b",
+     "label": "It's blue."
+    },
+    {
+     "key": "c",
+     "label": "It's 35,000 pesos.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-04",
+   "stem": "**\"Excuse me, is this seat free?\"**",
+   "explanation": "Responde si el **puesto** está libre.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Yes, it's free of charge."
+    },
+    {
+     "key": "b",
+     "label": "Yes, please sit down.",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "No, I'm not free tomorrow."
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-05",
+   "stem": "**\"I got the scholarship!\"**",
+   "explanation": "Ante una buena noticia: **Well done!**",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "That's fantastic! Well done!",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Oh, I'm sorry."
+    },
+    {
+     "key": "c",
+     "label": "Never mind."
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-06",
+   "stem": "**\"Do you mind if I use your charger?\"**",
+   "explanation": "*Not at all* = no me molesta.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "I don't have a phone call."
+    },
+    {
+     "key": "b",
+     "label": "Not at all. Here you are.",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Yes, I mind charger."
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-07",
+   "stem": "**\"What's the weather like in Tunja?\"**",
+   "explanation": "Describe el **clima**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "It's a city."
+    },
+    {
+     "key": "b",
+     "label": "I like it."
+    },
+    {
+     "key": "c",
+     "label": "It's usually cold and cloudy.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p3-08",
+   "stem": "**\"Let's meet at the library at four.\"**",
+   "explanation": "Acepta la **cita**.",
+   "difficulty": 3,
+   "competency": "ING-3",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "The library is old."
+    },
+    {
+     "key": "b",
+     "label": "I met her at four."
+    },
+    {
+     "key": "c",
+     "label": "OK, see you there.",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p4-01",
+   "stem": "**Responda las preguntas 108 a 113 de acuerdo con la siguiente información.**\n\n> **Coffee: from the farm to your cup**\n>\n> Colombia is famous (1) ___ its coffee. Most coffee farms are small and (2) ___ by families. The coffee cherries are picked by hand when they are (3) ___ and red. Then the beans are washed and (4) ___ in the sun. After that, they are sold to companies that roast them. Coffee farmers face many (5) ___, such as low prices and climate change. That is why some of them now sell their coffee directly to (6) ___ abroad.\n\nWhich word goes in (1)?",
+   "explanation": "*Famous **for***.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "for",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "by"
+    },
+    {
+     "key": "c",
+     "label": "of"
+    }
+   ]
+  },
+  {
+   "key": "inb-p4-02",
+   "stem": "Which word goes in (2)?",
+   "explanation": "Pasiva: *are **run** by families*.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "run",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "running"
+    },
+    {
+     "key": "c",
+     "label": "ran"
+    }
+   ]
+  },
+  {
+   "key": "inb-p4-03",
+   "stem": "Which word goes in (3)?",
+   "explanation": "Se recogen **maduras** (ripe).",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "dry"
+    },
+    {
+     "key": "b",
+     "label": "green"
+    },
+    {
+     "key": "c",
+     "label": "ripe",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p4-04",
+   "stem": "Which word goes in (4)?",
+   "explanation": "Se **secan** al sol.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "frozen"
+    },
+    {
+     "key": "b",
+     "label": "cooked"
+    },
+    {
+     "key": "c",
+     "label": "dried",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p4-05",
+   "stem": "Which word goes in (5)?",
+   "explanation": "Enfrentan **retos**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "challenges",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "advantages"
+    },
+    {
+     "key": "c",
+     "label": "holidays"
+    }
+   ]
+  },
+  {
+   "key": "inb-p4-06",
+   "stem": "Which word goes in (6)?",
+   "explanation": "Venden a **clientes** en el exterior.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "customers",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "farmers"
+    },
+    {
+     "key": "c",
+     "label": "teachers"
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-01",
+   "stem": "**Responda las preguntas 114 a 120 de acuerdo con la siguiente información.**\n\n> **A library on a donkey**\n>\n> For more than twenty years, Luis Soriano, a teacher from La Gloria, in Magdalena, has carried books to remote villages on the backs of two donkeys, Alfa and Beto. His project, called *Biblioburro*, started because he saw that many children in rural areas had no books at home. Every weekend he walks for hours to reach the villages, where children wait for him to read stories aloud. Over the years, his project has received donations from many countries, and he built a small library in his town. In 2010 he was recognized as a hero by an international news channel. \"A book is a door,\" he says, \"and every child deserves to open it.\"\n\nWhat is Luis Soriano's job?",
+   "explanation": "He is **a teacher**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "He is a farmer"
+    },
+    {
+     "key": "b",
+     "label": "He is a teacher",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "He is a doctor"
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-02",
+   "stem": "What are the names of the donkeys?",
+   "explanation": "**Alfa and Beto**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Bibli and Burro"
+    },
+    {
+     "key": "b",
+     "label": "Luis and Gloria"
+    },
+    {
+     "key": "c",
+     "label": "Alfa and Beto",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-03",
+   "stem": "Why did he start the project?",
+   "explanation": "Because **children had no books**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Many rural children had no books at home",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "He wanted to sell donkeys"
+    },
+    {
+     "key": "c",
+     "label": "The government asked him"
+    },
+    {
+     "key": "d",
+     "label": "He wanted to travel"
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-04",
+   "stem": "When does he visit the villages?",
+   "explanation": "**Every weekend**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Every weekend",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "Every morning"
+    },
+    {
+     "key": "c",
+     "label": "Once a year"
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-05",
+   "stem": "What do the children do when he arrives?",
+   "explanation": "He **reads stories aloud**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "They listen to stories read aloud",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "They sell books"
+    },
+    {
+     "key": "c",
+     "label": "They ride the donkeys"
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-06",
+   "stem": "What did he build with the help of donations?",
+   "explanation": "**A small library**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "A small library in his town",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "A farm"
+    },
+    {
+     "key": "c",
+     "label": "A school in Bogotá"
+    }
+   ]
+  },
+  {
+   "key": "inb-p5-07",
+   "stem": "What happened in 2010?",
+   "explanation": "Recognized **as a hero**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "He bought two more donkeys"
+    },
+    {
+     "key": "b",
+     "label": "He was recognized as a hero by an international channel",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "He stopped the project"
+    }
+   ]
+  },
+  {
+   "key": "inb-p6-01",
+   "stem": "**Responda las preguntas 121 a 126 de acuerdo con la siguiente información.**\n\n> **Are we too connected?**\n>\n> A recent survey of teenagers found that most of them check their phones within ten minutes of waking up. Many said they feel anxious when they cannot see their notifications. Psychologists call this \"fear of missing out\". On the other hand, the same teenagers said that social networks help them feel close to friends who live far away. Experts do not recommend abandoning technology; instead, they suggest small habits, like keeping the phone out of the bedroom at night.\n\nWhat is the main idea of the text?",
+   "explanation": "Presenta **ambos lados** y una sugerencia.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Social networks are always bad"
+    },
+    {
+     "key": "b",
+     "label": "Phones affect teenagers in positive and negative ways, and small habits can help",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Psychologists sell phones"
+    },
+    {
+     "key": "d",
+     "label": "Teenagers should stop using phones"
+    }
+   ]
+  },
+  {
+   "key": "inb-p6-02",
+   "stem": "What does \"fear of missing out\" refer to?",
+   "explanation": "Ansiedad por **perderse algo**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Fear of exams"
+    },
+    {
+     "key": "b",
+     "label": "Fear of the dark"
+    },
+    {
+     "key": "c",
+     "label": "Fear of losing the phone"
+    },
+    {
+     "key": "d",
+     "label": "Anxiety about not seeing what others are doing",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p6-03",
+   "stem": "What does \"On the other hand\" introduce?",
+   "explanation": "Introduce un **aspecto positivo**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "The conclusion"
+    },
+    {
+     "key": "b",
+     "label": "An example of anxiety"
+    },
+    {
+     "key": "c",
+     "label": "Another negative effect"
+    },
+    {
+     "key": "d",
+     "label": "A positive aspect of social networks",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p6-04",
+   "stem": "What do experts recommend?",
+   "explanation": "Recomiendan **pequeños hábitos**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Throwing phones away"
+    },
+    {
+     "key": "b",
+     "label": "Small habits, like keeping the phone out of the bedroom",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "Using phones all night"
+    },
+    {
+     "key": "d",
+     "label": "Never talking to friends"
+    }
+   ]
+  },
+  {
+   "key": "inb-p6-05",
+   "stem": "What can we infer about the survey?",
+   "explanation": "\"**Most of them** check their phones…\".",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Only one teenager answered"
+    },
+    {
+     "key": "b",
+     "label": "Checking the phone early is very common among teenagers",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "The survey was about adults"
+    },
+    {
+     "key": "d",
+     "label": "Teenagers never use phones"
+    }
+   ]
+  },
+  {
+   "key": "inb-p6-06",
+   "stem": "What is the tone of the text?",
+   "explanation": "Es **informativo y equilibrado**.",
+   "difficulty": 3,
+   "competency": "ING-1",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "Romantic"
+    },
+    {
+     "key": "b",
+     "label": "Humorous"
+    },
+    {
+     "key": "c",
+     "label": "Angry"
+    },
+    {
+     "key": "d",
+     "label": "Informative and balanced",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-01",
+   "stem": "**Responda las preguntas 127 a 134 de acuerdo con la siguiente información.**\n\n> **A trip to remember**\n>\n> Two years ago, my class (1) ___ to San Andrés for a school trip. We (2) ___ never seen such blue water before. On the second day, while we (3) ___ near the beach, it started to rain heavily. We ran to a small restaurant, (4) ___ a woman served us delicious fried fish. She told us that she (5) ___ on the island all her life. If it (6) ___ not rained, we would never have met her. I (7) ___ forget that trip. I would like (8) ___ there again someday.\n\nWhich word goes in (1)?",
+   "explanation": "Pasado con *two years ago*: **went**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "went",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "has gone"
+    },
+    {
+     "key": "c",
+     "label": "goes"
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-02",
+   "stem": "Which word goes in (2)?",
+   "explanation": "Pasado perfecto: **had** never seen.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "has"
+    },
+    {
+     "key": "b",
+     "label": "had",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "have"
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-03",
+   "stem": "Which word goes in (3)?",
+   "explanation": "Acción en progreso con *while*: **were walking**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "were walking",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "walked"
+    },
+    {
+     "key": "c",
+     "label": "are walking"
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-04",
+   "stem": "Which word goes in (4)?",
+   "explanation": "Lugar: **where**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "who"
+    },
+    {
+     "key": "b",
+     "label": "which"
+    },
+    {
+     "key": "c",
+     "label": "where",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-05",
+   "stem": "Which word goes in (5)?",
+   "explanation": "Estilo indirecto: **had lived**.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "lives"
+    },
+    {
+     "key": "b",
+     "label": "will live"
+    },
+    {
+     "key": "c",
+     "label": "had lived",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-06",
+   "stem": "Which word goes in (6)?",
+   "explanation": "Tercer condicional: *If it **had** not rained*.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "had",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "would"
+    },
+    {
+     "key": "c",
+     "label": "has"
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-07",
+   "stem": "Which word goes in (7)?",
+   "explanation": "*I **will never** forget*.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "will never",
+     "correct": true
+    },
+    {
+     "key": "b",
+     "label": "never will to"
+    },
+    {
+     "key": "c",
+     "label": "don't never"
+    }
+   ]
+  },
+  {
+   "key": "inb-p7-08",
+   "stem": "Which word goes in (8)?",
+   "explanation": "*Would like **to go***.",
+   "difficulty": 3,
+   "competency": "ING-2",
+   "type": "single_choice",
+   "options": [
+    {
+     "key": "a",
+     "label": "go"
+    },
+    {
+     "key": "b",
+     "label": "to go",
+     "correct": true
+    },
+    {
+     "key": "c",
+     "label": "going"
+    }
+   ]
+  }
+ ]
+}

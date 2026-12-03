@@ -1,0 +1,1234 @@
+{
+  "slug": "ciencias-4",
+  "title": "Ciencias Naturales 4.º: Ecosistemas, cuerpo humano y energía",
+  "summary": "Ecosistemas y cadenas alimentarias, sistemas digestivo y respiratorio, cambios de la materia, circuitos eléctricos y movimientos de la Tierra y la Luna para 4.º.",
+  "description": "Un curso para **4.º** que estudia cómo se relacionan los seres vivos en los **ecosistemas**, cómo funcionan la **digestión** y la **respiración**, cómo cambia la materia, cómo se arma un **circuito eléctrico** y cómo se mueven la Tierra y la Luna.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Naturales de **4.º**. Tiene 50 actividades.",
+  "area": "ciencias",
+  "grades": [
+    4
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "CN-2"
+  ],
+  "prerequisites": [
+    "ciencias-3"
+  ],
+  "objectives": [
+    "Construir cadenas alimentarias con productores y consumidores.",
+    "Describir los sistemas digestivo y respiratorio.",
+    "Diferenciar cambios físicos y químicos.",
+    "Armar y explicar un circuito eléctrico sencillo.",
+    "Relacionar los movimientos de la Tierra con el día, la noche y las fases de la Luna."
+  ],
+  "glossary": [
+    {
+      "term": "ecosistema",
+      "definition": "Conjunto de seres vivos y el medio físico donde viven y se relacionan."
+    },
+    {
+      "term": "productor",
+      "definition": "Ser vivo que fabrica su propio alimento (plantas)."
+    },
+    {
+      "term": "digestión",
+      "definition": "Proceso que transforma los alimentos en nutrientes."
+    },
+    {
+      "term": "circuito",
+      "definition": "Camino cerrado por el que circula la corriente eléctrica."
+    }
+  ],
+  "modules": [
+    {
+      "key": "ecosistemas",
+      "title": "Ecosistemas",
+      "lessons": [
+        {
+          "key": "cadenas-alimentarias",
+          "title": "Cadenas alimentarias",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "cadenas-alimentarias-1",
+              "stem": "Ordena la cadena alimentaria.",
+              "explanation": "La energía va del **productor** a los consumidores.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Pasto"
+                },
+                {
+                  "key": "i2",
+                  "label": "Saltamontes"
+                },
+                {
+                  "key": "i3",
+                  "label": "Rana"
+                },
+                {
+                  "key": "i4",
+                  "label": "Serpiente"
+                }
+              ]
+            },
+            {
+              "key": "cadenas-alimentarias-2",
+              "stem": "¿Qué ser vivo es un productor?",
+              "explanation": "Las plantas **producen** su alimento.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una planta",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Un hongo"
+                },
+                {
+                  "key": "c",
+                  "label": "Un jaguar"
+                }
+              ]
+            },
+            {
+              "key": "cadenas-alimentarias-3",
+              "stem": "¿Qué hacen los descomponedores?",
+              "explanation": "Reciclan la **materia**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Descomponen restos y devuelven nutrientes al suelo",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cazan herbívoros"
+                },
+                {
+                  "key": "c",
+                  "label": "Fabrican azúcar con el sol"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "equilibrio-del-ecosistema",
+          "title": "Equilibrio y factores del ecosistema",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "equilibrio-del-ecosistema-1",
+              "stem": "Clasifica cada factor del ecosistema.",
+              "explanation": "Lo vivo es **biótico**; lo no vivo, **abiótico**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Luz del sol",
+                  "right": "abiótico"
+                },
+                {
+                  "key": "p2",
+                  "left": "Árbol",
+                  "right": "biótico"
+                }
+              ]
+            },
+            {
+              "key": "equilibrio-del-ecosistema-2",
+              "stem": "Si desaparecen las serpientes de un cultivo, ¿qué puede pasar?",
+              "explanation": "Sin depredadores, los **ratones aumentan**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Aumentan los ratones",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Aumentan las serpientes"
+                },
+                {
+                  "key": "c",
+                  "label": "No pasa nada"
+                }
+              ]
+            },
+            {
+              "key": "equilibrio-del-ecosistema-3",
+              "stem": "La temperatura es un factor abiótico.",
+              "explanation": "No es un ser vivo: es **abiótico**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Ecosistemas",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "ecosistemas-r1",
+            "stem": "En la cadena \"hierba → conejo → zorro\", ¿qué es el conejo?",
+            "explanation": "Come plantas: **consumidor primario**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Descomponedor"
+              },
+              {
+                "key": "b",
+                "label": "Consumidor primario",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Productor"
+              }
+            ]
+          },
+          {
+            "key": "ecosistemas-r2",
+            "stem": "¿Cuál es un factor biótico?",
+            "explanation": "El hongo es un **ser vivo**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El agua"
+              },
+              {
+                "key": "b",
+                "label": "Un hongo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La luz"
+              }
+            ]
+          },
+          {
+            "key": "ecosistemas-r3",
+            "stem": "Los hongos son descomponedores.",
+            "explanation": "Descomponen la **materia orgánica**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "ecosistemas-r4",
+            "stem": "¿Qué ecosistema crece en las costas entre el mar y la tierra?",
+            "explanation": "El **manglar**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El páramo"
+              },
+              {
+                "key": "b",
+                "label": "El manglar",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El desierto"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "cuerpo-humano",
+      "title": "El cuerpo humano",
+      "lessons": [
+        {
+          "key": "sistema-digestivo",
+          "title": "El sistema digestivo",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sistema-digestivo-1",
+              "stem": "Ordena el recorrido de los alimentos.",
+              "explanation": "Así viajan los alimentos por el **sistema digestivo**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Boca"
+                },
+                {
+                  "key": "i2",
+                  "label": "Esófago"
+                },
+                {
+                  "key": "i3",
+                  "label": "Estómago"
+                },
+                {
+                  "key": "i4",
+                  "label": "Intestino delgado"
+                },
+                {
+                  "key": "i5",
+                  "label": "Intestino grueso"
+                }
+              ]
+            },
+            {
+              "key": "sistema-digestivo-2",
+              "stem": "¿Dónde se absorben la mayoría de los nutrientes?",
+              "explanation": "En el **intestino delgado**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "En la boca"
+                },
+                {
+                  "key": "b",
+                  "label": "En el intestino delgado",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "En el esófago"
+                }
+              ]
+            },
+            {
+              "key": "sistema-digestivo-3",
+              "stem": "¿Qué empieza a digerir los alimentos en la boca?",
+              "explanation": "La **saliva**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El aire"
+                },
+                {
+                  "key": "b",
+                  "label": "La sangre"
+                },
+                {
+                  "key": "c",
+                  "label": "La saliva",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sistema-respiratorio",
+          "title": "El sistema respiratorio",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sistema-respiratorio-1",
+              "stem": "¿A qué órganos llega el aire que respiramos?",
+              "explanation": "A los **pulmones**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "A los pulmones",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Al estómago"
+                },
+                {
+                  "key": "c",
+                  "label": "Al corazón directamente"
+                }
+              ]
+            },
+            {
+              "key": "sistema-respiratorio-2",
+              "stem": "¿Qué gas sale del cuerpo al exhalar?",
+              "explanation": "Exhalamos **dióxido de carbono**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Vapor de sal"
+                },
+                {
+                  "key": "b",
+                  "label": "Dióxido de carbono",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Oxígeno puro"
+                }
+              ]
+            },
+            {
+              "key": "sistema-respiratorio-3",
+              "stem": "Une cada sistema con su función.",
+              "explanation": "Cada sistema tiene su **función**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Digestivo",
+                  "right": "transformar los alimentos en nutrientes"
+                },
+                {
+                  "key": "p2",
+                  "left": "Respiratorio",
+                  "right": "tomar oxígeno y expulsar dióxido de carbono"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El cuerpo humano",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "cuerpo-humano-r1",
+            "stem": "¿Qué órgano produce jugos gástricos?",
+            "explanation": "El **estómago**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El estómago",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Los pulmones"
+              },
+              {
+                "key": "c",
+                "label": "La tráquea"
+              }
+            ]
+          },
+          {
+            "key": "cuerpo-humano-r2",
+            "stem": "¿Qué músculo ayuda a respirar?",
+            "explanation": "El **diafragma**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El diafragma",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El bíceps"
+              },
+              {
+                "key": "c",
+                "label": "El corazón"
+              }
+            ]
+          },
+          {
+            "key": "cuerpo-humano-r3",
+            "stem": "El humo del cigarrillo daña los pulmones.",
+            "explanation": "Por eso **no se debe fumar**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "cuerpo-humano-r4",
+            "stem": "¿Qué incluye una alimentación balanceada?",
+            "explanation": "Variedad de **grupos de alimentos**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Solo gaseosas"
+              },
+              {
+                "key": "b",
+                "label": "Solo dulces"
+              },
+              {
+                "key": "c",
+                "label": "Frutas, verduras, cereales, proteínas y agua",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "materia-y-cambios",
+      "title": "La materia y sus cambios",
+      "lessons": [
+        {
+          "key": "cambios-de-estado",
+          "title": "Cambios de estado",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "cambios-de-estado-1",
+              "stem": "¿Cómo se llama el cambio en que el hielo se derrite?",
+              "explanation": "Es la **fusión**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Fusión",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Condensación"
+                },
+                {
+                  "key": "c",
+                  "label": "Evaporación"
+                }
+              ]
+            },
+            {
+              "key": "cambios-de-estado-2",
+              "stem": "¿Cómo se llama el cambio en que se forman gotas de agua en la parte de afuera de un vaso frío?",
+              "explanation": "Es la **condensación**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Evaporación"
+                },
+                {
+                  "key": "b",
+                  "label": "Fusión"
+                },
+                {
+                  "key": "c",
+                  "label": "Condensación",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "cambios-de-estado-3",
+              "stem": "¿Cómo se llama el cambio en que la ropa mojada se seca al sol?",
+              "explanation": "Es la **evaporación**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Evaporación",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Fusión"
+                },
+                {
+                  "key": "c",
+                  "label": "Condensación"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "fisicos-y-quimicos",
+          "title": "Cambios físicos y químicos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "fisicos-y-quimicos-1",
+              "stem": "¿Cuál es un cambio químico?",
+              "explanation": "Al quemarlo se forman **ceniza y humo**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Quemar papel",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Romper papel"
+                },
+                {
+                  "key": "c",
+                  "label": "Doblar papel"
+                }
+              ]
+            },
+            {
+              "key": "fisicos-y-quimicos-2",
+              "stem": "¿Cuál es un cambio físico?",
+              "explanation": "El chocolate sigue siendo chocolate: **físico**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cocinar un huevo"
+                },
+                {
+                  "key": "b",
+                  "label": "Oxidar un clavo"
+                },
+                {
+                  "key": "c",
+                  "label": "Derretir chocolate",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "fisicos-y-quimicos-3",
+              "stem": "Cuando un clavo se oxida, se forma una sustancia nueva.",
+              "explanation": "La **herrumbre** es una sustancia nueva.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La materia y sus cambios",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "materia-y-cambios-r1",
+            "stem": "¿Qué cambio de estado ocurre cuando el agua se congela?",
+            "explanation": "Líquido → sólido: **solidificación**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Evaporación"
+              },
+              {
+                "key": "b",
+                "label": "Solidificación",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Fusión"
+              }
+            ]
+          },
+          {
+            "key": "materia-y-cambios-r2",
+            "stem": "Cocinar una arepa es un cambio…",
+            "explanation": "Se forman **sustancias nuevas**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "físico"
+              },
+              {
+                "key": "b",
+                "label": "químico",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "de estado"
+              }
+            ]
+          },
+          {
+            "key": "materia-y-cambios-r3",
+            "stem": "Los cambios de estado son cambios químicos.",
+            "explanation": "Son cambios **físicos**: la sustancia es la misma.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "materia-y-cambios-r4",
+            "stem": "¿Qué pista indica un cambio químico?",
+            "explanation": "Indica una **sustancia nueva**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Que se corte en pedazos"
+              },
+              {
+                "key": "b",
+                "label": "Cambio de color y olor con formación de una sustancia nueva",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Que el objeto se doble"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "electricidad-y-tierra",
+      "title": "Electricidad y movimientos de la Tierra",
+      "lessons": [
+        {
+          "key": "circuitos",
+          "title": "Circuitos eléctricos",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "circuitos-1",
+              "stem": "¿Qué pasa si el circuito está abierto?",
+              "explanation": "Sin camino cerrado, **no pasa la corriente**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El bombillo brilla más"
+                },
+                {
+                  "key": "b",
+                  "label": "El bombillo no prende",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La pila se carga"
+                }
+              ]
+            },
+            {
+              "key": "circuitos-2",
+              "stem": "¿Cuáles materiales son conductores? (marca todos)",
+              "explanation": "Los **metales** conducen la electricidad.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Madera seca"
+                },
+                {
+                  "key": "b",
+                  "label": "Cobre",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Aluminio",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Plástico"
+                }
+              ]
+            },
+            {
+              "key": "circuitos-3",
+              "stem": "¿Por qué los cables se recubren con plástico?",
+              "explanation": "El plástico es **aislante**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para que conduzcan mejor"
+                },
+                {
+                  "key": "b",
+                  "label": "Porque el plástico es aislante y nos protege",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Para que brillen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tierra-y-luna",
+          "title": "La Tierra y la Luna",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "tierra-y-luna-1",
+              "stem": "¿Qué produce el día y la noche?",
+              "explanation": "La **rotación**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La traslación de la Luna"
+                },
+                {
+                  "key": "b",
+                  "label": "Los eclipses"
+                },
+                {
+                  "key": "c",
+                  "label": "La rotación de la Tierra",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "tierra-y-luna-2",
+              "stem": "Ordena las fases de la Luna a partir de la luna nueva.",
+              "explanation": "Ese es el ciclo de las **fases**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Luna nueva"
+                },
+                {
+                  "key": "i2",
+                  "label": "Cuarto creciente"
+                },
+                {
+                  "key": "i3",
+                  "label": "Luna llena"
+                },
+                {
+                  "key": "i4",
+                  "label": "Cuarto menguante"
+                }
+              ]
+            },
+            {
+              "key": "tierra-y-luna-3",
+              "stem": "¿Cuánto tarda la Luna en dar una vuelta a la Tierra?",
+              "explanation": "Unos **28 días**.",
+              "difficulty": 2,
+              "competency": "CN-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un día"
+                },
+                {
+                  "key": "b",
+                  "label": "Unos 28 días",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un año"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Electricidad y movimientos de la Tierra",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "electricidad-y-tierra-r1",
+            "stem": "¿Qué parte del circuito abre o cierra el paso de la corriente?",
+            "explanation": "El **interruptor**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El interruptor",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El bombillo"
+              },
+              {
+                "key": "c",
+                "label": "El cable"
+              }
+            ]
+          },
+          {
+            "key": "electricidad-y-tierra-r2",
+            "stem": "¿Qué material es aislante?",
+            "explanation": "El **caucho**.",
+            "difficulty": 2,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El hierro"
+              },
+              {
+                "key": "b",
+                "label": "El caucho",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El cobre"
+              }
+            ]
+          },
+          {
+            "key": "electricidad-y-tierra-r3",
+            "stem": "¿Qué fase de la Luna se ve como un círculo completo iluminado?",
+            "explanation": "La **luna llena**.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Luna nueva"
+              },
+              {
+                "key": "b",
+                "label": "Cuarto menguante"
+              },
+              {
+                "key": "c",
+                "label": "Luna llena",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "electricidad-y-tierra-r4",
+            "stem": "La traslación de la Tierra dura 24 horas.",
+            "explanation": "Eso es la **rotación**; la traslación dura 365 días.",
+            "difficulty": 3,
+            "competency": "CN-2",
+            "type": "true_false",
+            "answer": false
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Ciencias Naturales 4.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué papel cumplen las plantas en una cadena alimentaria?",
+        "explanation": "Son **productores**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Consumidores secundarios"
+          },
+          {
+            "key": "b",
+            "label": "Descomponedores"
+          },
+          {
+            "key": "c",
+            "label": "Productores",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Qué es un factor abiótico?",
+        "explanation": "El **agua** no es un ser vivo.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un árbol"
+          },
+          {
+            "key": "b",
+            "label": "El agua",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Un pájaro"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Dónde termina la digestión con la formación de las heces?",
+        "explanation": "En el **intestino grueso**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "En el intestino grueso",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "En el estómago"
+          },
+          {
+            "key": "c",
+            "label": "En la boca"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué gas toma la sangre en los pulmones?",
+        "explanation": "Toma **oxígeno**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Nitrógeno puro"
+          },
+          {
+            "key": "b",
+            "label": "Dióxido de carbono"
+          },
+          {
+            "key": "c",
+            "label": "Oxígeno",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué cambio de estado ocurre cuando hierve el agua?",
+        "explanation": "Líquido → gas: **evaporación**.",
+        "difficulty": 2,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Evaporación",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Fusión"
+          },
+          {
+            "key": "c",
+            "label": "Solidificación"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Cuál es un cambio químico?",
+        "explanation": "Se forman **ceniza y humo**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Mojar leña"
+          },
+          {
+            "key": "b",
+            "label": "Quemar leña",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Cortar leña"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué material conduce la electricidad?",
+        "explanation": "El **cobre**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El plástico"
+          },
+          {
+            "key": "b",
+            "label": "El cobre",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "La madera"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Qué movimiento de la Tierra dura un año?",
+        "explanation": "La **traslación**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La traslación",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "La rotación"
+          },
+          {
+            "key": "c",
+            "label": "El eclipse"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Si se eliminan los depredadores de un ecosistema, puede romperse el equilibrio.",
+        "explanation": "Las poblaciones de presas **aumentan** sin control.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Cuáles son órganos del sistema respiratorio? (marca todos)",
+        "explanation": "El estómago y el intestino son del sistema **digestivo**.",
+        "difficulty": 3,
+        "competency": "CN-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Tráquea",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Nariz",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Estómago"
+          },
+          {
+            "key": "d",
+            "label": "Intestino"
+          },
+          {
+            "key": "e",
+            "label": "Pulmones",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

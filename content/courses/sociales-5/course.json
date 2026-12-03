@@ -1,0 +1,1304 @@
+{
+  "slug": "sociales-5",
+  "title": "Sociales 5.º: Independencia y Estado colombiano",
+  "summary": "La Independencia, la formación de la República en el siglo XIX, la Constitución y las ramas del poder, los sectores económicos y las coordenadas geográficas para 5.º.",
+  "description": "Un curso para **5.º** que cuenta cómo Colombia se **independizó** de España y se organizó como república, explica las **ramas del poder público**, los **sectores de la economía** y cómo ubicar cualquier lugar del planeta con **coordenadas**.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Ciencias Sociales de **5.º**. Tiene 54 actividades.",
+  "area": "sociales",
+  "grades": [
+    5
+  ],
+  "difficulty": 2,
+  "estimatedMinutes": 110,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "SC-1"
+  ],
+  "prerequisites": [
+    "sociales-4"
+  ],
+  "objectives": [
+    "Explicar causas y hechos de la Independencia.",
+    "Describir la formación de la República en el siglo XIX.",
+    "Identificar las ramas del poder público.",
+    "Clasificar actividades en sectores económicos.",
+    "Usar latitud y longitud para ubicar lugares."
+  ],
+  "glossary": [
+    {
+      "term": "independencia",
+      "definition": "Proceso por el que un territorio deja de depender de otro país."
+    },
+    {
+      "term": "república",
+      "definition": "Forma de gobierno en la que los gobernantes son elegidos por un tiempo limitado."
+    },
+    {
+      "term": "latitud",
+      "definition": "Distancia de un punto al ecuador, medida en grados."
+    },
+    {
+      "term": "longitud",
+      "definition": "Distancia de un punto al meridiano de Greenwich, en grados."
+    }
+  ],
+  "modules": [
+    {
+      "key": "la-independencia",
+      "title": "La Independencia",
+      "lessons": [
+        {
+          "key": "causas-de-la-independencia",
+          "title": "Causas de la Independencia",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "causas-de-la-independencia-1",
+              "stem": "¿Por qué estaban inconformes los criollos?",
+              "explanation": "Los altos cargos eran para **españoles peninsulares**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "No podían estudiar música."
+                },
+                {
+                  "key": "b",
+                  "label": "No podían ocupar los cargos más altos del gobierno.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No les gustaba el clima."
+                }
+              ]
+            },
+            {
+              "key": "causas-de-la-independencia-2",
+              "stem": "¿Qué movimiento de 1781 protestó contra los impuestos en el Socorro?",
+              "explanation": "La **Revolución de los Comuneros**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Revolución de los Comuneros",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La Guerra de los Mil Días"
+                },
+                {
+                  "key": "c",
+                  "label": "La Revolución francesa"
+                }
+              ]
+            },
+            {
+              "key": "causas-de-la-independencia-3",
+              "stem": "¿Cuáles fueron causas externas de la Independencia? (marca todas)",
+              "explanation": "La Constitución de 1991 es **muy posterior**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Las ideas de la Ilustración",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La Revolución francesa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La invasión de Napoleón a España",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "La Constitución de 1991"
+                }
+              ]
+            },
+            {
+              "key": "causas-de-la-independencia-4",
+              "stem": "Las ideas de libertad e igualdad de la Ilustración influyeron en la Independencia.",
+              "explanation": "Inspiraron a los **criollos** ilustrados.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "hechos-de-la-independencia",
+          "title": "Del grito a la libertad",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "hechos-de-la-independencia-1",
+              "stem": "Ordena estos hechos.",
+              "explanation": "Ese es el orden del proceso de **Independencia**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Grito de Independencia (1810)"
+                },
+                {
+                  "key": "i2",
+                  "label": "Patria Boba"
+                },
+                {
+                  "key": "i3",
+                  "label": "Reconquista española (1816)"
+                },
+                {
+                  "key": "i4",
+                  "label": "Batalla de Boyacá (1819)"
+                }
+              ]
+            },
+            {
+              "key": "hechos-de-la-independencia-2",
+              "stem": "¿Qué batalla selló la Independencia en 1819?",
+              "explanation": "La **Batalla de Boyacá**, el 7 de agosto de 1819.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Batalla de Waterloo"
+                },
+                {
+                  "key": "b",
+                  "label": "La Batalla de Boyacá",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La Batalla de Ayacucho"
+                }
+              ]
+            },
+            {
+              "key": "hechos-de-la-independencia-3",
+              "stem": "¿Por qué se llama \"Patria Boba\" al periodo 1810–1816?",
+              "explanation": "Centralistas y federalistas se **enfrentaron**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Porque todos estaban de acuerdo."
+                },
+                {
+                  "key": "b",
+                  "label": "Porque no había colegios."
+                },
+                {
+                  "key": "c",
+                  "label": "Porque los criollos pelearon entre ellos en vez de unirse contra España.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "hechos-de-la-independencia-4",
+              "stem": "Une cada personaje con lo que hizo.",
+              "explanation": "Protagonistas de la **Independencia**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Policarpa Salavarrieta",
+                  "right": "heroína fusilada en la Reconquista"
+                },
+                {
+                  "key": "p2",
+                  "left": "Simón Bolívar",
+                  "right": "dirigió la campaña libertadora"
+                },
+                {
+                  "key": "p3",
+                  "left": "Antonio Nariño",
+                  "right": "tradujo los Derechos del Hombre"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La Independencia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "la-independencia-r1",
+            "stem": "¿Qué se celebra el 20 de julio?",
+            "explanation": "El **Grito de Independencia** de 1810.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El Grito de Independencia",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La Constitución de 1991"
+              },
+              {
+                "key": "c",
+                "label": "La Batalla de Boyacá"
+              }
+            ]
+          },
+          {
+            "key": "la-independencia-r2",
+            "stem": "¿Qué se celebra el 7 de agosto?",
+            "explanation": "La **Batalla de Boyacá** (1819).",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Batalla de Boyacá",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "El descubrimiento de América"
+              },
+              {
+                "key": "c",
+                "label": "El Día del Idioma"
+              }
+            ]
+          },
+          {
+            "key": "la-independencia-r3",
+            "stem": "La Reconquista española fue dirigida por Pablo Morillo.",
+            "explanation": "Morillo encabezó la **Reconquista** en 1816.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "la-republica",
+      "title": "La República en el siglo XIX",
+      "lessons": [
+        {
+          "key": "gran-colombia",
+          "title": "La Gran Colombia",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "gran-colombia-1",
+              "stem": "¿Qué países actuales formaban la Gran Colombia? (marca todos)",
+              "explanation": "Eran Colombia, Venezuela, Ecuador y **Panamá**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Panamá",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Ecuador",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Perú"
+                },
+                {
+                  "key": "d",
+                  "label": "Colombia",
+                  "correct": true
+                },
+                {
+                  "key": "e",
+                  "label": "Chile"
+                },
+                {
+                  "key": "f",
+                  "label": "Venezuela",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "gran-colombia-2",
+              "stem": "¿En qué año se disolvió la Gran Colombia?",
+              "explanation": "Se disolvió en **1830**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1810"
+                },
+                {
+                  "key": "b",
+                  "label": "1830",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "1991"
+                }
+              ]
+            },
+            {
+              "key": "gran-colombia-3",
+              "stem": "¿Desde qué año el país se llama República de Colombia?",
+              "explanation": "Desde la Constitución de **1886**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1886",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "1950"
+                },
+                {
+                  "key": "c",
+                  "label": "1819"
+                }
+              ]
+            },
+            {
+              "key": "gran-colombia-4",
+              "stem": "Simón Bolívar fue presidente de la Gran Colombia.",
+              "explanation": "Y **Santander** fue vicepresidente.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "partidos-y-guerras",
+          "title": "Partidos y guerras civiles",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "partidos-y-guerras-1",
+              "stem": "¿Qué guerra civil terminó en 1902?",
+              "explanation": "La **Guerra de los Mil Días** (1899–1902).",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Guerra de Independencia"
+                },
+                {
+                  "key": "b",
+                  "label": "La Guerra de los Mil Días",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La Segunda Guerra Mundial"
+                }
+              ]
+            },
+            {
+              "key": "partidos-y-guerras-2",
+              "stem": "¿En qué año se separó Panamá de Colombia?",
+              "explanation": "En **1903**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1886"
+                },
+                {
+                  "key": "b",
+                  "label": "1810"
+                },
+                {
+                  "key": "c",
+                  "label": "1903",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "partidos-y-guerras-3",
+              "stem": "¿En qué año se abolió la esclavitud en Colombia?",
+              "explanation": "En **1851**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "1991"
+                },
+                {
+                  "key": "b",
+                  "label": "1851",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "1819"
+                }
+              ]
+            },
+            {
+              "key": "partidos-y-guerras-4",
+              "stem": "Une cada partido con una de sus ideas en el siglo XIX.",
+              "explanation": "Diferencias de los **partidos tradicionales**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Liberal",
+                  "right": "federalismo"
+                },
+                {
+                  "key": "p2",
+                  "left": "Conservador",
+                  "right": "centralismo"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La República en el siglo XIX",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "la-republica-r1",
+            "stem": "¿Qué constitución organizó la Gran Colombia en 1821?",
+            "explanation": "La **Constitución de Cúcuta**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La Constitución de Rionegro"
+              },
+              {
+                "key": "b",
+                "label": "La Constitución de Cúcuta",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La Constitución de 1991"
+              }
+            ]
+          },
+          {
+            "key": "la-republica-r2",
+            "stem": "¿Qué consecuencia tuvo la Guerra de los Mil Días?",
+            "explanation": "Colombia quedó debilitada y **Panamá se separó** en 1903.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Facilitó la separación de Panamá.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Creó la Gran Colombia."
+              },
+              {
+                "key": "c",
+                "label": "Abolió la esclavitud."
+              }
+            ]
+          },
+          {
+            "key": "la-republica-r3",
+            "stem": "Los partidos Liberal y Conservador nacieron en el siglo XIX.",
+            "explanation": "En **1848 y 1849**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "estado-colombiano",
+      "title": "El Estado colombiano",
+      "lessons": [
+        {
+          "key": "ramas-del-poder",
+          "title": "Las ramas del poder público",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "ramas-del-poder-1",
+              "stem": "¿A qué rama del poder pertenece el Congreso de la República?",
+              "explanation": "El Congreso de la República pertenece a la rama **legislativa**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ejecutiva"
+                },
+                {
+                  "key": "b",
+                  "label": "Legislativa",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Judicial"
+                }
+              ]
+            },
+            {
+              "key": "ramas-del-poder-2",
+              "stem": "¿A qué rama del poder pertenece el presidente de la República?",
+              "explanation": "El presidente de la República pertenece a la rama **ejecutiva**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Judicial"
+                },
+                {
+                  "key": "b",
+                  "label": "Legislativa"
+                },
+                {
+                  "key": "c",
+                  "label": "Ejecutiva",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "ramas-del-poder-3",
+              "stem": "¿A qué rama del poder pertenece la Corte Constitucional?",
+              "explanation": "La Corte Constitucional pertenece a la rama **judicial**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ejecutiva"
+                },
+                {
+                  "key": "b",
+                  "label": "Judicial",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Legislativa"
+                }
+              ]
+            },
+            {
+              "key": "ramas-del-poder-4",
+              "stem": "Dividir el poder en ramas ayuda a evitar abusos.",
+              "explanation": "Cada rama **controla** a las otras.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "constitucion-de-1991",
+          "title": "La Constitución de 1991",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "constitucion-de-1991-1",
+              "stem": "¿Cuál es la norma más importante de Colombia?",
+              "explanation": "La **Constitución** es la ley de leyes.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un decreto municipal"
+                },
+                {
+                  "key": "b",
+                  "label": "El manual de convivencia"
+                },
+                {
+                  "key": "c",
+                  "label": "La Constitución Política",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "constitucion-de-1991-2",
+              "stem": "¿Qué mecanismo creó la Constitución de 1991 para proteger los derechos fundamentales?",
+              "explanation": "La **acción de tutela**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El himno"
+                },
+                {
+                  "key": "b",
+                  "label": "La acción de tutela",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El voto obligatorio"
+                }
+              ]
+            },
+            {
+              "key": "constitucion-de-1991-3",
+              "stem": "¿Qué Constitución reemplazó la de 1991?",
+              "explanation": "Reemplazó la Constitución de **1886**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ninguna"
+                },
+                {
+                  "key": "b",
+                  "label": "La de 1886",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La de Cúcuta"
+                }
+              ]
+            },
+            {
+              "key": "constitucion-de-1991-4",
+              "stem": "Una ley puede contradecir la Constitución si la aprueba el Congreso.",
+              "explanation": "Ninguna ley puede ir **contra la Constitución**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El Estado colombiano",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "estado-colombiano-r1",
+            "stem": "¿Qué rama hace las leyes?",
+            "explanation": "La rama **legislativa** (Congreso).",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La legislativa",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La judicial"
+              },
+              {
+                "key": "c",
+                "label": "La ejecutiva"
+              }
+            ]
+          },
+          {
+            "key": "estado-colombiano-r2",
+            "stem": "¿Qué rama administra justicia?",
+            "explanation": "La rama **judicial**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La judicial",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La legislativa"
+              },
+              {
+                "key": "c",
+                "label": "La ejecutiva"
+              }
+            ]
+          },
+          {
+            "key": "estado-colombiano-r3",
+            "stem": "La Constitución de 1991 reconoce la diversidad étnica y cultural.",
+            "explanation": "Colombia es **pluriétnica y multicultural**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "economia-y-mapas",
+      "title": "Economía y ubicación",
+      "lessons": [
+        {
+          "key": "sectores-economicos",
+          "title": "Sectores de la economía",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "sectores-economicos-1",
+              "stem": "¿A qué sector pertenece cultivar papa?",
+              "explanation": "Cultivar papa es del sector **primario**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Secundario"
+                },
+                {
+                  "key": "b",
+                  "label": "Terciario"
+                },
+                {
+                  "key": "c",
+                  "label": "Primario",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sectores-economicos-2",
+              "stem": "¿A qué sector pertenece fabricar zapatos?",
+              "explanation": "Fabricar zapatos es del sector **secundario**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Terciario"
+                },
+                {
+                  "key": "b",
+                  "label": "Primario"
+                },
+                {
+                  "key": "c",
+                  "label": "Secundario",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "sectores-economicos-3",
+              "stem": "¿A qué sector pertenece atender en un hospital?",
+              "explanation": "Atender en un hospital es del sector **terciario**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Terciario",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Secundario"
+                },
+                {
+                  "key": "c",
+                  "label": "Primario"
+                }
+              ]
+            },
+            {
+              "key": "sectores-economicos-4",
+              "stem": "Ordena el recorrido del café por los sectores económicos.",
+              "explanation": "Primario → secundario → terciario.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Cultivar el café"
+                },
+                {
+                  "key": "i2",
+                  "label": "Tostar y empacar"
+                },
+                {
+                  "key": "i3",
+                  "label": "Vender en la tienda"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coordenadas",
+          "title": "Latitud y longitud",
+          "minutes": 10,
+          "practice": [
+            {
+              "key": "coordenadas-1",
+              "stem": "¿Cuál es el paralelo principal?",
+              "explanation": "El **ecuador** (0° de latitud).",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El ecuador",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El trópico de Cáncer"
+                },
+                {
+                  "key": "c",
+                  "label": "El meridiano de Greenwich"
+                }
+              ]
+            },
+            {
+              "key": "coordenadas-2",
+              "stem": "¿Qué mide la longitud?",
+              "explanation": "La **longitud** se mide desde Greenwich.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La distancia al ecuador"
+                },
+                {
+                  "key": "b",
+                  "label": "La distancia al meridiano de Greenwich",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "La altura de una montaña"
+                }
+              ]
+            },
+            {
+              "key": "coordenadas-3",
+              "stem": "¿En qué hemisferios está la mayor parte de Colombia?",
+              "explanation": "Al **norte** del ecuador y al **oeste** de Greenwich.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Sur y oriental"
+                },
+                {
+                  "key": "b",
+                  "label": "Norte y occidental",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Norte y oriental"
+                }
+              ]
+            },
+            {
+              "key": "coordenadas-4",
+              "stem": "Por estar cerca del ecuador, Colombia no tiene cuatro estaciones marcadas.",
+              "explanation": "Tenemos temporadas de **lluvia y sequía**.",
+              "difficulty": 2,
+              "competency": "SC-1",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Economía y ubicación",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "economia-y-mapas-r1",
+            "stem": "La pesca pertenece al sector…",
+            "explanation": "Obtiene recursos de la naturaleza: **primario**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "primario",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "secundario"
+              },
+              {
+                "key": "c",
+                "label": "terciario"
+              }
+            ]
+          },
+          {
+            "key": "economia-y-mapas-r2",
+            "stem": "El transporte de pasajeros pertenece al sector…",
+            "explanation": "Es un servicio: **terciario**.",
+            "difficulty": 2,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "secundario"
+              },
+              {
+                "key": "b",
+                "label": "terciario",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "primario"
+              }
+            ]
+          },
+          {
+            "key": "economia-y-mapas-r3",
+            "stem": "Las líneas verticales que van de polo a polo se llaman…",
+            "explanation": "Son los **meridianos**.",
+            "difficulty": 3,
+            "competency": "SC-1",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "meridianos",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "trópicos"
+              },
+              {
+                "key": "c",
+                "label": "paralelos"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Sociales 5.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué hecho de 1810 se conoce como el florero de Llorente?",
+        "explanation": "Desató el **Grito de Independencia**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Batalla de Boyacá"
+          },
+          {
+            "key": "b",
+            "label": "La fundación de Cartagena"
+          },
+          {
+            "key": "c",
+            "label": "El inicio de la protesta del 20 de julio en Santafé",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "¿Quiénes vencieron en la Batalla de Boyacá?",
+        "explanation": "**Bolívar y Santander**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Morillo y Sámano"
+          },
+          {
+            "key": "b",
+            "label": "Bolívar y Santander",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Colón y Quesada"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué país actual NO formó parte de la Gran Colombia?",
+        "explanation": "**Perú** no formó parte.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Perú",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Ecuador"
+          },
+          {
+            "key": "c",
+            "label": "Venezuela"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué guerra civil precedió la separación de Panamá?",
+        "explanation": "La **Guerra de los Mil Días**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Guerra de Independencia"
+          },
+          {
+            "key": "b",
+            "label": "La Patria Boba"
+          },
+          {
+            "key": "c",
+            "label": "La Guerra de los Mil Días",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Quién encabeza la rama ejecutiva en Colombia?",
+        "explanation": "El **presidente**.",
+        "difficulty": 2,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El presidente de la República",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El presidente del Senado"
+          },
+          {
+            "key": "c",
+            "label": "El fiscal general"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué hace el Congreso?",
+        "explanation": "El Congreso **legisla**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Dirige la Policía"
+          },
+          {
+            "key": "b",
+            "label": "Hace las leyes",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Juzga delitos"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "Fabricar muebles pertenece al sector…",
+        "explanation": "Transforma materia prima: **secundario**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "terciario"
+          },
+          {
+            "key": "b",
+            "label": "secundario",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "primario"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Desde qué línea se mide la latitud?",
+        "explanation": "Desde el **ecuador**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El ecuador",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Greenwich"
+          },
+          {
+            "key": "c",
+            "label": "El polo norte"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "La acción de tutela protege los derechos fundamentales.",
+        "explanation": "Fue creada por la Constitución de **1991**.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Cuáles son ramas del poder público? (marca todas)",
+        "explanation": "Son **tres** ramas.",
+        "difficulty": 3,
+        "competency": "SC-1",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Legislativa",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Judicial",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Deportiva"
+          },
+          {
+            "key": "d",
+            "label": "Ejecutiva",
+            "correct": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,929 @@
+{
+  "slug": "ingles-2",
+  "title": "Inglés 2.º: My family, my body and my feelings",
+  "summary": "La familia, partes del cuerpo, números hasta el 20, juguetes, sentimientos e instrucciones del salón en inglés para 2.º.",
+  "description": "Un curso para **2.º** que presenta en inglés a la **familia**, las **partes del cuerpo**, los números hasta el **20**, los **sentimientos** y las instrucciones que se usan en clase.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Inglés de **2.º**. Tiene 35 actividades.",
+  "area": "ingles",
+  "grades": [
+    2
+  ],
+  "difficulty": 1,
+  "estimatedMinutes": 73,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "ING-2"
+  ],
+  "prerequisites": [
+    "ingles-1"
+  ],
+  "objectives": [
+    "Presentar a los miembros de la familia.",
+    "Nombrar partes del cuerpo.",
+    "Contar del 1 al 20.",
+    "Expresar sentimientos sencillos.",
+    "Comprender instrucciones de clase."
+  ],
+  "glossary": [
+    {
+      "term": "family",
+      "definition": "Familia."
+    },
+    {
+      "term": "body",
+      "definition": "Cuerpo."
+    },
+    {
+      "term": "happy",
+      "definition": "Feliz."
+    },
+    {
+      "term": "sit down",
+      "definition": "Siéntate."
+    }
+  ],
+  "modules": [
+    {
+      "key": "my-family",
+      "title": "Mi familia",
+      "lessons": [
+        {
+          "key": "family-members",
+          "title": "Family members",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "family-members-1",
+              "stem": "¿Qué significa **brother**?",
+              "explanation": "**brother** = hermano.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Papá"
+                },
+                {
+                  "key": "b",
+                  "label": "Hermano",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Abuela"
+                }
+              ]
+            },
+            {
+              "key": "family-members-2",
+              "stem": "¿Qué significa **grandmother**?",
+              "explanation": "**grandmother** = abuela.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Papá"
+                },
+                {
+                  "key": "b",
+                  "label": "Hermano"
+                },
+                {
+                  "key": "c",
+                  "label": "Abuela",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "family-members-3",
+              "stem": "¿Qué significa **father**?",
+              "explanation": "**father** = papá.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Abuela"
+                },
+                {
+                  "key": "b",
+                  "label": "Hermano"
+                },
+                {
+                  "key": "c",
+                  "label": "Papá",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "this-is-my",
+          "title": "This is my…",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "this-is-my-1",
+              "stem": "¿Qué significa **This is my mom**?",
+              "explanation": "**This is my mom** = Esta es mi mamá.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mi mamá es alta"
+                },
+                {
+                  "key": "b",
+                  "label": "Esta es mi mamá",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Este es mi papá"
+                }
+              ]
+            },
+            {
+              "key": "this-is-my-2",
+              "stem": "Completa: \"This is my brother. ___ name is Pedro.\"",
+              "explanation": "Para un hombre usamos **His**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "His",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "My"
+                },
+                {
+                  "key": "c",
+                  "label": "Her"
+                }
+              ]
+            },
+            {
+              "key": "this-is-my-3",
+              "stem": "Completa: \"This is my grandma. ___ name is Rosa.\"",
+              "explanation": "Para una mujer usamos **Her**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "His"
+                },
+                {
+                  "key": "b",
+                  "label": "Her",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Your"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Mi familia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "my-family-r1",
+            "stem": "¿Cómo se dice **hermana** en inglés?",
+            "explanation": "Hermana = **sister**.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "brother"
+              },
+              {
+                "key": "b",
+                "label": "mother"
+              },
+              {
+                "key": "c",
+                "label": "sister",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "my-family-r2",
+            "stem": "¿Qué significa **grandpa**?",
+            "explanation": "**grandpa** = abuelo.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Papá"
+              },
+              {
+                "key": "b",
+                "label": "Abuelo",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Tío"
+              }
+            ]
+          },
+          {
+            "key": "my-family-r3",
+            "stem": "Une cada palabra con su significado.",
+            "explanation": "Miembros de la **familia**.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "mom",
+                "right": "mamá"
+              },
+              {
+                "key": "p2",
+                "left": "dad",
+                "right": "papá"
+              },
+              {
+                "key": "p3",
+                "left": "sister",
+                "right": "hermana"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "body-and-numbers",
+      "title": "El cuerpo y los números",
+      "lessons": [
+        {
+          "key": "my-body",
+          "title": "My body",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "my-body-1",
+              "stem": "Une cada parte del cuerpo con su significado.",
+              "explanation": "Partes del **cuerpo**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "nose",
+                  "right": "nariz"
+                },
+                {
+                  "key": "p2",
+                  "left": "mouth",
+                  "right": "boca"
+                },
+                {
+                  "key": "p3",
+                  "left": "hands",
+                  "right": "manos"
+                }
+              ]
+            },
+            {
+              "key": "my-body-2",
+              "stem": "¿Con qué parte del cuerpo ves? **I see with my…**",
+              "explanation": "Vemos con los **eyes** (ojos).",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "eyes",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "ears"
+                },
+                {
+                  "key": "c",
+                  "label": "feet"
+                }
+              ]
+            },
+            {
+              "key": "my-body-3",
+              "stem": "¿Qué significa **head**?",
+              "explanation": "**head** = cabeza.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Mano"
+                },
+                {
+                  "key": "b",
+                  "label": "Pie"
+                },
+                {
+                  "key": "c",
+                  "label": "Cabeza",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "numbers-11-20",
+          "title": "Numbers 11 to 20",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "numbers-11-20-1",
+              "stem": "¿Qué número es **fifteen**?",
+              "explanation": "**fifteen** = 15.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "50"
+                },
+                {
+                  "key": "b",
+                  "label": "15",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "5"
+                }
+              ]
+            },
+            {
+              "key": "numbers-11-20-2",
+              "stem": "¿Cómo se dice **20** en inglés?",
+              "explanation": "20 = **twenty**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "two"
+                },
+                {
+                  "key": "b",
+                  "label": "twenty",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "twelve"
+                }
+              ]
+            },
+            {
+              "key": "numbers-11-20-3",
+              "stem": "¿Cuánto es **ten + eight**?",
+              "explanation": "10 + 8 = 18 = **eighteen**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "eight"
+                },
+                {
+                  "key": "b",
+                  "label": "eighty"
+                },
+                {
+                  "key": "c",
+                  "label": "eighteen",
+                  "correct": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El cuerpo y los números",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "body-and-numbers-r1",
+            "stem": "¿Qué significa **ears**?",
+            "explanation": "**ears** = orejas.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Pies"
+              },
+              {
+                "key": "b",
+                "label": "Ojos"
+              },
+              {
+                "key": "c",
+                "label": "Orejas",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "body-and-numbers-r2",
+            "stem": "¿Qué número es **twelve**?",
+            "explanation": "**twelve** = 12.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "20"
+              },
+              {
+                "key": "b",
+                "label": "12",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "2"
+              }
+            ]
+          },
+          {
+            "key": "body-and-numbers-r3",
+            "stem": "¿Cuántos ojos tienes? **I have ___ eyes.**",
+            "explanation": "Tenemos **two** (dos) ojos.",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "three"
+              },
+              {
+                "key": "b",
+                "label": "two",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "ten"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "feelings-and-instructions",
+      "title": "Sentimientos e instrucciones",
+      "lessons": [
+        {
+          "key": "feelings",
+          "title": "How do you feel?",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "feelings-1",
+              "stem": "¿Qué significa **sad**?",
+              "explanation": "**sad** = triste.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Triste",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Cansado"
+                },
+                {
+                  "key": "c",
+                  "label": "Feliz"
+                }
+              ]
+            },
+            {
+              "key": "feelings-2",
+              "stem": "Ganaste un premio. ¿Cómo te sientes?",
+              "explanation": "Te sientes **happy** (feliz).",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "angry"
+                },
+                {
+                  "key": "b",
+                  "label": "happy",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "sad"
+                }
+              ]
+            },
+            {
+              "key": "feelings-3",
+              "stem": "No has almorzado. **I am…**",
+              "explanation": "**hungry** = con hambre.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "hungry",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "tall"
+                },
+                {
+                  "key": "c",
+                  "label": "happy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "classroom-instructions",
+          "title": "Classroom instructions",
+          "minutes": 8,
+          "practice": [
+            {
+              "key": "classroom-instructions-1",
+              "stem": "La profesora dice **Stand up**. ¿Qué haces?",
+              "explanation": "**Stand up** = ponte de pie.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Abro el libro"
+                },
+                {
+                  "key": "b",
+                  "label": "Me siento"
+                },
+                {
+                  "key": "c",
+                  "label": "Me pongo de pie",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "classroom-instructions-2",
+              "stem": "Une cada instrucción con su significado.",
+              "explanation": "Instrucciones de **clase**.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "Sit down",
+                  "right": "siéntate"
+                },
+                {
+                  "key": "p2",
+                  "left": "Listen",
+                  "right": "escucha"
+                },
+                {
+                  "key": "p3",
+                  "left": "Open your book",
+                  "right": "abre tu libro"
+                }
+              ]
+            },
+            {
+              "key": "classroom-instructions-3",
+              "stem": "**Close your book** significa \"cierra tu libro\".",
+              "explanation": "**Close** = cerrar.",
+              "difficulty": 1,
+              "competency": "ING-2",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Sentimientos e instrucciones",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "feelings-and-instructions-r1",
+            "stem": "¿Qué significa **I am tired**?",
+            "explanation": "**tired** = cansado.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Tengo hambre"
+              },
+              {
+                "key": "b",
+                "label": "Estoy feliz"
+              },
+              {
+                "key": "c",
+                "label": "Estoy cansado",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "feelings-and-instructions-r2",
+            "stem": "¿Qué significa **Be quiet, please**?",
+            "explanation": "**quiet** = silencio.",
+            "difficulty": 1,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Canta, por favor"
+              },
+              {
+                "key": "b",
+                "label": "Corre, por favor"
+              },
+              {
+                "key": "c",
+                "label": "Silencio, por favor",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "feelings-and-instructions-r3",
+            "stem": "¿Cómo respondes a **How are you?**",
+            "explanation": "Se responde cómo estás: **I'm fine, thank you.**",
+            "difficulty": 2,
+            "competency": "ING-2",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Goodbye."
+              },
+              {
+                "key": "b",
+                "label": "I'm fine, thank you.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "My name is Ana."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Inglés 2.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué significa **mother**?",
+        "explanation": "**mother** = mamá.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Hermana"
+          },
+          {
+            "key": "b",
+            "label": "Abuela"
+          },
+          {
+            "key": "c",
+            "label": "Mamá",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "Completa: \"This is my dad. ___ name is Carlos.\"",
+        "explanation": "Para un hombre: **His**.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Her"
+          },
+          {
+            "key": "b",
+            "label": "His",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Its"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué significa **feet**?",
+        "explanation": "**feet** = pies.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Pies",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Ojos"
+          },
+          {
+            "key": "c",
+            "label": "Manos"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué número es **nineteen**?",
+        "explanation": "**nineteen** = 19.",
+        "difficulty": 1,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "90"
+          },
+          {
+            "key": "b",
+            "label": "9"
+          },
+          {
+            "key": "c",
+            "label": "19",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué significa **angry**?",
+        "explanation": "**angry** = enojado.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Enojado",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Feliz"
+          },
+          {
+            "key": "c",
+            "label": "Cansado"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "¿Qué haces si te dicen **Sit down**?",
+        "explanation": "**Sit down** = siéntate.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Salgo"
+          },
+          {
+            "key": "b",
+            "label": "Me siento",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Me pongo de pie"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Cuáles son partes del cuerpo? (marca todas)",
+        "explanation": "Book y chair son **objetos**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "book"
+          },
+          {
+            "key": "b",
+            "label": "chair"
+          },
+          {
+            "key": "c",
+            "label": "nose",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "head",
+            "correct": true
+          },
+          {
+            "key": "e",
+            "label": "hands",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Escribe en inglés el número **13**.",
+        "explanation": "13 = **thirteen**.",
+        "difficulty": 2,
+        "competency": "ING-2",
+        "type": "short_text",
+        "accepted": [
+          "thirteen"
+        ]
+      }
+    ]
+  }
+}

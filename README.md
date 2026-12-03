@@ -54,7 +54,7 @@ Una aplicación web (celular, tableta y computador) con cursos cortos organizado
 
 ```text
  ┌─ ESTUDIANTE ─────────────────────┐  ┌─ DOCENTE Y ACUDIENTE ────────────┐
- │ ■ 40 cursos · 5 rutas            │  │ ■ Grupos con código              │
+ │ ■ 55 cursos (1.º a 11.º) · rutas │  │ ■ Grupos con código              │
  │ ■ 7 tipos de pregunta            │  │ ■ Asignar cursos y simulacros    │
  │ ■ Práctica adaptativa · Repaso   │  │ ■ Avance por estudiante          │
  │ ■ Diagnóstico · Simulacros Saber │  │ ■ Exportar a CSV y PDF           │
@@ -159,6 +159,7 @@ Paso a paso completo, cuotas y seguridad: **[docs/MANUAL.md § 9](docs/MANUAL.md
 | `npm run db:migrate` | Aplicar migraciones |
 | `npm run db:seed:content` | Importar o actualizar cursos (conserva el progreso) |
 | `npm run content:check` | Revisar que cada pregunta acepte su respuesta correcta |
+| `npm run content:generar` | Generar cursos, rutas y simulacros Saber 11 desde `scripts/contenido/` |
 | `npm run gamification:sync` | Recalcular puntos, rachas e insignias |
 | `npm run admin:crear -- <correo>` | Crear una cuenta de administración |
 | `npm run user:role -- <correo> <rol> [--quitar]` | Dar o quitar un rol |
@@ -195,7 +196,7 @@ Paso a paso completo, cuotas y seguridad: **[docs/MANUAL.md § 9](docs/MANUAL.md
 | Departamentos y municipios (DIVIPOLA) | DANE, vía [datos.gov.co](https://www.datos.gov.co/d/gdxc-w37w) | CC BY-SA 4.0 |
 | Directorio de establecimientos educativos (2025) | Ministerio de Educación Nacional, vía [datos.gov.co](https://www.datos.gov.co/d/cfw5-qzt5) | CC BY-SA 4.0 |
 
-Los cursos actuales son **contenido de demostración** y deben ser revisados por docentes antes de usarse en producción.
+Hay **un curso por grado (1.º a 11.º) y área**: 55 cursos con 3.350 actividades que aumentan en cantidad y dificultad con cada grado, alineados con los DBA y los Estándares Básicos de Competencias del MEN. Los simulacros de Saber 11 tienen la cantidad de preguntas del examen real (254 en dos sesiones). Los cursos actuales son **contenido de demostración** y deben ser revisados por docentes antes de usarse en producción.
 
 ```text
             ★ GAME OVER? NO: ¡SIGUE APRENDIENDO! ★

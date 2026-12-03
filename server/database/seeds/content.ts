@@ -10,7 +10,7 @@ import 'dotenv/config'
 import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { eq, notInArray } from 'drizzle-orm'
+import { and, eq, inArray, isNull, ne, notInArray } from 'drizzle-orm'
 import { drizzle } from 'drizzle-orm/mysql2'
 import mysql from 'mysql2/promise'
 import * as s from '../schema'
@@ -78,6 +78,15 @@ async function main() {
     imported++
     console.log(`  ✓ ${course.slug}`)
   }
+  // Los cursos que ya no están en los archivos (y no se administran desde /admin) se archivan: salen del catálogo,
+  // pero se conservan el progreso, los puntos y los certificados de quienes los tomaron.
+  const fileSlugs = loaded.map((l) => l.course.slug)
+  const [archived] = await db
+    .update(s.courses)
+    .set({ status: 'archived' })
+    .where(and(notInArray(s.courses.slug, [...fileSlugs, ...panelCourses, '-']), ne(s.courses.status, 'archived')))
+  if (archived.affectedRows) console.log(`  · ${archived.affectedRows} curso(s) que ya no están en los archivos quedaron archivados`)
+
   // Prerrequisitos al final (pueden apuntar a cursos importados en esta misma ejecución).
   const ids = new Map((await db.select({ id: s.courses.id, slug: s.courses.slug }).from(s.courses)).map((c) => [c.slug, c.id]))
   for (const { course } of loaded.filter((l) => !panelCourses.has(l.course.slug))) {
@@ -105,6 +114,19 @@ async function main() {
       await importStandaloneTest(db, t, competencyIds)
       console.log(`  ✓ prueba ${t.key} (${t.questions.length} preguntas)`)
     }
+    // Las pruebas cuyo archivo ya no existe (y que no se administran desde /admin) se despublican; sus intentos se conservan.
+    const [hidden] = await db
+      .update(s.assessments)
+      .set({ isPublished: false })
+      .where(
+        and(
+          isNull(s.assessments.courseId),
+          inArray(s.assessments.type, ['diagnostic', 'mock_exam']),
+          eq(s.assessments.isPublished, true),
+          notInArray(s.assessments.key, [...tests.map((t) => t.key), ...panelTests, '-']),
+        ),
+      )
+    if (hidden.affectedRows) console.log(`  · ${hidden.affectedRows} prueba(s) que ya no están en los archivos quedaron sin publicar`)
   }
 
   // 4. Rutas de aprendizaje (siempre se sincronizan: son pocas filas).

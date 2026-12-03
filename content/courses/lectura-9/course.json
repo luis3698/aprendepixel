@@ -1,0 +1,1824 @@
+{
+  "slug": "lectura-9",
+  "title": "Lectura 9.º: Literatura colombiana y argumentación",
+  "summary": "Literatura colombiana (modernismo y novela del siglo XX), reseña crítica, tipos de argumentos, intertextualidad, textos periodísticos de opinión y escritura académica para 9.º.",
+  "description": "Un curso para **9.º** que recorre obras clave de la **literatura colombiana**, escribe y evalúa **reseñas**, profundiza en la argumentación y en las relaciones entre textos (intertextualidad), y lee editoriales con mirada crítica.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **9.º**. Tiene 79 actividades.",
+  "area": "lectura",
+  "grades": [
+    9
+  ],
+  "difficulty": 4,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-3"
+  ],
+  "prerequisites": [
+    "lectura-8"
+  ],
+  "objectives": [
+    "Reconocer obras y autores de la literatura colombiana.",
+    "Analizar la estructura y la valoración de una reseña.",
+    "Evaluar argumentos y su solidez.",
+    "Identificar relaciones intertextuales.",
+    "Leer críticamente textos de opinión periodística."
+  ],
+  "glossary": [
+    {
+      "term": "modernismo",
+      "definition": "Movimiento literario de finales del siglo XIX que buscó la musicalidad y la belleza del lenguaje."
+    },
+    {
+      "term": "reseña",
+      "definition": "Texto que describe y valora una obra."
+    },
+    {
+      "term": "intertextualidad",
+      "definition": "Relación de un texto con otros textos que cita, imita o transforma."
+    },
+    {
+      "term": "editorial",
+      "definition": "Texto de opinión que expresa la postura de un medio de comunicación."
+    }
+  ],
+  "modules": [
+    {
+      "key": "literatura-colombiana",
+      "title": "Literatura colombiana",
+      "lessons": [
+        {
+          "key": "modernismo",
+          "title": "José Asunción Silva y el modernismo",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "modernismo-1",
+              "stem": "> **Nocturno** (fragmento adaptado, José Asunción Silva, 1892)\n>\n> Una noche,\n> una noche toda llena de perfumes, de murmullos y de música de alas,\n> una noche\n> en que ardían en la sombra nupcial y húmeda las luciérnagas fantásticas,\n> a mi lado, lentamente, contra mí ceñida toda,\n> muda y pálida,\n> […] caminabas.\n\n¿Qué recurso se repite al inicio de los versos?",
+              "explanation": "Repetir \"una noche\" al inicio de los versos es **anáfora**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La anáfora (\"una noche\")",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La enumeración de números"
+                },
+                {
+                  "key": "c",
+                  "label": "La onomatopeya"
+                }
+              ]
+            },
+            {
+              "key": "modernismo-2",
+              "stem": "> **Nocturno** (fragmento adaptado, José Asunción Silva, 1892)\n>\n> Una noche,\n> una noche toda llena de perfumes, de murmullos y de música de alas,\n> una noche\n> en que ardían en la sombra nupcial y húmeda las luciérnagas fantásticas,\n> a mi lado, lentamente, contra mí ceñida toda,\n> muda y pálida,\n> […] caminabas.\n\n¿Qué sentidos evoca el poema? (marca todos)",
+              "explanation": "Hay **perfumes**, **murmullos** y **música de alas**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El olfato (perfumes)",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El gusto (sabor dulce)"
+                },
+                {
+                  "key": "c",
+                  "label": "El oído (murmullos, música)",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "modernismo-3",
+              "stem": "> **Nocturno** (fragmento adaptado, José Asunción Silva, 1892)\n>\n> Una noche,\n> una noche toda llena de perfumes, de murmullos y de música de alas,\n> una noche\n> en que ardían en la sombra nupcial y húmeda las luciérnagas fantásticas,\n> a mi lado, lentamente, contra mí ceñida toda,\n> muda y pálida,\n> […] caminabas.\n\n¿Qué tono predomina?",
+              "explanation": "La noche, la sombra y la palidez crean un tono **melancólico**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Humorístico"
+                },
+                {
+                  "key": "b",
+                  "label": "Informativo"
+                },
+                {
+                  "key": "c",
+                  "label": "Melancólico e íntimo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "modernismo-4",
+              "stem": "El modernismo buscó la musicalidad y la belleza del lenguaje.",
+              "explanation": "Es su rasgo central.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "novela-colombiana",
+          "title": "Novela colombiana del siglo XX",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "novela-colombiana-1",
+              "stem": "Une cada obra con su autor.",
+              "explanation": "Obras fundamentales de la literatura colombiana.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "matching",
+              "pairs": [
+                {
+                  "key": "p1",
+                  "left": "María",
+                  "right": "Jorge Isaacs"
+                },
+                {
+                  "key": "p2",
+                  "left": "La vorágine",
+                  "right": "José Eustasio Rivera"
+                },
+                {
+                  "key": "p3",
+                  "left": "El olvido que seremos",
+                  "right": "Héctor Abad Faciolince"
+                }
+              ]
+            },
+            {
+              "key": "novela-colombiana-2",
+              "stem": "¿En qué región transcurre *María*, de Jorge Isaacs?",
+              "explanation": "Transcurre en una hacienda del **Valle del Cauca**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La Guajira"
+                },
+                {
+                  "key": "b",
+                  "label": "El Amazonas"
+                },
+                {
+                  "key": "c",
+                  "label": "El Valle del Cauca",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "novela-colombiana-3",
+              "stem": "¿Qué movimiento literario se asocia con *María*?",
+              "explanation": "*María* es la gran novela del **romanticismo** hispanoamericano.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Realismo mágico"
+                },
+                {
+                  "key": "b",
+                  "label": "Vanguardia"
+                },
+                {
+                  "key": "c",
+                  "label": "Romanticismo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "novela-colombiana-4",
+              "stem": "La literatura colombiana del siglo XX refleja con frecuencia la historia del país.",
+              "explanation": "Muchas obras dialogan con **la violencia y la memoria**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Literatura colombiana",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "literatura-colombiana-r1",
+            "stem": "¿Quién es el principal poeta del modernismo colombiano?",
+            "explanation": "**José Asunción Silva**, autor de *Nocturno*.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "José Asunción Silva",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Gabriel García Márquez"
+              },
+              {
+                "key": "c",
+                "label": "Jorge Isaacs"
+              }
+            ]
+          },
+          {
+            "key": "literatura-colombiana-r2",
+            "stem": "¿Qué recurso consiste en repetir palabras al inicio de versos?",
+            "explanation": "Es la **anáfora**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Onomatopeya"
+              },
+              {
+                "key": "b",
+                "label": "Anáfora",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Hipérbole"
+              }
+            ]
+          },
+          {
+            "key": "literatura-colombiana-r3",
+            "stem": "¿Qué novela narra la historia de Macondo?",
+            "explanation": "*Cien años de soledad*.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "María"
+              },
+              {
+                "key": "b",
+                "label": "La vorágine"
+              },
+              {
+                "key": "c",
+                "label": "Cien años de soledad",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "literatura-colombiana-r4",
+            "stem": "*La vorágine* se desarrolla en la selva.",
+            "explanation": "Transcurre en la **selva amazónica**.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "literatura-colombiana-r5",
+            "stem": "¿Qué tienen en común *La vorágine* y *El olvido que seremos*?",
+            "explanation": "Ambas denuncian **formas de violencia**.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Abordan la violencia y la injusticia en Colombia.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Son poemas."
+              },
+              {
+                "key": "c",
+                "label": "Ocurren en Macondo."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "la-resena",
+      "title": "La reseña crítica",
+      "lessons": [
+        {
+          "key": "partes-de-la-resena",
+          "title": "Describir y valorar",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "partes-de-la-resena-1",
+              "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Cuál es el mayor acierto del libro según la reseña?",
+              "explanation": "La reseña dice: \"Su mayor acierto es **el tono**\".",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La cantidad de páginas."
+                },
+                {
+                  "key": "b",
+                  "label": "El tono: recuerda sin gritar.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Las ilustraciones."
+                }
+              ]
+            },
+            {
+              "key": "partes-de-la-resena-2",
+              "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Qué debilidad señala?",
+              "explanation": "Señala que **algunos capítulos se extienden demasiado**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tiene errores de ortografía."
+                },
+                {
+                  "key": "b",
+                  "label": "Algunos capítulos familiares se extienden demasiado.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "El libro es muy corto."
+                }
+              ]
+            },
+            {
+              "key": "partes-de-la-resena-3",
+              "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Cuál es la valoración general?",
+              "explanation": "Lo llama \"**un libro necesario**\".",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Positiva: es un libro necesario.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Negativa: no vale la pena."
+                },
+                {
+                  "key": "c",
+                  "label": "Neutral: no opina."
+                }
+              ]
+            },
+            {
+              "key": "partes-de-la-resena-4",
+              "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\nLa reseña solo describe el libro sin opinar.",
+              "explanation": "También **valora**: aciertos, debilidades y recomendación.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "lenguaje-valorativo",
+          "title": "El lenguaje de la valoración",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "lenguaje-valorativo-1",
+              "stem": "¿Cuál es una valoración argumentada?",
+              "explanation": "Da una **razón** apoyada en la obra.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Es el peor libro del mundo."
+                },
+                {
+                  "key": "b",
+                  "label": "El final es previsible porque desde el inicio se anticipa la traición.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No me gustó."
+                }
+              ]
+            },
+            {
+              "key": "lenguaje-valorativo-2",
+              "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Cuáles expresiones son valorativas? (marca todas)",
+              "explanation": "Las otras son **datos**, no valoraciones.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "\"publicado en 2006\""
+                },
+                {
+                  "key": "b",
+                  "label": "\"asesinado en Medellín en 1987\""
+                },
+                {
+                  "key": "c",
+                  "label": "\"un libro necesario\"",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "\"mayor acierto\"",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "lenguaje-valorativo-3",
+              "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Qué conector introduce la crítica al libro?",
+              "explanation": "\"Quizá algunos capítulos se extienden… **pero** incluso ellos…\".",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "\"además\""
+                },
+                {
+                  "key": "b",
+                  "label": "\"pero\"",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "\"por eso\""
+                }
+              ]
+            },
+            {
+              "key": "lenguaje-valorativo-4",
+              "stem": "Una buena reseña reconoce aciertos y debilidades.",
+              "explanation": "Así ofrece una **valoración equilibrada**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: La reseña crítica",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "la-resena-r1",
+            "stem": "¿Qué dos acciones combina una reseña?",
+            "explanation": "**Describir y valorar**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Describir y valorar",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Instruir y vender"
+              },
+              {
+                "key": "c",
+                "label": "Narrar y rimar"
+              }
+            ]
+          },
+          {
+            "key": "la-resena-r2",
+            "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Quién era Héctor Abad Gómez?",
+            "explanation": "Era **médico y defensor de derechos humanos**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un novelista romántico"
+              },
+              {
+                "key": "b",
+                "label": "Un médico defensor de los derechos humanos",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Un periodista deportivo"
+              }
+            ]
+          },
+          {
+            "key": "la-resena-r3",
+            "stem": "¿Cuál es una expresión valorativa?",
+            "explanation": "**Conmovedor** expresa un juicio.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "conmovedor",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "300 páginas"
+              },
+              {
+                "key": "c",
+                "label": "publicado en 2006"
+              }
+            ]
+          },
+          {
+            "key": "la-resena-r4",
+            "stem": "Decir \"no me gustó\" es suficiente para una reseña crítica.",
+            "explanation": "Hay que **argumentar** la valoración.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "la-resena-r5",
+            "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Qué propone la reseña sobre el libro?",
+            "explanation": "Así cierra la reseña.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Que es un manual de medicina."
+              },
+              {
+                "key": "b",
+                "label": "Que no tiene relación con Colombia."
+              },
+              {
+                "key": "c",
+                "label": "Que es necesario para entender la violencia desde la ternura.",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "argumentacion",
+      "title": "Argumentación avanzada",
+      "lessons": [
+        {
+          "key": "conclusion-implicita",
+          "title": "Premisas y conclusiones",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "conclusion-implicita-1",
+              "stem": "\"Debes llevar paraguas: el cielo está muy nublado.\" ¿Cuál es la premisa implícita?",
+              "explanation": "La conclusión se apoya en esa **premisa oculta**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Siempre llueve en la tarde."
+                },
+                {
+                  "key": "b",
+                  "label": "Los paraguas son caros."
+                },
+                {
+                  "key": "c",
+                  "label": "Cuando el cielo está muy nublado, es probable que llueva.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "conclusion-implicita-2",
+              "stem": "Premisas: \"Todos los estudiantes de 9.º presentan la prueba\" y \"Laura es estudiante de 9.º\". ¿Qué se concluye?",
+              "explanation": "Se sigue necesariamente: **Laura presenta la prueba**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Laura presenta la prueba.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Laura aprobará."
+                },
+                {
+                  "key": "c",
+                  "label": "Todos aprobarán."
+                }
+              ]
+            },
+            {
+              "key": "conclusion-implicita-3",
+              "stem": "En \"Ese restaurante es bueno, porque siempre está lleno\", ¿cuál es la conclusión?",
+              "explanation": "La **conclusión** es lo que se quiere demostrar.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Los restaurantes llenos son baratos."
+                },
+                {
+                  "key": "b",
+                  "label": "Ese restaurante es bueno.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Siempre está lleno."
+                }
+              ]
+            },
+            {
+              "key": "conclusion-implicita-4",
+              "stem": "Una premisa implícita es una razón que no se dice, pero que el argumento necesita.",
+              "explanation": "Por eso hay que **reconstruirla** para evaluar el argumento.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "refutar",
+          "title": "Refutar con respeto",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "refutar-1",
+              "stem": "¿Qué conector sirve para conceder y luego refutar?",
+              "explanation": "**Si bien** concede y **no obstante** refuta.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Por ejemplo"
+                },
+                {
+                  "key": "b",
+                  "label": "Si bien…, no obstante…",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "En primer lugar"
+                }
+              ]
+            },
+            {
+              "key": "refutar-2",
+              "stem": "¿Cuál es una refutación adecuada a \"Los videojuegos solo hacen perder el tiempo\"?",
+              "explanation": "Concede, aporta **evidencia** y no ataca a la persona.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Si bien su abuso es dañino, algunos estudios muestran que ciertos juegos mejoran la atención y la resolución de problemas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Todos juegan, así que está bien."
+                },
+                {
+                  "key": "c",
+                  "label": "Quien dice eso es un anticuado."
+                }
+              ]
+            },
+            {
+              "key": "refutar-3",
+              "stem": "Ordena los pasos para refutar.",
+              "explanation": "Así se refuta con argumentos.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "Resumir la idea contraria"
+                },
+                {
+                  "key": "i2",
+                  "label": "Mostrar su debilidad"
+                },
+                {
+                  "key": "i3",
+                  "label": "Proponer una alternativa"
+                }
+              ]
+            },
+            {
+              "key": "refutar-4",
+              "stem": "Refutar es lo mismo que insultar al que piensa distinto.",
+              "explanation": "Refutar es **responder a la idea** con argumentos.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Argumentación avanzada",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "argumentacion-r1",
+            "stem": "¿Cómo se llaman las razones de un argumento?",
+            "explanation": "Son las **premisas**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Acotaciones"
+              },
+              {
+                "key": "b",
+                "label": "Premisas",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Conclusiones"
+              }
+            ]
+          },
+          {
+            "key": "argumentacion-r2",
+            "stem": "\"Hay que cerrar las ventanas: viene un aguacero.\" ¿Cuál es la conclusión?",
+            "explanation": "Es lo que se propone hacer.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Hay que cerrar las ventanas.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Las ventanas están abiertas."
+              },
+              {
+                "key": "c",
+                "label": "Viene un aguacero."
+              }
+            ]
+          },
+          {
+            "key": "argumentacion-r3",
+            "stem": "¿Qué expresión introduce una concesión?",
+            "explanation": "**Aunque** concede algo a la posición contraria.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Aunque",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Finalmente"
+              },
+              {
+                "key": "c",
+                "label": "Por lo tanto"
+              }
+            ]
+          },
+          {
+            "key": "argumentacion-r4",
+            "stem": "Una buena refutación resume con justicia la idea contraria.",
+            "explanation": "Sin eso, se refuta una **caricatura**.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "argumentacion-r5",
+            "stem": "Atacar a quien opina en lugar de su idea es…",
+            "explanation": "Es la falacia **ad hominem**.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "una falacia ad hominem",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "una premisa implícita"
+              },
+              {
+                "key": "c",
+                "label": "una buena refutación"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "intertextualidad",
+      "title": "Intertextualidad",
+      "lessons": [
+        {
+          "key": "textos-que-dialogan",
+          "title": "Textos que dialogan",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "textos-que-dialogan-1",
+              "stem": "¿Qué relación intertextual hay en: un poema que copia entre comillas un verso de José Asunción Silva?",
+              "explanation": "Es una **cita**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Reescritura"
+                },
+                {
+                  "key": "b",
+                  "label": "Cita",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Alusión"
+                },
+                {
+                  "key": "d",
+                  "label": "Parodia"
+                }
+              ]
+            },
+            {
+              "key": "textos-que-dialogan-2",
+              "stem": "¿Qué relación intertextual hay en: un meme que imita la portada de *Cien años de soledad* para burlarse de los trancones?",
+              "explanation": "Es una **parodia**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cita"
+                },
+                {
+                  "key": "b",
+                  "label": "Parodia",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Reescritura"
+                },
+                {
+                  "key": "d",
+                  "label": "Alusión"
+                }
+              ]
+            },
+            {
+              "key": "textos-que-dialogan-3",
+              "stem": "¿Qué relación intertextual hay en: una novela que cuenta *Caperucita Roja* desde el punto de vista del lobo?",
+              "explanation": "Es una **reescritura**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Parodia"
+                },
+                {
+                  "key": "b",
+                  "label": "Cita"
+                },
+                {
+                  "key": "c",
+                  "label": "Alusión"
+                },
+                {
+                  "key": "d",
+                  "label": "Reescritura",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "textos-que-dialogan-4",
+              "stem": "¿Qué relación intertextual hay en: una canción que habla de \"un amor como el de Romeo y Julieta\"?",
+              "explanation": "Es una **alusión**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cita"
+                },
+                {
+                  "key": "b",
+                  "label": "Reescritura"
+                },
+                {
+                  "key": "c",
+                  "label": "Alusión",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Parodia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leer-con-otros-textos",
+          "title": "Leer con otros textos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "leer-con-otros-textos-1",
+              "stem": "Una novela y un informe científico tratan la deforestación. ¿Cuál es una diferencia probable?",
+              "explanation": "Cambian el **género** y el **propósito**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ambos usan rima."
+                },
+                {
+                  "key": "b",
+                  "label": "La novela conmueve con una historia; el informe presenta datos.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Ninguno habla de la selva."
+                }
+              ]
+            },
+            {
+              "key": "leer-con-otros-textos-2",
+              "stem": "¿Qué se necesita para reconocer una alusión?",
+              "explanation": "Las **lecturas previas** permiten reconocer alusiones.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Tener el libro en la mano."
+                },
+                {
+                  "key": "b",
+                  "label": "Saber matemáticas."
+                },
+                {
+                  "key": "c",
+                  "label": "Haber leído o conocer el texto al que alude.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "leer-con-otros-textos-3",
+              "stem": "Al comparar dos textos, ¿qué se busca?",
+              "explanation": "Esa es la **lectura comparada**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cuál tiene más páginas."
+                },
+                {
+                  "key": "b",
+                  "label": "Cuál tiene la letra más grande."
+                },
+                {
+                  "key": "c",
+                  "label": "Coincidencias, diferencias y diálogos entre ellos.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "leer-con-otros-textos-4",
+              "stem": "La parodia siempre busca honrar seriamente al texto original.",
+              "explanation": "La parodia imita con **humor o crítica**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Intertextualidad",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "intertextualidad-r1",
+            "stem": "¿Qué es la intertextualidad?",
+            "explanation": "Es el **diálogo entre textos**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La relación de un texto con otros textos.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "La cantidad de capítulos de un libro."
+              },
+              {
+                "key": "c",
+                "label": "La biografía del autor."
+              }
+            ]
+          },
+          {
+            "key": "intertextualidad-r2",
+            "stem": "Imitar un texto famoso con humor para criticar algo es una…",
+            "explanation": "Es una **parodia**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "cita"
+              },
+              {
+                "key": "b",
+                "label": "reseña"
+              },
+              {
+                "key": "c",
+                "label": "parodia",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "intertextualidad-r3",
+            "stem": "Una cita reproduce textualmente palabras de otro texto.",
+            "explanation": "Por eso va **entre comillas**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "intertextualidad-r4",
+            "stem": "Contar una historia conocida desde otra perspectiva es una…",
+            "explanation": "Es una **reescritura**.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "alusión"
+              },
+              {
+                "key": "b",
+                "label": "noticia"
+              },
+              {
+                "key": "c",
+                "label": "reescritura",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "intertextualidad-r5",
+            "stem": "¿Qué amplía la capacidad de reconocer relaciones entre textos?",
+            "explanation": "Entre más lecturas previas, **más relaciones** se reconocen.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "No leer"
+              },
+              {
+                "key": "b",
+                "label": "Leer solo un género"
+              },
+              {
+                "key": "c",
+                "label": "Leer mucho y variado",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "opinion-periodistica",
+      "title": "Opinión periodística",
+      "lessons": [
+        {
+          "key": "editorial-y-columna",
+          "title": "Editorial y columna",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "editorial-y-columna-1",
+              "stem": "> El Gobierno anunció que pavimentará la vía entre los dos municipios. La noticia es buena, pero llega tarde: durante diez años, los campesinos han perdido parte de sus cosechas por no poder sacarlas a tiempo. Celebrar el anuncio sin exigir un cronograma sería ingenuo; la experiencia enseña que muchas promesas se quedan en el papel.\n\n¿Qué hecho comenta el texto?",
+              "explanation": "Comenta el anuncio de **pavimentar la vía**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El anuncio de pavimentar una vía.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La construcción de un aeropuerto."
+                },
+                {
+                  "key": "c",
+                  "label": "La cosecha récord de los campesinos."
+                }
+              ]
+            },
+            {
+              "key": "editorial-y-columna-2",
+              "stem": "> El Gobierno anunció que pavimentará la vía entre los dos municipios. La noticia es buena, pero llega tarde: durante diez años, los campesinos han perdido parte de sus cosechas por no poder sacarlas a tiempo. Celebrar el anuncio sin exigir un cronograma sería ingenuo; la experiencia enseña que muchas promesas se quedan en el papel.\n\n¿Cuál es la postura del texto?",
+              "explanation": "Celebra con reservas y **exige un cronograma**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El Gobierno siempre cumple."
+                },
+                {
+                  "key": "b",
+                  "label": "La obra es innecesaria."
+                },
+                {
+                  "key": "c",
+                  "label": "La noticia es buena pero tardía; hay que exigir un cronograma.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "editorial-y-columna-3",
+              "stem": "> El Gobierno anunció que pavimentará la vía entre los dos municipios. La noticia es buena, pero llega tarde: durante diez años, los campesinos han perdido parte de sus cosechas por no poder sacarlas a tiempo. Celebrar el anuncio sin exigir un cronograma sería ingenuo; la experiencia enseña que muchas promesas se quedan en el papel.\n\n¿Qué argumento usa?",
+              "explanation": "Apela a la **experiencia previa**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La vía es muy bonita."
+                },
+                {
+                  "key": "b",
+                  "label": "La experiencia muestra que muchas promesas no se cumplen.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los campesinos no necesitan la vía."
+                }
+              ]
+            },
+            {
+              "key": "editorial-y-columna-4",
+              "stem": "El editorial expresa la postura del medio de comunicación.",
+              "explanation": "Por eso suele ir **sin firma**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "leer-la-ironia",
+          "title": "Ironía y tono",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "leer-la-ironia-1",
+              "stem": "Una columna dice: \"¡Felicitaciones a la alcaldía por el hermoso hueco que lleva un año en la avenida!\" ¿Qué recurso usa?",
+              "explanation": "Felicita para **criticar**: ironía.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Cita de autoridad"
+                },
+                {
+                  "key": "b",
+                  "label": "Ironía",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Dato estadístico"
+                }
+              ]
+            },
+            {
+              "key": "leer-la-ironia-2",
+              "stem": "> El Gobierno anunció que pavimentará la vía entre los dos municipios. La noticia es buena, pero llega tarde: durante diez años, los campesinos han perdido parte de sus cosechas por no poder sacarlas a tiempo. Celebrar el anuncio sin exigir un cronograma sería ingenuo; la experiencia enseña que muchas promesas se quedan en el papel.\n\n¿Qué tono predomina en el texto?",
+              "explanation": "Celebra con cautela y **exige**: tono crítico.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Romántico"
+                },
+                {
+                  "key": "b",
+                  "label": "Crítico y prudente",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Humorístico"
+                }
+              ]
+            },
+            {
+              "key": "leer-la-ironia-3",
+              "stem": "¿Qué ayuda a detectar la ironía?",
+              "explanation": "La ironía se revela al contrastar con **la situación real**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Contar las palabras."
+                },
+                {
+                  "key": "b",
+                  "label": "Comparar lo que se dice con el contexto.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Buscar rimas."
+                }
+              ]
+            },
+            {
+              "key": "leer-la-ironia-4",
+              "stem": "La caricatura es una forma de opinión.",
+              "explanation": "Opina mediante el **humor gráfico**.",
+              "difficulty": 4,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Opinión periodística",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "opinion-periodistica-r1",
+            "stem": "¿Qué texto expresa la postura de un periódico, generalmente sin firma?",
+            "explanation": "El **editorial**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La noticia"
+              },
+              {
+                "key": "b",
+                "label": "El editorial",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La columna"
+              }
+            ]
+          },
+          {
+            "key": "opinion-periodistica-r2",
+            "stem": "\"¡Qué buen servicio! Solo esperé tres horas.\" Esta frase es…",
+            "explanation": "Elogia para criticar: **ironía**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "irónica",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "instructiva"
+              },
+              {
+                "key": "c",
+                "label": "informativa"
+              }
+            ]
+          },
+          {
+            "key": "opinion-periodistica-r3",
+            "stem": "¿Qué diferencia a la columna del editorial?",
+            "explanation": "La columna expresa la opinión **de su autor**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La columna no da opinión."
+              },
+              {
+                "key": "b",
+                "label": "El editorial es una caricatura."
+              },
+              {
+                "key": "c",
+                "label": "La columna lleva la firma de un autor.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "opinion-periodistica-r4",
+            "stem": "El tono de un texto también comunica la postura del autor.",
+            "explanation": "El tono es parte del **mensaje**.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "opinion-periodistica-r5",
+            "stem": "> El Gobierno anunció que pavimentará la vía entre los dos municipios. La noticia es buena, pero llega tarde: durante diez años, los campesinos han perdido parte de sus cosechas por no poder sacarlas a tiempo. Celebrar el anuncio sin exigir un cronograma sería ingenuo; la experiencia enseña que muchas promesas se quedan en el papel.\n\n¿Qué sería \"ingenuo\" según el texto?",
+            "explanation": "Lo dice explícitamente.",
+            "difficulty": 5,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Celebrar el anuncio sin exigir un cronograma.",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Cultivar."
+              },
+              {
+                "key": "c",
+                "label": "Pavimentar la vía."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 9.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué movimiento literario buscó la musicalidad del lenguaje a finales del siglo XIX?",
+        "explanation": "El **modernismo**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Realismo mágico"
+          },
+          {
+            "key": "b",
+            "label": "Romanticismo"
+          },
+          {
+            "key": "c",
+            "label": "Modernismo",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> **Nocturno** (fragmento adaptado, José Asunción Silva, 1892)\n>\n> Una noche,\n> una noche toda llena de perfumes, de murmullos y de música de alas,\n> una noche\n> en que ardían en la sombra nupcial y húmeda las luciérnagas fantásticas,\n> a mi lado, lentamente, contra mí ceñida toda,\n> muda y pálida,\n> […] caminabas.\n\n¿Qué imagen sensorial aparece en el poema?",
+        "explanation": "Habla de **luciérnagas fantásticas** en la sombra.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un tren en movimiento"
+          },
+          {
+            "key": "b",
+            "label": "Luciérnagas en la sombra",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Un mercado lleno de gente"
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "¿Qué obra es representativa del romanticismo colombiano?",
+        "explanation": "*María*, de Jorge Isaacs.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "María",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "El olvido que seremos"
+          },
+          {
+            "key": "c",
+            "label": "Cien años de soledad"
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "> **Reseña: *El olvido que seremos*, de Héctor Abad Faciolince (2006)**\n>\n> En este libro, el autor reconstruye la vida de su padre, el médico Héctor Abad Gómez, asesinado en Medellín en 1987 por defender los derechos humanos. Lejos de ser solo una denuncia, el libro es sobre todo un retrato del amor entre un padre y un hijo. Su mayor acierto es el tono: Abad no grita, recuerda; no busca venganza, sino comprensión. Quizá algunos capítulos sobre la vida familiar se extienden demasiado, pero incluso ellos construyen la intimidad que hace tan dolorosa la pérdida. Un libro necesario para entender la violencia colombiana desde la ternura.\n\n¿Qué tipo de texto es?",
+        "explanation": "Describe y valora un libro: **reseña**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Un poema"
+          },
+          {
+            "key": "b",
+            "label": "Una noticia"
+          },
+          {
+            "key": "c",
+            "label": "Una reseña crítica",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "¿Qué distingue a una valoración argumentada?",
+        "explanation": "Debe apoyarse en **evidencia**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Se apoya en ejemplos de la obra.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Usa muchos adjetivos."
+          },
+          {
+            "key": "c",
+            "label": "Es muy corta."
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "\"Hay que estudiar para el examen: es mañana.\" ¿Cuál es la premisa implícita?",
+        "explanation": "Esa idea **no dicha** sostiene la conclusión.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Mañana es festivo."
+          },
+          {
+            "key": "b",
+            "label": "Antes de un examen conviene estudiar.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Los exámenes son fáciles."
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "¿Qué expresión sirve para refutar?",
+        "explanation": "**No obstante** introduce una objeción.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Había una vez"
+          },
+          {
+            "key": "b",
+            "label": "No obstante",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Por ejemplo"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "Una película que retoma *La Odisea* en un barrio de Bogotá es un ejemplo de…",
+        "explanation": "Cuenta de nuevo una historia conocida: **reescritura**.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "reescritura",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "editorial"
+          },
+          {
+            "key": "c",
+            "label": "reseña"
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Mencionar \"un viaje digno de Ulises\" sin citar la obra es una…",
+        "explanation": "Menciona sin citar: **alusión**.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "parodia"
+          },
+          {
+            "key": "b",
+            "label": "alusión",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "cita textual"
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "> El Gobierno anunció que pavimentará la vía entre los dos municipios. La noticia es buena, pero llega tarde: durante diez años, los campesinos han perdido parte de sus cosechas por no poder sacarlas a tiempo. Celebrar el anuncio sin exigir un cronograma sería ingenuo; la experiencia enseña que muchas promesas se quedan en el papel.\n\n¿Por qué dice que la noticia \"llega tarde\"?",
+        "explanation": "Lo explica con los **diez años de pérdidas**.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque se publicó de noche."
+          },
+          {
+            "key": "b",
+            "label": "Porque la vía ya existe."
+          },
+          {
+            "key": "c",
+            "label": "Porque los campesinos llevan diez años perdiendo cosechas.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "\"¡Gran idea cerrar la biblioteca justo en época de exámenes!\" usa…",
+        "explanation": "Elogia algo para **criticarlo**.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "onomatopeya"
+          },
+          {
+            "key": "b",
+            "label": "anáfora"
+          },
+          {
+            "key": "c",
+            "label": "ironía",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "¿Cuáles son textos de opinión? (marca todos)",
+        "explanation": "La noticia **informa**; los otros **opinan**.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Noticia breve"
+          },
+          {
+            "key": "b",
+            "label": "Caricatura",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Columna",
+            "correct": true
+          },
+          {
+            "key": "d",
+            "label": "Editorial",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "La intertextualidad requiere lecturas previas para ser reconocida.",
+        "explanation": "Por eso leer mucho **enriquece** la comprensión.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-14",
+        "stem": "Une cada término con su definición.",
+        "explanation": "Conceptos clave del curso.",
+        "difficulty": 5,
+        "competency": "LC-3",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Premisa",
+            "right": "razón que apoya una conclusión"
+          },
+          {
+            "key": "p2",
+            "left": "Ironía",
+            "right": "decir lo contrario de lo que se piensa"
+          },
+          {
+            "key": "p3",
+            "left": "Reseña",
+            "right": "texto que describe y valora una obra"
+          }
+        ]
+      }
+    ]
+  }
+}

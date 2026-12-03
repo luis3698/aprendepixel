@@ -1,0 +1,1702 @@
+{
+  "slug": "lectura-8",
+  "title": "Lectura 8.º: Literatura latinoamericana y pensamiento crítico",
+  "summary": "Realismo mágico, el ensayo, falacias argumentativas, gráficas y textos discontinuos, punto de vista y coherencia para 8.º.",
+  "description": "Un curso para **8.º** que se acerca a la literatura latinoamericana, lee y escribe **ensayos**, detecta **falacias** en los argumentos, interpreta gráficas y tablas, y analiza desde qué **punto de vista** se cuenta una historia o se presenta un hecho.\n\nBasado en los **Derechos Básicos de Aprendizaje (DBA)** y los **Estándares Básicos de Competencias** del Ministerio de Educación Nacional para Lenguaje de **8.º**. Tiene 74 actividades.",
+  "area": "lectura",
+  "grades": [
+    8
+  ],
+  "difficulty": 3,
+  "estimatedMinutes": 155,
+  "author": "Equipo AprendePixel (contenido de demostración)",
+  "license": "Todos los derechos reservados",
+  "version": "2.0.0",
+  "reviewedAt": "2026-12-02",
+  "status": "published",
+  "competencies": [
+    "LC-3"
+  ],
+  "prerequisites": [
+    "lectura-7"
+  ],
+  "objectives": [
+    "Reconocer rasgos del realismo mágico.",
+    "Identificar la estructura y la tesis de un ensayo.",
+    "Detectar falacias comunes.",
+    "Interpretar textos discontinuos.",
+    "Analizar el punto de vista y la coherencia de un texto."
+  ],
+  "glossary": [
+    {
+      "term": "realismo mágico",
+      "definition": "Corriente literaria que presenta hechos fantásticos como si fueran parte normal de la realidad."
+    },
+    {
+      "term": "ensayo",
+      "definition": "Texto en prosa en el que el autor reflexiona y argumenta sobre un tema con estilo personal."
+    },
+    {
+      "term": "falacia",
+      "definition": "Razonamiento que parece válido pero es engañoso."
+    },
+    {
+      "term": "coherencia",
+      "definition": "Relación lógica de las ideas de un texto alrededor de un tema."
+    }
+  ],
+  "modules": [
+    {
+      "key": "literatura-latinoamericana",
+      "title": "Literatura latinoamericana",
+      "lessons": [
+        {
+          "key": "realismo-magico",
+          "title": "El realismo mágico",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "realismo-magico-1",
+              "stem": "> Cuando el abuelo Anselmo murió, empezó a llover flores amarillas sobre el pueblo. Llovieron durante tres días, sin escándalo, como si fuera la cosa más natural del mundo. Las vecinas barrían las aceras cada mañana y comentaban el precio de la panela. Nadie se sorprendió demasiado: en ese pueblo, los muertos siempre se despedían a su manera.\n\n¿Qué rasgo del realismo mágico aparece en el texto?",
+              "explanation": "La lluvia de flores ocurre **sin escándalo**, como algo natural.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una explicación científica de la lluvia."
+                },
+                {
+                  "key": "b",
+                  "label": "Un hecho fantástico se presenta como algo normal.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un diálogo teatral."
+                }
+              ]
+            },
+            {
+              "key": "realismo-magico-2",
+              "stem": "> Cuando el abuelo Anselmo murió, empezó a llover flores amarillas sobre el pueblo. Llovieron durante tres días, sin escándalo, como si fuera la cosa más natural del mundo. Las vecinas barrían las aceras cada mañana y comentaban el precio de la panela. Nadie se sorprendió demasiado: en ese pueblo, los muertos siempre se despedían a su manera.\n\n¿Cómo reaccionan los habitantes del pueblo?",
+              "explanation": "Barren las aceras y hablan de la panela: **con naturalidad**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Huyen del pueblo"
+                },
+                {
+                  "key": "b",
+                  "label": "Con naturalidad",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Con terror"
+                }
+              ]
+            },
+            {
+              "key": "realismo-magico-3",
+              "stem": "¿Qué autor colombiano es el principal representante del realismo mágico?",
+              "explanation": "**García Márquez**, autor de *Cien años de soledad*.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "José Asunción Silva"
+                },
+                {
+                  "key": "b",
+                  "label": "Gabriel García Márquez",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Rafael Pombo"
+                }
+              ]
+            },
+            {
+              "key": "realismo-magico-4",
+              "stem": "> Cuando el abuelo Anselmo murió, empezó a llover flores amarillas sobre el pueblo. Llovieron durante tres días, sin escándalo, como si fuera la cosa más natural del mundo. Las vecinas barrían las aceras cada mañana y comentaban el precio de la panela. Nadie se sorprendió demasiado: en ese pueblo, los muertos siempre se despedían a su manera.\n\nEl narrador explica por qué llovieron flores.",
+              "explanation": "No hay explicación lógica: así funciona el **realismo mágico**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "contexto-de-la-obra",
+          "title": "Obra y contexto",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "contexto-de-la-obra-1",
+              "stem": "¿Qué denuncia *La vorágine* de José Eustasio Rivera?",
+              "explanation": "Denuncia la **explotación cauchera** en la Amazonía.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La vida en las ciudades modernas"
+                },
+                {
+                  "key": "b",
+                  "label": "La explotación de los caucheros en la selva",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Los viajes espaciales"
+                }
+              ]
+            },
+            {
+              "key": "contexto-de-la-obra-2",
+              "stem": "¿Cómo se llama el pueblo de *Cien años de soledad*?",
+              "explanation": "El pueblo ficticio es **Macondo**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Comala"
+                },
+                {
+                  "key": "b",
+                  "label": "Aracataca"
+                },
+                {
+                  "key": "c",
+                  "label": "Macondo",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "contexto-de-la-obra-3",
+              "stem": "¿Para qué sirve conocer el contexto de una obra?",
+              "explanation": "El contexto ayuda a **interpretar** la obra.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Para entender mejor lo que muestra y critica.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Para saber cuántas páginas tiene."
+                },
+                {
+                  "key": "c",
+                  "label": "Para no tener que leerla."
+                }
+              ]
+            },
+            {
+              "key": "contexto-de-la-obra-4",
+              "stem": "Una novela puede reflejar problemas sociales de su época aunque sea ficción.",
+              "explanation": "La ficción también **habla de la realidad**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Literatura latinoamericana",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "literatura-latinoamericana-r1",
+            "stem": "¿Qué caracteriza al realismo mágico?",
+            "explanation": "Lo fantástico se vive **con naturalidad**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Solo cuenta hechos científicos."
+              },
+              {
+                "key": "b",
+                "label": "Mezcla lo fantástico con lo cotidiano sin asombro.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Está escrito en verso."
+              }
+            ]
+          },
+          {
+            "key": "literatura-latinoamericana-r2",
+            "stem": "Une cada obra con su autor.",
+            "explanation": "Dos obras fundamentales de la literatura colombiana.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "matching",
+            "pairs": [
+              {
+                "key": "p1",
+                "left": "Cien años de soledad",
+                "right": "Gabriel García Márquez"
+              },
+              {
+                "key": "p2",
+                "left": "La vorágine",
+                "right": "José Eustasio Rivera"
+              }
+            ]
+          },
+          {
+            "key": "literatura-latinoamericana-r3",
+            "stem": "> Cuando el abuelo Anselmo murió, empezó a llover flores amarillas sobre el pueblo. Llovieron durante tres días, sin escándalo, como si fuera la cosa más natural del mundo. Las vecinas barrían las aceras cada mañana y comentaban el precio de la panela. Nadie se sorprendió demasiado: en ese pueblo, los muertos siempre se despedían a su manera.\n\n¿Cuánto tiempo llovieron flores?",
+            "explanation": "Llovieron **durante tres días**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Tres días",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Una hora"
+              },
+              {
+                "key": "c",
+                "label": "Un año"
+              }
+            ]
+          },
+          {
+            "key": "literatura-latinoamericana-r4",
+            "stem": "El contexto histórico puede ayudar a interpretar una novela.",
+            "explanation": "Permite entender **qué muestra y qué critica**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "el-ensayo",
+      "title": "El ensayo",
+      "lessons": [
+        {
+          "key": "estructura-del-ensayo",
+          "title": "Estructura del ensayo",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "estructura-del-ensayo-1",
+              "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\n¿Cuál es la tesis del ensayo?",
+              "explanation": "La última frase la resume: **sirve para casi todo**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La literatura no sirve para nada."
+                },
+                {
+                  "key": "b",
+                  "label": "La literatura sirve para casi todo, aunque no sea algo práctico inmediato.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Hay que aprender a cambiar llantas."
+                }
+              ]
+            },
+            {
+              "key": "estructura-del-ensayo-2",
+              "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\n¿Qué idea refuta el autor?",
+              "explanation": "Empieza con lo que \"**suele decirse**\" y luego lo refuta.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Que la literatura no sirve para nada práctico.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que la literatura guarda la memoria."
+                },
+                {
+                  "key": "c",
+                  "label": "Que las novelas desarrollan empatía."
+                }
+              ]
+            },
+            {
+              "key": "estructura-del-ensayo-3",
+              "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\n¿Qué argumentos da el autor? (marca todos)",
+              "explanation": "Esos dos argumentos aparecen en el texto.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "multi_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La literatura desarrolla la empatía.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Las novelas son baratas."
+                },
+                {
+                  "key": "c",
+                  "label": "Leer mejora la vista."
+                },
+                {
+                  "key": "d",
+                  "label": "La literatura conserva la memoria de los pueblos.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "estructura-del-ensayo-4",
+              "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\nEl autor menciona obras colombianas como ejemplo.",
+              "explanation": "Cita *Cien años de soledad* y *La vorágine*.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "voz-del-ensayista",
+          "title": "La voz del autor",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "voz-del-ensayista-1",
+              "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\n¿Qué expresión muestra un matiz en la voz del autor?",
+              "explanation": "**Quizá** introduce un matiz o una duda.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "\"Leer una novela nos obliga\""
+                },
+                {
+                  "key": "b",
+                  "label": "\"Suele decirse\""
+                },
+                {
+                  "key": "c",
+                  "label": "\"Quizá la literatura no sirva para algo concreto\"",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "voz-del-ensayista-2",
+              "stem": "¿En qué se diferencia el ensayo del texto expositivo?",
+              "explanation": "El ensayo **argumenta y opina**; el expositivo **informa**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El ensayo siempre está en verso."
+                },
+                {
+                  "key": "b",
+                  "label": "El ensayo interpreta y toma posición; el expositivo informa objetivamente.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "No hay diferencia."
+                }
+              ]
+            },
+            {
+              "key": "voz-del-ensayista-3",
+              "stem": "¿Qué es una pregunta retórica?",
+              "explanation": "Busca **provocar reflexión**, no una respuesta.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una pregunta de entrevista."
+                },
+                {
+                  "key": "b",
+                  "label": "Una pregunta de examen."
+                },
+                {
+                  "key": "c",
+                  "label": "Una pregunta que no espera respuesta y busca hacer reflexionar.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "voz-del-ensayista-4",
+              "stem": "En un ensayo no se puede usar la primera persona.",
+              "explanation": "El ensayo **permite** la primera persona.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: El ensayo",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "el-ensayo-r1",
+            "stem": "¿Qué parte del ensayo retoma la tesis y cierra la reflexión?",
+            "explanation": "La **conclusión**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El título"
+              },
+              {
+                "key": "b",
+                "label": "La conclusión",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "La introducción"
+              }
+            ]
+          },
+          {
+            "key": "el-ensayo-r2",
+            "stem": "¿Qué tipo de texto es un ensayo?",
+            "explanation": "Es **argumentativo y reflexivo**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Instructivo"
+              },
+              {
+                "key": "b",
+                "label": "Dramático"
+              },
+              {
+                "key": "c",
+                "label": "Argumentativo y reflexivo",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "el-ensayo-r3",
+            "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\n¿Qué capacidad dice el autor que no se aprende en un manual?",
+            "explanation": "La **empatía**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Cambiar una llanta"
+              },
+              {
+                "key": "b",
+                "label": "La empatía",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Declarar impuestos"
+              }
+            ]
+          },
+          {
+            "key": "el-ensayo-r4",
+            "stem": "Un ensayo debe apoyar sus ideas con argumentos.",
+            "explanation": "No basta con opinar: hay que **argumentar**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "falacias",
+      "title": "Falacias",
+      "lessons": [
+        {
+          "key": "falacias-comunes",
+          "title": "Argumentos tramposos",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "falacias-comunes-1",
+              "stem": "¿Qué falacia hay en: \"No hay que escuchar su propuesta de reciclaje porque él ni siquiera es buen estudiante\"?",
+              "explanation": "Es una falacia de **ad hominem**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Falsa causa"
+                },
+                {
+                  "key": "b",
+                  "label": "Falso dilema"
+                },
+                {
+                  "key": "c",
+                  "label": "Generalización apresurada"
+                },
+                {
+                  "key": "d",
+                  "label": "Ad hominem",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "falacias-comunes-2",
+              "stem": "¿Qué falacia hay en: \"Conocí a dos bogotanos antipáticos; los bogotanos son antipáticos\"?",
+              "explanation": "Es una falacia de **generalización apresurada**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Falso dilema"
+                },
+                {
+                  "key": "b",
+                  "label": "Falsa causa"
+                },
+                {
+                  "key": "c",
+                  "label": "Ad hominem"
+                },
+                {
+                  "key": "d",
+                  "label": "Generalización apresurada",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "falacias-comunes-3",
+              "stem": "¿Qué falacia hay en: \"Desde que llegó el nuevo profesor, llueve más: él trae la lluvia\"?",
+              "explanation": "Es una falacia de **falsa causa**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ad hominem"
+                },
+                {
+                  "key": "b",
+                  "label": "Falso dilema"
+                },
+                {
+                  "key": "c",
+                  "label": "Falsa causa",
+                  "correct": true
+                },
+                {
+                  "key": "d",
+                  "label": "Generalización apresurada"
+                }
+              ]
+            },
+            {
+              "key": "falacias-comunes-4",
+              "stem": "¿Qué falacia hay en: \"O apruebas todo con 5 o eres un fracasado\"?",
+              "explanation": "Es una falacia de **falso dilema**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Falso dilema",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Falsa causa"
+                },
+                {
+                  "key": "c",
+                  "label": "Ad hominem"
+                },
+                {
+                  "key": "d",
+                  "label": "Generalización apresurada"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "evaluar-argumentos",
+          "title": "Evaluar un argumento",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "evaluar-argumentos-1",
+              "stem": "\"Este champú es el mejor porque lo anuncia una actriz famosa.\" ¿Cuál es el problema del argumento?",
+              "explanation": "Es una **falsa autoridad**: la actriz no es experta en champús.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La razón no es pertinente: la fama no prueba calidad.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "La razón es falsa."
+                },
+                {
+                  "key": "c",
+                  "label": "No tiene ningún problema."
+                }
+              ]
+            },
+            {
+              "key": "evaluar-argumentos-2",
+              "stem": "\"Todo el curso copió en el examen, entonces copiar no es tan grave.\" ¿Qué falacia es?",
+              "explanation": "Que muchos lo hagan no lo justifica: **apelación a la mayoría**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Ad hominem"
+                },
+                {
+                  "key": "b",
+                  "label": "Falsa causa"
+                },
+                {
+                  "key": "c",
+                  "label": "Apelación a la mayoría",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "evaluar-argumentos-3",
+              "stem": "¿Qué hace fuerte a un argumento?",
+              "explanation": "Esas son las tres condiciones de un **buen argumento**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Razones verdaderas, pertinentes y suficientes.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Que lo diga alguien famoso."
+                },
+                {
+                  "key": "c",
+                  "label": "Que use palabras difíciles."
+                }
+              ]
+            },
+            {
+              "key": "evaluar-argumentos-4",
+              "stem": "Una falacia puede parecer convincente aunque su razonamiento sea engañoso.",
+              "explanation": "Por eso hay que **aprender a detectarlas**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Falacias",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "falacias-r1",
+            "stem": "\"Tu opinión sobre el medio ambiente no vale: tú tienes carro.\" ¿Qué falacia es?",
+            "explanation": "Ataca a la persona: **ad hominem**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Generalización apresurada"
+              },
+              {
+                "key": "b",
+                "label": "Ad hominem",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "Falso dilema"
+              }
+            ]
+          },
+          {
+            "key": "falacias-r2",
+            "stem": "\"Si no estudias medicina, no tendrás futuro.\" ¿Qué falacia es?",
+            "explanation": "Reduce todo a dos opciones: **falso dilema**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Falso dilema",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "Falsa causa"
+              },
+              {
+                "key": "c",
+                "label": "Ad hominem"
+              }
+            ]
+          },
+          {
+            "key": "falacias-r3",
+            "stem": "Que una idea sea popular demuestra que es verdadera.",
+            "explanation": "Esa es la falacia de **apelación a la mayoría**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": false
+          },
+          {
+            "key": "falacias-r4",
+            "stem": "¿Qué pregunta ayuda a evaluar un argumento?",
+            "explanation": "Es la pregunta por la **pertinencia**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "¿Las razones tienen que ver con la conclusión?",
+                "correct": true
+              },
+              {
+                "key": "b",
+                "label": "¿Tiene imágenes?"
+              },
+              {
+                "key": "c",
+                "label": "¿El texto es largo?"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "textos-discontinuos",
+      "title": "Gráficas y textos discontinuos",
+      "lessons": [
+        {
+          "key": "leer-graficas",
+          "title": "Leer gráficas y tablas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "leer-graficas-1",
+              "stem": "> **Horas diarias frente a pantallas, estudiantes de 8.º (encuesta, 40 estudiantes)**\n>\n> | Horas | Estudiantes |\n> |---|---|\n> | Menos de 2 | 6 |\n> | 2 a 4 | 14 |\n> | 4 a 6 | 12 |\n> | Más de 6 | 8 |\n\n¿En qué rango hay más estudiantes?",
+              "explanation": "**14** estudiantes, el valor más alto.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Menos de 2 horas"
+                },
+                {
+                  "key": "b",
+                  "label": "2 a 4 horas",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Más de 6 horas"
+                }
+              ]
+            },
+            {
+              "key": "leer-graficas-2",
+              "stem": "> **Horas diarias frente a pantallas, estudiantes de 8.º (encuesta, 40 estudiantes)**\n>\n> | Horas | Estudiantes |\n> |---|---|\n> | Menos de 2 | 6 |\n> | 2 a 4 | 14 |\n> | 4 a 6 | 12 |\n> | Más de 6 | 8 |\n\n¿Qué porcentaje de estudiantes pasa más de 6 horas frente a pantallas?",
+              "explanation": "8 de 40 = **20 %**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "20 %",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "8 %"
+                },
+                {
+                  "key": "c",
+                  "label": "40 %"
+                }
+              ]
+            },
+            {
+              "key": "leer-graficas-3",
+              "stem": "> **Horas diarias frente a pantallas, estudiantes de 8.º (encuesta, 40 estudiantes)**\n>\n> | Horas | Estudiantes |\n> |---|---|\n> | Menos de 2 | 6 |\n> | 2 a 4 | 14 |\n> | 4 a 6 | 12 |\n> | Más de 6 | 8 |\n\n¿Qué conclusión se apoya en los datos?",
+              "explanation": "34 de 40 pasan 2 horas o más. Las otras conclusiones van **más allá de los datos**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La mayoría pasa al menos 2 horas diarias frente a pantallas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Todos los colombianos usan pantallas 6 horas."
+                },
+                {
+                  "key": "c",
+                  "label": "Las pantallas no afectan a nadie."
+                }
+              ]
+            },
+            {
+              "key": "leer-graficas-4",
+              "stem": "> **Horas diarias frente a pantallas, estudiantes de 8.º (encuesta, 40 estudiantes)**\n>\n> | Horas | Estudiantes |\n> |---|---|\n> | Menos de 2 | 6 |\n> | 2 a 4 | 14 |\n> | 4 a 6 | 12 |\n> | Más de 6 | 8 |\n\nCon esta encuesta se puede concluir cómo usan las pantallas todos los jóvenes del país.",
+              "explanation": "La muestra es de **40 estudiantes de un curso**: no permite generalizar al país.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": false
+            }
+          ]
+        },
+        {
+          "key": "infografia-y-afiche",
+          "title": "Infografías y afiches",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "infografia-y-afiche-1",
+              "stem": "Una gráfica de barras cuyo eje vertical empieza en 90 en vez de 0 puede…",
+              "explanation": "Un eje recortado **exagera visualmente** las diferencias.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Exagerar diferencias pequeñas.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Eliminar los datos."
+                },
+                {
+                  "key": "c",
+                  "label": "Mostrar los datos con más exactitud."
+                }
+              ]
+            },
+            {
+              "key": "infografia-y-afiche-2",
+              "stem": "¿Cuál de estos es un texto discontinuo?",
+              "explanation": "El **formulario** se lee por partes, no de corrido.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Una novela"
+                },
+                {
+                  "key": "b",
+                  "label": "Un formulario de inscripción",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Un poema"
+                }
+              ]
+            },
+            {
+              "key": "infografia-y-afiche-3",
+              "stem": "Un afiche de una campaña de vacunación tiene como propósito principal…",
+              "explanation": "Las campañas buscan **persuadir**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Persuadir a la gente de vacunarse.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "Expresar un sentimiento personal."
+                },
+                {
+                  "key": "c",
+                  "label": "Contar un cuento."
+                }
+              ]
+            },
+            {
+              "key": "infografia-y-afiche-4",
+              "stem": "Para leer una infografía hay que relacionar texto, imágenes y datos.",
+              "explanation": "Así se comprende su **sentido completo**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Gráficas y textos discontinuos",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "textos-discontinuos-r1",
+            "stem": "> **Horas diarias frente a pantallas, estudiantes de 8.º (encuesta, 40 estudiantes)**\n>\n> | Horas | Estudiantes |\n> |---|---|\n> | Menos de 2 | 6 |\n> | 2 a 4 | 14 |\n> | 4 a 6 | 12 |\n> | Más de 6 | 8 |\n\n¿Cuántos estudiantes pasan menos de 4 horas frente a pantallas?",
+            "explanation": "6 + 14 = **20**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "14"
+              },
+              {
+                "key": "b",
+                "label": "20",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "6"
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r2",
+            "stem": "¿Qué debes revisar antes de sacar conclusiones de una encuesta?",
+            "explanation": "La **muestra** define hasta dónde se puede concluir.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La letra del título."
+              },
+              {
+                "key": "b",
+                "label": "A quién y a cuántos se preguntó.",
+                "correct": true
+              },
+              {
+                "key": "c",
+                "label": "El color de la gráfica."
+              }
+            ]
+          },
+          {
+            "key": "textos-discontinuos-r3",
+            "stem": "Una escala mal hecha en una gráfica puede engañar al lector.",
+            "explanation": "Por eso hay que mirar **los ejes**.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "textos-discontinuos-r4",
+            "stem": "¿Cuál es un texto discontinuo?",
+            "explanation": "El **mapa** organiza información de forma no lineal.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "Un cuento"
+              },
+              {
+                "key": "b",
+                "label": "Una carta personal"
+              },
+              {
+                "key": "c",
+                "label": "Un mapa",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "punto-de-vista-y-coherencia",
+      "title": "Punto de vista y coherencia",
+      "lessons": [
+        {
+          "key": "punto-de-vista",
+          "title": "Distintas miradas",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "punto-de-vista-1",
+              "stem": "Un artículo sobre una nueva carretera solo entrevista al constructor. ¿Qué le falta?",
+              "explanation": "Un texto equilibrado incluye **varias perspectivas**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Un título más largo."
+                },
+                {
+                  "key": "b",
+                  "label": "Otras voces, como la comunidad y expertos ambientales.",
+                  "correct": true
+                },
+                {
+                  "key": "c",
+                  "label": "Más fotos."
+                }
+              ]
+            },
+            {
+              "key": "punto-de-vista-2",
+              "stem": "\"Los manifestantes bloquearon la vía\" y \"Los ciudadanos ejercieron su derecho a la protesta\" describen el mismo hecho. ¿Qué cambia?",
+              "explanation": "Las palabras elegidas revelan **una postura**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "El punto de vista y la valoración del hecho.",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "El lugar del hecho."
+                },
+                {
+                  "key": "c",
+                  "label": "La fecha del hecho."
+                }
+              ]
+            },
+            {
+              "key": "punto-de-vista-3",
+              "stem": "¿Qué pregunta ayuda a identificar el punto de vista de un texto?",
+              "explanation": "Conocer al enunciador revela **su perspectiva**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "¿Quién habla y qué intereses tiene?",
+                  "correct": true
+                },
+                {
+                  "key": "b",
+                  "label": "¿Tiene rima?"
+                },
+                {
+                  "key": "c",
+                  "label": "¿Cuántas páginas tiene?"
+                }
+              ]
+            },
+            {
+              "key": "punto-de-vista-4",
+              "stem": "Las palabras que elige un autor pueden mostrar su postura.",
+              "explanation": "El **léxico valorativo** revela posturas.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        },
+        {
+          "key": "coherencia",
+          "title": "Coherencia textual",
+          "minutes": 12,
+          "practice": [
+            {
+              "key": "coherencia-1",
+              "stem": "¿Qué oración rompe la coherencia? \"(1) El reciclaje reduce la basura. (2) Separar plástico y papel facilita su reutilización. (3) Mi equipo favorito ganó ayer. (4) Así se protegen los rellenos sanitarios.\"",
+              "explanation": "La **oración 3** no tiene que ver con el tema.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "La oración 1"
+                },
+                {
+                  "key": "b",
+                  "label": "La oración 4"
+                },
+                {
+                  "key": "c",
+                  "label": "La oración 3",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "coherencia-2",
+              "stem": "Un texto dice al inicio que \"el agua es abundante en Colombia\" y al final que \"en Colombia no hay agua\". ¿Qué problema tiene?",
+              "explanation": "Las ideas **se contradicen**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "single_choice",
+              "options": [
+                {
+                  "key": "a",
+                  "label": "Falta de rima."
+                },
+                {
+                  "key": "b",
+                  "label": "Exceso de datos."
+                },
+                {
+                  "key": "c",
+                  "label": "Una contradicción que afecta la coherencia.",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "key": "coherencia-3",
+              "stem": "Ordena las oraciones para formar un párrafo coherente.",
+              "explanation": "Causa, proceso y consecuencia.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "ordering",
+              "items": [
+                {
+                  "key": "i1",
+                  "label": "El cambio climático afecta a los glaciares."
+                },
+                {
+                  "key": "i2",
+                  "label": "Por el aumento de la temperatura, el hielo se derrite."
+                },
+                {
+                  "key": "i3",
+                  "label": "Como resultado, Colombia ha perdido gran parte de sus glaciares."
+                }
+              ]
+            },
+            {
+              "key": "coherencia-4",
+              "stem": "Un texto coherente mantiene un mismo tema.",
+              "explanation": "Es la primera condición de la **coherencia**.",
+              "difficulty": 3,
+              "competency": "LC-3",
+              "type": "true_false",
+              "answer": true
+            }
+          ]
+        }
+      ],
+      "quiz": {
+        "title": "Reto del módulo: Punto de vista y coherencia",
+        "passingScorePct": 60,
+        "questions": [
+          {
+            "key": "punto-de-vista-y-coherencia-r1",
+            "stem": "¿Qué es la coherencia?",
+            "explanation": "Es el **sentido global** del texto.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "La cantidad de palabras."
+              },
+              {
+                "key": "b",
+                "label": "El uso de rimas."
+              },
+              {
+                "key": "c",
+                "label": "La relación lógica de las ideas alrededor de un tema.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "punto-de-vista-y-coherencia-r2",
+            "stem": "Una noticia sobre un conflicto que solo cita a una de las partes…",
+            "explanation": "Presenta **una sola perspectiva**.",
+            "difficulty": 3,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "es necesariamente falsa."
+              },
+              {
+                "key": "b",
+                "label": "es un texto lírico."
+              },
+              {
+                "key": "c",
+                "label": "muestra un solo punto de vista.",
+                "correct": true
+              }
+            ]
+          },
+          {
+            "key": "punto-de-vista-y-coherencia-r3",
+            "stem": "Un texto puede tener buenos conectores y aun así ser incoherente.",
+            "explanation": "La cohesión **no garantiza** la coherencia.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "true_false",
+            "answer": true
+          },
+          {
+            "key": "punto-de-vista-y-coherencia-r4",
+            "stem": "¿Qué revela el uso de palabras como \"vándalos\" o \"manifestantes\" para nombrar a las mismas personas?",
+            "explanation": "El **léxico** revela la postura.",
+            "difficulty": 4,
+            "competency": "LC-3",
+            "type": "single_choice",
+            "options": [
+              {
+                "key": "a",
+                "label": "El tipo de narrador"
+              },
+              {
+                "key": "b",
+                "label": "La fecha del texto"
+              },
+              {
+                "key": "c",
+                "label": "La postura del autor",
+                "correct": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "finalExam": {
+    "title": "Evaluación final: Lectura 8.º",
+    "passingScorePct": 70,
+    "questions": [
+      {
+        "key": "final-1",
+        "stem": "¿Qué obra pertenece al realismo mágico?",
+        "explanation": "*Cien años de soledad*, de García Márquez.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "La Ilíada"
+          },
+          {
+            "key": "b",
+            "label": "El Quijote"
+          },
+          {
+            "key": "c",
+            "label": "Cien años de soledad",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-2",
+        "stem": "> Cuando el abuelo Anselmo murió, empezó a llover flores amarillas sobre el pueblo. Llovieron durante tres días, sin escándalo, como si fuera la cosa más natural del mundo. Las vecinas barrían las aceras cada mañana y comentaban el precio de la panela. Nadie se sorprendió demasiado: en ese pueblo, los muertos siempre se despedían a su manera.\n\n¿Por qué el texto pertenece al realismo mágico?",
+        "explanation": "La lluvia de flores se vive **con naturalidad**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Usa rima y estrofas."
+          },
+          {
+            "key": "b",
+            "label": "Presenta como normal un hecho imposible.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Es una noticia."
+          }
+        ]
+      },
+      {
+        "key": "final-3",
+        "stem": "> **¿Para qué sirve leer literatura?**\n>\n> Suele decirse que la literatura no sirve para nada práctico: no enseña a cambiar una llanta ni a declarar impuestos. Sin embargo, esa idea confunde lo útil con lo inmediato. Leer una novela nos obliga a ponernos en el lugar de otros, a entender decisiones que no tomaríamos y a convivir con preguntas sin respuesta. Esa capacidad, la empatía, no se aprende en un manual. Además, la literatura conserva la memoria de los pueblos: sin *Cien años de soledad* o *La vorágine*, entenderíamos peor a Colombia. Quizá la literatura no sirva para algo concreto; sirve, más bien, para casi todo.\n\n¿Qué estrategia usa el autor al comienzo?",
+        "explanation": "Empieza con lo que \"**suele decirse**\".",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Presenta una idea común para luego refutarla.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Da instrucciones."
+          },
+          {
+            "key": "c",
+            "label": "Narra un cuento."
+          }
+        ]
+      },
+      {
+        "key": "final-4",
+        "stem": "¿Qué diferencia al ensayo del cuento?",
+        "explanation": "El ensayo **reflexiona y argumenta**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "El cuento siempre es real."
+          },
+          {
+            "key": "b",
+            "label": "El ensayo rima."
+          },
+          {
+            "key": "c",
+            "label": "El ensayo argumenta; el cuento narra.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-5",
+        "stem": "\"Mi abuelo fumó toda la vida y vivió 95 años; fumar no hace daño.\" ¿Qué falacia es?",
+        "explanation": "Saca una conclusión general de **un solo caso**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Generalización apresurada",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Ad hominem"
+          },
+          {
+            "key": "c",
+            "label": "Falso dilema"
+          }
+        ]
+      },
+      {
+        "key": "final-6",
+        "stem": "\"No votes por ella: se viste muy mal.\" ¿Qué falacia es?",
+        "explanation": "Ataca a la persona, no sus ideas: **ad hominem**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Apelación a la mayoría"
+          },
+          {
+            "key": "b",
+            "label": "Ad hominem",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Falsa causa"
+          }
+        ]
+      },
+      {
+        "key": "final-7",
+        "stem": "> **Horas diarias frente a pantallas, estudiantes de 8.º (encuesta, 40 estudiantes)**\n>\n> | Horas | Estudiantes |\n> |---|---|\n> | Menos de 2 | 6 |\n> | 2 a 4 | 14 |\n> | 4 a 6 | 12 |\n> | Más de 6 | 8 |\n\n¿Qué fracción de los estudiantes pasa entre 4 y 6 horas frente a pantallas?",
+        "explanation": "12 de 40 = **3/10**.",
+        "difficulty": 3,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "1/2"
+          },
+          {
+            "key": "b",
+            "label": "3/10",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "1/4"
+          }
+        ]
+      },
+      {
+        "key": "final-8",
+        "stem": "¿Por qué una gráfica con el eje que no empieza en cero puede engañar?",
+        "explanation": "Visualmente **exagera** diferencias pequeñas.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Porque exagera las diferencias.",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Porque borra los datos."
+          },
+          {
+            "key": "c",
+            "label": "Porque cambia el título."
+          }
+        ]
+      },
+      {
+        "key": "final-9",
+        "stem": "Un mismo hecho contado por dos periódicos distintos puede diferir en…",
+        "explanation": "Los hechos son los mismos; cambia **la perspectiva**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "el lugar donde ocurrió."
+          },
+          {
+            "key": "b",
+            "label": "el punto de vista y la selección de información.",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "la fecha en que ocurrió."
+          }
+        ]
+      },
+      {
+        "key": "final-10",
+        "stem": "¿Qué afecta más la coherencia de un texto?",
+        "explanation": "Las ideas ajenas al tema **rompen la coherencia**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "single_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Usar sinónimos."
+          },
+          {
+            "key": "b",
+            "label": "Usar párrafos."
+          },
+          {
+            "key": "c",
+            "label": "Incluir ideas que no tienen que ver con el tema.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-11",
+        "stem": "¿Cuáles son falacias? (marca todas)",
+        "explanation": "Los datos verificables son un argumento **válido**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "multi_choice",
+        "options": [
+          {
+            "key": "a",
+            "label": "Ad hominem",
+            "correct": true
+          },
+          {
+            "key": "b",
+            "label": "Falsa causa",
+            "correct": true
+          },
+          {
+            "key": "c",
+            "label": "Argumento de datos verificables"
+          },
+          {
+            "key": "d",
+            "label": "Falso dilema",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "key": "final-12",
+        "stem": "Une cada autor con su país.",
+        "explanation": "Tres voces de la literatura latinoamericana.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "matching",
+        "pairs": [
+          {
+            "key": "p1",
+            "left": "Gabriel García Márquez",
+            "right": "Colombia"
+          },
+          {
+            "key": "p2",
+            "left": "Juan Rulfo",
+            "right": "México"
+          },
+          {
+            "key": "p3",
+            "left": "Isabel Allende",
+            "right": "Chile"
+          }
+        ]
+      },
+      {
+        "key": "final-13",
+        "stem": "Un buen lector crítico se pregunta qué voces faltan en un texto.",
+        "explanation": "Así identifica **perspectivas ausentes**.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "true_false",
+        "answer": true
+      },
+      {
+        "key": "final-14",
+        "stem": "Ordena la estructura de un ensayo.",
+        "explanation": "Estructura básica del ensayo.",
+        "difficulty": 4,
+        "competency": "LC-3",
+        "type": "ordering",
+        "items": [
+          {
+            "key": "i1",
+            "label": "Introducción con la tesis"
+          },
+          {
+            "key": "i2",
+            "label": "Desarrollo con argumentos"
+          },
+          {
+            "key": "i3",
+            "label": "Conclusión"
+          }
+        ]
+      }
+    ]
+  }
+}
