@@ -255,6 +255,8 @@ const selectClass = 'min-h-12 w-full rounded border-2 border-border bg-bg px-3 t
       </div>
     </section>
 
+    <DocenteMasteryHeatmap v-if="group.members.length" :group-id="id" />
+
     <button type="button" class="self-start text-sm underline text-muted hover:text-danger" @click="archive">Archivar grupo</button>
   </div>
 </template>

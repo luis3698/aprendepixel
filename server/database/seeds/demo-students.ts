@@ -104,17 +104,38 @@ async function main() {
     }
     // Retos de los módulos cuyas lecciones completó (una vez).
     const doneModules = new Set(chosen.map((l) => l.moduleId))
+    // Respuestas por pregunta del intento (para el dominio por competencia); cada estudiante tiene su propio nivel.
+    const nivel = 0.35 + rand() * 0.55
+    const demoAnswers = async (attemptId: number, assessmentId: number, at: Date) => {
+      const [has] = await db.select({ id: s.attemptAnswers.id }).from(s.attemptAnswers).where(eq(s.attemptAnswers.attemptId, attemptId)).limit(1)
+      if (has) return
+      const qs = await db.select({ id: s.assessmentQuestions.questionId }).from(s.assessmentQuestions).where(eq(s.assessmentQuestions.assessmentId, assessmentId))
+      if (!qs.length) return
+      await db.insert(s.attemptAnswers).values(
+        qs.map((q) => {
+          const ok = rand() < nivel
+          return { attemptId, questionId: q.id, responseJson: { demo: true }, isCorrect: ok, pointsAwarded: ok ? 1 : 0, answeredAt: at }
+        }),
+      )
+    }
     for (const quiz of quizzes.filter((q) => q.moduleId && doneModules.has(q.moduleId))) {
-      const [exists] = await db.select({ id: s.assessmentAttempts.id }).from(s.assessmentAttempts).where(and(eq(s.assessmentAttempts.userId, u.id), eq(s.assessmentAttempts.assessmentId, quiz.id)))
-      if (exists) continue
+      const [exists] = await db
+        .select({ id: s.assessmentAttempts.id, at: s.assessmentAttempts.submittedAt })
+        .from(s.assessmentAttempts)
+        .where(and(eq(s.assessmentAttempts.userId, u.id), eq(s.assessmentAttempts.assessmentId, quiz.id)))
+      if (exists) {
+        await demoAnswers(exists.id, quiz.id, exists.at ?? new Date())
+        continue
+      }
       const lastLesson = chosen.filter((l) => l.moduleId === quiz.moduleId).at(-1)!
       const [lp] = await db.select({ at: s.lessonProgress.completedAt }).from(s.lessonProgress).where(and(eq(s.lessonProgress.userId, u.id), eq(s.lessonProgress.lessonId, lastLesson.id)))
       const score = 2 + Math.floor(rand() * 3) // 2..4 de 4
       const at = new Date((lp?.at ?? new Date()).getTime() + 3_600_000)
-      await db.insert(s.assessmentAttempts).values({
+      const [res] = await db.insert(s.assessmentAttempts).values({
         publicId: ulid(), userId: u.id, assessmentId: quiz.id, status: 'submitted', startedAt: at, submittedAt: at,
         score, maxScore: 4, passed: score / 4 >= quiz.passingScorePct / 100, scoringVersion: 'demo',
-      })
+      }).$returningId()
+      await demoAnswers(res!.id, quiz.id, at)
     }
     await syncGamification(db, u.id)
   }
