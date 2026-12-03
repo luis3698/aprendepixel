@@ -133,7 +133,7 @@ export default defineNuxtConfig({
   /** Tareas programadas del servidor (recordatorios del plan de estudio cada 5 minutos). */
   nitro: {
     experimental: { tasks: true },
-    scheduledTasks: { '*/5 * * * *': ['study:reminders'], '0 * * * *': ['alerts:daily', 'guardian:weekly'] },
+    scheduledTasks: { '*/5 * * * *': ['study:reminders'], '0 * * * *': ['alerts:daily', 'guardian:weekly', 'leagues:weekly'] },
   },
 
   routeRules: {

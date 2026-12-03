@@ -1,4 +1,6 @@
 import { syncGamification } from '../services/gamification'
+import { asegurarLiga } from './leagues'
+import { getUserRoles } from './roles'
 
 /**
  * Sincroniza la motivación tras un evento de aprendizaje.
@@ -10,11 +12,19 @@ export async function syncRewards(userId: number) {
   try {
     const result = await syncGamification(useDb(), userId)
     notifyRewards(userId, result)
+    // Quien suma puntos entra a la liga de la semana (solo estudiantes). Nunca bloquea el progreso.
+    if (result.awards.length) joinLeague(userId)
     return result
   } catch (e) {
     console.error('[gamification] error al sincronizar', e)
     return null
   }
+}
+
+function joinLeague(userId: number) {
+  getUserRoles(userId)
+    .then((roles) => (roles.includes('student') ? asegurarLiga(userId) : null))
+    .catch((e) => console.error('[ligas] error al inscribir', e instanceof Error ? e.message : e))
 }
 
 type SyncResult = Awaited<ReturnType<typeof syncGamification>>

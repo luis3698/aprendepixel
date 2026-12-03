@@ -86,6 +86,12 @@ const selectClass = 'min-h-11 w-full rounded border-2 border-border bg-bg px-3 t
       </p>
     </header>
 
+    <NuxtLink v-if="user?.roles.includes('student')" to="/ligas" class="pixel-frame flex items-center gap-4 p-4 hover:border-accent">
+      <span class="text-3xl" aria-hidden="true">🏆</span>
+      <span class="flex-1"><strong>Ligas semanales</strong><span class="block text-sm text-muted">Compite cada semana con estudiantes de tu nivel: sube de Bronce a Diamante.</span></span>
+      <span aria-hidden="true">→</span>
+    </NuxtLink>
+
     <!-- Controles -->
     <section class="pixel-frame flex flex-col gap-4 p-4" aria-label="Filtros del ranking">
       <div class="flex flex-wrap gap-x-6 gap-y-3">

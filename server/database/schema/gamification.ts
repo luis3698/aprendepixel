@@ -7,6 +7,7 @@ import {
   date,
   datetime,
   index,
+  int,
   mysqlEnum,
   mysqlTable,
   primaryKey,
@@ -113,6 +114,26 @@ export const userBadges = mysqlTable(
 )
 
 /** Parámetros operativos (p. ej. umbral mínimo de participantes del ranking). */
+/**
+ * Ligas semanales: grupo de hasta 20 estudiantes de la misma liga por semana (lunes, hora de Colombia).
+ * Los puntos de la semana se calculan desde point_ledger; al cerrar la semana se guardan puesto, puntos y resultado.
+ */
+export const leagueMembers = mysqlTable(
+  'league_members',
+  {
+    userId: fk('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    weekStart: date('week_start', { mode: 'string' }).notNull(),
+    /** 0 Bronce … 4 Diamante. */
+    tier: tinyint('tier', { unsigned: true }).notNull(),
+    cohort: smallint('cohort', { unsigned: true }).notNull(),
+    points: int('points', { unsigned: true }),
+    finalRank: smallint('final_rank', { unsigned: true }),
+    result: mysqlEnum('result', ['sube', 'queda', 'baja']),
+    ...timestamps,
+  },
+  (t) => [primaryKey({ name: 'pk_league_members', columns: [t.userId, t.weekStart] }), index('idx_league_members_cohort').on(t.weekStart, t.tier, t.cohort)],
+)
+
 export const appSettings = mysqlTable('app_settings', {
   key: varchar('key', { length: 60 }).primaryKey(),
   value: varchar('value', { length: 255 }).notNull(),
