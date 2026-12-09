@@ -39,7 +39,7 @@
     "firebase": "^13.4.0",
     "firebase-admin": "^14.5.1",
     "markdown-it": "^15.0.3",
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.26.1",
     "nuxt": "^4.7.0",
     "read-excel-file": "^9.3.20",
     "ulid": "^3.0.2",
