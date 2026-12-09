@@ -12,6 +12,7 @@
 Plataforma educativa gratuita con estilo retro para estudiantes de **1.º a 11.º** en Colombia.
 Cursos, retos, rachas, avatares y simulacros tipo Saber en las 5 áreas.
 
+[![CI](https://github.com/luis3698/aprendepixel/actions/workflows/ci.yml/badge.svg)](https://github.com/luis3698/aprendepixel/actions/workflows/ci.yml)
 ![Nuxt](https://img.shields.io/badge/Nuxt-4-00DC82?style=flat-square&logo=nuxt.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?style=flat-square&logo=mysql&logoColor=white)
